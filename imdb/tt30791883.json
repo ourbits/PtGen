@@ -4,67 +4,81 @@
     "name": "See it Say It",
     "site": "imdb",
     "year": "2024",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0101479/",
-            "name": "Madeleine Bowyer"
+            "name": "Madeleine Bowyer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5011084/",
-            "name": "Amir El-Masry"
+            "name": "Amir El-Masry",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm6409102/",
-            "name": "July Namir"
+            "name": "July Namir",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzZhMmUwNmYtOGM0Yi00NTQ4LWJlNWQtNzI5N2NkMTNkYmNkXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Madeleine Bowyer",
+            "Amir El-Masry",
+            "July Namir"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Nez Khammal"
+        ],
+        "Runtime": [
+            "17 min"
+        ],
+        "Director": [
+            "Nez Khammal"
         ],
         "Release date": [
-            "March 9, 2024 (United States)"
-        ],
-        "Country of origin": [
-            "United Kingdom"
-        ],
-        "Production company": [
-            "National Film and Television School (NFTS)"
+            "2024"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm5480792/",
-            "name": "Nez Khammal"
+            "name": "Nez Khammal",
+            "@type": "Person"
         }
     ],
     "duration": "PT17M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm5480792/",
-            "name": "Nez Khammal"
+            "name": "Nez Khammal",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt30791883/",
     "metascore": null,
-    "imdb_votes": 14,
+    "imdb_votes": 21,
     "popularity": 0,
-    "description": "An optimistic Arab actor living hand-to-mouth is summoned to an audition that could be his big break. However, his journey turns into a harrowing ordeal of bias and fear.",
-    "imdb_rating": "8.9/10 from 14 users",
+    "description": null,
+    "imdb_rating": "8.9/10 from 21 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2024-03-09",
+    "datePublished": "2024",
+    "original_title": "See it Say It",
     "imdb_rating_average": 8.9,
-    "update_at": "2025-04-06T05:36:40"
+    "update_at": "2026-11-29T00:00:34"
 }

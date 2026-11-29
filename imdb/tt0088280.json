@@ -4,83 +4,134 @@
     "name": "To Catch a King",
     "site": "imdb",
     "year": "1984",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
-        "Thriller",
-        "Drama"
+        "Drama",
+        "Thriller"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0001822/",
-            "name": "Robert Wagner"
+            "name": "Robert Wagner",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000414/",
-            "name": "Teri Garr"
+            "name": "Teri Garr",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0418111/",
-            "name": "Horst Janson"
+            "name": "Horst Janson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0822062/",
+            "name": "John Standing",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0662808/",
+            "name": "Barbara Parkins",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0102566/",
+            "name": "Marcel Bozzuffi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0287687/",
+            "name": "Barry Foster",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0487743/",
+            "name": "Jane Lapotaire",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0448888/",
+            "name": "Edmund Kente",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0250718/",
+            "name": "Peter Egan",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNjQzNTdlYTgtZDI2Zi00OTM0LWExMDItYTMwZjA2ZGQ3MzViXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/ixKd4xFIQXa8v2Stlek3UTgLvUA.jpg",
     "details": {
+        "Stars": [
+            "Robert Wagner",
+            "Teri Garr",
+            "Horst Janson"
+        ],
+        "Genres": [
+            "Drama",
+            "Thriller"
+        ],
+        "Writer": [
+            "Jack Higgins",
+            "Roger O. Hirson"
+        ],
+        "Runtime": [
+            "115 min"
+        ],
+        "Director": [
+            "Clive Donner"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "February 12, 1984 (United States)"
+            "1984-01-20"
         ],
-        "Also known as": [
-            "Die Windsor-Papiere - Königsjagd"
-        ],
-        "Filming locations": [
-            "Portugal"
-        ],
-        "Countries of origin": [
+        "Country of origin": [
             "United States",
             "Portugal"
-        ],
-        "Production companies": [
-            "Entertainment Partners",
-            "Gaylord Productions",
-            "HBO Premiere Films"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": "An American adventurer and a sensuous singer... in a plot so deadly — the winner gets the world.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0383396/",
-            "name": "Jack Higgins"
+            "name": "Jack Higgins",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0386678/",
-            "name": "Roger O. Hirson"
+            "name": "Roger O. Hirson",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H55M",
-    "keywords": [
-        "duke of windsor",
-        "reference to duchess of windsor",
-        "kidnapping",
-        "based on novel"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0232795/",
-            "name": "Clive Donner"
+            "name": "Clive Donner",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0088280/",
     "metascore": null,
-    "imdb_votes": 183,
+    "imdb_votes": 193,
     "popularity": 0,
-    "description": "In 1940, two Americans, Joe Jackson and Hannah Winter, attempt to thwart a plot to kidnap the Duke of Windsor during a visit to Windsor.",
-    "imdb_rating": "5.7/10 from 183 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
-    "datePublished": "1984-02-12",
-    "imdb_rating_average": 5.7,
-    "update_at": "2025-02-09T04:25:27"
+    "description": "Robert Wagner plays an American who owns a Lisbon nightclub and Teri Garr is a slightly dippy chanteuse who has stumbled across a Nazi plot to kidnap the Duke and Duchess of Windsor, living at the time (1942) in Portugal.",
+    "imdb_rating": "5.6/10 from 193 users",
+    "release_date": [
+        {
+            "date": "1984-01-20",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
+    "datePublished": "1984-01-20",
+    "original_title": "To Catch a King",
+    "imdb_rating_average": 5.6,
+    "update_at": "2026-11-28T04:49:32"
 }

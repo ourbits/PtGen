@@ -4,78 +4,132 @@
     "name": "The Pinch Singer",
     "site": "imdb",
     "year": "1936",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Comedy",
-        "Family"
+        "Family",
+        "Musical"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0393454/",
-            "name": "Darla Hood"
+            "name": "Darla Hood",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0497245/",
-            "name": "Eugene &apos;Porky&apos; Lee"
+            "name": "Eugene 'Porky' Lee",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0568757/",
-            "name": "George &apos;Spanky&apos; McFarland"
+            "name": "George 'Spanky' McFarland",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0842813/",
+            "name": "Carl 'Alfalfa' Switzer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0858537/",
+            "name": "Billie 'Buckwheat' Thomas",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1295974/",
+            "name": "Pete the Dog",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0591061/",
+            "name": "Billy Mindy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0842817/",
+            "name": "Harold Switzer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0875893/",
+            "name": "Jerry Tucker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0095495/",
+            "name": "Danny Boone Jr.",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMGM0OGZmZDItMGQ3MC00ZjdjLTliZDYtYWI4NGQ2YmFlYWY3XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/7P5JKKNriBJfwnhbr3pIVljevgR.jpg",
     "details": {
+        "Stars": [
+            "Darla Hood",
+            "Eugene 'Porky' Lee",
+            "George 'Spanky' McFarland"
+        ],
+        "Genres": [
+            "Comedy",
+            "Family",
+            "Musical"
+        ],
+        "Writer": [
+            "Jack Jevne"
+        ],
+        "Runtime": [
+            "20 min"
+        ],
+        "Director": [
+            "Fred C. Newmeyer"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "January 4, 1936 (United States)"
-        ],
-        "Also known as": [
-            "Pinch Singers"
+            "1936-01-03"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Hal Roach Studios - 8822 Washington Blvd., Culver City, California, USA"
-        ],
-        "Production company": [
+        "Production companies": [
             "Hal Roach Studios"
         ]
     },
-    "reviews": 3,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0422382/",
-            "name": "Jack Jevne"
+            "name": "Jack Jevne",
+            "@type": "Person"
         }
     ],
     "duration": "PT20M",
-    "keywords": [
-        "gong",
-        "tryout",
-        "winking",
-        "radio talent show",
-        "whispering in ear"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0628345/",
-            "name": "Fred C. Newmeyer"
+            "name": "Fred C. Newmeyer",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0028104/",
     "metascore": null,
-    "imdb_votes": 129,
+    "imdb_votes": 140,
     "popularity": 0,
-    "description": "Alfalfa and Our Gang try to win fifty dollars on a radio contest, Alfalfa sings and wins the fifty dollars.",
-    "imdb_rating": "6.9/10 from 129 users",
-    "release_date": [],
-    "contentRating": "Approved",
-    "datePublished": "1936-01-04",
-    "imdb_rating_average": 6.9,
-    "update_at": "2025-08-19T07:49:41"
+    "description": "Alfalfa and our gang try to win fifty dollars on a radio contest.",
+    "imdb_rating": "6.8/10 from 140 users",
+    "release_date": [
+        {
+            "date": "1936-01-03",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
+    "datePublished": "1936-01-03",
+    "original_title": "The Pinch Singer",
+    "imdb_rating_average": 6.8,
+    "update_at": "2026-11-28T20:14:13"
 }

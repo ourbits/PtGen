@@ -4,66 +4,147 @@
     "name": "The Pharmacist",
     "site": "imdb",
     "year": "2020",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
-        "Documentary",
-        "Crime"
+        "Crime",
+        "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm14448507/",
-            "name": "Dan Schneider"
+            "name": "Dan Schneider",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm14448509/",
-            "name": "Annie Schneider"
+            "name": "Annie Schneider",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm14449337/",
-            "name": "Jack Stephens"
+            "name": "Jack Stephens",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm15201486/",
+            "name": "M.",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm14449333/",
+            "name": "Kristi Schneider",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm14449428/",
+            "name": "Patricia Childress",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm14449429/",
+            "name": "Iris Myers",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm11340742/",
+            "name": "Anna Lembke",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm14449427/",
+            "name": "Robbie Terminie",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm14448508/",
+            "name": "Shane Madding",
+            "@type": "Person"
         }
     ],
-    "critic": 6,
-    "poster": "https://m.media-amazon.com/images/M/MV5BN2QwMTMzOTctNTk0Yi00NzIzLWIyMjEtODhkYzI2ZDRlYTFiXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/kbh8VyM5SVG0P3ingHK8xOlArSw.jpg",
     "details": {
+        "Stars": [
+            "Dan Schneider",
+            "Annie Schneider",
+            "Jack Stephens"
+        ],
+        "Genres": [
+            "Crime",
+            "Documentary"
+        ],
+        "Writer": [
+            "Lana Barkin",
+            "Jenner Furst",
+            "Jed Lipinski"
+        ],
+        "Runtime": [
+            "60 min"
+        ],
+        "Director": [
+            "Jenner Furst",
+            "Julia Willoughby Nason"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "February 5, 2020 (United States)"
-        ],
-        "Also known as": [
-            "Eczacı"
-        ],
-        "Official site": [
-            "Netflix Site - https://www.netflix.com/title/81016260"
+            "2020-02-05"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
             "The Cinemart"
         ]
     },
-    "reviews": 106,
-    "creators": [],
-    "duration": null,
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm8746991/",
+            "name": "Lana Barkin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3117334/",
+            "name": "Jenner Furst",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm9941535/",
+            "name": "Jed Lipinski",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT1H",
     "keywords": [
-        "opioid epidemic",
-        "oxycodone",
+        "miniseries",
         "true crime",
-        "corrupt pharmaceutical company",
-        "pharmaceutical company"
+        "social documentary"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm3117334/",
+            "name": "Jenner Furst",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3749397/",
+            "name": "Julia Willoughby Nason",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt11600174/",
     "metascore": null,
-    "imdb_votes": 9087,
-    "popularity": 4090,
-    "description": "Dan Schneider, a small-town pharmacist in Louisiana, makes effort to identify his son&apos;s killer, which leads to his gathering of evidence against a prolific &quot;pill mill&quot; doctor in New Orleans.",
-    "imdb_rating": "7.7/10 from 9087 users",
+    "imdb_votes": 9671,
+    "popularity": 0,
+    "description": "After his son's tragic death, a Louisiana pharmacist goes to extremes to expose the rampant corruption behind the opioid addiction crisis.",
+    "imdb_rating": "7.7/10 from 9671 users",
     "release_date": [],
     "contentRating": "TV-MA",
     "datePublished": "2020-02-05",
+    "original_title": "The Pharmacist",
     "imdb_rating_average": 7.7,
-    "update_at": "2026-04-24T09:49:12"
+    "update_at": "2026-11-28T14:49:19"
 }

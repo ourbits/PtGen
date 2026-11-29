@@ -4,60 +4,102 @@
     "name": "Elli",
     "site": "imdb",
     "year": "2005",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0682241/",
-            "name": "Tuija Piepponen"
+            "name": "Tuija Piepponen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1845882/",
-            "name": "Eero Rannio"
+            "name": "Eero Rannio",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1748542/",
-            "name": "Tarja Kirjatankki"
+            "name": "Tarja Kirjatankki",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0463570/",
+            "name": "Pertti Koivula",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0432738/",
+            "name": "Irma Junnilainen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1272421/",
+            "name": "Karri Lämpsä",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1310233/",
+            "name": "Pauliina Hukkanen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0479215/",
+            "name": "Riku Laakkonen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0525708/",
+            "name": "Pekka Lukka",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1846397/",
+            "name": "Seija Ahomäki",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Finnish"
+        "Stars": [
+            "Tuija Piepponen",
+            "Eero Rannio",
+            "Tarja Kirjatankki"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Mervi Pynnönen"
+        ],
+        "Runtime": [
+            "48 min"
+        ],
+        "Director": [
+            "Titta Karakorpi"
         ],
         "Release date": [
-            "February 2, 2005 (Finland)"
-        ],
-        "Official site": [
-            "YLE (Finland) - http://www.yle.fi/tv2draama/elli/index.html"
-        ],
-        "Country of origin": [
-            "Finland"
-        ],
-        "Production company": [
-            "Yleisradio (YLE)"
+            "2005"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1847944/",
-            "name": "Mervi Pynnönen"
+            "name": "Mervi Pynnönen",
+            "@type": "Person"
         }
     ],
     "duration": "PT48M",
-    "keywords": [
-        "f rated",
-        "widow",
-        "pregnancy"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0438805/",
-            "name": "Titta Karakorpi"
+            "name": "Titta Karakorpi",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0449924/",
@@ -68,7 +110,8 @@
     "imdb_rating": "6.7/10 from 12 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2005-02-02",
+    "datePublished": "2005",
+    "original_title": "Elli",
     "imdb_rating_average": 6.7,
-    "update_at": "2025-06-28T14:28:08"
+    "update_at": "2026-11-28T18:21:19"
 }

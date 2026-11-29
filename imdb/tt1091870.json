@@ -4,66 +4,113 @@
     "name": "Überfahrt",
     "site": "imdb",
     "year": "1984",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1468077/",
-            "name": "Edwin Fernández"
+            "name": "Edwin Fernández",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0618092/",
-            "name": "Alfred Müller"
+            "name": "Alfred Müller",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2766523/",
-            "name": "Alicia Pedroso"
+            "name": "Alicia Pedroso",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0686801/",
+            "name": "Walter Plathe",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0727328/",
+            "name": "Gisela Rimpler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0819176/",
+            "name": "Jan Spitzer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0920611/",
+            "name": "Heidrun Welskop",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjFmZTI1ZjItZjcyZi00MGJiLWIwOGUtOWY0MTkyNjc5MzQyXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/4EmNxjvLeZwIybzNpASOykdIJR3.jpg",
     "details": {
+        "Stars": [
+            "Edwin Fernández",
+            "Alfred Müller",
+            "Alicia Pedroso"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Anna Seghers"
+        ],
+        "Director": [
+            "Fritz Bornemann"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "September 30, 1984 (East Germany)"
+            "1984-09-30"
         ],
         "Country of origin": [
-            "East Germany"
+            "Cuba",
+            "East Germany",
+            "Germany"
         ],
-        "Production company": [
+        "Production companies": [
+            "ICRT",
             "Fernsehen der DDR"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0782037/",
-            "name": "Anna Seghers"
+            "name": "Anna Seghers",
+            "@type": "Person"
         }
     ],
-    "duration": null,
-    "keywords": [
-        "based on novel"
-    ],
+    "duration": "PT1H43M",
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0097083/",
-            "name": "Fritz Bornemann"
+            "name": "Fritz Bornemann",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1091870/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Ernst Triebel is staying in Brazil for short time when he runs into his childhood sweetheart Maria Luisa. Ernst who thought she was dead feel alienated because of her strange appearance. When he meets with Maria Luisa&apos;s husband Ro...",
+    "description": "Ernst Triebel, a young doctor from the GDR, meets his childhood sweetheart, whom he thought was dead, on the last day of his stay in Santos. During the crossing to Europe, he tells engineer Franz Hammer his love story with the girl he now believes he has seen again.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1984-09-30",
+            "country": "East Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1984-09-30",
+    "original_title": "Überfahrt",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-06T01:52:07"
+    "update_at": "2026-11-28T19:21:38"
 }

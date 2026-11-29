@@ -4,49 +4,93 @@
     "name": "The Following Year",
     "site": "imdb",
     "year": "2021",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Sci-Fi"
+        "Sci-Fi",
+        "Short"
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYjIyYWI2OGQtMTI1OC00MzAxLTkwMGYtZjc4MWRlZTdjMTIxXkEyXkFqcGc@._V1_.jpg",
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm5043859/",
+            "name": "Rachel Keller",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0639659/",
+            "name": "Kieran O'Brien",
+            "@type": "Person"
+        }
+    ],
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/at7x6E53wrZIkxuC135V7w0XzMO.jpg",
     "details": {
+        "Stars": [
+            "Rachel Keller",
+            "Kieran O'Brien"
+        ],
+        "Genres": [
+            "Sci-Fi",
+            "Short"
+        ],
+        "Writer": [
+            "Miguel Campana",
+            "Luis López Carrasco"
+        ],
+        "Runtime": [
+            "22 min"
+        ],
+        "Director": [
+            "Miguel Campana"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "October 15, 2021 (United States)"
-        ],
-        "Official site": [
-            "Official website - http://www.thefollowingyear.com/"
-        ],
-        "Country of origin": [
-            "Spain"
-        ],
-        "Filming locations": [
-            "Sofia, Bulgaria"
-        ],
-        "Production companies": [
-            "Follow Films",
-            "SIF 309 Film Music"
+            "2021-10-15"
         ]
     },
     "reviews": 0,
-    "creators": [],
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm11962278/",
+            "name": "Miguel Campana",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4040276/",
+            "name": "Luis López Carrasco",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT22M",
     "keywords": [
-        ""
+        "short film",
+        "science fiction",
+        "thriller"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm11962278/",
+            "name": "Miguel Campana",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt13238366/",
     "metascore": null,
-    "imdb_votes": 97,
+    "imdb_votes": 150,
     "popularity": 0,
-    "description": "The near future. The day of his anniversary a widower receives the clone of the woman he lost years ago under tragic circumstances.",
-    "imdb_rating": "6.8/10 from 97 users",
-    "release_date": [],
+    "description": "In a dystopian future, a farmer receives a clone of someone important from his past.",
+    "imdb_rating": "6.6/10 from 150 users",
+    "release_date": [
+        {
+            "date": "2021-10-15",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2021-10-15",
-    "imdb_rating_average": 6.8,
-    "update_at": "2025-10-21T20:28:55"
+    "original_title": "The Following Year",
+    "imdb_rating_average": 6.6,
+    "update_at": "2026-11-28T19:28:14"
 }

@@ -1,5 +1,30 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "A Rosa dos Ventos",
+            "country": "Brazil"
+        },
+        {
+            "title": "A Rosa-dos-Ventos",
+            "country": "Brazil"
+        },
+        {
+            "title": "Rose of the Winds",
+            "country": "East Germany"
+        },
+        {
+            "title": "La rose des vents",
+            "country": "France"
+        },
+        {
+            "title": "La rosa dei venti",
+            "country": "Italy"
+        },
+        {
+            "title": "Роза ветров",
+            "country": "Russia"
+        }
+    ],
     "sid": "tt0051197",
     "name": "Die Windrose",
     "site": "imdb",
@@ -11,82 +36,143 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0116350/",
-            "name": "Angela Brunner"
+            "name": "Angela Brunner",
+            "@type": "Person"
         },
         {
-            "url": "https://www.imdb.com/name/nm0136616/",
-            "name": "Aracy Cardoso"
+            "url": "https://www.imdb.com/name/nm0324314/",
+            "name": "Elisabeth Goebel",
+            "@type": "Person"
         },
         {
-            "url": "https://www.imdb.com/name/nm0194705/",
-            "name": "Valdo César"
+            "url": "https://www.imdb.com/name/nm0332033/",
+            "name": "Christa Gottschalk",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0403781/",
+            "name": "Angelika Hurwicz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0517356/",
+            "name": "Betty Loewen",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYjQ0ZDM4MWMtN2M0OS00OWFlLTk2MzUtODVhNThjNzI1YzhjXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/jGBY6ycMtHA73rSE5WqB4g9Qgm1.jpg",
     "details": {
-        "Languages": [
+        "Stars": [
+            "Angela Brunner",
+            "Elisabeth Goebel",
+            "Christa Gottschalk"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Writer": [
+            "Jorge Amado",
+            "Alberto Cavalcanti",
+            "José Hipólito Trigueirinho Neto"
+        ],
+        "Runtime": [
+            "104 min"
+        ],
+        "Director": [
+            "Joris Ivens",
+            "Yannick Bellon",
+            "Alberto Cavalcanti"
+        ],
+        "Language": [
+            "Chinese",
+            "French",
             "Italian",
+            "Portuguese",
             "Russian"
         ],
         "Release date": [
-            "March 8, 1957 (East Germany)"
+            "1957-03-08"
         ],
-        "Also known as": [
-            "La rosa de los vientos"
-        ],
-        "Countries of origin": [
+        "Country of origin": [
             "Brazil",
-            "East Germany",
+            "China",
+            "France",
+            "Italy",
             "Soviet Union"
         ],
         "Production companies": [
             "Cinematográfica Maristela",
-            "DEFA Studio für Wochenschau und Dokumentarfilme"
+            "DEFA-Studio für Dokumentarfilme"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0023764/",
-            "name": "Jorge Amado"
+            "name": "Jorge Amado",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0146709/",
-            "name": "Alberto Cavalcanti"
+            "name": "Alberto Cavalcanti",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0872791/",
-            "name": "José Hipólito Trigueirinho Neto"
+            "name": "José Hipólito Trigueirinho Neto",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H44M",
     "keywords": [
-        ""
+        "woman director"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0412235/",
-            "name": "Joris Ivens"
+            "name": "Joris Ivens",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0069198/",
-            "name": "Yannick Bellon"
+            "name": "Yannick Bellon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0146709/",
-            "name": "Alberto Cavalcanti"
+            "name": "Alberto Cavalcanti",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0051197/",
     "metascore": null,
-    "imdb_votes": 42,
+    "imdb_votes": 40,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "5.1/10 from 42 users",
-    "release_date": [],
+    "description": "An international anthology about the struggles of female workers around the world.",
+    "imdb_rating": "5.2/10 from 40 users",
+    "release_date": [
+        {
+            "date": "1957-03-08",
+            "country": "Germany"
+        },
+        {
+            "date": "1959-03-05",
+            "country": "Hungary"
+        },
+        {
+            "date": "1958-03-06",
+            "country": "Romania"
+        },
+        {
+            "date": "1958-11-24",
+            "country": "Soviet Union"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1957-03-08",
-    "imdb_rating_average": 5.1,
-    "update_at": "2025-07-29T14:28:48"
+    "original_title": "Die Windrose",
+    "imdb_rating_average": 5.2,
+    "update_at": "2026-11-28T12:42:21"
 }

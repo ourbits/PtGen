@@ -3,61 +3,73 @@
     "sid": "tt0471420",
     "name": "Urban Living: Funny and Formidable",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1975",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000843/",
-            "name": "Anne Bancroft"
+            "name": "Anne Bancroft",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0291035/",
-            "name": "Melvin Frank"
+            "name": "Melvin Frank",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000493/",
-            "name": "Jack Lemmon"
+            "name": "Jack Lemmon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0800319/",
+            "name": "Neil Simon",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Anne Bancroft",
+            "Melvin Frank",
+            "Jack Lemmon"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Jay Anson"
+        ],
+        "Runtime": [
+            "6 min"
+        ],
+        "Director": [
+            "Elliot Geisinger"
         ],
         "Release date": [
-            "1975 (United States)"
-        ],
-        "Also known as": [
-            "The Making of the Prisoner of Second Avenue"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "New York City, New York, USA"
-        ],
-        "Production company": [
-            "Robbins Nest Productions"
+            "1975"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0030663/",
-            "name": "Jay Anson"
+            "name": "Jay Anson",
+            "@type": "Person"
         }
     ],
     "duration": "PT6M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0312031/",
-            "name": "Elliot Geisinger"
+            "name": "Elliot Geisinger",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0471420/",
@@ -68,7 +80,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1975",
+    "original_title": "Urban Living: Funny and Formidable",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-05T13:07:09"
+    "update_at": "2026-11-28T07:07:05"
 }

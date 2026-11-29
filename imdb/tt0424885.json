@@ -12,71 +12,93 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000669/",
-            "name": "Fred Thompson"
+            "name": "Fred Thompson",
+            "@type": "Person"
         },
         {
-            "url": "https://www.imdb.com/name/nm0601619/",
-            "name": "Michael Moore"
+            "url": "https://www.imdb.com/name/nm0055594/",
+            "name": "Frederic W. Barnes",
+            "@type": "Person"
         },
         {
-            "url": "https://www.imdb.com/name/nm0449902/",
-            "name": "John Kerry"
+            "url": "https://www.imdb.com/name/nm0056367/",
+            "name": "Michael Barone",
+            "@type": "Person"
         }
     ],
-    "critic": 6,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOTI1MjQ0ODQ1MF5BMl5BanBnXkFtZTYwNDQ0MTU3._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/lsmYA3XniqkQUHWVPpD9uVb8VX2.jpg",
     "details": {
+        "Stars": [
+            "Fred Thompson",
+            "Frederic W. Barnes",
+            "Michael Barone"
+        ],
+        "Genres": [
+            "Documentary",
+            "War"
+        ],
+        "Writer": [
+            "Lionel Chetwynd",
+            "Ted Steinberg"
+        ],
+        "Runtime": [
+            "72 min"
+        ],
+        "Director": [
+            "Kevin Knoblock"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "October 22, 2004 (United States)"
-        ],
-        "Also known as": [
-            "C 41.11"
+            "2004-10-22"
         ],
         "Country of origin": [
             "United States"
         ],
         "Production companies": [
-            "Adams County Productions",
             "Citizens United"
         ]
     },
-    "reviews": 34,
+    "reviews": 0,
+    "tagline": "The Temperature at Which the Brain Begins to Die",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0156417/",
-            "name": "Lionel Chetwynd"
+            "name": "Lionel Chetwynd",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1733248/",
-            "name": "Ted Steinberg"
+            "name": "Ted Steinberg",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H12M",
-    "keywords": [
-        "iraq",
-        "world trade center manhattan new york city",
-        "new york city",
-        "manhattan new york city",
-        "ellipsis in title"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1729136/",
-            "name": "Kevin Knoblock"
+            "name": "Kevin Knoblock",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0424885/",
-    "metascore": 42,
-    "imdb_votes": 1413,
+    "metascore": null,
+    "imdb_votes": 1423,
     "popularity": 0,
-    "description": "This film attempts to correct the record when it comes to the left&apos;s attacks on President Bush, 9/11 and the war in Iraq and Kerry&apos;s 20-year tenure in the Senate.",
-    "imdb_rating": "4/10 from 1413 users",
-    "release_date": [],
+    "description": "This film attempts to correct the record when it comes to the left's attacks on President Bush, 9/11 and the war in Iraq and Kerry's 20-year tenure in the Senate.",
+    "imdb_rating": "4.1/10 from 1423 users",
+    "release_date": [
+        {
+            "date": "2004-09-28",
+            "country": "United States"
+        }
+    ],
     "contentRating": "R",
     "datePublished": "2004-10-22",
-    "imdb_rating_average": 4,
-    "update_at": "2025-08-21T22:35:25"
+    "original_title": "Celsius 41.11: The Temperature at Which the Brain... Begins to Die",
+    "imdb_rating_average": 4.1,
+    "update_at": "2026-11-28T10:56:24"
 }

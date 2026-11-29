@@ -4,55 +4,77 @@
     "name": "Vier Verrückte",
     "site": "imdb",
     "year": "1991",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0214968/",
-            "name": "Wolfgang Dehler"
+            "name": "Wolfgang Dehler",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0312097/",
-            "name": "Renate Geißler"
+            "name": "Renate Geißler",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1032357/",
-            "name": "Jürgen Rothert"
+            "name": "Jürgen Rothert",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0885971/",
+            "name": "Marion van de Kamp",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0944273/",
+            "name": "Marianne Wünscher",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Wolfgang Dehler",
+            "Renate Geißler",
+            "Jürgen Rothert"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Edgar Kaufmann"
+        ],
+        "Runtime": [
+            "35 min"
+        ],
+        "Director": [
+            "Edgar Kaufmann"
         ],
         "Release date": [
-            "February 11, 1991 (Germany)"
-        ],
-        "Country of origin": [
-            "Germany"
-        ],
-        "Production company": [
-            "Deutscher Fernsehfunk (DFF)"
+            "1991"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0442308/",
-            "name": "Edgar Kaufmann"
+            "name": "Edgar Kaufmann",
+            "@type": "Person"
         }
     ],
     "duration": "PT35M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0442308/",
-            "name": "Edgar Kaufmann"
+            "name": "Edgar Kaufmann",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1674221/",
@@ -63,7 +85,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1991-02-11",
+    "datePublished": "1991",
+    "original_title": "Vier Verrückte",
     "imdb_rating_average": 0,
-    "update_at": "2025-04-22T03:12:54"
+    "update_at": "2026-11-28T16:35:33"
 }

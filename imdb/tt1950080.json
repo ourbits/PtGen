@@ -4,68 +4,87 @@
     "name": "At Close Range",
     "site": "imdb",
     "year": "2011",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm4490019/",
-            "name": "Jo Dyson"
+            "name": "Jo Dyson",
+            "@type": "Person"
         },
         {
-            "url": "https://www.imdb.com/name/nm4004184/",
-            "name": "William Let"
+            "url": "https://www.imdb.com/name/nm2103813/",
+            "name": "William Let",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0917956/",
-            "name": "Jo Weil"
+            "name": "Jo Weil",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZmQxNGJkMTctODE2MC00YWEyLWJhNTktZjZiMmI4MjY5ZDRjXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Jo Dyson",
+            "William Let",
+            "Jo Weil"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Françoise Ellong",
+            "Nora Jenewein"
+        ],
+        "Runtime": [
+            "10 min"
+        ],
+        "Director": [
+            "Françoise Ellong"
         ],
         "Release date": [
-            "July 17, 2011 (United Kingdom)"
-        ],
-        "Country of origin": [
-            "United Kingdom"
+            "2011"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm4397793/",
-            "name": "Françoise Ellong"
+            "name": "Françoise Ellong",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3529913/",
-            "name": "Nora Jenewein"
+            "name": "Nora Jenewein",
+            "@type": "Person"
         }
     ],
     "duration": "PT10M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm4397793/",
-            "name": "Françoise Ellong"
+            "name": "Françoise Ellong",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1950080/",
     "metascore": null,
-    "imdb_votes": 0,
+    "imdb_votes": 5,
     "popularity": 0,
-    "description": "Harry, in his thirties, wonders if the life he leads is still worth to be lived.",
-    "imdb_rating": "0/10 from 0 users",
+    "description": null,
+    "imdb_rating": "8.6/10 from 5 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2011-07-17",
-    "imdb_rating_average": 0,
-    "update_at": "2025-05-12T13:00:53"
+    "datePublished": "2011",
+    "original_title": "At Close Range",
+    "imdb_rating_average": 8.6,
+    "update_at": "2026-11-28T04:28:23"
 }

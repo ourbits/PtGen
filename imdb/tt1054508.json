@@ -4,7 +4,7 @@
     "name": "Sex Hex",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Comedy",
         "Drama",
@@ -13,66 +13,122 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2147437/",
-            "name": "Sabrina Faire"
+            "name": "Sabrina Faire",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1969196/",
-            "name": "Jackie Stevens"
+            "name": "Jackie Stevens",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0451160/",
-            "name": "A.J. Khan"
+            "name": "A.J. Khan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0128986/",
+            "name": "Darian Caine",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2340078/",
+            "name": "Sativa Verte",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2134139/",
+            "name": "Molly Heartbreaker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0045256/",
+            "name": "Zachary Snygg",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1569848/",
+            "name": "Tom Cikoski",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0293690/",
+            "name": "George Freeway",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0070216/",
+            "name": "John Paul Fedele",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYmM1YTk5OTQtYjEyNy00MGYxLTkzNDktNmFkZWJiZGYxMzFmXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/gXcr9gtS5AJt3aStjyJ4KkvnQLx.jpg",
     "details": {
+        "Stars": [
+            "Sabrina Faire",
+            "Jackie Stevens",
+            "A.J. Khan"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama",
+            "Fantasy"
+        ],
+        "Writer": [
+            "George Freeway"
+        ],
+        "Runtime": [
+            "76 min"
+        ],
+        "Director": [
+            "George Freeway"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "June 12, 2007 (United States)"
+            "2007-06-12"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Filming locations": [
-            "New Jersey, USA"
-        ],
-        "Production company": [
-            "Secret Key Motion Pictures"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": "She'll love you to death!",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0293690/",
-            "name": "George Freeway"
+            "name": "George Freeway",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H16M",
     "keywords": [
-        "softcore",
-        "female rear nudity",
-        "female full frontal nudity",
-        "vampire",
-        "voyeurism"
+        "softcore"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0293690/",
-            "name": "George Freeway"
+            "name": "George Freeway",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1054508/",
     "metascore": null,
-    "imdb_votes": 294,
+    "imdb_votes": 315,
     "popularity": 0,
-    "description": "A benign corporate office suddenly becomes the sexual playground for a lesbian vampire who likes to watch her female victims seduce one another. With a drop-dead gorgeous body and typing skills to match, Monique is the perfect sec...",
-    "imdb_rating": "2.6/10 from 294 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "description": "A corporate office suddenly becomes the sexual playground for a lesbian vampire who likes to watch her female victims seduce one another.",
+    "imdb_rating": "2.6/10 from 315 users",
+    "release_date": [
+        {
+            "date": "2007-06-12",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
     "datePublished": "2007-06-12",
+    "original_title": "Sex Hex",
     "imdb_rating_average": 2.6,
-    "update_at": "2025-09-04T00:28:31"
+    "update_at": "2026-11-28T12:07:18"
 }

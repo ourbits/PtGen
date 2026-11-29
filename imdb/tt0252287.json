@@ -4,7 +4,7 @@
     "name": "Bojangles",
     "site": "imdb",
     "year": "2001",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Biography",
         "Drama"
@@ -12,75 +12,137 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0002138/",
-            "name": "Gregory Hines"
+            "name": "Gregory Hines",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0726200/",
-            "name": "Peter Riegert"
+            "name": "Peter Riegert",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0253708/",
-            "name": "Kimberly Elise"
+            "name": "Kimberly Elise",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0725660/",
+            "name": "Maria Ricossa",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0323174/",
+            "name": "Savion Glover",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0732854/",
+            "name": "Linette Doherty",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0383425/",
+            "name": "Jonathan Higgins",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0325376/",
+            "name": "Lea Marie Golde",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0250249/",
+            "name": "Novie Edwards",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0724592/",
+            "name": "Jackie Richardson",
+            "@type": "Person"
         }
     ],
-    "critic": 19,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTUzMzY2NTQ0MF5BMl5BanBnXkFtZTcwMzYwMTAyMQ@@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/5jb1yBsgrud7jzskvhcVMvsiTw.jpg",
     "details": {
+        "Stars": [
+            "Gregory Hines",
+            "Peter Riegert",
+            "Kimberly Elise"
+        ],
+        "Genres": [
+            "Biography",
+            "Drama"
+        ],
+        "Writer": [
+            "Richard Wesley",
+            "Robert Johnson",
+            "Jim Haskins"
+        ],
+        "Runtime": [
+            "101 min"
+        ],
+        "Director": [
+            "Joseph Sargent"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "February 4, 2001 (United States)"
-        ],
-        "Also known as": [
-            "Дорога к славе"
+            "2001-02-04"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Filming locations": [
-            "Toronto, Ontario, Canada"
         ],
         "Production companies": [
             "Darric Productions",
             "MGM Television"
         ]
     },
-    "reviews": 9,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0921759/",
-            "name": "Richard Wesley"
+            "name": "Richard Wesley",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0426095/",
-            "name": "Robert Johnson"
+            "name": "Robert Johnson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0368180/",
-            "name": "Jim Haskins"
+            "name": "Jim Haskins",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H41M",
     "keywords": [
-        "tap dancing",
-        "based on book"
+        "tap dancing"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0765121/",
-            "name": "Joseph Sargent"
+            "name": "Joseph Sargent",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0252287/",
     "metascore": null,
-    "imdb_votes": 398,
+    "imdb_votes": 427,
     "popularity": 0,
-    "description": "The life of Bill &quot;Bojangles&quot; Robinson, African-American tap-dancing star of stage and screen.",
-    "imdb_rating": "6.7/10 from 398 users",
-    "release_date": [],
-    "contentRating": "TV-14",
+    "description": "The life of the legendary showman Bill Robinson, African American tap dancing star of stage and screen, better known as Mr. Bojangles.",
+    "imdb_rating": "6.7/10 from 427 users",
+    "release_date": [
+        {
+            "date": "2001-02-04",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
     "datePublished": "2001-02-04",
+    "original_title": "Bojangles",
     "imdb_rating_average": 6.7,
-    "update_at": "2025-03-30T10:26:05"
+    "update_at": "2026-11-28T04:49:07"
 }
