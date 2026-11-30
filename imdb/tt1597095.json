@@ -3,58 +3,88 @@
     "sid": "tt1597095",
     "name": "Pink Sweat",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2008",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Comedy",
-        "Music"
+        "Music",
+        "Romance"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3239792/",
-            "name": "Merna Aodisho"
+            "name": "Merna Aodisho",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1480662/",
-            "name": "Alan Bernhoft"
+            "name": "Alan Bernhoft",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1662609/",
-            "name": "Lara Everly"
-        }
-    ],
-    "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTgxMTk5NDQzNV5BMl5BanBnXkFtZTcwOTQ0MDI0NA@@._V1_.jpg",
-    "details": {
-        "Language": [
-            "English"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Sweet Potato Productions"
-        ]
-    },
-    "reviews": 0,
-    "creators": [
-        {
-            "url": "https://www.imdb.com/name/nm1662609/",
-            "name": "Lara Everly"
+            "name": "Lara Everly",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2026305/",
-            "name": "Jonathan Kidder"
+            "name": "Jonathan Kidder",
+            "@type": "Person"
+        }
+    ],
+    "critic": 0,
+    "poster": null,
+    "details": {
+        "Stars": [
+            "Merna Aodisho",
+            "Alan Bernhoft",
+            "Lara Everly"
+        ],
+        "Genres": [
+            "Comedy",
+            "Music",
+            "Romance"
+        ],
+        "Writer": [
+            "Lara Everly",
+            "Jonathan Kidder"
+        ],
+        "Runtime": [
+            "4 min"
+        ],
+        "Director": [
+            "Lara Everly"
+        ],
+        "Release date": [
+            "2008-12-31"
+        ],
+        "Country of origin": [
+            "United States"
+        ]
+    },
+    "reviews": 0,
+    "tagline": "...c'mon baby and puppet me!",
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm1662609/",
+            "name": "Lara Everly",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2026305/",
+            "name": "Jonathan Kidder",
+            "@type": "Person"
         }
     ],
     "duration": "PT4M",
     "keywords": [
-        ""
+        "woman director"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1662609/",
-            "name": "Lara Everly"
+            "name": "Lara Everly",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1597095/",
@@ -63,9 +93,15 @@
     "popularity": 0,
     "description": "A comedic musical about puppet human love affairs.",
     "imdb_rating": "4.4/10 from 12 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2008-12-31",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2008-12-31",
+    "original_title": "Pink Sweat",
     "imdb_rating_average": 4.4,
-    "update_at": "2025-10-06T00:00:10"
+    "update_at": "2026-11-29T23:28:32"
 }

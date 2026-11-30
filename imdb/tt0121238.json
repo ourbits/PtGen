@@ -3,69 +3,90 @@
     "sid": "tt0121238",
     "name": "Der Eine - der Andere",
     "site": "imdb",
-    "year": "1969",
-    "@type": "Movie",
+    "year": "1967",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0466234/",
-            "name": "Hans Peter Korff"
+            "name": "Hans Peter Korff",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0880138/",
-            "name": "Horst Uhse"
+            "name": "Horst Uhse",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/sSIlQ1zY8X5rimf1aVsnMFPFACN.jpg",
     "details": {
+        "Stars": [
+            "Hans Peter Korff",
+            "Horst Uhse"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Wolfgang Petersen"
+        ],
+        "Runtime": [
+            "10 min"
+        ],
+        "Director": [
+            "Wolfgang Petersen"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "September 18, 1969 (West Germany)"
-        ],
-        "Also known as": [
-            "Das kleine Fernsehspiel: Der Eine - der Andere"
+            "1967-01-01"
         ],
         "Country of origin": [
-            "West Germany"
+            "Germany"
         ],
-        "Filming locations": [
-            "Berlin, Germany"
-        ],
-        "Production company": [
+        "Production companies": [
             "Deutsche Film- und Fernsehakademie Berlin (DFFB)"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0000583/",
-            "name": "Wolfgang Petersen"
+            "name": "Wolfgang Petersen",
+            "@type": "Person"
         }
     ],
     "duration": "PT10M",
     "keywords": [
-        ""
+        "short film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0000583/",
-            "name": "Wolfgang Petersen"
+            "name": "Wolfgang Petersen",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0121238/",
     "metascore": null,
-    "imdb_votes": 27,
+    "imdb_votes": 28,
     "popularity": 0,
-    "description": "Two men are meeting in the city. One is in a very joyful, the other in a very depressed mood.",
-    "imdb_rating": "5.5/10 from 27 users",
-    "release_date": [],
+    "description": "One man interacts with an invisible orchestra, another one is stuck in a bin.",
+    "imdb_rating": "5.4/10 from 28 users",
+    "release_date": [
+        {
+            "date": "1967-01-01",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1969-09-18",
-    "imdb_rating_average": 5.5,
-    "update_at": "2025-07-04T23:26:28"
+    "datePublished": "1967-01-01",
+    "original_title": "Der Eine - der Andere",
+    "imdb_rating_average": 5.4,
+    "update_at": "2026-11-29T06:00:15"
 }

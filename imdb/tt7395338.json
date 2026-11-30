@@ -4,7 +4,7 @@
     "name": "Alice, the Virtual Reality Play",
     "site": "imdb",
     "year": "2017",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Animation",
         "Short"
@@ -12,56 +12,67 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm5334732/",
-            "name": "Joshua Archer"
+            "name": "Joshua Archer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2226022/",
-            "name": "Robin Berry"
+            "name": "Robin Berry",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0404576/",
-            "name": "Florian Hutter"
+            "name": "Florian Hutter",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDY5NmRhNjItYjYxZi00NjRjLWE4ZWMtNWNjN2FjNTJjYTJhXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Joshua Archer",
+            "Robin Berry",
+            "Florian Hutter"
+        ],
+        "Genres": [
+            "Animation",
+            "Short"
+        ],
+        "Writer": [
+            "Mathias Chelebourg",
+            "Marie Jourdren"
+        ],
+        "Runtime": [
+            "20 min"
+        ],
+        "Director": [
+            "Mathias Chelebourg"
         ],
         "Release date": [
-            "May 17, 2017 (France)"
-        ],
-        "Official site": [
-            "Official Site - http://alice.dv.fr/"
-        ],
-        "Country of origin": [
-            "France"
+            "2017"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm5902145/",
-            "name": "Mathias Chelebourg"
+            "name": "Mathias Chelebourg",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm9351652/",
-            "name": "Marie Jourdren"
+            "name": "Marie Jourdren",
+            "@type": "Person"
         }
     ],
     "duration": "PT20M",
-    "keywords": [
-        "lewis carroll",
-        "alice in wonderland",
-        "hyper reality",
-        "unreal engine",
-        "virtual reality short"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm5902145/",
-            "name": "Mathias Chelebourg"
+            "name": "Mathias Chelebourg",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt7395338/",
@@ -72,7 +83,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2017-05-17",
+    "datePublished": "2017",
+    "original_title": "Alice, the Virtual Reality Play",
     "imdb_rating_average": 0,
-    "update_at": "2026-03-17T02:40:20"
+    "update_at": "2026-11-30T01:00:24"
 }

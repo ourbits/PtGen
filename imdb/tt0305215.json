@@ -4,7 +4,7 @@
     "name": "Die andere Front",
     "site": "imdb",
     "year": "1965",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "War"
@@ -12,71 +12,128 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0577956/",
-            "name": "Eberhard Mellies"
+            "name": "Eberhard Mellies",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1024696/",
-            "name": "Fred Kötteritzsch"
+            "name": "Fred Kötteritzsch",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0477983/",
-            "name": "Dietrich Körner"
+            "name": "Dietrich Körner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0352050/",
+            "name": "Hannjo Hasse",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0896605/",
+            "name": "Franz Viehmann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0592313/",
+            "name": "Erich Mirek",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0541377/",
+            "name": "Klaus Manchen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1105645/",
+            "name": "Jevgeni Kusnezov",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0880702/",
+            "name": "Rudolf Ulrich",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0548625/",
+            "name": "Yevgeniy Markov",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDA2ZDUxYTYtZjljZS00MDhhLWJmMGMtNTQzODdmMGQ4Yjg5XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/lWG9NEzymteermXEstG4ZrDUMw1.jpg",
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Eberhard Mellies",
+            "Fred Kötteritzsch",
+            "Dietrich Körner"
+        ],
+        "Genres": [
+            "Drama",
+            "War"
+        ],
+        "Writer": [
+            "Rudolf Böhm",
+            "Hugo Hermann",
+            "Walter Schmitt"
+        ],
+        "Runtime": [
+            "144 min"
+        ],
+        "Director": [
+            "Hugo Hermann"
         ],
         "Release date": [
-            "May 2, 1965 (East Germany)"
-        ],
-        "Also known as": [
-            "Иной фронт"
+            "1965-05-01"
         ],
         "Country of origin": [
-            "East Germany"
-        ],
-        "Production companies": [
-            "Deutsche Film (DEFA)",
-            "Deutscher Fernsehfunk (DFF)"
+            "Germany"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0127049/",
-            "name": "Rudolf Böhm"
+            "name": "Rudolf Böhm",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1105351/",
-            "name": "Hugo Hermann"
+            "name": "Hugo Hermann",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1150879/",
-            "name": "Walter Schmitt"
+            "name": "Walter Schmitt",
+            "@type": "Person"
         }
     ],
     "duration": "PT2H24M",
-    "keywords": [
-        "tv mini series"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1105351/",
-            "name": "Hugo Hermann"
+            "name": "Hugo Hermann",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0305215/",
     "metascore": null,
-    "imdb_votes": 12,
+    "imdb_votes": 16,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "6.4/10 from 12 users",
-    "release_date": [],
+    "description": "Heinz Barnack, a Wehrmacht lieutenant, travels to a vast marshy area on the front lines, where 4,000 German soldiers from his former division have been abandoned by Hitler’s command and are now surrounded. He considers it his duty to help save their lives.",
+    "imdb_rating": "6.2/10 from 16 users",
+    "release_date": [
+        {
+            "date": "1965-05-01",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1965-05-02",
-    "imdb_rating_average": 6.4,
-    "update_at": "2025-07-29T14:08:36"
+    "datePublished": "1965-05-01",
+    "original_title": "Die andere Front",
+    "imdb_rating_average": 6.2,
+    "update_at": "2026-11-29T19:00:15"
 }

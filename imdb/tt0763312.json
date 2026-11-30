@@ -4,74 +4,88 @@
     "name": "The Honeyfields",
     "site": "imdb",
     "year": "2006",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Drama",
-        "Family"
+        "Family",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1197243/",
-            "name": "Tyler Goucher"
+            "name": "Tyler Goucher",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0174021/",
-            "name": "Scout Taylor-Compton"
+            "name": "Scout Taylor-Compton",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0136774/",
-            "name": "Eugenia Care"
+            "name": "Eugenia Care",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2142986/",
+            "name": "Mitchell Presas",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTYyNjUyNDcwNV5BMl5BanBnXkFtZTcwODUwNjI0MQ@@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Tyler Goucher",
+            "Scout Taylor-Compton",
+            "Eugenia Care"
+        ],
+        "Genres": [
+            "Drama",
+            "Family",
+            "Short"
+        ],
+        "Writer": [
+            "Brad Ingelsby"
+        ],
+        "Runtime": [
+            "34 min"
+        ],
+        "Director": [
+            "Matthew Gordon"
         ],
         "Release date": [
-            "February 19, 2006 (United States)"
-        ],
-        "Official site": [
-            "Official site - http://www.honeyfieldsthemovie.com/"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Hemet, California, USA"
-        ],
-        "Production company": [
-            "American Film Institute (AFI)"
+            "2006"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2145487/",
-            "name": "Brad Ingelsby"
+            "name": "Brad Ingelsby",
+            "@type": "Person"
         }
     ],
     "duration": "PT34M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2142955/",
-            "name": "Matthew Gordon"
+            "name": "Matthew Gordon",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0763312/",
     "metascore": null,
-    "imdb_votes": 37,
+    "imdb_votes": 38,
     "popularity": 0,
-    "description": "The Honeyfields is the story of two brothers, Robbie and Benji growing up in a poor, rural California town. Raised only by their bitter grandmother, the boys create their perfect world in the nearby wheat fields. Life as they know...",
-    "imdb_rating": "7.7/10 from 37 users",
+    "description": null,
+    "imdb_rating": "7.7/10 from 38 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2006-02-19",
+    "datePublished": "2006",
+    "original_title": "The Honeyfields",
     "imdb_rating_average": 7.7,
-    "update_at": "2025-09-03T23:42:26"
+    "update_at": "2026-11-29T06:14:06"
 }

@@ -4,50 +4,94 @@
     "name": "La fille de la pluie",
     "site": "imdb",
     "year": "1958",
-    "@type": "Movie",
-    "genre": null,
+    "@type": "TVMovie",
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0547339/",
-            "name": "Jean-Pierre Marielle"
+            "name": "Jean-Pierre Marielle",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2416809/",
-            "name": "Sylvie Davison"
+            "name": "Sylvie Davison",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0223612/",
-            "name": "Allain Dhurtal"
+            "name": "Allain Dhurtal",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0308041/",
+            "name": "Maurice Garrel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0361824/",
+            "name": "Clément Harari",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0479818/",
+            "name": "Dominique Lacarrière",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0492009/",
+            "name": "Charles Lavialle",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2420154/",
+            "name": "Régine Louis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0617565/",
+            "name": "Albert Médina",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0717022/",
+            "name": "Alice Reichen",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZGFiODQzMjMtMDkzMC00MDM5LThmM2UtYTBjNWVkYmM2Nzk0XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "French"
+        "Stars": [
+            "Jean-Pierre Marielle",
+            "Sylvie Davison",
+            "Allain Dhurtal"
+        ],
+        "Writer": [
+            "Louis Chavance"
+        ],
+        "Director": [
+            "Jean Prat"
         ],
         "Release date": [
-            "April 29, 1958 (France)"
-        ],
-        "Country of origin": [
-            "France"
+            "1958"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0154438/",
-            "name": "Louis Chavance"
+            "name": "Louis Chavance",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0695314/",
-            "name": "Jean Prat"
+            "name": "Jean Prat",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0881247/",
@@ -58,7 +102,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1958-04-29",
+    "datePublished": "1958",
+    "original_title": "La fille de la pluie",
     "imdb_rating_average": 0,
-    "update_at": "2026-03-08T15:00:52"
+    "update_at": "2026-11-29T12:21:27"
 }

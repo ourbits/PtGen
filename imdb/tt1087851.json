@@ -1,5 +1,30 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Isot ihmiset",
+            "country": "Finland"
+        },
+        {
+            "title": "Les grandes personnes - De vuxna",
+            "country": "Sweden"
+        },
+        {
+            "title": "Felnőttek",
+            "country": "Hungary"
+        },
+        {
+            "title": "Wir sind alle erwachsen",
+            "country": "Germany"
+        },
+        {
+            "title": "Oi enilikes",
+            "country": "Greece"
+        },
+        {
+            "title": "Odrasli",
+            "country": "Croatia"
+        }
+    ],
     "sid": "tt1087851",
     "name": "Les grandes personnes",
     "site": "imdb",
@@ -12,85 +37,158 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0201669/",
-            "name": "Jean-Pierre Darroussin"
+            "name": "Jean-Pierre Darroussin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1326732/",
-            "name": "Anaïs Demoustier"
+            "name": "Anaïs Demoustier",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0377882/",
-            "name": "Judith Henry"
+            "name": "Judith Henry",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0102410/",
+            "name": "Lia Boysen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0252426/",
+            "name": "Jakob Eklund",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0815853/",
+            "name": "Anastasios Soulis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2930714/",
+            "name": "Björn Gustafsson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1316067/",
+            "name": "Mirja Turestedt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0540216/",
+            "name": "Dag Malmberg",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0351398/",
+            "name": "Åsa Karlin",
+            "@type": "Person"
         }
     ],
-    "critic": 26,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNjNjODgzZWMtMDA4MS00MzdkLWEzYzktZWI5NDdhNTQxN2Y5XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/8eIw3DRoLVr1AaZKd9ycXY0V1Lh.jpg",
     "details": {
-        "Languages": [
+        "Stars": [
+            "Jean-Pierre Darroussin",
+            "Anaïs Demoustier",
+            "Judith Henry"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama"
+        ],
+        "Writer": [
+            "Béatrice Colombier",
+            "Anna Novion",
+            "Mathieu Robin"
+        ],
+        "Runtime": [
+            "84 min"
+        ],
+        "Director": [
+            "Anna Novion"
+        ],
+        "Language": [
+            "English",
             "French",
-            "Swedish",
-            "English"
+            "Swedish"
         ],
         "Release date": [
-            "November 12, 2008 (France)"
+            "2008-11-12"
         ],
-        "Also known as": [
-            "Grown Ups"
-        ],
-        "Official site": [
-            "Memento Films (France) - http://www.lesgrandespersonnes-lefilm.com/"
-        ],
-        "Filming locations": [
-            "Orust, Västra Götalands län, Sweden"
-        ],
-        "Countries of origin": [
+        "Country of origin": [
             "France",
             "Sweden"
         ],
         "Production companies": [
-            "Moteur S'il Vous Plaît",
+            "Moteur s'il vous plaît",
             "dfm Fiktion",
             "Film i Väst"
         ]
     },
-    "reviews": 3,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2396510/",
-            "name": "Béatrice Colombier"
+            "name": "Béatrice Colombier",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1738978/",
-            "name": "Anna Novion"
+            "name": "Anna Novion",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1312638/",
-            "name": "Mathieu Robin"
+            "name": "Mathieu Robin",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H24M",
     "keywords": [
+        "island",
+        "single parent",
+        "parent child relationship",
+        "birthday",
+        "holiday",
+        "shyness",
         "sweden",
+        "metal detectorist",
+        "vikings (norsemen)",
         "treasure hunt",
-        "summer cottage",
         "coming of age",
-        "single parent"
+        "summer",
+        "lost treasure",
+        "woman director",
+        "librarian",
+        "summer cottage",
+        "styrsö",
+        "jon-olof vitfoen"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1738978/",
-            "name": "Anna Novion"
+            "name": "Anna Novion",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1087851/",
     "metascore": null,
-    "imdb_votes": 668,
+    "imdb_votes": 676,
     "popularity": 0,
-    "description": "Every year, Albert buys his daughter an initiatory journey to a European country. For her 17th birthday he chooses a trip to Sweden to look for a Viking&apos;s treasure. When they arrive in the rented house, it is occupied by Anika and...",
-    "imdb_rating": "5.8/10 from 668 users",
-    "release_date": [],
+    "description": "Every year, Albert buys his daughter an initiatory journey to a European country. For her 17th birthday he chooses a trip to Sweden to look for a Viking's treasure. When they arrive in the rented house, it is occupied by Anika and Christine, forcing them into an unusual cohabitation.",
+    "imdb_rating": "5.8/10 from 676 users",
+    "release_date": [
+        {
+            "date": "2008-11-12",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2008-11-12",
+    "original_title": "Les grandes personnes",
     "imdb_rating_average": 5.8,
-    "update_at": "2025-02-10T03:33:35"
+    "update_at": "2026-11-29T22:49:06"
 }

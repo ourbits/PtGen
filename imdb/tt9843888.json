@@ -4,70 +4,112 @@
     "name": "Grevillea",
     "site": "imdb",
     "year": "2020",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Crime",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm10505591/",
-            "name": "Reuvi Kramer"
+            "name": "Reuvi Kramer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4235904/",
-            "name": "Lucas Pittaway"
+            "name": "Lucas Pittaway",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm10505592/",
-            "name": "Chanan Stollard"
+            "name": "Chanan Stollard",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7444789/",
+            "name": "Gabriel Carrubba",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm10505593/",
+            "name": "Jack Bates",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm9793849/",
+            "name": "Jack Bates",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTI2ZDk0Y2UtOTc5ZS00NzI2LWJjMzQtMDFmZDY1YTVjMGMzXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/rCmnVXPgI1Z01ynWrU1qtVeqYTS.jpg",
     "details": {
-        "Languages": [
+        "Stars": [
+            "Reuvi Kramer",
+            "Lucas Pittaway",
+            "Chanan Stollard"
+        ],
+        "Genres": [
+            "Crime",
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Jordan Giusti"
+        ],
+        "Runtime": [
+            "13 min"
+        ],
+        "Director": [
+            "Jordan Giusti"
+        ],
+        "Language": [
             "English",
             "Hebrew"
         ],
         "Release date": [
-            "February 23, 2020 (Germany)"
+            "2020-02-21"
         ],
         "Country of origin": [
             "Australia"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm10451966/",
-            "name": "Jordan Giusti"
+            "name": "Jordan Giusti",
+            "@type": "Person"
         }
     ],
     "duration": "PT13M",
     "keywords": [
-        "ambiguous ending",
-        "tattoo",
-        "one word title",
-        "metaphoric title",
-        "grevillea"
+        "short film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm10451966/",
-            "name": "Jordan Giusti"
+            "name": "Jordan Giusti",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt9843888/",
     "metascore": null,
     "imdb_votes": 9,
     "popularity": 0,
-    "description": "An incarcerated Jewish teen encounters a mysterious tattooist with unclear intentions when he decides to get a tattoo, against the conventions of his religion.",
+    "description": "An incarcerated Jewish teen encounters a mysterious tattooist with unclear intentions when he decides to get a tattoo, against the conventions of his religion. ",
     "imdb_rating": "7.8/10 from 9 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2020-02-21",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2020-02-23",
+    "datePublished": "2020-02-21",
+    "original_title": "Grevillea",
     "imdb_rating_average": 7.8,
-    "update_at": "2025-07-25T10:00:31"
+    "update_at": "2026-11-29T23:35:14"
 }

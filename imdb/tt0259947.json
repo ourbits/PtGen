@@ -3,7 +3,8 @@
     "sid": "tt0259947",
     "name": "Così fan tutte",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1992",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Music"
@@ -11,60 +12,114 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0740197/",
-            "name": "Amanda Roocroft"
+            "name": "Amanda Roocroft",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0543426/",
-            "name": "Rosa Mannion"
+            "name": "Rosa Mannion",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0318530/",
-            "name": "Rodney Gilfry"
+            "name": "Rodney Gilfry",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0873624/",
+            "name": "Rainer Trost",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0416464/",
+            "name": "Eirian James",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0630201/",
+            "name": "Claudio Nicolai",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0306769/",
+            "name": "John Eliot Gardiner",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTMzMDc4MDcxNF5BMl5BanBnXkFtZTcwODAwNDAyMQ@@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/xiMNY6chT4VuuKXzKPj0AjVhjUa.jpg",
     "details": {
+        "Stars": [
+            "Amanda Roocroft",
+            "Rosa Mannion",
+            "Rodney Gilfry"
+        ],
+        "Genres": [
+            "Comedy",
+            "Music"
+        ],
+        "Writer": [
+            "Lorenzo da Ponte"
+        ],
+        "Runtime": [
+            "193 min"
+        ],
+        "Director": [
+            "Peter Mumford"
+        ],
         "Language": [
             "Italian"
+        ],
+        "Release date": [
+            "1992-12-31"
         ],
         "Country of origin": [
             "France"
         ],
         "Production companies": [
+            "Théâtre Musical de Paris - Châtelet",
+            "Deutsche Grammophon",
             "Caméras Continentales",
-            "La Sept",
-            "Théâtre Musical de Paris Châtelet"
+            "La Sept Cinéma"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0196153/",
-            "name": "Lorenzo da Ponte"
+            "name": "Lorenzo da Ponte",
+            "@type": "Person"
         }
     ],
     "duration": "PT3H13M",
-    "keywords": [
-        "opera",
-        "adultery",
-        "sex"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0612586/",
-            "name": "Peter Mumford"
+            "name": "Peter Mumford",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0259947/",
     "metascore": null,
-    "imdb_votes": 38,
+    "imdb_votes": 40,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "7.7/10 from 38 users",
-    "release_date": [],
+    "description": "Mozart and Da Ponte use the theme of \"fiancée swapping\", which dates back to the 13th century; notable earlier versions are found in Boccaccio's Decameron and Shakespeare's play Cymbeline. Elements from Shakespeare's The Taming of the Shrew are also present. Furthermore, it incorporates elements of the myth of Procris as found in Ovid's Metamorphoses, vii.[10]  Place: Naples  Time: the 18th century",
+    "imdb_rating": "7.7/10 from 40 users",
+    "release_date": [
+        {
+            "date": "2002-09-06",
+            "country": "Germany"
+        },
+        {
+            "date": "1992-12-31",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1992-12-31",
+    "original_title": "Così fan tutte",
     "imdb_rating_average": 7.7,
-    "update_at": "2025-02-11T19:22:21"
+    "update_at": "2026-11-30T00:14:22"
 }

@@ -4,7 +4,7 @@
     "name": "Herd",
     "site": "imdb",
     "year": "1999",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Sci-Fi",
         "Short"
@@ -12,67 +12,128 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0651692/",
-            "name": "Kent Osborne"
+            "name": "Kent Osborne",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1220133/",
-            "name": "Mike Bell"
+            "name": "Mike Bell",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0569891/",
-            "name": "Tom McGrath"
+            "name": "Tom McGrath",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0593610/",
+            "name": "Mike Mitchell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0651706/",
+            "name": "Mark Osborne",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0666405/",
+            "name": "Shawn Patterson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1791996/",
+            "name": "Tom Pope",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0738918/",
+            "name": "Lou Romano",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1196684/",
+            "name": "Paul Tibbitt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0970447/",
+            "name": "Conrad Vernon",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNTAxOTFkNWUtNjE4Yi00NDUwLTk5ZTctMDQxMGJjMjg2ZTcxXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
+        "Stars": [
+            "Kent Osborne",
+            "Mike Bell",
+            "Tom McGrath"
+        ],
+        "Genres": [
+            "Sci-Fi",
+            "Short"
+        ],
+        "Writer": [
+            "Mike Mitchell",
+            "Paul Tibbitt"
+        ],
+        "Runtime": [
+            "18 min"
+        ],
+        "Director": [
+            "Mike Mitchell"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "April 10, 1999 (United States)"
+            "1999-04-10"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Filming locations": [
-            "Burbank, California, USA"
         ]
     },
-    "reviews": 9,
+    "reviews": 0,
+    "tagline": "Jesus Loves You",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0593610/",
-            "name": "Mike Mitchell"
+            "name": "Mike Mitchell",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1196684/",
-            "name": "Paul Tibbitt"
+            "name": "Paul Tibbitt",
+            "@type": "Person"
         }
     ],
     "duration": "PT18M",
     "keywords": [
-        "kidnapping",
-        "unidentified flying object",
         "alien",
-        "cow",
-        "end of the world"
+        "ufo"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0593610/",
-            "name": "Mike Mitchell"
+            "name": "Mike Mitchell",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0194006/",
     "metascore": null,
-    "imdb_votes": 169,
+    "imdb_votes": 153,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "7.8/10 from 169 users",
-    "release_date": [],
+    "description": "A short film about a lonely man and his new-found alien friend.",
+    "imdb_rating": "7.7/10 from 153 users",
+    "release_date": [
+        {
+            "date": "1999-04-10",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1999-04-10",
-    "imdb_rating_average": 7.8,
-    "update_at": "2026-02-20T16:35:33"
+    "original_title": "Herd",
+    "imdb_rating_average": 7.7,
+    "update_at": "2026-11-29T14:28:18"
 }

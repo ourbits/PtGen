@@ -4,77 +4,91 @@
     "name": "Coons",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2944149/",
-            "name": "Joseph Bisoglio"
+            "name": "Joseph Bisoglio",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0396743/",
-            "name": "Clara Gabrielle"
+            "name": "Clara Gabrielle",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2938966/",
-            "name": "Jonny Irons"
+            "name": "Jonny Irons",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2943820/",
+            "name": "R.J. Jones",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2436481/",
+            "name": "Devin Leigh",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTU2Mjc4NDMxN15BMl5BanBnXkFtZTgwMDQxOTQ0MDE@._V1_.jpg",
+    "critic": 0,
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Joseph Bisoglio",
+            "Clara Gabrielle",
+            "Jonny Irons"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Chris Cloyd"
+        ],
+        "Runtime": [
+            "15 min"
+        ],
+        "Director": [
+            "Chris Cloyd"
         ],
         "Release date": [
-            "February 25, 2008 (United States)"
-        ],
-        "Official site": [
-            "Official site - http://www.coonsmovie.com/"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Los Angeles, California, USA"
-        ],
-        "Production company": [
-            "University of Southern California, School of Cinematic Arts"
+            "2008"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2380592/",
-            "name": "Chris Cloyd"
+            "name": "Chris Cloyd",
+            "@type": "Person"
         }
     ],
     "duration": "PT15M",
-    "keywords": [
-        "lynching",
-        "violence",
-        "race",
-        "loyalty conflict",
-        "kidnapping"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2380592/",
-            "name": "Chris Cloyd"
+            "name": "Chris Cloyd",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1193472/",
     "metascore": null,
-    "imdb_votes": 42,
+    "imdb_votes": 40,
     "popularity": 0,
-    "description": "Kansas, 1962. America&apos;s heartland. Rich, a small town teen, finds himself in a nightmare of his own creation when Bill, his older brother, picks him up on the way home from school one afternoon. What would appear to be an innocent...",
-    "imdb_rating": "6.7/10 from 42 users",
+    "description": null,
+    "imdb_rating": "6.7/10 from 40 users",
     "release_date": [],
-    "contentRating": "Unrated",
-    "datePublished": "2008-02-25",
+    "contentRating": null,
+    "datePublished": "2008",
+    "original_title": "Coons",
     "imdb_rating_average": 6.7,
-    "update_at": "2025-08-25T05:29:00"
+    "update_at": "2026-11-29T10:07:30"
 }

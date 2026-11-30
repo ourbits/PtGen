@@ -4,57 +4,106 @@
     "name": "Die Ursache",
     "site": "imdb",
     "year": "1980",
-    "@type": "Movie",
-    "genre": null,
+    "@type": "TVMovie",
+    "genre": [],
     "actors": [
         {
+            "url": "https://www.imdb.com/name/nm0009393/",
+            "name": "Werner Abrolat",
+            "@type": "Person"
+        },
+        {
             "url": "https://www.imdb.com/name/nm0107003/",
-            "name": "Trude Breitschopf"
+            "name": "Trude Breitschopf",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0248937/",
-            "name": "Alfred Edel"
+            "name": "Alfred Edel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0343031/",
+            "name": "Hannes Gromball",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0352440/",
+            "name": "Joachim Hackethal",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0367101/",
+            "name": "Maria Hartmann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0375918/",
+            "name": "Lisa Helwig",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0391591/",
+            "name": "Gunnar Holm-Petersen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0471851/",
+            "name": "Michael Kroecher",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0563005/",
-            "name": "Rosl Mayr"
+            "name": "Rosl Mayr",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Werner Abrolat",
+            "Trude Breitschopf",
+            "Alfred Edel"
+        ],
+        "Writer": [
+            "Leonhard Frank",
+            "Michael Verhoeven"
+        ],
+        "Runtime": [
+            "103 min"
+        ],
+        "Director": [
+            "Michael Verhoeven"
         ],
         "Release date": [
-            "November 19, 1980 (West Germany)"
+            "1980-11-19"
         ],
         "Country of origin": [
-            "West Germany"
-        ],
-        "Production company": [
-            "Sentana Filmproduktion"
+            "Germany"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0291016/",
-            "name": "Leonhard Frank"
+            "name": "Leonhard Frank",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0894201/",
-            "name": "Michael Verhoeven"
+            "name": "Michael Verhoeven",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H43M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0894201/",
-            "name": "Michael Verhoeven"
+            "name": "Michael Verhoeven",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1187337/",
@@ -63,9 +112,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1980-11-19",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1980-11-19",
+    "original_title": "Die Ursache",
     "imdb_rating_average": 0,
-    "update_at": "2025-04-19T20:22:53"
+    "update_at": "2026-11-29T22:56:25"
 }

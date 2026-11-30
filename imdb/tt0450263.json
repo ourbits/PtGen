@@ -4,7 +4,7 @@
     "name": "Everyday Regular Things",
     "site": "imdb",
     "year": "2004",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Comedy",
         "Short"
@@ -12,48 +12,81 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1446379/",
-            "name": "Anna-Marie Sutherland"
+            "name": "Anna-Marie Sutherland",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1853312/",
-            "name": "Richard S. Jones"
+            "name": "Richard S. Jones",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1847293/",
-            "name": "Kathryn Romanow"
+            "name": "Kathryn Romanow",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1846544/",
+            "name": "Lex Cassar",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3575999/",
+            "name": "Kevin Harvey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1853410/",
+            "name": "Jeffrey Scott Thomson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1853410/",
+            "name": "Jeffrey Scott Thomson",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Anna-Marie Sutherland",
+            "Richard S. Jones",
+            "Kathryn Romanow"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Terri-Ann Gawthroupe"
+        ],
+        "Runtime": [
+            "18 min"
+        ],
+        "Director": [
+            "Terri-Ann Gawthroupe"
         ],
         "Release date": [
-            "October 29, 2004 (United States)"
-        ],
-        "Country of origin": [
-            "Canada"
-        ],
-        "Production company": [
-            "Focused Realities"
+            "2004"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1004664/",
-            "name": "Terri-Ann Gawthroupe"
+            "name": "Terri-Ann Gawthroupe",
+            "@type": "Person"
         }
     ],
     "duration": "PT18M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1004664/",
-            "name": "Terri-Ann Gawthroupe"
+            "name": "Terri-Ann Gawthroupe",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0450263/",
@@ -64,7 +97,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2004-10-29",
+    "datePublished": "2004",
+    "original_title": "Everyday Regular Things",
     "imdb_rating_average": 0,
-    "update_at": "2025-10-08T12:56:16"
+    "update_at": "2026-11-29T22:35:18"
 }

@@ -5,59 +5,111 @@
     "site": "imdb",
     "year": "1951",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0051765/",
-            "name": "Tsumasaburô Bandô"
+            "name": "Tsumasaburō Bandō",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0409960/",
-            "name": "Takako Irie"
+            "name": "Takako Irie",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1799930/",
-            "name": "Kogiku Hanayagi"
+            "name": "Kogiku Hanayagi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0462182/",
+            "name": "Makoto Kobori",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1235277/",
+            "name": "Kunio Kaga",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1627806/",
+            "name": "Yûkichi Kamishiro",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0361676/",
+            "name": "Kensaku Hara",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0793879/",
+            "name": "Eitarō Shindō",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0441410/",
+            "name": "Yoshi Katō",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2367068/",
+            "name": "Sanshirō Tsubaki",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
+        "Stars": [
+            "Tsumasaburō Bandō",
+            "Takako Irie",
+            "Kogiku Hanayagi"
+        ],
+        "Writer": [
+            "Yoshitake Hisa",
+            "Kan Shimozawa"
+        ],
+        "Runtime": [
+            "94 min"
+        ],
+        "Director": [
+            "Sadatsugu Matsuda"
+        ],
         "Language": [
             "Japanese"
         ],
         "Release date": [
-            "August 10, 1951 (Japan)"
-        ],
-        "Also known as": [
-            "天狗の安"
+            "1951-08-10"
         ],
         "Country of origin": [
             "Japan"
         ],
-        "Production company": [
-            "Toei Kyoto"
+        "Production companies": [
+            "Toei Company"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1662765/",
-            "name": "Yoshitake Hisa"
+            "name": "Yoshitake Hisa",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0793753/",
-            "name": "Kan Shimozawa"
+            "name": "Kan Shimozawa",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H34M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0559431/",
-            "name": "Sadatsugu Matsuda"
+            "name": "Sadatsugu Matsuda",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt18272490/",
@@ -66,9 +118,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1951-08-10",
+            "country": "Japan"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1951-08-10",
+    "original_title": "Tengu no yasu",
     "imdb_rating_average": 0,
-    "update_at": "2025-05-09T04:36:46"
+    "update_at": "2026-11-30T01:56:19"
 }

@@ -3,70 +3,92 @@
     "sid": "tt8512462",
     "name": "Hana",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2018",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Drama",
-        "Horror"
+        "Horror",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm9886790/",
-            "name": "Hee-Jin Jeon"
+            "name": "Hee-Jin Jeon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm9886781/",
-            "name": "Do Eun Kim"
+            "name": "Do Eun Kim",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm9886787/",
-            "name": "Jeongbi Lee"
+            "name": "Jeongbi Lee",
+            "@type": "Person"
         }
     ],
-    "critic": 4,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMGY1MjM1MDYtN2IzMi00MGM2LTk3MWItOTU5MDZjZDYzZGM4XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/zqB6V5A8gvnKfuopEz5v4PvVXXG.jpg",
     "details": {
+        "Stars": [
+            "Hee-Jin Jeon",
+            "Do Eun Kim",
+            "Jeongbi Lee"
+        ],
+        "Genres": [
+            "Drama",
+            "Horror",
+            "Short"
+        ],
+        "Writer": [
+            "Mai Nakanishi"
+        ],
+        "Runtime": [
+            "13 min"
+        ],
+        "Director": [
+            "Mai Nakanishi"
+        ],
         "Language": [
             "Korean"
         ],
         "Release date": [
-            "July 2018 (South Korea)"
-        ],
-        "Production company": [
-            "Hana Films"
-        ],
-        "Countries of origin": [
-            "Japan",
-            "South Korea"
+            "2018-10-19"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm5393548/",
-            "name": "Mai Nakanishi"
+            "name": "Mai Nakanishi",
+            "@type": "Person"
         }
     ],
     "duration": "PT13M",
-    "keywords": [
-        "babysitter in peril",
-        "babysitter"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm5393548/",
-            "name": "Mai Nakanishi"
+            "name": "Mai Nakanishi",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt8512462/",
     "metascore": null,
-    "imdb_votes": 11,
+    "imdb_votes": 12,
     "popularity": 0,
-    "description": "Sujin, a college student goes to a part-time babysitter interview.As she arrives, she is interviewed by Mrs. Lee, a working single mother who needs a babysitter to look after her 4 year-old daughter Hana while she goes out for a w...",
-    "imdb_rating": "7.1/10 from 11 users",
-    "release_date": [],
+    "description": "Sujin, a college student goes to a part-time babysitter interview and meets Mrs. Lee, a working single mother who needs a baby-sitter to look after her 4 year-old daughter Hana. Sujin is hired on the spot to start right a way but soon after she is left alone with Hana, strange things start to happen.",
+    "imdb_rating": "7.2/10 from 12 users",
+    "release_date": [
+        {
+            "date": "2018-10-19",
+            "country": "United Kingdom"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 7.1,
-    "update_at": "2025-07-09T07:52:29"
+    "datePublished": "2018-10-19",
+    "original_title": "Hana",
+    "imdb_rating_average": 7.2,
+    "update_at": "2026-11-29T06:56:14"
 }

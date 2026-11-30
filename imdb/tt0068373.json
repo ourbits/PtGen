@@ -4,80 +4,142 @@
     "name": "A Christmas Carol",
     "site": "imdb",
     "year": "1971",
-    "@type": "Movie",
+    "@type": "TVShort",
     "genre": [
         "Animation",
-        "Short",
-        "Drama"
+        "Drama",
+        "Family"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0799237/",
-            "name": "Alastair Sim"
+            "name": "Alastair Sim",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0714878/",
-            "name": "Michael Redgrave"
+            "name": "Michael Redgrave",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0371156/",
-            "name": "Melvyn Hayes"
+            "name": "Melvyn Hayes",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0394588/",
+            "name": "Michael Hordern",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0703438/",
+            "name": "Diana Quick",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0271642/",
+            "name": "Felix Felton",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0271642/",
+            "name": "Felix Felton",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0271642/",
+            "name": "Felix Felton",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0851123/",
+            "name": "David Tate",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0851123/",
+            "name": "David Tate",
+            "@type": "Person"
         }
     ],
-    "critic": 8,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNzAxZTFhNzQtMzA0ZS00MjY0LWI3MWQtN2RjMTZjMzNkMjU2XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/xtrWIC1mOd6PiN9p7AQ86anRyFm.jpg",
     "details": {
+        "Stars": [
+            "Alastair Sim",
+            "Michael Redgrave",
+            "Melvyn Hayes"
+        ],
+        "Genres": [
+            "Animation",
+            "Drama",
+            "Family"
+        ],
+        "Writer": [
+            "Charles Dickens"
+        ],
+        "Runtime": [
+            "28 min"
+        ],
+        "Director": [
+            "Richard Williams"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "December 21, 1971 (United States)"
-        ],
-        "Also known as": [
-            "Cuento de Navidad"
+            "1971-12-21"
         ],
         "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "London, England, UK"
+            "United States",
+            "United Kingdom",
+            "Canada"
         ],
         "Production companies": [
-            "American Broadcasting Company (ABC)",
+            "Richard Williams Studio",
+            "ABC",
             "Chuck Jones Enterprises",
-            "Richard Williams Productions"
+            "Studio Film Laboratories Ltd."
         ]
     },
-    "reviews": 37,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0002042/",
-            "name": "Charles Dickens"
+            "name": "Charles Dickens",
+            "@type": "Person"
         }
     ],
     "duration": "PT28M",
     "keywords": [
-        "christmas eve",
-        "miser",
-        "ghost",
-        "redemption",
+        "based on novel or book",
+        "holiday",
+        "ghost story",
         "christmas"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0931530/",
-            "name": "Richard Williams"
+            "name": "Richard Williams",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0068373/",
     "metascore": null,
-    "imdb_votes": 2076,
+    "imdb_votes": 2289,
     "popularity": 0,
-    "description": "An old bitter miser is given a chance for redemption when spirits visit him on Christmas Eve.",
-    "imdb_rating": "7.6/10 from 2076 users",
-    "release_date": [],
-    "contentRating": null,
+    "description": "Miser Ebenezer Scrooge is awakened on Christmas Eve by spirits who reveal to him his own miserable existence, what opportunities he wasted in his youth, his current cruelties, and the dire fate that awaits him if he does not change his ways. Scrooge is faced with his own story of growing bitterness and meanness, and must decide what his own future will hold: death or redemption.",
+    "imdb_rating": "7.5/10 from 2289 users",
+    "release_date": [
+        {
+            "date": "1971-12-21",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
     "datePublished": "1971-12-21",
-    "imdb_rating_average": 7.6,
-    "update_at": "2025-07-11T15:14:24"
+    "original_title": "A Christmas Carol",
+    "imdb_rating_average": 7.5,
+    "update_at": "2026-11-29T05:35:21"
 }

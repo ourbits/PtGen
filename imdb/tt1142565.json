@@ -4,52 +4,63 @@
     "name": "Heroes Wanted",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2840645/",
-            "name": "Drakeford Levi"
+            "name": "Drakeford Levi",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0299857/",
-            "name": "Riley G. Matthews Jr."
+            "name": "Riley G. Matthews Jr.",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Drakeford Levi",
+            "Riley G. Matthews Jr."
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Marquette Jones"
+        ],
+        "Runtime": [
+            "4 min"
+        ],
+        "Director": [
+            "Marquette Jones"
         ],
         "Release date": [
-            "March 17, 2007 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "New York, USA"
+            "2007"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2311082/",
-            "name": "Marquette Jones"
+            "name": "Marquette Jones",
+            "@type": "Person"
         }
     ],
     "duration": "PT4M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2311082/",
-            "name": "Marquette Jones"
+            "name": "Marquette Jones",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1142565/",
@@ -60,7 +71,8 @@
     "imdb_rating": "6.6/10 from 54 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2007-03-17",
+    "datePublished": "2007",
+    "original_title": "Heroes Wanted",
     "imdb_rating_average": 6.6,
-    "update_at": "2025-02-10T12:21:10"
+    "update_at": "2026-11-29T10:35:21"
 }
