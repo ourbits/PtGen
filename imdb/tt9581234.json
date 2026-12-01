@@ -4,65 +4,91 @@
     "name": "Flesh",
     "site": "imdb",
     "year": "2020",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Horror",
-        "Mystery"
+        "Mystery",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm8123400/",
-            "name": "Kai-Wa Ho"
+            "name": "Kai-Wa Ho",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0481731/",
-            "name": "Vivian Lai"
+            "name": "Vivian Lai",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0667978/",
-            "name": "Hee Ching Paw"
+            "name": "Hee Ching Paw",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BM2MyMGYwZjEtMzFhNC00OGFkLWIxYmYtMjFkODI5ODdjOTIxXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/ExPbipwNL7Rsulefpk3pdIwxX.jpg",
     "details": {
+        "Stars": [
+            "Kai-Wa Ho",
+            "Vivian Lai",
+            "Hee Ching Paw"
+        ],
+        "Genres": [
+            "Horror",
+            "Mystery",
+            "Short"
+        ],
+        "Writer": [
+            "Poon Tsz Yin"
+        ],
+        "Runtime": [
+            "25 min"
+        ],
+        "Director": [
+            "Poon Tsz Yin"
+        ],
         "Language": [
-            "Cantonese"
+            "Chinese"
         ],
         "Release date": [
-            "April 1, 2020 (Hong Kong)"
-        ],
-        "Country of origin": [
-            "Hong Kong"
+            "2020-08-15"
         ]
     },
     "reviews": 0,
+    "tagline": "Short",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm10390339/",
-            "name": "Poon Tsz Yin"
+            "name": "Poon Tsz Yin",
+            "@type": "Person"
         }
     ],
     "duration": "PT25M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm10390339/",
-            "name": "Poon Tsz Yin"
+            "name": "Poon Tsz Yin",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt9581234/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Wing Sum, a little girl frequently neglected by her mother, is sent to her grandmother&apos;s mansion for a temporary stay on a stormy night. There begins a series of queer events. First there is a power outage, then her grandmother re...",
+    "description": "Wing Sum, a little girl frequently neglected by her mother, is sent to her grandmother's mansion for a temporary stay on a stormy night. There begins a series of queer events. First there is a power outage, then her grandmother reveals her most well kept secret: she is a cannibal all along, and tonight she is having her grand daughter for dinner. Chased by a maniacal cannibal in her own territory, there is seemingly no escape for Wing Sum. She is however miraculously rescued by the queerest turn of events.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2020-08-15",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2020-04-01",
+    "datePublished": "2020-08-15",
+    "original_title": "Flesh",
     "imdb_rating_average": 0,
-    "update_at": "2026-06-12T11:22:08"
+    "update_at": "2026-11-30T14:14:16"
 }

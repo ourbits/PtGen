@@ -3,47 +3,63 @@
     "sid": "tt0770190",
     "name": "La noche boca arriba",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2005",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Fantasy"
+        "Fantasy",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm13401860/",
-            "name": "La Noche Boca Arriba"
+            "name": "La Noche Boca Arriba",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1633199/",
-            "name": "David Fernandez"
+            "name": "David Fernandez",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0690527/",
-            "name": "Santi Pons"
+            "name": "Santi Pons",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2965987/",
+            "name": "Asier Tartás-Landera",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Spanish"
+        "Stars": [
+            "La Noche Boca Arriba",
+            "David Fernandez",
+            "Santi Pons"
+        ],
+        "Genres": [
+            "Fantasy",
+            "Short"
+        ],
+        "Director": [
+            "Rubén Marquerie"
         ],
         "Release date": [
-            "June 2005 (Spain)"
-        ],
-        "Country of origin": [
-            "Spain"
+            "2005"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1873068/",
-            "name": "Rubén Marquerie"
+            "name": "Rubén Marquerie",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0770190/",
@@ -54,7 +70,8 @@
     "imdb_rating": "6.4/10 from 11 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2005",
+    "original_title": "La noche boca arriba",
     "imdb_rating_average": 6.4,
-    "update_at": "2025-09-05T18:07:16"
+    "update_at": "2026-11-30T18:00:33"
 }

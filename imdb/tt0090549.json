@@ -4,75 +4,142 @@
     "name": "A Year in the Life",
     "site": "imdb",
     "year": "1986",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0453006/",
-            "name": "Richard Kiley"
+            "name": "Richard Kiley",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0024755/",
-            "name": "Trey Ames"
+            "name": "Trey Ames",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0035060/",
-            "name": "Adam Arkin"
+            "name": "Adam Arkin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0040739/",
+            "name": "Jayne Atkinson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0646812/",
+            "name": "David Oliver",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000572/",
+            "name": "Sarah Jessica Parker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000584/",
+            "name": "Amanda Peterson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0680881/",
+            "name": "Wendy Phillips",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0828650/",
+            "name": "Morgan Stevens",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0667182/",
+            "name": "Scott Paulin",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMzU5MTdkZDYtNWJhOS00NjdlLTgxZWEtN2Y1NThlOTRjNzUzXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/2xovnTzONOzF7CZAXjxFjYBKOvg.jpg",
     "details": {
+        "Stars": [
+            "Richard Kiley",
+            "Trey Ames",
+            "Adam Arkin"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Joshua Brand",
+            "John Falsey",
+            "Stu Krieger"
+        ],
+        "Runtime": [
+            "60 min"
+        ],
+        "Director": [
+            "Thomas Carter"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "December 15, 1986 (United States)"
-        ],
-        "Also known as": [
-            "Ein Schicksalsjahr"
+            "1986-12-15"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Edmonds, Washington, USA"
-        ],
         "Production companies": [
-            "Falahey/Austin Street Productions",
-            "Universal Television"
+            "Universal Television",
+            "Falahey/Austin Street Productions"
         ]
     },
-    "reviews": 20,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0104481/",
-            "name": "Joshua Brand"
+            "name": "Joshua Brand",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0266519/",
-            "name": "John Falsey"
+            "name": "John Falsey",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0471217/",
-            "name": "Stu Krieger"
+            "name": "Stu Krieger",
+            "@type": "Person"
         }
     ],
-    "duration": null,
+    "duration": "PT1H",
     "keywords": [
-        "tv mini series"
+        "parent child relationship",
+        "loss",
+        "miniseries",
+        "family drama",
+        "family"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0141961/",
+            "name": "Thomas Carter",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0090549/",
     "metascore": null,
-    "imdb_votes": 258,
+    "imdb_votes": 272,
     "popularity": 0,
-    "description": "Miniseries that follows a family, one year after the death of the matriarch.",
-    "imdb_rating": "8.4/10 from 258 users",
+    "description": "A year, from Christmas to Christmas, in the lives of the Gardners.",
+    "imdb_rating": "8.5/10 from 272 users",
     "release_date": [],
     "contentRating": null,
     "datePublished": "1986-12-15",
-    "imdb_rating_average": 8.4,
-    "update_at": "2025-05-16T04:00:49"
+    "original_title": "A Year in the Life",
+    "imdb_rating_average": 8.5,
+    "update_at": "2026-11-30T07:21:08"
 }

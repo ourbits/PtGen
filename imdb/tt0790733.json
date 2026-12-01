@@ -4,59 +4,70 @@
     "name": "Pranksta",
     "site": "imdb",
     "year": "2005",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1212896/",
-            "name": "Lil&apos; Fizz"
+            "name": "Lil' Fizz",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2222987/",
-            "name": "Brent Hoff"
+            "name": "Brent Hoff",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Lil' Fizz",
+            "Brent Hoff"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Emily Cohen",
+            "Brent Hoff",
+            "Jarred Weisfeld"
+        ],
+        "Director": [
+            "Brent Hoff"
         ],
         "Release date": [
-            "May 14, 2005 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Cat and Mouse"
+            "2005"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0169357/",
-            "name": "Emily Cohen"
+            "name": "Emily Cohen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2222987/",
-            "name": "Brent Hoff"
+            "name": "Brent Hoff",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2227958/",
-            "name": "Jarred Weisfeld"
+            "name": "Jarred Weisfeld",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2222987/",
-            "name": "Brent Hoff"
+            "name": "Brent Hoff",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0790733/",
@@ -67,7 +78,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2005-05-14",
+    "datePublished": "2005",
+    "original_title": "Pranksta",
     "imdb_rating_average": 0,
-    "update_at": "2026-05-02T17:21:28"
+    "update_at": "2026-11-30T20:07:07"
 }

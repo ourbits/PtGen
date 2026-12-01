@@ -4,7 +4,7 @@
     "name": "Museum Scream",
     "site": "imdb",
     "year": "2003",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Animation",
         "Comedy",
@@ -13,70 +13,98 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0071818/",
-            "name": "Jeff Bennett"
+            "name": "Jeff Bennett",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0004931/",
-            "name": "June Foray"
+            "name": "June Foray",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0921942/",
-            "name": "Billy West"
+            "name": "Billy West",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNGY5MWIxZWEtMDY1NS00NWNmLTllNjktNTQ4NWQ0NGViOGI4XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/AnqQYGrZReNr1d7msnH5UcjOFzh.jpg",
     "details": {
+        "Stars": [
+            "Jeff Bennett",
+            "June Foray",
+            "Billy West"
+        ],
+        "Genres": [
+            "Animation",
+            "Comedy",
+            "Family"
+        ],
+        "Writer": [
+            "Kyle Baker",
+            "Dan Povenmire"
+        ],
+        "Runtime": [
+            "7 min"
+        ],
+        "Director": [
+            "Dan Povenmire"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "November 14, 2003 (United States)"
-        ],
-        "Also known as": [
-            "Gritos en el museo"
+            "2003-11-14"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
+            "Warner Bros. Pictures",
             "Warner Bros. Animation"
         ]
     },
-    "reviews": 3,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2287036/",
-            "name": "Kyle Baker"
+            "name": "Kyle Baker",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0693933/",
-            "name": "Dan Povenmire"
+            "name": "Dan Povenmire",
+            "@type": "Person"
         }
     ],
     "duration": "PT7M",
     "keywords": [
-        "tweety bird character",
-        "sylvester the cat character",
-        "granny character",
-        "cat versus bird",
-        "anthropomorphic animal"
+        "cartoon",
+        "cartoon cat"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0693933/",
-            "name": "Dan Povenmire"
+            "name": "Dan Povenmire",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0378403/",
     "metascore": null,
-    "imdb_votes": 182,
+    "imdb_votes": 235,
     "popularity": 0,
-    "description": "Rummerging around in the trash and starving for food, Sylvester overhears Granny talking to some school children in a museum about one of the last tweety birds remaining in existence. He just spotted his prey.",
-    "imdb_rating": "6.1/10 from 182 users",
-    "release_date": [],
+    "description": "When Sylvester hears that a children's museum's prize exhibit is Tweety Pie, he tires to raid the museum in order to have lunch. He doesn't succeed in his mission, due to Tweety's smartness, and the children.",
+    "imdb_rating": "6.1/10 from 235 users",
+    "release_date": [
+        {
+            "date": "2003-11-14",
+            "country": "United States"
+        }
+    ],
     "contentRating": "G",
     "datePublished": "2003-11-14",
+    "original_title": "Museum Scream",
     "imdb_rating_average": 6.1,
-    "update_at": "2025-07-12T07:51:13"
+    "update_at": "2026-11-30T07:00:42"
 }

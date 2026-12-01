@@ -5,44 +5,144 @@
     "site": "imdb",
     "year": "1931",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Comedy"
+    ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0721158/",
+            "name": "Roberto Rey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0586039/",
+            "name": "Amparo Miguel Ángel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0002816/",
+            "name": "Miguel Ligero",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0422910/",
+            "name": "Carmen Jiménez",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0812933/",
+            "name": "Enriqueta Soler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0324860/",
+            "name": "José Goula",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0525464/",
+            "name": "Paloma Luján",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0273661/",
+            "name": "María Luisa Fernández",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0515845/",
+            "name": "Luis Llorens",
+            "@type": "Person"
+        }
+    ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTgyYmM3NWUtNjNiOC00ZjQ3LThkNDItYjFlNDdlYmRhYTAwXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
+        "Stars": [
+            "Roberto Rey",
+            "Amparo Miguel Ángel",
+            "Miguel Ligero"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Luis Fernández Ardavín",
+            "Herman J. Mankiewicz",
+            "Alice Duer Miller"
+        ],
+        "Runtime": [
+            "76 min"
+        ],
+        "Director": [
+            "Jorge Infante"
+        ],
         "Language": [
             "Spanish"
         ],
         "Release date": [
-            "July 24, 1931 (United States)"
-        ],
-        "Also known as": [
-            "Dulce como la miel"
+            "1931-02-25"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Les Studios Paramount, Joinville-le-pont, Val-de-Marne, France"
-        ],
-        "Production company": [
+        "Production companies": [
             "Paramount Pictures"
         ]
     },
     "reviews": 0,
-    "creators": [],
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0273204/",
+            "name": "Luis Fernández Ardavín",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0542534/",
+            "name": "Herman J. Mankiewicz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0002317/",
+            "name": "Alice Duer Miller",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT1H16M",
     "keywords": [
-        "based on play"
+        "lost film"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0408619/",
+            "name": "Jorge Infante",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0209298/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": null,
+    "description": "A once-wealthy sister and brother rent out their Southern mansion and stay on as cook and butler. Spanish language version of the 1930 film \"Honey\".",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1931-02-25",
+            "country": "Spain"
+        },
+        {
+            "date": "1931-05-23",
+            "country": "Puerto Rico"
+        },
+        {
+            "date": "1931-07-24",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1931-07-24",
+    "datePublished": "1931-02-25",
+    "original_title": "Salga de la cocina",
     "imdb_rating_average": 0,
-    "update_at": "2025-12-05T13:00:10"
+    "update_at": "2026-12-01T01:00:14"
 }

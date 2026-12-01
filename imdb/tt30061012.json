@@ -6,33 +6,90 @@
     "year": "2024",
     "@type": "Movie",
     "genre": [
-        "Sci-Fi"
+        "Adventure",
+        "Comedy",
+        "Fantasy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000411/",
-            "name": "Edward Furlong"
+            "name": "Edward Furlong",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0698160/",
+            "name": "Susan Priver",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0583951/",
+            "name": "Robert Miano",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3672531/",
+            "name": "Corey Shane Love",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000259/",
+            "name": "Ginger Lynn Allen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000499/",
-            "name": "Bai Ling"
+            "name": "Bai Ling",
+            "@type": "Person"
         },
         {
-            "url": "https://www.imdb.com/name/nm0854702/",
-            "name": "Lew Temple"
+            "url": "https://www.imdb.com/name/nm2499310/",
+            "name": "Brandon Kirk",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0706883/",
+            "name": "Steve Railsback",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm11247562/",
+            "name": "Jerry Irons",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0534965/",
+            "name": "Elina Madison",
+            "@type": "Person"
         }
     ],
-    "critic": 6,
-    "poster": "https://m.media-amazon.com/images/M/MV5BODk4YmQ1YzItZGY5Yi00NTE3LWE3ZWYtMTU3OGFmMTQxMWZkXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/6NdJkhjxiuCwPuCvhdFX75FbiTB.jpg",
     "details": {
+        "Stars": [
+            "Edward Furlong",
+            "Susan Priver",
+            "Robert Miano"
+        ],
+        "Genres": [
+            "Adventure",
+            "Comedy",
+            "Fantasy"
+        ],
+        "Writer": [
+            "Chad Ferrin",
+            "H.P. Lovecraft"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Chad Ferrin"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "May 25, 2024 (United Kingdom)"
-        ],
-        "Also known as": [
-            "H. P. Lovecraft's Beyond the Wall of Sleep"
+            "2024-05-24"
         ],
         "Country of origin": [
             "United States"
@@ -43,36 +100,52 @@
             "Laurelwood Pictures"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0274842/",
-            "name": "Chad Ferrin"
+            "name": "Chad Ferrin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0522454/",
-            "name": "H.P. Lovecraft"
+            "name": "H.P. Lovecraft",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
     "keywords": [
-        ""
+        "asylum",
+        "evil alien",
+        "dissociative identity disorder"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0274842/",
-            "name": "Chad Ferrin"
+            "name": "Chad Ferrin",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt30061012/",
     "metascore": null,
-    "imdb_votes": 24,
+    "imdb_votes": 211,
     "popularity": 0,
     "description": "Renowned oneirologist Ambrose London is requested to appear at Arkham Asylum to study the strange case of dissociative identity disorder in patient James Fhelleps/Joe Slater.",
-    "imdb_rating": "5.8/10 from 24 users",
-    "release_date": [],
+    "imdb_rating": "3.6/10 from 211 users",
+    "release_date": [
+        {
+            "date": "2025-04-22",
+            "country": "Switzerland"
+        },
+        {
+            "date": "2024-05-24",
+            "country": "United Kingdom"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2024-05-25",
-    "imdb_rating_average": 5.8,
-    "update_at": "2025-02-12T02:05:24"
+    "datePublished": "2024-05-24",
+    "original_title": "Unspeakable: Beyond the Wall of Sleep",
+    "imdb_rating_average": 3.6,
+    "update_at": "2026-11-30T20:14:26"
 }

@@ -5,29 +5,59 @@
     "site": "imdb",
     "year": "1975",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm1044705/",
+            "name": "Virginia Aristorenas",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1648551/",
+            "name": "Robin Aristorenas",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0602976/",
+            "name": "Sofia Moran",
+            "@type": "Person"
+        }
+    ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Languages": [
-            "Tagalog",
-            "Filipino"
+        "Stars": [
+            "Virginia Aristorenas",
+            "Robin Aristorenas",
+            "Sofia Moran"
+        ],
+        "Writer": [
+            "Greg Macabenta"
+        ],
+        "Director": [
+            "Jun Aristorenas"
         ],
         "Release date": [
-            "March 21, 1975 (Philippines)"
-        ],
-        "Country of origin": [
-            "Philippines"
-        ],
-        "Production company": [
-            "JUVER Productions"
+            "1975"
         ]
     },
     "reviews": 0,
-    "creators": [],
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm1046027/",
+            "name": "Greg Macabenta",
+            "@type": "Person"
+        }
+    ],
     "duration": null,
-    "keywords": [
-        ""
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0034925/",
+            "name": "Jun Aristorenas",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0294697/",
     "metascore": null,
@@ -37,7 +67,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1975-03-21",
+    "datePublished": "1975",
+    "original_title": "The Magic Fighters",
     "imdb_rating_average": 0,
-    "update_at": "2025-10-21T19:35:24"
+    "update_at": "2026-11-30T07:35:16"
 }

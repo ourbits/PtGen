@@ -4,63 +4,72 @@
     "name": "My American Dream",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2917111/",
-            "name": "Joan Cabrera"
+            "name": "Joan Cabrera",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2906514/",
-            "name": "William Guerra"
+            "name": "William Guerra",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Joan Cabrera",
+            "William Guerra"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Rod Lopez"
+        ],
+        "Director": [
+            "Rod Lopez"
         ],
         "Release date": [
-            "September 17, 2008 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "New York, USA"
+            "2008"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2468242/",
-            "name": "Rod Lopez"
+            "name": "Rod Lopez",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2468242/",
-            "name": "Rod Lopez"
+            "name": "Rod Lopez",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1389092/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "An immigrant family tries to build a better future in America.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2008-09-17",
+    "datePublished": "2008",
+    "original_title": "My American Dream",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-13T00:33:30"
+    "update_at": "2026-12-01T01:14:12"
 }

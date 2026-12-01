@@ -4,7 +4,7 @@
     "name": "Luftwaffenhelfer",
     "site": "imdb",
     "year": "1980",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "War"
@@ -12,64 +12,119 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0867663/",
-            "name": "Till Topf"
+            "name": "Till Topf",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0770739/",
-            "name": "René Schell"
+            "name": "René Schell",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0251517/",
-            "name": "Christoph Eichhorn"
+            "name": "Christoph Eichhorn",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0473175/",
+            "name": "Marco Kröger",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0857368/",
+            "name": "Gerhard Theisen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0335779/",
+            "name": "Klaus-Peter Grap",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0117543/",
+            "name": "Fred Bräutigam",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0359833/",
+            "name": "Christian Hanft",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0883057/",
+            "name": "Manuel Vaessen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1033679/",
+            "name": "Robert Wittling",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": null,
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/4odCk7TngNJO4cDtUIeiyVWuwsU.jpg",
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Till Topf",
+            "René Schell",
+            "Christoph Eichhorn"
+        ],
+        "Genres": [
+            "Drama",
+            "War"
+        ],
+        "Writer": [
+            "Claus Hubalek"
+        ],
+        "Runtime": [
+            "89 min"
+        ],
+        "Director": [
+            "Volker Vogeler"
         ],
         "Release date": [
-            "June 2, 1980 (West Germany)"
+            "1980-06-02"
         ],
         "Country of origin": [
-            "West Germany"
+            "Germany"
         ],
         "Production companies": [
-            "Windrose-Filmproduktion",
-            "Zweites Deutsches Fernsehen (ZDF)"
+            "Windrose Film- und Fernsehproduktion"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0399122/",
-            "name": "Claus Hubalek"
+            "name": "Claus Hubalek",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H29M",
-    "keywords": [
-        "boy in uniform",
-        "air defense",
-        "anti aircraft artillery",
-        "anti aircraft gun",
-        "luftwaffe"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0900988/",
-            "name": "Volker Vogeler"
+            "name": "Volker Vogeler",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0081085/",
     "metascore": null,
-    "imdb_votes": 19,
+    "imdb_votes": 20,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "8.9/10 from 19 users",
-    "release_date": [],
+    "imdb_rating": "8.9/10 from 20 users",
+    "release_date": [
+        {
+            "date": "1980-06-02",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1980-06-02",
+    "original_title": "Luftwaffenhelfer",
     "imdb_rating_average": 8.9,
-    "update_at": "2025-07-20T06:49:46"
+    "update_at": "2026-11-30T09:00:14"
 }

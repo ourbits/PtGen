@@ -4,7 +4,7 @@
     "name": "Meet the Reptiles",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Documentary",
         "Short"
@@ -12,57 +12,104 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000168/",
-            "name": "Samuel L. Jackson"
+            "name": "Samuel L. Jackson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0134072/",
-            "name": "Bobby Cannavale"
+            "name": "Bobby Cannavale",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0860380/",
-            "name": "Kenan Thompson"
+            "name": "Kenan Thompson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0073551/",
+            "name": "Craig Berenson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0005417/",
+            "name": "Lin Shaye",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0843230/",
+            "name": "Jules Sylvester",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1733422/",
+            "name": "John Heffernan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2522327/",
+            "name": "Marco Chavez",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1524975/",
+            "name": "Marissa Schwierjohn",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1512898/",
+            "name": "Ian Doig",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/qyC5lsQ7A2BqB4rqwttp4OeQMnE.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Samuel L. Jackson",
+            "Bobby Cannavale",
+            "Kenan Thompson"
+        ],
+        "Genres": [
+            "Documentary",
+            "Short"
+        ],
+        "Runtime": [
+            "13 min"
+        ],
+        "Director": [
+            "Katy Leigh"
         ],
         "Release date": [
-            "January 2, 2007 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Vancouver, British Columbia, Canada"
-        ],
-        "Production company": [
-            "Automat Pictures"
+            "2007-01-02"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT13M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1190075/",
-            "name": "Katy Leigh"
+            "name": "Katy Leigh",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0940733/",
     "metascore": null,
-    "imdb_votes": 29,
+    "imdb_votes": 31,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "6.6/10 from 29 users",
-    "release_date": [],
+    "description": "Documentary focusing on expert snake wrangler Jules Sylvester. Produced for the “Snakes on a Plane” DVD.",
+    "imdb_rating": "6.7/10 from 31 users",
+    "release_date": [
+        {
+            "date": "2007-01-02",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2007-01-02",
-    "imdb_rating_average": 6.6,
-    "update_at": "2025-09-17T21:07:22"
+    "original_title": "Meet the Reptiles",
+    "imdb_rating_average": 6.7,
+    "update_at": "2026-11-30T20:21:16"
 }

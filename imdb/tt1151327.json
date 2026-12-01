@@ -4,66 +4,120 @@
     "name": "Dis/Connected",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1543989/",
-            "name": "Aml Ameen"
+            "name": "Aml Ameen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2014175/",
-            "name": "Cloudia Swann"
+            "name": "Cloudia Swann",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0601132/",
-            "name": "Dominique Moore"
+            "name": "Dominique Moore",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3010926/",
+            "name": "Bradley James",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0014605/",
+            "name": "Laura Aikman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2538242/",
+            "name": "Ben-Ryan Davies",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1693105/",
+            "name": "Daniel Anthony",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0525973/",
+            "name": "Richard Lumsden",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0334441/",
+            "name": "Holliday Grainger",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2428870/",
+            "name": "Liz Cass",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNWJhZGFmMzMtZDVmMC00ZTExLTgwZjYtMDAwZjM1MWQ0ZTNhXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
+        "Stars": [
+            "Aml Ameen",
+            "Cloudia Swann",
+            "Dominique Moore"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Howard Overman"
+        ],
+        "Director": [
+            "Tom Harper"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "March 31, 2008 (United Kingdom)"
-        ],
-        "Also known as": [
-            "ディス・コネクティド"
+            "2008-02-25"
         ],
         "Country of origin": [
             "United Kingdom"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1882744/",
-            "name": "Howard Overman"
+            "name": "Howard Overman",
+            "@type": "Person"
         }
     ],
-    "duration": null,
+    "duration": "PT1H",
     "keywords": [
-        "student"
+        "suicide",
+        "england"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2197777/",
-            "name": "Tom Harper"
+            "name": "Tom Harper",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1151327/",
     "metascore": null,
-    "imdb_votes": 115,
+    "imdb_votes": 122,
     "popularity": 0,
-    "description": "A sad occasion when the group of students gather around at the funeral soon turns into the opportunity to share their life stories with the rest of us.",
-    "imdb_rating": "6/10 from 115 users",
+    "description": "Dis/Connected is a BBC Three drama pilot, written by Howard Overman. It starred Holliday Grainger, Cloudia Swann, Aml Ameen, Bradley James, Laura Aikman, Katrina Rafferty and Lucy Evans.",
+    "imdb_rating": "6.2/10 from 122 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2008-03-31",
-    "imdb_rating_average": 6,
-    "update_at": "2025-10-08T06:49:09"
+    "datePublished": "2008-02-25",
+    "original_title": "Dis/Connected",
+    "imdb_rating_average": 6.2,
+    "update_at": "2026-11-30T14:42:31"
 }

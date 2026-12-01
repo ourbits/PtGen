@@ -5,52 +5,93 @@
     "site": "imdb",
     "year": "1949",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0944596/",
-            "name": "Xiuwen Shu"
+            "name": "Xiuwen Shu",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0911097/",
-            "name": "Yuanlong Wang"
+            "name": "Yuanlong Wang",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1357632/",
-            "name": "Lin Ching"
+            "name": "Lin Ching",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0090112/",
+            "name": "Po Hung",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm12057078/",
+            "name": "Wei Yang",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4344106/",
+            "name": "Na Meng",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0516344/",
+            "name": "Wei Lo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4033489/",
+            "name": "Wei Wang",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm10199807/",
+            "name": "Shan Chang",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3210903/",
+            "name": "Yu-Ru Cheng",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Mandarin"
+        "Stars": [
+            "Xiuwen Shu",
+            "Yuanlong Wang",
+            "Lin Ching"
+        ],
+        "Writer": [
+            "Ling Ko"
+        ],
+        "Director": [
+            "Bugao Cheng"
         ],
         "Release date": [
-            "May 13, 1949 (Hong Kong)"
-        ],
-        "Also known as": [
-            "春城花落"
-        ],
-        "Country of origin": [
-            "Hong Kong"
+            "1949"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3967033/",
-            "name": "Ling Ko"
+            "name": "Ling Ko",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0155545/",
-            "name": "Bugao Cheng"
+            "name": "Bugao Cheng",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0191891/",
@@ -61,7 +102,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1949-05-13",
+    "datePublished": "1949",
+    "original_title": "Chun cheng hua luo",
     "imdb_rating_average": 0,
-    "update_at": "2026-05-12T22:35:10"
+    "update_at": "2026-11-30T07:49:07"
 }

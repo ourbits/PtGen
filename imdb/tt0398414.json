@@ -4,7 +4,7 @@
     "name": "Amnesia",
     "site": "imdb",
     "year": "2004",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Romance",
         "Thriller"
@@ -12,54 +12,116 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0001314/",
-            "name": "John Hannah"
+            "name": "John Hannah",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001314/",
+            "name": "John Hannah",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0714876/",
-            "name": "Jemma Redgrave"
+            "name": "Jemma Redgrave",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0129882/",
-            "name": "Anthony Calf"
+            "name": "Anthony Calf",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0538869/",
+            "name": "Patrick Malahide",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0538869/",
+            "name": "Patrick Malahide",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0185354/",
+            "name": "Brendan Coyle",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0185354/",
+            "name": "Brendan Coyle",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0157461/",
+            "name": "Jeremy Child",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0605088/",
+            "name": "Wendy Morgan",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNzUyNTQ4MTIxNV5BMl5BanBnXkFtZTgwMDk3NjAwMzE@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/putdU27voiQfjiHun3AuGvuIIZA.jpg",
     "details": {
+        "Stars": [
+            "John Hannah",
+            "John Hannah",
+            "Jemma Redgrave"
+        ],
+        "Genres": [
+            "Romance",
+            "Thriller"
+        ],
+        "Writer": [
+            "Chris Lang"
+        ],
+        "Runtime": [
+            "180 min"
+        ],
+        "Director": [
+            "Nicholas Laughland"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "March 29, 2004 (United Kingdom)"
-        ],
-        "Also known as": [
-            "Амнезия"
+            "2004-03-29"
         ],
         "Country of origin": [
             "United Kingdom"
-        ],
-        "Filming locations": [
-            "Isle of Wight, England, UK"
-        ],
-        "Production company": [
-            "Ecosse Films"
         ]
     },
-    "reviews": 20,
-    "creators": [],
-    "duration": null,
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0485712/",
+            "name": "Chris Lang",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT3H",
     "keywords": [
-        "tv mini series"
+        "miniseries"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0490838/",
+            "name": "Nicholas Laughland",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0398414/",
     "metascore": null,
-    "imdb_votes": 735,
+    "imdb_votes": 763,
     "popularity": 0,
-    "description": "An amnesiac might be a key figure in Detective Mackenzie Stone&apos;s search for his own wife, who disappeared five years ago.",
-    "imdb_rating": "7/10 from 735 users",
+    "description": "An amnesiac might be a key figure in Detective Mackenzie Stone's search for his own wife, who disappeared five years ago.",
+    "imdb_rating": "7.0/10 from 763 users",
     "release_date": [],
-    "contentRating": "TV-14",
+    "contentRating": null,
     "datePublished": "2004-03-29",
-    "imdb_rating_average": 7,
-    "update_at": "2025-05-31T10:28:36"
+    "original_title": "Amnesia",
+    "imdb_rating_average": 7.0,
+    "update_at": "2026-11-30T22:21:19"
 }

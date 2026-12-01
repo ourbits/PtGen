@@ -4,58 +4,81 @@
     "name": "Lenchen Demuth und Karl Marx",
     "site": "imdb",
     "year": "2018",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
-        "Documentary",
         "Biography",
+        "Documentary",
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm8828274/",
-            "name": "Iris Reinhardt Hassenzahl"
+            "name": "Iris Reinhardt Hassenzahl",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0389143/",
-            "name": "Alice Hoffmann"
+            "name": "Alice Hoffmann",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm14433620/",
-            "name": "Andreas Lenhard"
+            "name": "Andreas Lenhard",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm12430826/",
+            "name": "Bert Linnemann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm14433621/",
+            "name": "Laurel Schumacher",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZWRiYjU2MDMtZjU0ZS00NDhjLThkN2QtM2M5Y2JmMDY5YjM1XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Iris Reinhardt Hassenzahl",
+            "Alice Hoffmann",
+            "Andreas Lenhard"
+        ],
+        "Genres": [
+            "Biography",
+            "Documentary",
+            "Drama"
+        ],
+        "Writer": [
+            "Uschi Schmidt-Lenhard"
+        ],
+        "Runtime": [
+            "45 min"
+        ],
+        "Director": [
+            "Klaus Gietinger"
         ],
         "Release date": [
-            "April 26, 2018 (Germany)"
-        ],
-        "Country of origin": [
-            "Germany"
-        ],
-        "Production companies": [
-            "Lenchen-Film",
-            "Saarländischer Rundfunk (SR)"
+            "2018"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm14433622/",
-            "name": "Uschi Schmidt-Lenhard"
+            "name": "Uschi Schmidt-Lenhard",
+            "@type": "Person"
         }
     ],
     "duration": "PT45M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0317479/",
-            "name": "Klaus Gietinger"
+            "name": "Klaus Gietinger",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt25542060/",
@@ -66,7 +89,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2018-04-26",
+    "datePublished": "2018",
+    "original_title": "Lenchen Demuth und Karl Marx",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-08T12:13:11"
+    "update_at": "2026-11-30T08:14:06"
 }

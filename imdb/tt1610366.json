@@ -4,73 +4,102 @@
     "name": "Idoru",
     "site": "imdb",
     "year": "2009",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Drama",
-        "Mystery"
+        "Mystery",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0127800/",
-            "name": "Carmen Cabrera"
+            "name": "Carmen Cabrera",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3823480/",
-            "name": "João de Mendonça"
+            "name": "João de Mendonça",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001238/",
-            "name": "Jesús Franco"
+            "name": "Jesús Franco",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2867998/",
+            "name": "Diane Pernet",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNDhmNjQxMzgtZGJmNS00NTc1LThmNmYtNjkxZTAwM2NjNmM2XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/5Lu2yQa3g1FMwGt6X6L62RNAYR.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Carmen Cabrera",
+            "João de Mendonça",
+            "Jesús Franco"
+        ],
+        "Genres": [
+            "Drama",
+            "Mystery",
+            "Short"
+        ],
+        "Writer": [
+            "Guy Lodge",
+            "João de Mendonça"
+        ],
+        "Runtime": [
+            "22 min"
+        ],
+        "Director": [
+            "João de Mendonça Lima"
         ],
         "Release date": [
-            "September 27, 2009 (Brazil)"
+            "2009-09-27"
         ],
-        "Production company": [
-            "Paradoxal Inc."
-        ],
-        "Countries of origin": [
-            "China",
-            "Brazil"
+        "Production companies": [
+            "Paradoxal"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
-            "url": "https://www.imdb.com/name/nm3823480/",
-            "name": "João de Mendonça"
+            "url": "https://www.imdb.com/name/nm2964831/",
+            "name": "Guy Lodge",
+            "@type": "Person"
         },
         {
-            "url": "https://www.imdb.com/name/nm2964831/",
-            "name": "Guy Lodge"
+            "url": "https://www.imdb.com/name/nm3823480/",
+            "name": "João de Mendonça",
+            "@type": "Person"
         }
     ],
     "duration": "PT22M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
-            "url": "https://www.imdb.com/name/nm3823480/",
-            "name": "João de Mendonça"
+            "url": "https://www.imdb.com/name/nm11271456/",
+            "name": "João de Mendonça Lima",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1610366/",
     "metascore": null,
-    "imdb_votes": 9,
+    "imdb_votes": 12,
     "popularity": 0,
-    "description": "70&apos;s trash movie queen Soledad Miranda wakes up from the dead, to find herself not in heaven but trapped in a film - the vision of a devoted fan. As her interaction with the &quot;Auteur&quot; reveals the extent of his obsession, she takes ...",
-    "imdb_rating": "3.8/10 from 9 users",
-    "release_date": [],
+    "description": "70's trash movie queen Soledad Miranda wakes up from the dead, to find herself not in heaven but trapped in a film - the vision of a devoted fan. As her interaction with the \"Auteur\" reveals the extent of his obsession, she takes drastic steps to escape his reality.",
+    "imdb_rating": "5.3/10 from 12 users",
+    "release_date": [
+        {
+            "date": "2009-09-27",
+            "country": "Brazil"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2009-09-27",
-    "imdb_rating_average": 3.8,
-    "update_at": "2026-02-19T04:21:35"
+    "original_title": "Idoru",
+    "imdb_rating_average": 5.3,
+    "update_at": "2026-11-30T09:14:14"
 }

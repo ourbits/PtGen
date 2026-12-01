@@ -4,67 +4,93 @@
     "name": "Zwanger",
     "site": "imdb",
     "year": "2015",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1060633/",
-            "name": "Sarah Bannier"
+            "name": "Sarah Bannier",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0340028/",
-            "name": "Kay Greidanus"
+            "name": "Kay Greidanus",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMDIzODAyMzktNGQ1NC00YzA0LTkyM2EtYzg5NWY0ZDk1YzAyXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/3hgTvIGS6NOjdQ2HPWPPLpGkNzq.jpg",
     "details": {
+        "Stars": [
+            "Sarah Bannier",
+            "Kay Greidanus"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Maarten Lebens"
+        ],
+        "Runtime": [
+            "6 min"
+        ],
+        "Director": [
+            "Mascha Halberstad"
+        ],
         "Language": [
-            "Dutch"
+            "Dutch; Flemish"
         ],
         "Release date": [
-            "September 29, 2015 (Netherlands)"
-        ],
-        "Official site": [
-            "Official site - https://kort.ntr.nl/2015/09/07/zwanger/"
+            "2015-09-25"
         ],
         "Country of origin": [
             "Netherlands"
         ],
         "Production companies": [
-            "Viking Film",
-            "NTR"
+            "Viking Film"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0495599/",
-            "name": "Maarten Lebens"
+            "name": "Maarten Lebens",
+            "@type": "Person"
         }
     ],
     "duration": "PT6M",
     "keywords": [
-        ""
+        "stop motion",
+        "woman director",
+        "short film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0354722/",
-            "name": "Mascha Halberstad"
+            "name": "Mascha Halberstad",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt8871126/",
     "metascore": null,
     "imdb_votes": 16,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "6.3/10 from 16 users",
-    "release_date": [],
+    "description": "Shy student Tyn gets the fright of his life when he finds out he is pregnant.",
+    "imdb_rating": "6.1/10 from 16 users",
+    "release_date": [
+        {
+            "date": "2015-09-25",
+            "country": "Netherlands"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2015-09-29",
-    "imdb_rating_average": 6.3,
-    "update_at": "2025-05-05T19:56:09"
+    "datePublished": "2015-09-25",
+    "original_title": "Zwanger",
+    "imdb_rating_average": 6.1,
+    "update_at": "2026-11-30T15:14:29"
 }

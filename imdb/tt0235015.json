@@ -4,57 +4,133 @@
     "name": "Running Mates",
     "site": "imdb",
     "year": "2000",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Drama"
     ],
-    "critic": 10,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTg3NDI0MjkwN15BMl5BanBnXkFtZTcwNDg3NzAyMQ@@._V1_.jpg",
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0000633/",
+            "name": "Tom Selleck",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001473/",
+            "name": "Laura Linney",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001802/",
+            "name": "Nancy Travis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000159/",
+            "name": "Teri Hatcher",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001159/",
+            "name": "Faye Dunaway",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0348409/",
+            "name": "Bob Gunton",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0569226/",
+            "name": "Bruce McGill",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0191685/",
+            "name": "Robert Culp",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000715/",
+            "name": "Caroline Aaron",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0701818/",
+            "name": "Wayne Pére",
+            "@type": "Person"
+        }
+    ],
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/M3d793YqWYWHi9W0c6nBbOgS40.jpg",
     "details": {
-        "Languages": [
-            "English",
-            "Spanish",
-            "Japanese"
+        "Stars": [
+            "Tom Selleck",
+            "Laura Linney",
+            "Nancy Travis"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama"
+        ],
+        "Writer": [
+            "Claudia Salter"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Ron Lagomarsino"
+        ],
+        "Language": [
+            "English"
         ],
         "Release date": [
-            "August 13, 2000 (United States)"
-        ],
-        "Also known as": [
-            "Washington Slept Here"
-        ],
-        "Official site": [
-            "TNT - http://tnt.turner.com/movies/tntoriginals/pryce4prez/"
+            "2000-08-13"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Los Angeles, California, USA"
-        ],
-        "Production company": [
-            "Turner Films Inc."
+        "Production companies": [
+            "Turner Network Television",
+            "Ruddy Morgan Productions"
         ]
     },
-    "reviews": 18,
-    "creators": [],
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0759052/",
+            "name": "Claudia Salter",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT1H30M",
     "keywords": [
-        "political primary",
-        "election",
-        "campaigning",
-        "candidate",
-        "presidential election"
+        "politics"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0481358/",
+            "name": "Ron Lagomarsino",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0235015/",
     "metascore": null,
-    "imdb_votes": 732,
+    "imdb_votes": 741,
     "popularity": 0,
-    "description": "Governor James Reynolds Pryce is campaigning to win the presidential nomination.",
-    "imdb_rating": "5.7/10 from 732 users",
-    "release_date": [],
+    "description": "A governor running for President gets revealed to be a serial philanderer.",
+    "imdb_rating": "5.7/10 from 741 users",
+    "release_date": [
+        {
+            "date": "2000-08-13",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2000-08-13",
+    "original_title": "Running Mates",
     "imdb_rating_average": 5.7,
-    "update_at": "2025-11-06T19:00:25"
+    "update_at": "2026-11-30T08:42:25"
 }

@@ -3,6 +3,7 @@
     "sid": "tt0122545",
     "name": "The Inheritor",
     "site": "imdb",
+    "year": "1990",
     "@type": "Movie",
     "genre": [
         "Horror"
@@ -10,55 +11,83 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0570246/",
-            "name": "Lisa McGuire"
+            "name": "Lisa McGuire",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0723475/",
-            "name": "John Patrick Rice"
+            "name": "John Patrick Rice",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0819669/",
-            "name": "Barnaby Spring"
+            "name": "Barnaby Spring",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0353624/",
+            "name": "Dan Haggerty",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0751652/",
+            "name": "John A. Russo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0342055/",
+            "name": "Vinny Grillo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0825064/",
+            "name": "Daniel Stephen",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMGY1NDk4Y2ItZTkzMy00ZmI5LTkwNjQtZGQ0YmFmYTNkMDI5XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/tfP2HVQ9drTzGJKCTadKLZksM4t.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Lisa McGuire",
+            "John Patrick Rice",
+            "Barnaby Spring"
+        ],
+        "Genres": [
+            "Horror"
+        ],
+        "Writer": [
+            "Julian Weaver"
+        ],
+        "Runtime": [
+            "83 min"
+        ],
+        "Director": [
+            "Brian Savegar"
         ],
         "Release date": [
-            "1990 (United States)"
-        ],
-        "Also known as": [
-            "Inheritor"
+            "1990-01-01"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Filming locations": [
-            "Eagle River, Wisconsin, USA"
         ]
     },
-    "reviews": 4,
+    "reviews": 0,
+    "tagline": "She alone must face the terrible thing that would consume her... body and soul",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0915879/",
-            "name": "Julian Weaver"
+            "name": "Julian Weaver",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H23M",
-    "keywords": [
-        "medical examiner",
-        "female protagonist",
-        "suspicious death",
-        "death of sister",
-        "writer"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0767527/",
-            "name": "Brian Savegar"
+            "name": "Brian Savegar",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0122545/",
@@ -66,10 +95,16 @@
     "imdb_votes": 56,
     "popularity": 0,
     "description": "When her twin sister dies in an area called Windsor Lake, a young woman teams up with a local cop to try to find out what happened.",
-    "imdb_rating": "3.9/10 from 56 users",
-    "release_date": [],
-    "contentRating": "R",
-    "datePublished": null,
-    "imdb_rating_average": 3.9,
-    "update_at": "2026-02-16T15:56:29"
+    "imdb_rating": "3.8/10 from 56 users",
+    "release_date": [
+        {
+            "date": "1990-01-01",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
+    "datePublished": "1990-01-01",
+    "original_title": "The Inheritor",
+    "imdb_rating_average": 3.8,
+    "update_at": "2026-11-30T12:21:22"
 }

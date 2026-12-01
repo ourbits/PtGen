@@ -6,35 +6,86 @@
     "year": "2016",
     "@type": "Movie",
     "genre": [
-        "Documentary",
         "Comedy",
+        "Documentary",
         "Family"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm13567428/",
-            "name": "Betty Caraker"
+            "name": "Betty Caraker",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm13567431/",
-            "name": "Bob Caraker"
+            "name": "Bob Caraker",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm13567430/",
-            "name": "Brian Caraker"
+            "name": "Brian Caraker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm13567435/",
+            "name": "Brian Knox",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm13567433/",
+            "name": "John Knox",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm13567429/",
+            "name": "Rodalyn Knox",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm13567427/",
+            "name": "Kinsey Lano",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm13567432/",
+            "name": "Larry Mccollough",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm13567426/",
+            "name": "Shari Mccollough",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm13567434/",
+            "name": "Dick Stevens",
+            "@type": "Person"
         }
     ],
-    "critic": 18,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjQwODk4OTAxNl5BMl5BanBnXkFtZTgwOTI0NDA2OTE@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/cu9d4Pc1gMv5x3yA1AINKKyGnuP.jpg",
     "details": {
+        "Stars": [
+            "Betty Caraker",
+            "Bob Caraker",
+            "Brian Caraker"
+        ],
+        "Genres": [
+            "Comedy",
+            "Documentary",
+            "Family"
+        ],
+        "Runtime": [
+            "83 min"
+        ],
+        "Director": [
+            "Nicole Lucas Haimes"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "September 23, 2016 (United States)"
-        ],
-        "Official site": [
-            "Official site - http://www.chickenpeople.net/"
+            "2016-03-13"
         ],
         "Country of origin": [
             "United States"
@@ -45,31 +96,36 @@
             "Haimes Film"
         ]
     },
-    "reviews": 11,
+    "reviews": 0,
+    "tagline": "May the best chicken win",
     "creators": [],
     "duration": "PT1H23M",
     "keywords": [
-        "chickens",
-        "competition",
-        "singing",
-        "chicken breeder",
-        "pet chicken"
+        "chicken",
+        "based on true story"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0007044/",
-            "name": "Nicole Lucas Haimes"
+            "name": "Nicole Lucas Haimes",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt4819510/",
-    "metascore": 81,
-    "imdb_votes": 942,
+    "metascore": null,
+    "imdb_votes": 1029,
     "popularity": 0,
-    "description": "Chicken People is a funny and uplifting look at the world of show chickens and the people who love them. Starting at the largest national poultry competition, likened to the Westminster Dog Show for chickens, Chicken People follow...",
-    "imdb_rating": "7/10 from 942 users",
-    "release_date": [],
+    "description": "The trials and tribulations of those who breed exotic birds in the world of competitive poultry; three remarkably rich and diverse personalities who come together to compete in their shared passion to raise the perfect chicken. The film will follow the struggles and triumphs of these characters, along with a wide array of competitors-both human and chicken-from the Ohio National Poultry Show, considered the Westminster of Chickens, to the Dixie Classic in Tennessee.",
+    "imdb_rating": "7.0/10 from 1029 users",
+    "release_date": [
+        {
+            "date": "2016-03-13",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2016-09-23",
-    "imdb_rating_average": 7,
-    "update_at": "2025-02-10T10:52:33"
+    "datePublished": "2016-03-13",
+    "original_title": "Chicken People",
+    "imdb_rating_average": 7.0,
+    "update_at": "2026-11-30T23:07:08"
 }
