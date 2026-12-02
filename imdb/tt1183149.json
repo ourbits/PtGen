@@ -4,70 +4,73 @@
     "name": "Oscar, que empiece el espectáculo",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary"
     ],
     "actors": [
         {
-            "url": "https://www.imdb.com/name/nm0000264/",
-            "name": "Pedro Almodóvar"
-        },
-        {
             "url": "https://www.imdb.com/name/nm0000849/",
-            "name": "Javier Bardem"
+            "name": "Javier Bardem",
+            "@type": "Person"
         },
         {
-            "url": "https://www.imdb.com/name/nm0004778/",
-            "name": "Adrien Brody"
+            "url": "https://www.imdb.com/name/nm2565410/",
+            "name": "Stephen Galloway",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZTIzYWY0ODItN2M0MC00NWMyLWJhMTMtNzU1OGEwYTViNGY4XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Spanish"
+        "Stars": [
+            "Javier Bardem",
+            "Stephen Galloway"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Writer": [
+            "Miguel Parra"
+        ],
+        "Runtime": [
+            "26 min"
+        ],
+        "Director": [
+            "David Ulloa"
         ],
         "Release date": [
-            "February 5, 2008 (Spain)"
-        ],
-        "Country of origin": [
-            "Spain"
-        ],
-        "Filming locations": [
-            "Los Angeles, California, USA"
-        ],
-        "Production companies": [
-            "Canal+ España",
-            "ZAP Entertainment"
+            "2008"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1714259/",
-            "name": "Miguel Parra"
+            "name": "Miguel Parra",
+            "@type": "Person"
         }
     ],
     "duration": "PT26M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1847762/",
-            "name": "David Ulloa"
+            "name": "David Ulloa",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1183149/",
     "metascore": null,
-    "imdb_votes": 148,
+    "imdb_votes": 94,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "6.1/10 from 148 users",
+    "imdb_rating": "6.1/10 from 94 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2008-02-05",
+    "datePublished": "2008",
+    "original_title": "Oscar, que empiece el espectáculo",
     "imdb_rating_average": 6.1,
-    "update_at": "2025-08-10T04:00:59"
+    "update_at": "2026-12-01T05:07:21"
 }

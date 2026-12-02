@@ -6,34 +6,91 @@
     "year": "2025",
     "@type": "Movie",
     "genre": [
-        "Documentary",
-        "Comedy"
+        "Comedy",
+        "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1919240/",
-            "name": "Valerio Aprea"
+            "name": "Valerio Aprea",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0129227/",
-            "name": "Paolo Calabresi"
+            "name": "Paolo Calabresi",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm12423299/",
-            "name": "Roberta Capizzi"
+            "name": "Roberta Capizzi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0211336/",
+            "name": "Carlo Luca De Ruggieri",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm15321875/",
+            "name": "Federico Maria Galante",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0314358/",
+            "name": "Claudia Gerini",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7669972/",
+            "name": "Maria Chiara Giannetta",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm12454070/",
+            "name": "Francesco Leo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0590883/",
+            "name": "Paola Minaccioni",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5003477/",
+            "name": "Vincenzo Nemolato",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOGU1YWVkODQtOGIwNi00NWE4LTgyNzQtOGNhYjVlN2JlOGJiXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/57v4gE3Dx6TViwIe1BiC2rgghhs.jpg",
     "details": {
+        "Stars": [
+            "Valerio Aprea",
+            "Paolo Calabresi",
+            "Roberta Capizzi"
+        ],
+        "Genres": [
+            "Comedy",
+            "Documentary"
+        ],
+        "Writer": [
+            "Beatrice Campagna",
+            "Armando Festa",
+            "Matia Frignani"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Michela Andreozzi",
+            "Massimiliano Bruno",
+            "Claudia Gerini"
+        ],
         "Language": [
             "Italian"
         ],
         "Release date": [
-            "March 17, 2025 (Italy)"
-        ],
-        "Also known as": [
-            "Cento di questi anni"
+            "2025-03-17"
         ],
         "Country of origin": [
             "Italy"
@@ -44,47 +101,58 @@
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm8701570/",
-            "name": "Beatrice Campagna"
+            "name": "Beatrice Campagna",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm8587198/",
-            "name": "Armando Festa"
+            "name": "Armando Festa",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm10791217/",
-            "name": "Matia Frignani"
+            "name": "Matia Frignani",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2594938/",
-            "name": "Michela Andreozzi"
+            "name": "Michela Andreozzi",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0116511/",
-            "name": "Massimiliano Bruno"
+            "name": "Massimiliano Bruno",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0314358/",
-            "name": "Claudia Gerini"
+            "name": "Claudia Gerini",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt35323586/",
     "metascore": null,
-    "imdb_votes": 9,
+    "imdb_votes": 11,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "6.2/10 from 9 users",
-    "release_date": [],
+    "imdb_rating": "6.3/10 from 11 users",
+    "release_date": [
+        {
+            "date": "2024-10-20",
+            "country": "Italy"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2025-03-17",
-    "imdb_rating_average": 6.2,
-    "update_at": "2025-08-01T19:13:24"
+    "original_title": "100 di questi anni",
+    "imdb_rating_average": 6.3,
+    "update_at": "2026-12-01T06:07:27"
 }

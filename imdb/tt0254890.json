@@ -1,10 +1,19 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Бландынка",
+            "country": "Belarus"
+        },
+        {
+            "title": "Блондинка",
+            "country": "Ukraine"
+        }
+    ],
     "sid": "tt0254890",
     "name": "Blonde",
     "site": "imdb",
     "year": "2001",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Biography",
         "Drama"
@@ -12,61 +21,133 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0599889/",
-            "name": "Poppy Montgomery"
+            "name": "Poppy Montgomery",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0599889/",
+            "name": "Poppy Montgomery",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0005359/",
-            "name": "Patricia Richardson"
+            "name": "Patricia Richardson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001131/",
-            "name": "Patrick Dempsey"
+            "name": "Patrick Dempsey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001728/",
+            "name": "Wallace Shawn",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001162/",
+            "name": "Griffin Dunne",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0920038/",
+            "name": "Titus Welliver",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0091899/",
+            "name": "Eric Bogosian",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0486174/",
+            "name": "Niklaus Lange",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0746896/",
+            "name": "Richard Roxburgh",
+            "@type": "Person"
         }
     ],
-    "critic": 6,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMDNmM2M4NmYtNzA3Mi00Y2RjLWE4YTktMzNlZmQ2NjdhN2ZhXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/FvPVBT77bMBERSwzoFK0gCJ3Pd.jpg",
     "details": {
+        "Stars": [
+            "Poppy Montgomery",
+            "Poppy Montgomery",
+            "Patricia Richardson"
+        ],
+        "Genres": [
+            "Biography",
+            "Drama"
+        ],
+        "Writer": [
+            "Joyce Eliason",
+            "Joyce Carol Oates"
+        ],
+        "Runtime": [
+            "165 min"
+        ],
+        "Director": [
+            "Joyce Chopra"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "May 13, 2001 (United States)"
+            "2001-05-13"
         ],
-        "Also known as": [
-            "Блондинка"
-        ],
-        "Filming locations": [
-            "Collingwood, Melbourne, Victoria, Australia"
-        ],
-        "Countries of origin": [
+        "Country of origin": [
             "Australia",
             "Canada",
             "United States"
         ],
         "Production companies": [
+            "Fireworks Entertainment",
             "Robert Greenwald Productions",
-            "Fireworks Entertainment"
+            "Allumination Filmworks",
+            "CBS Productions"
         ]
     },
-    "reviews": 37,
-    "creators": [],
-    "duration": null,
+    "reviews": 0,
+    "tagline": "The brightest stars burn out the fastest.",
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0253544/",
+            "name": "Joyce Eliason",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0643093/",
+            "name": "Joyce Carol Oates",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT2H45M",
     "keywords": [
-        "revisionist history",
-        "absent father",
-        "marilyn monroe character",
-        "baseball player",
-        "playwright"
+        "biography",
+        "historical figure",
+        "hollywood",
+        "woman director"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0159154/",
+            "name": "Joyce Chopra",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0254890/",
     "metascore": null,
-    "imdb_votes": 1294,
+    "imdb_votes": 1346,
     "popularity": 0,
     "description": "A fictional biography of Marilyn Monroe mixed with series of real events in her life.",
-    "imdb_rating": "6/10 from 1294 users",
+    "imdb_rating": "6.1/10 from 1346 users",
     "release_date": [],
-    "contentRating": "TV-14",
+    "contentRating": null,
     "datePublished": "2001-05-13",
-    "imdb_rating_average": 6,
-    "update_at": "2025-05-11T10:23:29"
+    "original_title": "Blonde",
+    "imdb_rating_average": 6.1,
+    "update_at": "2026-12-01T04:00:44"
 }

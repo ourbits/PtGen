@@ -4,66 +4,89 @@
     "name": "Just a Shabby Doll",
     "site": "imdb",
     "year": "1913",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0027209/",
-            "name": "Mignon Anderson"
+            "name": "Mignon Anderson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0071132/",
-            "name": "Harry Benham"
+            "name": "Harry Benham",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0156327/",
-            "name": "Lila Chester"
+            "name": "Lila Chester",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0046108/",
+            "name": "Helen Badgley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0253621/",
+            "name": "Marie Eline",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0860035/",
+            "name": "David Thompson",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTk4OWJhMzMtYjQ4NC00NzFmLWIwNmItMWFiNWVhNzg5ZWQ2XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/j5mxIeYnO3ARc8YevYOv7bTDZ3f.jpg",
     "details": {
-        "Languages": [
-            "None",
-            "English"
+        "Stars": [
+            "Mignon Anderson",
+            "Harry Benham",
+            "Lila Chester"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Runtime": [
+            "15 min"
         ],
         "Release date": [
-            "March 11, 1913 (United States)"
-        ],
-        "Also known as": [
-            "Little Nell"
+            "1913-03-10"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "New York City, New York, USA"
-        ],
-        "Production company": [
-            "Thanhouser Film Corporation"
+        "Production companies": [
+            "Thanhouser Company"
         ]
     },
-    "reviews": 4,
+    "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT15M",
-    "keywords": [
-        "family relationships",
-        "flashback",
-        "flashback within a flashback",
-        "doll"
-    ],
+    "keywords": [],
+    "directors": [],
     "imdb_link": "https://www.imdb.com/title/tt0463544/",
     "metascore": null,
     "imdb_votes": 33,
     "popularity": 0,
-    "description": "The little girl tripped into the library one evening &quot;to kiss papa good night.&quot; She found him with a doll in his hands, a shabby disreputable toy, which had never been of any great intrinsic value. It puzzled the little girl and s...",
-    "imdb_rating": "5.8/10 from 33 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
-    "datePublished": "1913-03-11",
-    "imdb_rating_average": 5.8,
-    "update_at": "2025-10-04T05:29:45"
+    "description": "A romantic story utilizing flashback sequences, featuring Harry Benham, Mignon Anderson and Helen Badgley (http://thanhouser.org/).",
+    "imdb_rating": "6.1/10 from 33 users",
+    "release_date": [
+        {
+            "date": "1913-03-10",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
+    "datePublished": "1913-03-10",
+    "original_title": "Just a Shabby Doll",
+    "imdb_rating_average": 6.1,
+    "update_at": "2026-12-01T22:14:26"
 }

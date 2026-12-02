@@ -4,60 +4,103 @@
     "name": "Sirkku",
     "site": "imdb",
     "year": "1968",
-    "@type": "Movie",
-    "genre": null,
+    "@type": "TVMovie",
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0294617/",
-            "name": "Petra Frey"
+            "name": "Petra Frey",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0481259/",
-            "name": "Hillevi Lagerstam"
+            "name": "Hillevi Lagerstam",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0405545/",
-            "name": "Tapio Hämäläinen"
+            "name": "Tapio Hämäläinen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0710480/",
+            "name": "Jarkko Rantanen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0489864/",
+            "name": "Iris-Lilja Lassila",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0014273/",
+            "name": "Olavi Ahonen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0042123/",
+            "name": "Orma Aunio",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0147752/",
+            "name": "Göran Cederberg",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0355225/",
+            "name": "Ahti Haljala",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0407565/",
+            "name": "Rauni Ikäheimo",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Finnish"
+        "Stars": [
+            "Petra Frey",
+            "Hillevi Lagerstam",
+            "Tapio Hämäläinen"
+        ],
+        "Writer": [
+            "Ari Koskinen"
+        ],
+        "Runtime": [
+            "80 min"
+        ],
+        "Director": [
+            "Timo Bergholm",
+            "Osmo Harkimo"
         ],
         "Release date": [
-            "March 27, 1968 (Finland)"
-        ],
-        "Also known as": [
-            "Das Fernsehspiel des Auslands: Sirkku"
-        ],
-        "Country of origin": [
-            "Finland"
-        ],
-        "Production company": [
-            "Yleisradio (YLE)"
+            "1968"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3551639/",
-            "name": "Ari Koskinen"
+            "name": "Ari Koskinen",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H20M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0074615/",
-            "name": "Timo Bergholm"
+            "name": "Timo Bergholm",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0363134/",
-            "name": "Osmo Harkimo"
+            "name": "Osmo Harkimo",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1480847/",
@@ -68,7 +111,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1968-03-27",
+    "datePublished": "1968",
+    "original_title": "Sirkku",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-12T18:42:06"
+    "update_at": "2026-12-01T06:42:20"
 }

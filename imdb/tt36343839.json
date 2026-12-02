@@ -5,34 +5,70 @@
     "site": "imdb",
     "year": "1963",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0948939/",
+            "name": "Teruo Yoshida",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3068425/",
+            "name": "Tatsuo Terashima",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0476675/",
+            "name": "Miyuki Kuwano",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0538586/",
+            "name": "Noriko Maki",
+            "@type": "Person"
+        }
+    ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYWU3NDI3MzYtYjQwZS00ZDAxLTk5YjEtMDY0ODQzMmEyZjk4XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/b4FJ0zxzN0k9UuOG7vY6RkGVgMf.jpg",
     "details": {
-        "Language": [
-            "Japanese"
+        "Stars": [
+            "Teruo Yoshida",
+            "Tatsuo Terashima",
+            "Miyuki Kuwano"
+        ],
+        "Writer": [
+            "Akihiko Sugano"
+        ],
+        "Runtime": [
+            "82 min"
+        ],
+        "Director": [
+            "Kinya Sakai"
         ],
         "Release date": [
-            "February 17, 1963 (Japan)"
+            "1963-02-17"
         ],
-        "Also known as": [
-            "恋と出世に強くなれ！"
-        ],
-        "Official site": [
-            "Shochiku.co.jp - https://www.shochiku.co.jp/cinema/database/03516/"
-        ],
-        "Country of origin": [
-            "Japan"
-        ],
-        "Production company": [
-            "Shochiku Ôfuna"
+        "Production companies": [
+            "Shochiku"
         ]
     },
     "reviews": 0,
-    "creators": [],
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm1437702/",
+            "name": "Akihiko Sugano",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT1H22M",
-    "keywords": [
-        ""
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm8622902/",
+            "name": "Kinya Sakai",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt36343839/",
     "metascore": null,
@@ -40,9 +76,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1963-02-17",
+            "country": "Japan"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1963-02-17",
+    "original_title": "Koi to shusse ni tsuyoku nare!",
     "imdb_rating_average": 0,
-    "update_at": "2026-06-14T04:49:19"
+    "update_at": "2026-12-01T23:42:21"
 }

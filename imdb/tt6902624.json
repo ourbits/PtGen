@@ -4,70 +4,111 @@
     "name": "Luber",
     "site": "imdb",
     "year": "2018",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Comedy"
+        "Comedy",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm6534770/",
-            "name": "Larry Blackman"
+            "name": "Larry Blackman",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0091169/",
-            "name": "Jason Boegh"
+            "name": "Jason Boegh",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0170422/",
-            "name": "Ralph Cole Jr."
+            "name": "Ralph Cole Jr.",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0307019/",
+            "name": "Laura Gardner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7981189/",
+            "name": "Sean Michael Held",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2714046/",
+            "name": "Stewart Scott",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0838881/",
+            "name": "Jeff Sumner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm16369374/",
+            "name": "Sunny",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNTExOWM3OTYtODkzMy00NzgxLThhNWQtMzI1ZDQwZmNkMjMzXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/5ilOVsBzwaGbQCvOZ4bFGdygOtn.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Larry Blackman",
+            "Jason Boegh",
+            "Ralph Cole Jr."
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Jeff Sumner"
+        ],
+        "Runtime": [
+            "13 min"
+        ],
+        "Director": [
+            "Jeff Sumner"
         ],
         "Release date": [
-            "June 9, 2018 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Los Angeles, California, USA"
-        ],
-        "Production company": [
-            "1 Minute Reel"
+            "2018-06-09"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0838881/",
-            "name": "Jeff Sumner"
+            "name": "Jeff Sumner",
+            "@type": "Person"
         }
     ],
     "duration": "PT13M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0838881/",
-            "name": "Jeff Sumner"
+            "name": "Jeff Sumner",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt6902624/",
     "metascore": null,
-    "imdb_votes": 12,
+    "imdb_votes": 13,
     "popularity": 0,
-    "description": "Storyline: In the short comedy, &quot;Luber&quot;, a single, awkward business man finds himself attracted to his hunky, ride-share driver but loses any chance with him when they pick up an annoying passenger who wants the driver for himself.",
-    "imdb_rating": "5.6/10 from 12 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "description": "A single, awkward business man finds himself attracted to his hunky, ride-share driver but loses any chance with him when they pick up an annoying passenger who wants the driver for himself.",
+    "imdb_rating": "5.2/10 from 13 users",
+    "release_date": [
+        {
+            "date": "2018-06-09",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2018-06-09",
-    "imdb_rating_average": 5.6,
-    "update_at": "2025-08-05T06:39:07"
+    "original_title": "Luber",
+    "imdb_rating_average": 5.2,
+    "update_at": "2026-12-01T20:00:40"
 }

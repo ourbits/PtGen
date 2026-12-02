@@ -4,62 +4,73 @@
     "name": "Bastion",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1230042/",
-            "name": "Barbara Prpic"
+            "name": "Barbara Prpić",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1683371/",
-            "name": "Ivana Roscic"
+            "name": "Ivana Roščić",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Serbo-Croatian"
+        "Stars": [
+            "Barbara Prpić",
+            "Ivana Roščić"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Zdravko Mustac"
+        ],
+        "Runtime": [
+            "30 min"
+        ],
+        "Director": [
+            "Zdravko Mustac"
         ],
         "Release date": [
-            "April 26, 2007 (Croatia)"
-        ],
-        "Country of origin": [
-            "Croatia"
-        ],
-        "Production company": [
-            "Hrvatski Filmski Savez (HFS)"
+            "2007"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0615922/",
-            "name": "Zdravko Mustac"
+            "name": "Zdravko Mustac",
+            "@type": "Person"
         }
     ],
     "duration": "PT30M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0615922/",
-            "name": "Zdravko Mustac"
+            "name": "Zdravko Mustac",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1039802/",
     "metascore": null,
     "imdb_votes": 26,
     "popularity": 0,
-    "description": "A happiness of a lesbian couple is disrupted after one of the girls has been viciously raped.",
+    "description": null,
     "imdb_rating": "5.5/10 from 26 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2007-04-26",
+    "datePublished": "2007",
+    "original_title": "Bastion",
     "imdb_rating_average": 5.5,
-    "update_at": "2025-06-17T08:56:18"
+    "update_at": "2026-12-01T13:28:17"
 }

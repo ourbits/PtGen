@@ -4,51 +4,102 @@
     "name": "Maybe Baby",
     "site": "imdb",
     "year": "1988",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0004852/",
-            "name": "Jane Curtin"
+            "name": "Jane Curtin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001056/",
-            "name": "Dabney Coleman"
+            "name": "Dabney Coleman",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0240564/",
-            "name": "Julia Duffy"
+            "name": "Julia Duffy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0822476/",
+            "name": "Florence Stanley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0100762/",
+            "name": "David Bowe",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0324533/",
+            "name": "Peter Michael Goetz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0236329/",
+            "name": "David Doyle",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0916196/",
+            "name": "Lucy Webb",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0539732/",
+            "name": "Claire Malis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0758405/",
+            "name": "Diane Louise Salinger",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMmU1ZjY0YmUtMWQ2NS00MjE3LWJiN2QtNmUyZjVjOTZlOGY2XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/23sT9AZnnHHjpbQ2zzgoPdsCfZ6.jpg",
     "details": {
+        "Stars": [
+            "Jane Curtin",
+            "Dabney Coleman",
+            "Julia Duffy"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Janet Kovalcik"
+        ],
+        "Runtime": [
+            "88 min"
+        ],
+        "Director": [
+            "Tom Moore"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "December 5, 1988 (United States)"
-        ],
-        "Also known as": [
-            "And Baby Makes Three"
+            "1988-12-05"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Malibu, California, USA"
-        ],
-        "Production company": [
-            "Von Zerneck-Sertner Films"
+        "Production companies": [
+            "Von Zerneck Sertner Films"
         ]
     },
-    "reviews": 4,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0468293/",
-            "name": "Janet Kovalcik"
+            "name": "Janet Kovalcik",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H28M",
@@ -58,18 +109,25 @@
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0601963/",
-            "name": "Tom Moore"
+            "name": "Tom Moore",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0095605/",
     "metascore": null,
-    "imdb_votes": 143,
+    "imdb_votes": 156,
     "popularity": 0,
-    "description": "For a happily married man, life changes completely and he finds himself in distress when his wife decides to have a baby after several years of marriage.",
-    "imdb_rating": "5.3/10 from 143 users",
-    "release_date": [],
+    "description": "A happily married man’s life changes drastically when his wife decides to have a baby after several years of marriage.",
+    "imdb_rating": "5.5/10 from 156 users",
+    "release_date": [
+        {
+            "date": "1988-12-05",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1988-12-05",
-    "imdb_rating_average": 5.3,
-    "update_at": "2025-02-10T15:11:49"
+    "original_title": "Maybe Baby",
+    "imdb_rating_average": 5.5,
+    "update_at": "2026-12-01T05:28:15"
 }

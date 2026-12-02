@@ -4,7 +4,7 @@
     "name": "Walk Away",
     "site": "imdb",
     "year": "2009",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short",
         "Thriller"
@@ -12,63 +12,79 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3940145/",
-            "name": "Stephen James Anthony"
+            "name": "Stephen James Anthony",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2153937/",
-            "name": "Matt Korsch"
+            "name": "Matt Korsch",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1822951/",
-            "name": "Rebecca Lovett"
+            "name": "Rebecca Lovett",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjg4Nzc0NWYtY2E1MC00ZDczLWE1NzEtMmQwZWNiOTZhZmE0XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Stephen James Anthony",
+            "Matt Korsch",
+            "Rebecca Lovett"
+        ],
+        "Genres": [
+            "Short",
+            "Thriller"
+        ],
+        "Writer": [
+            "Heather Manley",
+            "Eddie Torres"
+        ],
+        "Runtime": [
+            "15 min"
+        ],
+        "Director": [
+            "Eddie Torres"
         ],
         "Release date": [
-            "August 4, 2009 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Brooklyn, New York City, New York, USA"
+            "2009"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3238355/",
-            "name": "Heather Manley"
+            "name": "Heather Manley",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3940306/",
-            "name": "Eddie Torres"
+            "name": "Eddie Torres",
+            "@type": "Person"
         }
     ],
     "duration": "PT15M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3940306/",
-            "name": "Eddie Torres"
+            "name": "Eddie Torres",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1670371/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "As a passerby witnesses, through a window, a woman struggling to fight off a burglar in her home. He must then decide whether to rely on the authorities or risk his safety rescuing someone he doesn&apos;t know.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2009-08-04",
+    "datePublished": "2009",
+    "original_title": "Walk Away",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-20T03:52:09"
+    "update_at": "2026-12-01T09:42:23"
 }

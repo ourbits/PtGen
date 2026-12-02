@@ -4,7 +4,7 @@
     "name": "Omega, Omega, Omega",
     "site": "imdb",
     "year": "1984",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary",
         "Music"
@@ -12,68 +12,111 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm16441247/",
-            "name": "Omega"
+            "name": "Omega",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0071425/",
-            "name": "László Benkö"
+            "name": "László Benkő",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2713184/",
-            "name": "Ferenc Debreczeni"
+            "name": "Ferenc Debreczeni",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0477754/",
+            "name": "János Kóbor",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0586269/",
+            "name": "Tamás Mihály",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2418513/",
+            "name": "György Molnár",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3694344/",
+            "name": "György Kopecsni",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3695055/",
+            "name": "Miklós Tóth",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0258817/",
+            "name": "Mariann Erdös",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZGU5MTZjMmQtZTdjMC00ZDYyLWFkZTYtY2UzZGI5ODdlODk0XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/cK29CpSMsqzNIvVjpkpkP16h3yY.jpg",
     "details": {
+        "Stars": [
+            "Omega",
+            "László Benkő",
+            "Ferenc Debreczeni"
+        ],
+        "Genres": [
+            "Documentary",
+            "Music"
+        ],
+        "Writer": [
+            "Gyula Hernádi"
+        ],
+        "Runtime": [
+            "76 min"
+        ],
+        "Director": [
+            "Miklós Jancsó"
+        ],
         "Language": [
             "Hungarian"
         ],
         "Release date": [
-            "August 16, 1984 (Hungary)"
-        ],
-        "Also known as": [
-            "Omega, Omega ..."
-        ],
-        "Country of origin": [
-            "Hungary"
-        ],
-        "Production companies": [
-            "Mafilm",
-            "Magyar Televízió",
-            "Mozgóképforgalmazási Vállalat (MOKÉP)"
+            "1984-01-01"
         ]
     },
     "reviews": 0,
+    "tagline": "Miklós Jancsó, Omega, Action",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0379795/",
-            "name": "Gyula Hernádi"
+            "name": "Gyula Hernádi",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H16M",
-    "keywords": [
-        "female nudity",
-        "concert film",
-        "guitar",
-        "keyboard",
-        "nudity"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0417352/",
-            "name": "Miklós Jancsó"
+            "name": "Miklós Jancsó",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0086043/",
     "metascore": null,
-    "imdb_votes": 23,
+    "imdb_votes": 25,
     "popularity": 0,
-    "description": "A concert film of the November 1982 gig by the popular Hungarian group Omega, including interviews.",
-    "imdb_rating": "6.2/10 from 23 users",
-    "release_date": [],
+    "description": "The film the was made of OMEGA band's November 1982 concert in the Budapest Sportstadium.",
+    "imdb_rating": "5.9/10 from 25 users",
+    "release_date": [
+        {
+            "date": "1984-01-01",
+            "country": "Hungary"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1984-08-16",
-    "imdb_rating_average": 6.2,
-    "update_at": "2026-01-22T01:21:53"
+    "datePublished": "1984-01-01",
+    "original_title": "Omega, Omega, Omega",
+    "imdb_rating_average": 5.9,
+    "update_at": "2026-12-02T00:49:25"
 }

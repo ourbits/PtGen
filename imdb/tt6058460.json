@@ -6,75 +6,125 @@
     "year": "2023",
     "@type": "Movie",
     "genre": [
-        "Animation",
         "Action",
-        "Adventure"
+        "Adventure",
+        "Animation"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm15518824/",
-            "name": "Claudia Lenz"
+            "name": "Claudia Lenz",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0454064/",
-            "name": "Rachel Kimsey"
+            "name": "Rachel Kimsey",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0523180/",
-            "name": "Yuri Lowenthal"
+            "name": "Yuri Lowenthal",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0517087/",
+            "name": "David Lodge",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5381890/",
+            "name": "G.D. Falksen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm15518825/",
+            "name": "Julia Lopez",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0278673/",
+            "name": "Mackenzie Firgens",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1708885/",
+            "name": "Mary Robinette Kowal",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm16031922/",
+            "name": "Danny Meeker",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNDFiZjdmNTItY2Y2MS00OTRmLWFjYzUtYmU1OWRhNjZiZjNmXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/nA1diqbhPlM2yvuZmy08zFo0OXP.jpg",
     "details": {
+        "Stars": [
+            "Claudia Lenz",
+            "Rachel Kimsey",
+            "Yuri Lowenthal"
+        ],
+        "Genres": [
+            "Action",
+            "Adventure",
+            "Animation"
+        ],
+        "Writer": [
+            "G.D. Falksen",
+            "James Lopez"
+        ],
+        "Director": [
+            "James Lopez"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "November 24, 2023 (United States)"
-        ],
-        "Official site": [
-            "Hullabaloo Steampunk animated film - Indiegogo - https://www.indiegogo.com/projects/hullabaloo-steampunk-animated-film#/"
+            "2023-11-24"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Production company": [
-            "James Lopez Animation"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm5381890/",
-            "name": "G.D. Falksen"
+            "name": "G.D. Falksen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0520084/",
-            "name": "James Lopez"
+            "name": "James Lopez",
+            "@type": "Person"
         }
     ],
-    "duration": null,
-    "keywords": [
-        "steampunk",
-        "2d animation",
-        "independent film"
-    ],
+    "duration": "PT7M",
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0520084/",
-            "name": "James Lopez"
+            "name": "James Lopez",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt6058460/",
     "metascore": null,
-    "imdb_votes": 36,
+    "imdb_votes": 50,
     "popularity": 0,
-    "description": "Young scientist Veronica&apos;s father disappears, leading her to an abandoned park where she meets fellow inventor Jules. They search for her dad, uncovering his secrets as Veronica becomes masked hero Hullabaloo, using science to fig...",
-    "imdb_rating": "7.7/10 from 36 users",
-    "release_date": [],
+    "description": "Veronica Daring returns home from an elite finishing school to find her father, Jonathan Daring, an eccentric inventor missing without a trace! The only clue left behind points toward an abandoned amusement park used by her father to test his steam-powered inventions. There she discovers a strange girl named Jules, a fellow inventor who agrees to help Veronica in locating her missing father.  Together, Veronica and Jules learn that Jonathan has been kidnapped by a mysterious group of influential persons, who seek to use his latest invention for nefarious purposes. These villains are wealthy and influential and neither Veronica nor Jules can stop them openly. But determined to save her father and holding true to the family creed that technology should be used for the good of all, Veronica assumes the secret identity of Hullabaloo, a goggled crusader who uses wits and science to combat evil and oppose the nefarious conspiracy that has taken her father.",
+    "imdb_rating": "7.5/10 from 50 users",
+    "release_date": [
+        {
+            "date": "2023-11-24",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2023-11-24",
-    "imdb_rating_average": 7.7,
-    "update_at": "2025-06-01T16:13:13"
+    "original_title": "Hullabaloo",
+    "imdb_rating_average": 7.5,
+    "update_at": "2026-12-01T11:49:19"
 }

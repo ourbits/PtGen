@@ -4,75 +4,100 @@
     "name": "Portal: No Escape",
     "site": "imdb",
     "year": "2011",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Action",
-        "Sci-Fi"
+        "Sci-Fi",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1622753/",
-            "name": "Danielle Rayne"
+            "name": "Danielle Rayne",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1395403/",
-            "name": "Alex Albrecht"
+            "name": "Alex Albrecht",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1627632/",
-            "name": "Brad Arnold"
+            "name": "Brad Arnold",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0517576/",
+            "name": "James Logan",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMmM2MTQwN2YtY2I2YS00OThiLWIwMjMtMGNiNzhiNWQ3YzlmXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Danielle Rayne",
+            "Alex Albrecht",
+            "Brad Arnold"
+        ],
+        "Genres": [
+            "Action",
+            "Sci-Fi",
+            "Short"
+        ],
+        "Writer": [
+            "Chet Faliszek",
+            "Dan Trachtenberg",
+            "Erik Wolpaw"
+        ],
+        "Runtime": [
+            "7 min"
+        ],
+        "Director": [
+            "Dan Trachtenberg"
         ],
         "Release date": [
-            "August 23, 2011 (United States)"
-        ],
-        "Also known as": [
-            "Portal: Sin salida"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Dan Trachtenberg"
+            "2011"
         ]
     },
-    "reviews": 6,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
+            "url": "https://www.imdb.com/name/nm2813149/",
+            "name": "Chet Faliszek",
+            "@type": "Person"
+        },
+        {
             "url": "https://www.imdb.com/name/nm0870469/",
-            "name": "Dan Trachtenberg"
+            "name": "Dan Trachtenberg",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1916322/",
+            "name": "Erik Wolpaw",
+            "@type": "Person"
         }
     ],
     "duration": "PT7M",
-    "keywords": [
-        "cell",
-        "secret",
-        "captive",
-        "memory",
-        "future"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0870469/",
-            "name": "Dan Trachtenberg"
+            "name": "Dan Trachtenberg",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt2034756/",
     "metascore": null,
-    "imdb_votes": 2557,
+    "imdb_votes": 2711,
     "popularity": 0,
-    "description": "A woman, named Chell, wakes up in a testing facility with no memory of how she got there. The one thing on her mind, escape.",
-    "imdb_rating": "7.1/10 from 2557 users",
+    "description": null,
+    "imdb_rating": "7.1/10 from 2711 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2011-08-23",
+    "datePublished": "2011",
+    "original_title": "Portal: No Escape",
     "imdb_rating_average": 7.1,
-    "update_at": "2025-06-29T14:49:52"
+    "update_at": "2026-12-01T11:07:36"
 }

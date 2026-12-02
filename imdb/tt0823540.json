@@ -3,52 +3,73 @@
     "sid": "tt0823540",
     "name": "Son 10.000",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2000",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0029305/",
-            "name": "Juana Andueza"
+            "name": "Juana Andueza",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0075874/",
-            "name": "Celia Bermejo"
+            "name": "Celia Bermejo",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1943905/",
-            "name": "Eduardo Gutiérrez"
+            "name": "Eduardo Gutiérrez",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1880685/",
+            "name": "Montse Sepúlveda",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Spanish"
+        "Stars": [
+            "Juana Andueza",
+            "Celia Bermejo",
+            "Eduardo Gutiérrez"
         ],
-        "Country of origin": [
-            "Spain"
+        "Genres": [
+            "Short"
         ],
-        "Production company": [
-            "Producciones Las Justas"
+        "Writer": [
+            "Publio de la Vega"
+        ],
+        "Runtime": [
+            "4 min"
+        ],
+        "Director": [
+            "Publio de la Vega"
+        ],
+        "Release date": [
+            "2000"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1881679/",
-            "name": "Publio de la Vega"
+            "name": "Publio de la Vega",
+            "@type": "Person"
         }
     ],
     "duration": "PT4M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1881679/",
-            "name": "Publio de la Vega"
+            "name": "Publio de la Vega",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0823540/",
@@ -59,7 +80,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2000",
+    "original_title": "Son 10.000",
     "imdb_rating_average": 0,
-    "update_at": "2025-05-11T21:26:12"
+    "update_at": "2026-12-01T23:28:06"
 }

@@ -4,59 +4,87 @@
     "name": "Pimenta",
     "site": "imdb",
     "year": "2010",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0084526/",
-            "name": "Ricardo Bittencourt"
+            "name": "Ricardo Bittencourt",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1417917/",
-            "name": "Lilian Blanc"
+            "name": "Lilian Blanc",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2430005/",
-            "name": "Rogério Brito"
+            "name": "Rogério Brito",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0181613/",
+            "name": "Sandra Corveloni",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4060537/",
+            "name": "Julia Palladino Lobo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4061133/",
+            "name": "Gustavo Mattos",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2889593/",
+            "name": "Eduardo Melo",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTJjNmJmZmQtNGFkZS00M2E3LWJkNTItMTgyYTQ0MTRhYThlXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Portuguese"
+        "Stars": [
+            "Ricardo Bittencourt",
+            "Lilian Blanc",
+            "Rogério Brito"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Eduardo Mattos"
+        ],
+        "Runtime": [
+            "13 min"
+        ],
+        "Director": [
+            "Eduardo Mattos"
         ],
         "Release date": [
-            "June 22, 2010 (Brazil)"
-        ],
-        "Country of origin": [
-            "Brazil"
-        ],
-        "Filming locations": [
-            "São Paulo, São Paulo, Brazil"
-        ],
-        "Production companies": [
-            "Preta Portê Filmes",
-            "Tabacaria Filmes"
+            "2010"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2835191/",
-            "name": "Eduardo Mattos"
+            "name": "Eduardo Mattos",
+            "@type": "Person"
         }
     ],
     "duration": "PT13M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2835191/",
-            "name": "Eduardo Mattos"
+            "name": "Eduardo Mattos",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1720193/",
@@ -67,7 +95,8 @@
     "imdb_rating": "6.3/10 from 13 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2010-06-22",
+    "datePublished": "2010",
+    "original_title": "Pimenta",
     "imdb_rating_average": 6.3,
-    "update_at": "2025-09-01T23:39:24"
+    "update_at": "2026-12-01T10:14:08"
 }

@@ -4,64 +4,97 @@
     "name": "Mirage - Eigenstate",
     "site": "imdb",
     "year": "2024",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm4852549/",
-            "name": "Hannah Al Rashid"
+            "name": "Hannah Al Rashid",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm16691356/",
-            "name": "Uji Handoko"
+            "name": "Uji Handoko",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/fNPlWuwGTi8LOHogYOrgBx638j6.jpg",
     "details": {
+        "Stars": [
+            "Hannah Al Rashid",
+            "Uji Handoko"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Riar Rizaldi"
+        ],
+        "Runtime": [
+            "30 min"
+        ],
+        "Director": [
+            "Riar Rizaldi"
+        ],
         "Language": [
             "Indonesian"
         ],
         "Release date": [
-            "October 3, 2024 (United Kingdom)"
+            "2024-10-03"
         ],
-        "Production company": [
-            "Gasworks"
-        ],
-        "Countries of origin": [
+        "Country of origin": [
             "Indonesia",
-            "United Kingdom",
-            "Portugal"
+            "Portugal",
+            "United Kingdom"
+        ],
+        "Production companies": [
+            "New Pessimism Studio"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm6530872/",
-            "name": "Riar Rizaldi"
+            "name": "Riar Rizaldi",
+            "@type": "Person"
         }
     ],
     "duration": "PT30M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm6530872/",
-            "name": "Riar Rizaldi"
+            "name": "Riar Rizaldi",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt34388935/",
     "metascore": null,
-    "imdb_votes": 0,
+    "imdb_votes": 11,
     "popularity": 0,
-    "description": "Displacing the dominance of Western science, this film embraces a pluralistic means of understanding reality, including Sufi mysticism and monorealism.",
-    "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "description": "Modelled after Carl Sagan's classic TV series Cosmos, this film displaces the dominance of Western science and embraces pluralistic worldviews - from tropical Sufi mysticism and monorealism to theories of quantum mechanics.",
+    "imdb_rating": "5.5/10 from 11 users",
+    "release_date": [
+        {
+            "date": "2025-02-14",
+            "country": "Germany"
+        },
+        {
+            "date": "2024-10-03",
+            "country": "United Kingdom"
+        },
+        {
+            "date": "2024-12-08",
+            "country": "Singapore"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2024-10-03",
-    "imdb_rating_average": 0,
-    "update_at": "2025-07-10T01:21:17"
+    "original_title": "Mirage - Eigenstate",
+    "imdb_rating_average": 5.5,
+    "update_at": "2026-12-02T00:21:19"
 }

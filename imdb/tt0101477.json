@@ -4,7 +4,7 @@
     "name": "Blood Ties",
     "site": "imdb",
     "year": "1991",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Fantasy",
@@ -13,69 +13,124 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0893271/",
-            "name": "Harley Venton"
+            "name": "Harley Venton",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0893271/",
+            "name": "Harley Venton",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000872/",
-            "name": "Patrick Bauchau"
+            "name": "Patrick Bauchau",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0005514/",
-            "name": "Kim Johnston Ulrich"
+            "name": "Kim Johnston Ulrich",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001400/",
+            "name": "Michelle Johnson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0944688/",
+            "name": "Salvator Xuereb",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0518715/",
+            "name": "Jason London",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0005019/",
+            "name": "Bo Hopkins",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0350380/",
+            "name": "Michael C. Gwynne",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0504342/",
+            "name": "Robert Lesser",
+            "@type": "Person"
         }
     ],
-    "critic": 15,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZjg5ZGZhMjYtOGEzOC00NDZkLTllMjQtNTJlMDVjYjNhNzhhXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/g9XgqgzzQwsOTxD8LlvgsvFUrgO.jpg",
     "details": {
+        "Stars": [
+            "Harley Venton",
+            "Harley Venton",
+            "Patrick Bauchau"
+        ],
+        "Genres": [
+            "Drama",
+            "Fantasy",
+            "Horror"
+        ],
+        "Writer": [
+            "Richard Alan Shapiro"
+        ],
+        "Runtime": [
+            "84 min"
+        ],
+        "Director": [
+            "Jim McBride"
+        ],
         "Language": [
-            "English"
+            "English",
+            "Italian"
         ],
         "Release date": [
-            "May 27, 1991 (United States)"
-        ],
-        "Also known as": [
-            "Кровные узы"
+            "1991-05-27"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Ennis House - 2607 Glendower Avenue, Los Feliz, Los Angeles, California, USA"
-        ],
-        "Production company": [
-            "Richard & Esther Shapiro Productions"
+        "Production companies": [
+            "Fox Network"
         ]
     },
-    "reviews": 12,
+    "reviews": 0,
+    "tagline": "Only revenge is sweeter than blood.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0788616/",
-            "name": "Richard Alan Shapiro"
+            "name": "Richard Alan Shapiro",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H24M",
-    "keywords": [
-        "beach",
-        "vampire",
-        "journalist",
-        "crossbow",
-        "uncle nephew relationship"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0564319/",
-            "name": "Jim McBride"
+            "name": "Jim McBride",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0101477/",
     "metascore": null,
-    "imdb_votes": 534,
+    "imdb_votes": 559,
     "popularity": 0,
-    "description": "They&apos;ve melded into modern society. They&apos;ve evolved. They learned to control their need to feed that ancient desire for human blood that binds the Carpathian family forever. Though it&apos;s not enough. Suddenly they&apos;re the ones being ...",
-    "imdb_rating": "5/10 from 534 users",
-    "release_date": [],
-    "contentRating": "R",
+    "description": "Carpathian Americans are just like any other expatriate organization, they enjoy family get together, and share business opportunities. There is just one minor difference, the Carpathian Americans seem to have a predilection for drinking human blood.",
+    "imdb_rating": "5.0/10 from 559 users",
+    "release_date": [
+        {
+            "date": "1991-05-27",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1991-05-27",
-    "imdb_rating_average": 5,
-    "update_at": "2025-08-28T09:28:10"
+    "original_title": "Blood Ties",
+    "imdb_rating_average": 5.0,
+    "update_at": "2026-12-01T23:56:06"
 }

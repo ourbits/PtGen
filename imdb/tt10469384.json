@@ -6,79 +6,109 @@
     "year": "2019",
     "@type": "Movie",
     "genre": [
-        "Documentary",
-        "Biography"
+        "Biography",
+        "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3884127/",
-            "name": "Gregg Hurwitz"
-        },
-        {
-            "url": "https://www.imdb.com/name/nm7700945/",
-            "name": "Ethan Klein"
+            "name": "Gregg Hurwitz",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5266811/",
-            "name": "Jordan B. Peterson"
+            "name": "Jordan B. Peterson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm10093416/",
+            "name": "Mikhaila Peterson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8762031/",
+            "name": "Lauren Southern",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0386944/",
+            "name": "Adolf Hitler",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMGZlMDI3NTUtYmJjMy00YmNmLWE3ZTMtOTdiZmJiOGM1ODlkXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/ySAYFwMQCVjOX747rnGeImzIeJV.jpg",
     "details": {
+        "Stars": [
+            "Gregg Hurwitz",
+            "Jordan B. Peterson",
+            "Mikhaila Peterson"
+        ],
+        "Genres": [
+            "Biography",
+            "Documentary"
+        ],
+        "Writer": [
+            "Paul Kemp",
+            "Patricia Marcoccia"
+        ],
+        "Runtime": [
+            "91 min"
+        ],
+        "Director": [
+            "Patricia Marcoccia"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "October 18, 2019 (Ireland)"
-        ],
-        "Also known as": [
-            "Jordan Peterson'ın Yükselişi"
-        ],
-        "Official site": [
-            "Official site - http://riseofjordanpetersonfilm.com/"
-        ],
-        "Country of origin": [
-            "Canada"
-        ],
-        "Production company": [
-            "Holding Space Films"
+            "2019-08-19"
         ]
     },
-    "reviews": 28,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm6375198/",
-            "name": "Paul Kemp"
+            "name": "Paul Kemp",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4784648/",
-            "name": "Patricia Marcoccia"
+            "name": "Patricia Marcoccia",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H31M",
     "keywords": [
-        "conservatism",
-        "jordan peterson",
-        "contrarian",
-        "conservative politics",
-        "capitalist"
+        "inspirational"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm4784648/",
-            "name": "Patricia Marcoccia"
+            "name": "Patricia Marcoccia",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt10469384/",
     "metascore": null,
-    "imdb_votes": 1860,
+    "imdb_votes": 1886,
     "popularity": 0,
-    "description": "A documentary about the controversial Canadian university professor Jordan B. Peterson.",
-    "imdb_rating": "7.1/10 from 1860 users",
-    "release_date": [],
+    "description": "A rare, intimate glimpse into the life and mind of Jordan Peterson, the academic and best-selling author who captured the world's attention with his criticisms of political correctness and his life-changing philosophy on discovering personal meaning.",
+    "imdb_rating": "7.1/10 from 1886 users",
+    "release_date": [
+        {
+            "date": "2019-08-19",
+            "country": "Canada"
+        },
+        {
+            "date": "2019-10-18",
+            "country": "Ireland"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2019-10-18",
+    "datePublished": "2019-08-19",
+    "original_title": "The Rise of Jordan Peterson",
     "imdb_rating_average": 7.1,
-    "update_at": "2026-03-08T00:21:31"
+    "update_at": "2026-12-01T09:42:09"
 }

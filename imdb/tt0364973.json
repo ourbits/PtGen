@@ -4,7 +4,7 @@
     "name": "Backgammon",
     "site": "imdb",
     "year": "1998",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Drama",
         "Short"
@@ -12,56 +12,82 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1375753/",
-            "name": "Manou Marzban"
+            "name": "Manou Marzban",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1376233/",
-            "name": "Sheema Regimand"
+            "name": "Sheema Regimand",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/h5uMdn18bJNzTO2fvYMPDqQEygQ.jpg",
     "details": {
-        "Languages": [
-            "English",
-            "Persian"
+        "Stars": [
+            "Manou Marzban",
+            "Sheema Regimand"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Ramin Bahrani"
+        ],
+        "Runtime": [
+            "10 min"
+        ],
+        "Director": [
+            "Ramin Bahrani"
+        ],
+        "Language": [
+            "Persian",
+            "English"
         ],
         "Release date": [
-            "September 5, 1998 (United States)"
+            "1998-09-05"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
-            "Noruz Films (I)"
+        "Production companies": [
+            "Noruz Films"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1023919/",
-            "name": "Ramin Bahrani"
+            "name": "Ramin Bahrani",
+            "@type": "Person"
         }
     ],
     "duration": "PT10M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1023919/",
-            "name": "Ramin Bahrani"
+            "name": "Ramin Bahrani",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0364973/",
     "metascore": null,
-    "imdb_votes": 55,
+    "imdb_votes": 60,
     "popularity": 0,
-    "description": "Backgammon tells the tale of a young Iranian American girl who desperately wants to play backgammon with her stubborn grandfather who has recently arrived from Iran. Within the circle of a family gathering, the film brings togethe...",
-    "imdb_rating": "6.3/10 from 55 users",
-    "release_date": [],
+    "description": "Backgammon tells the tale of a young Iranian American girl who desperately wants to play backgammon with her stubborn grandfather who has recently arrived from Iran. Within the circle of a family gathering, the film brings together a subtle yet compelling story of generational conflicts and cultural identity.",
+    "imdb_rating": "6.1/10 from 60 users",
+    "release_date": [
+        {
+            "date": "1998-09-05",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1998-09-05",
-    "imdb_rating_average": 6.3,
-    "update_at": "2025-02-02T13:14:04"
+    "original_title": "Backgammon",
+    "imdb_rating_average": 6.1,
+    "update_at": "2026-12-01T13:00:46"
 }

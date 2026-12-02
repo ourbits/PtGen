@@ -4,67 +4,81 @@
     "name": "She Should",
     "site": "imdb",
     "year": "2023",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm15257341/",
-            "name": "Yuanyuan Bao"
+            "name": "Yuanyuan Bao",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm15257340/",
-            "name": "Yingyi Li"
+            "name": "Yingyi Li",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm12628561/",
-            "name": "Bo Su"
+            "name": "Bo Su",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BN2FlNWEyYWYtMGYwMC00ZDlhLTkyOTUtNWNlNGYyNmQ4NTZjXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Chinese"
+        "Stars": [
+            "Yuanyuan Bao",
+            "Yingyi Li",
+            "Bo Su"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Yifan Xu"
+        ],
+        "Runtime": [
+            "16 min"
+        ],
+        "Director": [
+            "Ivan Xu"
         ],
         "Release date": [
-            "August 15, 2023 (China)"
-        ],
-        "Country of origin": [
-            "China"
-        ],
-        "Filming locations": [
-            "Nantong, China"
+            "2023"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm14884635/",
-            "name": "Yifan Xu"
+            "name": "Yifan Xu",
+            "@type": "Person"
         }
     ],
     "duration": "PT16M",
-    "keywords": [
-        "feminism"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm15257339/",
-            "name": "Ivan Xu"
+            "name": "Ivan Xu",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt29120688/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "In a remote town, the mother, Li Ping, lives with her daughter. Introduced by a friend, Li Ping is offered a job in a textile factory, but she is soon subjected to an injustice, as the factory stipulates that all female workers ha...",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2023-08-15",
+    "datePublished": "2023",
+    "original_title": "She Should",
     "imdb_rating_average": 0,
-    "update_at": "2025-02-10T19:29:19"
+    "update_at": "2026-12-01T15:21:31"
 }
