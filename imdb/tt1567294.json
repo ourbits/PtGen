@@ -4,61 +4,107 @@
     "name": "Das höhere Leben",
     "site": "imdb",
     "year": "1968",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0293910/",
-            "name": "Robert Freitag"
+            "name": "Robert Freitag",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0780907/",
-            "name": "Maria Sebaldt"
+            "name": "Maria Sebaldt",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0559810/",
-            "name": "Franz Matter"
+            "name": "Franz Matter",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0025045/",
+            "name": "Lukas Ammann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0781470/",
+            "name": "Adelheid Seeck",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0461176/",
+            "name": "Herbert Knippenberg",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0353307/",
+            "name": "Georgette Hagedoorn",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0626938/",
+            "name": "Margret Neuhaus",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2530551/",
+            "name": "Otto Freytag",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Robert Freitag",
+            "Maria Sebaldt",
+            "Franz Matter"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Hermann Sudermann"
+        ],
+        "Runtime": [
+            "80 min"
+        ],
+        "Director": [
+            "Karl Heinz Deickert",
+            "Robert Freitag"
         ],
         "Release date": [
-            "November 30, 1968 (West Germany)"
+            "1968-11-30"
         ],
-        "Countries of origin": [
-            "West Germany",
+        "Country of origin": [
+            "Germany",
             "Switzerland"
-        ],
-        "Production companies": [
-            "Schauspieltruppe",
-            "Zweites Deutsches Fernsehen (ZDF)"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0837183/",
-            "name": "Hermann Sudermann"
+            "name": "Hermann Sudermann",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H20M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0215037/",
-            "name": "Karl Heinz Deickert"
+            "name": "Karl Heinz Deickert",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0293910/",
-            "name": "Robert Freitag"
+            "name": "Robert Freitag",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1567294/",
@@ -67,9 +113,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1968-11-30",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1968-11-30",
+    "original_title": "Das höhere Leben",
     "imdb_rating_average": 0,
-    "update_at": "2025-04-16T18:15:20"
+    "update_at": "2026-12-02T16:21:31"
 }

@@ -4,76 +4,128 @@
     "name": "Ein Sommer im Allgäu",
     "site": "imdb",
     "year": "2017",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Romance"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1457472/",
-            "name": "Jennifer Ulrich"
+            "name": "Jennifer Ulrich",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0387832/",
-            "name": "Philipp Hochmair"
+            "name": "Philipp Hochmair",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0562075/",
-            "name": "Michaela May"
+            "name": "Michaela May",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0460578/",
+            "name": "Herbert Knaup",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5869100/",
+            "name": "Niklas Nißl",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2795277/",
+            "name": "Teresa Rizos",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2947895/",
+            "name": "Michael Kranz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1414269/",
+            "name": "Johannes Zirner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1166013/",
+            "name": "Bettina Lohmeyer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5818351/",
+            "name": "Franz Josef Strohmeier",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYTUxZGI0NmEtOGRjMC00MGMyLTk4ZmQtNThmZTEyMjc3MDBjXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/Y3ylEXQEyqiuXTJNPrnsTo3b9l.jpg",
     "details": {
+        "Stars": [
+            "Jennifer Ulrich",
+            "Philipp Hochmair",
+            "Michaela May"
+        ],
+        "Genres": [
+            "Romance"
+        ],
+        "Writer": [
+            "Wolfgang Limmer"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Jeanette Wagner"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "November 26, 2017 (Germany)"
-        ],
-        "Also known as": [
-            "Un verano en Algovia"
+            "2017-11-26"
         ],
         "Country of origin": [
             "Germany"
         ],
-        "Filming locations": [
-            "Allgäu, Bavaria, Germany"
-        ],
-        "Production company": [
+        "Production companies": [
             "Moviepool"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0510790/",
-            "name": "Wolfgang Limmer"
+            "name": "Wolfgang Limmer",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        "adolescent",
-        "boy",
-        "bed",
-        "dinner",
-        "father son relationship"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1438019/",
-            "name": "Jeanette Wagner"
+            "name": "Jeanette Wagner",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt7093404/",
     "metascore": null,
-    "imdb_votes": 75,
+    "imdb_votes": 78,
     "popularity": 0,
-    "description": "Jörg Hutter made client Barbar &apos;Bärbel&apos; Leitner the iconic female extreme climbing champion. After a tragic fall in Patagonia and six months of rehab in Switzerland, they return to their native Alpine region. She expects her nerve...",
-    "imdb_rating": "5.9/10 from 75 users",
-    "release_date": [],
+    "description": "After an accident while climbing in Patagonia, extreme sportswoman Barbara is forced to return to her home country, which she left more than ten years ago. Unlike her boyfriend, who is unable to cope with caring for Barbara, who has been confined to a wheelchair since the fall, her mother Irene and father Hans welcome her \"Bärbel\" home with kissing arms. She also gets help from her sister Moni, who has even attended further training to be able to give her better support. Thanks to the support of her family and her fierce nature, Barbara is gradually getting closer to her dream of one day being able to walk again and possibly even pursue her beloved hobby.",
+    "imdb_rating": "6.0/10 from 78 users",
+    "release_date": [
+        {
+            "date": "2017-11-26",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2017-11-26",
-    "imdb_rating_average": 5.9,
-    "update_at": "2025-09-13T15:00:08"
+    "original_title": "Ein Sommer im Allgäu",
+    "imdb_rating_average": 6.0,
+    "update_at": "2026-12-02T16:14:33"
 }

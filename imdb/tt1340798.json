@@ -4,7 +4,7 @@
     "name": "Stem Cell",
     "site": "imdb",
     "year": "2009",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Sci-Fi",
         "Thriller"
@@ -12,70 +12,128 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0908914/",
-            "name": "Dee Wallace"
+            "name": "Dee Wallace",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1375085/",
-            "name": "Darcy Fowers"
+            "name": "Darcy Fowers",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0343336/",
-            "name": "Brian Gross"
+            "name": "Brian Gross",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0779292/",
+            "name": "Jason-Shane Scott",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2013677/",
+            "name": "Oliver Rayon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3169245/",
+            "name": "Josh Yeo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1965434/",
+            "name": "Tyson Breech",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3169362/",
+            "name": "Austen Dean Jesse",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3411908/",
+            "name": "Brandon Stoughton",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3242081/",
+            "name": "Colton Hobizal",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTk1MjU2MjYwNl5BMl5BanBnXkFtZTgwMDU1MDczMjE@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/te0k4hPjA2vAEYpOiGQxkfnMHjI.jpg",
     "details": {
+        "Stars": [
+            "Dee Wallace",
+            "Darcy Fowers",
+            "Brian Gross"
+        ],
+        "Genres": [
+            "Sci-Fi",
+            "Thriller"
+        ],
+        "Writer": [
+            "Jana K. Arnold",
+            "Matthew Jason Walsh"
+        ],
+        "Runtime": [
+            "86 min"
+        ],
+        "Director": [
+            "David DeCoteau"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "April 19, 2009 (United States)"
+            "2009-04-19"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Los Angeles, California, USA"
-        ],
-        "Production company": [
+        "Production companies": [
             "Rapid Heart Pictures"
         ]
     },
-    "reviews": 3,
+    "reviews": 0,
+    "tagline": "An Invasion from the Inside",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1536470/",
-            "name": "Jana K. Arnold"
+            "name": "Jana K. Arnold",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0909770/",
-            "name": "Matthew Jason Walsh"
+            "name": "Matthew Jason Walsh",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H26M",
-    "keywords": [
-        "mountain",
-        "briefs",
-        "man in a shower",
-        "bare chested male",
-        "man wears briefs"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0213983/",
-            "name": "David DeCoteau"
+            "name": "David DeCoteau",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1340798/",
     "metascore": null,
-    "imdb_votes": 83,
+    "imdb_votes": 103,
     "popularity": 0,
-    "description": "While recovering from an emotional trauma, Rita heads to the mountains to recuperate where she encounters the horrifying results of a scientist&apos;s experiments in stem cells.",
-    "imdb_rating": "3/10 from 83 users",
-    "release_date": [],
-    "contentRating": null,
+    "description": "Rita heads to the mountains to get some peace and recover from mental distress. While there she meets Pierce, a doctor doing stem cell research whose experiments have gone horribly wrong. Now Rita is the only one who can solve the problem.",
+    "imdb_rating": "3.1/10 from 103 users",
+    "release_date": [
+        {
+            "date": "2009-04-19",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
     "datePublished": "2009-04-19",
-    "imdb_rating_average": 3,
-    "update_at": "2025-05-13T09:29:02"
+    "original_title": "Stem Cell",
+    "imdb_rating_average": 3.1,
+    "update_at": "2026-12-02T15:07:40"
 }

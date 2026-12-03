@@ -4,52 +4,87 @@
     "name": "The Georgia Peach Boy",
     "site": "imdb",
     "year": "2000",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1648523/",
-            "name": "Holly Thompson"
+            "name": "Holly Thompson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0501497/",
-            "name": "Charles Lemon"
+            "name": "Charles Lemon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0918467/",
-            "name": "Randy Weinstein"
+            "name": "Randy Weinstein",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0812816/",
+            "name": "Melissa Soldani-Lemon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0259950/",
+            "name": "Alex Ervin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1845617/",
+            "name": "Mark Medley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1477423/",
+            "name": "Efia Pearson",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Holly Thompson",
+            "Charles Lemon",
+            "Randy Weinstein"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Mamie McCall"
+        ],
+        "Runtime": [
+            "23 min"
+        ],
+        "Director": [
+            "Mamie McCall"
         ],
         "Release date": [
-            "October 29, 2000 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
+            "2000"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0564662/",
-            "name": "Mamie McCall"
+            "name": "Mamie McCall",
+            "@type": "Person"
         }
     ],
     "duration": "PT23M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0564662/",
-            "name": "Mamie McCall"
+            "name": "Mamie McCall",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0269269/",
@@ -60,7 +95,8 @@
     "imdb_rating": "7.7/10 from 19 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2000-10-29",
+    "datePublished": "2000",
+    "original_title": "The Georgia Peach Boy",
     "imdb_rating_average": 7.7,
-    "update_at": "2025-08-26T18:52:22"
+    "update_at": "2026-12-03T00:07:28"
 }

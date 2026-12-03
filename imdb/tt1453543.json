@@ -5,38 +5,74 @@
     "site": "imdb",
     "year": "1963",
     "@type": "TVSeries",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0737670/",
-            "name": "Eero Roine"
+            "name": "Eero Roine",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0375465/",
-            "name": "Elna Hellman"
+            "name": "Elna Hellman",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Finnish"
+        "Stars": [
+            "Eero Roine",
+            "Elna Hellman"
+        ],
+        "Writer": [
+            "Harri",
+            "Agapetus",
+            "Pekka Lounela"
+        ],
+        "Runtime": [
+            "15 min"
+        ],
+        "Director": [
+            "Pauli Virtanen",
+            "Jouko Sorjanen"
         ],
         "Release date": [
-            "December 29, 1963 (Finland)"
-        ],
-        "Country of origin": [
-            "Finland"
-        ],
-        "Production company": [
-            "Mainostelevisio (MTV)"
+            "1963"
         ]
     },
     "reviews": 0,
-    "creators": [],
-    "duration": null,
-    "keywords": [
-        ""
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm3494151/",
+            "name": "Harri",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0812347/",
+            "name": "Agapetus",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1796638/",
+            "name": "Pekka Lounela",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT15M",
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0899466/",
+            "name": "Pauli Virtanen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2735028/",
+            "name": "Jouko Sorjanen",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1453543/",
     "metascore": null,
@@ -46,7 +82,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1963-12-29",
+    "datePublished": "1963",
+    "original_title": "Elna ja Eero",
     "imdb_rating_average": 0,
-    "update_at": "2025-05-26T00:13:11"
+    "update_at": "2026-12-02T23:00:23"
 }

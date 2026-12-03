@@ -4,61 +4,106 @@
     "name": "Moravagine",
     "site": "imdb",
     "year": "1989",
-    "@type": "Movie",
-    "genre": null,
+    "@type": "TVMovie",
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2134072/",
-            "name": "Daniel Bedekovich"
+            "name": "Daniel Bedekovich",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0087141/",
-            "name": "Roland Blanche"
+            "name": "Roland Blanche",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0974343/",
-            "name": "Róbert Borók"
+            "name": "Róbert Borók",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0119725/",
+            "name": "István Bujtor",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0298795/",
+            "name": "Frigyes Funtek",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0299800/",
+            "name": "Anikó Für",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0391084/",
+            "name": "Dorine Hollier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0439344/",
+            "name": "Anna Karina",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0537557/",
+            "name": "Maxence Mailfort",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0660556/",
+            "name": "Zoltán Papp",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYmEzZGVkODItNTM5MS00NWI1LTgzYzItMzJhNTZkYzRlNjlkXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "French"
+        "Stars": [
+            "Daniel Bedekovich",
+            "Roland Blanche",
+            "Róbert Borók"
+        ],
+        "Writer": [
+            "Blaise Cendrars",
+            "Miriam Gilou-Cendrars",
+            "Philippe Pilard"
+        ],
+        "Director": [
+            "Philippe Pilard"
         ],
         "Release date": [
-            "October 4, 1989 (France)"
-        ],
-        "Country of origin": [
-            "France"
-        ],
-        "Filming locations": [
-            "Fort Bravo Cinema Studios/Texas Hollywood, Almeria Paraje del Unihay, Tabernas, Almería, Andalucía, Spain"
+            "1989"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0148242/",
-            "name": "Blaise Cendrars"
+            "name": "Blaise Cendrars",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0319625/",
-            "name": "Miriam Gilou-Cendrars"
+            "name": "Miriam Gilou-Cendrars",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0683313/",
-            "name": "Philippe Pilard"
+            "name": "Philippe Pilard",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        "based on novel"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0683313/",
-            "name": "Philippe Pilard"
+            "name": "Philippe Pilard",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0277163/",
@@ -69,7 +114,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1989-10-04",
+    "datePublished": "1989",
+    "original_title": "Moravagine",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-14T10:35:22"
+    "update_at": "2026-12-02T17:56:27"
 }

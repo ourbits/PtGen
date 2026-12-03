@@ -3,7 +3,8 @@
     "sid": "tt1058086",
     "name": "Larry Carlton: Live",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1987",
+    "@type": "VideoObject",
     "genre": [
         "Documentary",
         "Music"
@@ -11,43 +12,49 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0138205/",
-            "name": "Larry Carlton"
+            "name": "Larry Carlton",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4980398/",
-            "name": "Robert Popwell"
+            "name": "Robert Popwell",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0923547/",
-            "name": "Kirk Whalum"
+            "name": "Kirk Whalum",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNzA4YzdlMWUtYjkxZi00OWI5LWI3NGUtM2FiZjFmMmU2ZTJmXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Larry Carlton",
+            "Robert Popwell",
+            "Kirk Whalum"
+        ],
+        "Genres": [
+            "Documentary",
+            "Music"
+        ],
+        "Director": [
+            "Gary Legon"
         ],
         "Release date": [
-            "1987 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Estate Films"
+            "1987"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": null,
-    "keywords": [
-        "concert film"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0499396/",
-            "name": "Gary Legon"
+            "name": "Gary Legon",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1058086/",
@@ -58,7 +65,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1987",
+    "original_title": "Larry Carlton: Live",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-13T09:14:13"
+    "update_at": "2026-12-02T20:07:20"
 }

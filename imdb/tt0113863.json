@@ -4,7 +4,7 @@
     "name": "Mr. Payback: An Interactive Movie",
     "site": "imdb",
     "year": "1995",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Adventure",
         "Comedy",
@@ -13,63 +13,125 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0912308/",
-            "name": "Billy Warlock"
+            "name": "Billy Warlock",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0276253/",
-            "name": "Holly Fields"
+            "name": "Holly Fields",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0569226/",
-            "name": "Bruce McGill"
+            "name": "Bruce McGill",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000502/",
+            "name": "Christopher Lloyd",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0247579/",
+            "name": "Leslie Easterbrook",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0180848/",
+            "name": "David Correia",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0522440/",
+            "name": "Victor Love",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0686636/",
+            "name": "Carol-Ann Merrill",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0847999/",
+            "name": "Michael Talbott",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0285532/",
+            "name": "Brendan Ford",
+            "@type": "Person"
         }
     ],
-    "critic": 10,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzI4NzY5ZTAtMWRkYi00ODgzLWI1NzYtNTM0NDQxZjk2Y2NmXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": null,
     "details": {
+        "Stars": [
+            "Billy Warlock",
+            "Holly Fields",
+            "Bruce McGill"
+        ],
+        "Genres": [
+            "Adventure",
+            "Comedy",
+            "Sci-Fi"
+        ],
+        "Writer": [
+            "Bob Gale"
+        ],
+        "Runtime": [
+            "30 min"
+        ],
+        "Director": [
+            "Bob Gale"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "February 17, 1995 (United States)"
+            "1995-02-17"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
             "Interfilm Technologies"
         ]
     },
-    "reviews": 5,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0301826/",
-            "name": "Bob Gale"
+            "name": "Bob Gale",
+            "@type": "Person"
         }
     ],
     "duration": "PT30M",
     "keywords": [
-        "cyborg sci fi",
-        "interactive",
-        "audience participation",
-        "experimental video game",
-        "independent video game"
+        "interactive"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0301826/",
-            "name": "Bob Gale"
+            "name": "Bob Gale",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0113863/",
     "metascore": null,
-    "imdb_votes": 118,
+    "imdb_votes": 124,
     "popularity": 0,
-    "description": "Mr. Payback is a killer cyborg sent to punish rude and selfish bullies throughout society. Audiences vote on what types of sadistic punishments Mr. Payback inflicts.",
-    "imdb_rating": "4.5/10 from 118 users",
-    "release_date": [],
-    "contentRating": "PG-13",
+    "description": "Designed as an interactive movie, it is approximately 20 to 30 minutes long, depending on audience interaction. It requires the audience to vote for various directions the story will take, using a joystick attached to the arm of their seats.",
+    "imdb_rating": "4.5/10 from 124 users",
+    "release_date": [
+        {
+            "date": "1995-02-17",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1995-02-17",
+    "original_title": "Mr. Payback: An Interactive Movie",
     "imdb_rating_average": 4.5,
-    "update_at": "2025-06-25T01:43:19"
+    "update_at": "2026-12-02T19:28:19"
 }

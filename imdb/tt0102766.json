@@ -4,7 +4,7 @@
     "name": "Red Wind",
     "site": "imdb",
     "year": "1991",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Mystery",
         "Thriller"
@@ -12,70 +12,123 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0004998/",
-            "name": "Lisa Hartman"
+            "name": "Lisa Hartman",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0143779/",
-            "name": "Philip Casnoff"
+            "name": "Philip Casnoff",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0139175/",
-            "name": "Antoni Corone"
+            "name": "Antoni Corone",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0526154/",
+            "name": "Deanna Lund",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001520/",
+            "name": "Christopher McDonald",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0603319/",
+            "name": "Camilla More",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0150428/",
+            "name": "Rhona Chambers",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0637441/",
+            "name": "Tom Nowicki",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0467921/",
+            "name": "Tom Kouchalakos",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0092707/",
+            "name": "Tony Bolano",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTI0NjQ4MTcxMF5BMl5BanBnXkFtZTcwODM5NzMyMQ@@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/u1fp8OOE8xYeJ1fXlhmKw4JBbfy.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Lisa Hartman",
+            "Philip Casnoff",
+            "Antoni Corone"
+        ],
+        "Genres": [
+            "Mystery",
+            "Thriller"
+        ],
+        "Writer": [
+            "Tom Noonan"
+        ],
+        "Runtime": [
+            "93 min"
+        ],
+        "Director": [
+            "Alan Metzger"
         ],
         "Release date": [
-            "May 15, 1991 (United States)"
-        ],
-        "Also known as": [
-            "Dödliga lustar"
+            "1991-05-16"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Miami, Florida, USA"
-        ],
         "Production companies": [
             "Alan Barnette Productions",
-            "MCA Television Entertainment (MTE)"
+            "MCA Television Entertainment",
+            "Lifetime"
         ]
     },
-    "reviews": 3,
+    "reviews": 0,
+    "tagline": "Lust Can Breed The Most Dangerous Desires",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0006888/",
-            "name": "Tom Noonan"
+            "name": "Tom Noonan",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H33M",
     "keywords": [
-        "s&amp;m",
-        "forced sex",
-        "man disguised as a woman",
-        "psychological thriller",
-        "lesbian flirting"
+        "psychotherapist"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0582721/",
-            "name": "Alan Metzger"
+            "name": "Alan Metzger",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0102766/",
     "metascore": null,
-    "imdb_votes": 120,
+    "imdb_votes": 123,
     "popularity": 0,
-    "description": "A Miami psychotherapist specialized in treating people trapped in abusive relationships becomes obsessed with her new patient who keeps fantasizing about killing her abusive husband.",
-    "imdb_rating": "3.9/10 from 120 users",
-    "release_date": [],
+    "description": "A psychotherapist who specializes in treating people in abusive relationships inadvertently causes a patient to kill her abusive husband.",
+    "imdb_rating": "4.1/10 from 123 users",
+    "release_date": [
+        {
+            "date": "1991-05-16",
+            "country": "United States"
+        }
+    ],
     "contentRating": "R",
-    "datePublished": "1991-05-15",
-    "imdb_rating_average": 3.9,
-    "update_at": "2026-03-24T00:21:23"
+    "datePublished": "1991-05-16",
+    "original_title": "Red Wind",
+    "imdb_rating_average": 4.1,
+    "update_at": "2026-12-02T12:07:06"
 }

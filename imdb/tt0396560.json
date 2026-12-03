@@ -3,55 +3,78 @@
     "sid": "tt0396560",
     "name": "Derby",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1999",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1521145/",
-            "name": "Piet Fuchs"
+            "name": "Piet Fuchs",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0375506/",
-            "name": "Hannes Hellmann"
+            "name": "Hannes Hellmann",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1550365/",
-            "name": "Rakete Linke"
+            "name": "Rakete Linke",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1552065/",
+            "name": "Olav Sprenger",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0835345/",
+            "name": "Heinz Strunk",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Piet Fuchs",
+            "Hannes Hellmann",
+            "Rakete Linke"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Ingo Haeb"
+        ],
+        "Runtime": [
+            "15 min"
+        ],
+        "Director": [
+            "Ingo Haeb"
         ],
         "Release date": [
-            "1999 (Germany)"
-        ],
-        "Country of origin": [
-            "Germany"
-        ],
-        "Production company": [
-            "Kunsthochschule für Medien Köln (KHM)"
+            "1999"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1014939/",
-            "name": "Ingo Haeb"
+            "name": "Ingo Haeb",
+            "@type": "Person"
         }
     ],
     "duration": "PT15M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1014939/",
-            "name": "Ingo Haeb"
+            "name": "Ingo Haeb",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0396560/",
@@ -62,7 +85,8 @@
     "imdb_rating": "6.6/10 from 7 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1999",
+    "original_title": "Derby",
     "imdb_rating_average": 6.6,
-    "update_at": "2025-08-06T17:43:34"
+    "update_at": "2026-12-02T11:21:25"
 }

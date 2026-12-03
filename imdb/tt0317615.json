@@ -5,70 +5,123 @@
     "site": "imdb",
     "year": "1972",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Drama"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0645447/",
-            "name": "Yûsuke Okada"
+            "name": "Yûsuke Okada",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1165204/",
-            "name": "Michiko Honda"
+            "name": "Michiko Honda",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0434553/",
-            "name": "Mariko Kaga"
+            "name": "Mariko Kaga",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0590918/",
+            "name": "Yoshie Minami",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1206803/",
+            "name": "Akiko Fumino",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm13951151/",
+            "name": "Shôsuke Hirose",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0396096/",
+            "name": "Toshiyuki Hosokawa",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7917908/",
+            "name": "Kazutaka Sugawara",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNTM3YTRhODYtNDljNy00MGM5LTllODAtNjRkNDY4N2NkZmIyXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/8Kvb9ZILIfOcmHZnhiwR7RBZvpE.jpg",
     "details": {
+        "Stars": [
+            "Yûsuke Okada",
+            "Michiko Honda",
+            "Mariko Kaga"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Chiho Katsura",
+            "Kaoru Shôji"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Kunihiko Watanabe"
+        ],
         "Language": [
             "Japanese"
         ],
         "Release date": [
-            "May 25, 1972 (Japan)"
-        ],
-        "Also known as": [
-            "白鳥の歌なんか聞えない"
+            "1972-05-25"
         ],
         "Country of origin": [
             "Japan"
         ],
-        "Production company": [
-            "Toho"
+        "Production companies": [
+            "TOHO"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0441554/",
-            "name": "Chiho Katsura"
+            "name": "Chiho Katsura",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm15834362/",
-            "name": "Kaoru Shôji"
+            "name": "Kaoru Shôji",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1352258/",
-            "name": "Kunihiko Watanabe"
+            "name": "Kunihiko Watanabe",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0317615/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": null,
+    "description": "Young man and woman experience changes in their worldview and question the meaning of life after meeting a dying grandfather.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1972-05-25",
+            "country": "Japan"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1972-05-25",
+    "original_title": "Hakuchô no uta nanka kikoenai",
     "imdb_rating_average": 0,
-    "update_at": "2025-04-30T15:13:38"
+    "update_at": "2026-12-02T23:49:26"
 }

@@ -1,10 +1,15 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Baskervillərin İti",
+            "country": "Azerbaijan"
+        }
+    ],
     "sid": "tt0068719",
     "name": "The Hound of the Baskervilles",
     "site": "imdb",
     "year": "1972",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Crime",
         "Horror",
@@ -13,73 +18,139 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0001289/",
-            "name": "Stewart Granger"
+            "name": "Stewart Granger",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0288882/",
-            "name": "Bernard Fox"
+            "name": "Bernard Fox",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000638/",
-            "name": "William Shatner"
+            "name": "William Shatner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001875/",
+            "name": "Anthony Zerbe",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0398141/",
+            "name": "Sally Ann Howes",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0581457/",
+            "name": "Jane Merrow",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0409862/",
+            "name": "Ian Ireland",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0002369/",
+            "name": "John Williams",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0128845/",
+            "name": "Alan Caillou",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0226970/",
+            "name": "Brendan Dillon",
+            "@type": "Person"
         }
     ],
-    "critic": 5,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOWQyYjlmZDctNWQzZi00MjA1LWEyNTctNzVhNDFlOGM1ZmU0XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/DUdEEmeHNpmoyvmhMnrtxKE3GP.jpg",
     "details": {
+        "Stars": [
+            "Stewart Granger",
+            "Bernard Fox",
+            "William Shatner"
+        ],
+        "Genres": [
+            "Crime",
+            "Horror",
+            "Mystery"
+        ],
+        "Writer": [
+            "Robert E. Thompson",
+            "Arthur Conan Doyle"
+        ],
+        "Runtime": [
+            "74 min"
+        ],
+        "Director": [
+            "Barry Crane"
+        ],
         "Language": [
+            "German",
             "English"
         ],
         "Release date": [
-            "February 12, 1972 (United States)"
-        ],
-        "Also known as": [
-            "Der Hund von Baskerville"
+            "1972-02-12"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Universal Studios - 100 Universal City Plaza, Universal City, California, USA"
-        ],
-        "Production company": [
+        "Production companies": [
             "Universal Television"
         ]
     },
-    "reviews": 17,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0860651/",
-            "name": "Robert E. Thompson"
+            "name": "Robert E. Thompson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0236279/",
-            "name": "Arthur Conan Doyle"
+            "name": "Arthur Conan Doyle",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H14M",
     "keywords": [
-        "sherlock holmes character",
-        "dr. john watson character",
-        "psychotronic film",
-        "young man",
-        "doctor"
+        "based on novel or book",
+        "curse",
+        "family curse",
+        "sherlock holmes"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0186305/",
-            "name": "Barry Crane"
+            "name": "Barry Crane",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0068719/",
     "metascore": null,
-    "imdb_votes": 424,
+    "imdb_votes": 444,
     "popularity": 0,
-    "description": "Sherlock Holmes and his assistant, Dr. Watson, try to solve the murder of the heir to the Baskerville fortune.",
-    "imdb_rating": "5.7/10 from 424 users",
-    "release_date": [],
-    "contentRating": "TV-PG",
+    "description": "Holmes and Dr. Watson tackle the case of a curse on the Baskerville bloodline in this ABC Movie of the Week adaptation.",
+    "imdb_rating": "5.7/10 from 444 users",
+    "release_date": [
+        {
+            "date": "1988-10-15",
+            "country": "Germany"
+        },
+        {
+            "date": "1972-02-12",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1972-02-12",
+    "original_title": "The Hound of the Baskervilles",
     "imdb_rating_average": 5.7,
-    "update_at": "2026-05-05T04:00:20"
+    "update_at": "2026-12-02T11:07:43"
 }

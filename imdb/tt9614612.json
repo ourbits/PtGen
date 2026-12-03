@@ -4,66 +4,90 @@
     "name": "Sketchy Behaviour",
     "site": "imdb",
     "year": "2019",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm8379182/",
-            "name": "Kanan Gill"
+            "name": "Kanan Gill",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4131562/",
-            "name": "Kenneth Sebastian"
+            "name": "Kenneth Sebastian",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMThhODg5YjgtMDMyNC00YTZiLTk0Y2UtMDM5ZTBjOGFjZjVkXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/qHWrt15TMPerivsFUQg9uK81qto.jpg",
     "details": {
+        "Stars": [
+            "Kanan Gill",
+            "Kenneth Sebastian"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Kanan Gill",
+            "Kenneth Sebastian"
+        ],
+        "Runtime": [
+            "63 min"
+        ],
+        "Director": [
+            "Neville Shah"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "February 14, 2019 (India)"
+            "2019-02-13"
         ],
         "Country of origin": [
             "India"
-        ],
-        "Production company": [
-            "OML Entertainment"
         ]
     },
-    "reviews": 132,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm8379182/",
-            "name": "Kanan Gill"
+            "name": "Kanan Gill",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4131562/",
-            "name": "Kenneth Sebastian"
+            "name": "Kenneth Sebastian",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H3M",
-    "keywords": [
-        "stand up"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm8595437/",
-            "name": "Neville Shah"
+            "name": "Neville Shah",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt9614612/",
     "metascore": null,
-    "imdb_votes": 666,
+    "imdb_votes": 684,
     "popularity": 0,
-    "description": "An absurd sketch-comedy show filmed live in front of a largely captive audience in Mumbai. Described as hilarious, complex, stupid, irritating, and &apos;sardonic&apos; (by one lady in Goa), the show veers in and out of the familiar and the...",
-    "imdb_rating": "7.4/10 from 666 users",
-    "release_date": [],
-    "contentRating": "PG-13",
-    "datePublished": "2019-02-14",
+    "description": "Sketchy Behaviour is an absurd sketch comedy show filmed live in front of a largely captive audience in Mumbai. Described as hilarious, complex, stupid, irritating (and 'sardonic' by one lady in Goa) the show veers in and out of the familiar and the bizarre with equal comfort. A knee-slapping head-scratching torrent of jokes, characters and self-aware comedy that successfully spent the entire budget that was available to spend on the show. Featuring six very silly live sketches, stitched together by a much sillier story about the nature of art itself and bookended by extremely silly and unnecessary opening and closing, Sketchy Behaviour is truly a work of something.",
+    "imdb_rating": "7.4/10 from 684 users",
+    "release_date": [
+        {
+            "date": "2019-02-13",
+            "country": "India"
+        }
+    ],
+    "contentRating": null,
+    "datePublished": "2019-02-13",
+    "original_title": "Sketchy Behaviour",
     "imdb_rating_average": 7.4,
-    "update_at": "2025-02-09T13:50:35"
+    "update_at": "2026-12-02T11:21:25"
 }

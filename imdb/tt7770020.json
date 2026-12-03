@@ -4,7 +4,7 @@
     "name": "U2 at the BBC",
     "site": "imdb",
     "year": "2017",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary",
         "Music"
@@ -12,65 +12,116 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0095104/",
-            "name": "Bono"
+            "name": "Bono",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0165651/",
-            "name": "Adam Clayton"
+            "name": "Adam Clayton",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0214299/",
-            "name": "Cat Deeley"
+            "name": "Cat Deeley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0857253/",
+            "name": "The Edge",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0302462/",
+            "name": "Noel Gallagher",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000190/",
+            "name": "Matthew McConaughey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0611979/",
+            "name": "Larry Mullen Jr.",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1277752/",
+            "name": "U2",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNDAyZjA3ZmMtZWY4OS00Yzc5LWE3MDYtNmU0MWE2Y2QwZTc1XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/n25uSetXSIHkw13F5CaJm7dyuoz.jpg",
     "details": {
+        "Stars": [
+            "Bono",
+            "Adam Clayton",
+            "Cat Deeley"
+        ],
+        "Genres": [
+            "Documentary",
+            "Music"
+        ],
+        "Runtime": [
+            "60 min"
+        ],
+        "Director": [
+            "Richard Valentine",
+            "Marcus P Liversedge"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "December 19, 2017 (United Kingdom)"
-        ],
-        "Also known as": [
-            "U2 Live in London"
+            "2017-12-19"
         ],
         "Country of origin": [
+            "Ireland",
             "United Kingdom"
         ],
-        "Filming locations": [
-            "Abbey Road Studios, Abbey Road, St. John's Wood, London, England, UK"
-        ],
-        "Production company": [
-            "British Broadcasting Corporation (BBC)"
+        "Production companies": [
+            "BBC"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT1H",
     "keywords": [
-        "behind the scenes",
-        "musical performance"
+        "live performance"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0884299/",
-            "name": "Richard Valentine"
+            "name": "Richard Valentine",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3095542/",
-            "name": "Marcus P Liversedge"
+            "name": "Marcus P Liversedge",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt7770020/",
     "metascore": null,
-    "imdb_votes": 65,
+    "imdb_votes": 68,
     "popularity": 0,
-    "description": "U2 perform at Abbey Road Studios and talk to Cat Deeley about their career, and a behind-the-scenes look at U2&apos;s &apos;The Joshua Tree&apos; tour in Brazil.",
-    "imdb_rating": "7.4/10 from 65 users",
-    "release_date": [],
+    "description": "U2 bring their stadium-filling rock to Abbey Road Studios to perform exclusive versions of classics like With or Without You, Beautiful Day and One, alongside new music from their latest album Songs of Experience, accompanied by a live orchestra and choir.",
+    "imdb_rating": "7.5/10 from 68 users",
+    "release_date": [
+        {
+            "date": "2017-12-19",
+            "country": "United Kingdom"
+        },
+        {
+            "date": "2017-12-19",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2017-12-19",
-    "imdb_rating_average": 7.4,
-    "update_at": "2025-09-25T14:39:53"
+    "original_title": "U2 at the BBC",
+    "imdb_rating_average": 7.5,
+    "update_at": "2026-12-02T18:49:13"
 }

@@ -69,21 +69,6 @@
             "relation": "主角"
         },
         {
-            "id": 10956,
-            "name": "ナレーション",
-            "actors": [
-                {
-                    "id": 4254,
-                    "name": "浪川大輔"
-                },
-                {
-                    "id": 58219,
-                    "name": "曹冀魯"
-                }
-            ],
-            "relation": "配角"
-        },
-        {
             "id": 142401,
             "name": "艾倫",
             "actors": [
@@ -298,6 +283,21 @@
             "name": "吉吉布",
             "actors": [],
             "relation": "配角"
+        },
+        {
+            "id": 10956,
+            "name": "ナレーション",
+            "actors": [
+                {
+                    "id": 4254,
+                    "name": "浪川大輔"
+                },
+                {
+                    "id": 58219,
+                    "name": "曹冀魯"
+                }
+            ],
+            "relation": "旁白"
         }
     ],
     "date": "2019-08-16",
@@ -415,10 +415,10 @@
     "name_cn": "机甲英雄 机斗勇者",
     "platform": "WEB",
     "collection": {
-        "wish": 3,
+        "wish": 4,
         "doing": 2,
         "collect": 13,
-        "dropped": 9,
+        "dropped": 10,
         "on_hold": 2
     },
     "infobox_other": [
@@ -447,5 +447,5 @@
             "value": "IGS(鈊象電子)、アミノテツロ"
         }
     ],
-    "update_at": "2025-01-21T21:41:11"
+    "update_at": "2026-12-02T02:28:21"
 }

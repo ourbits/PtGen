@@ -4,7 +4,7 @@
     "name": "Felix on the Job",
     "site": "imdb",
     "year": "1916",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Comedy",
         "Short"
@@ -12,60 +12,75 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0271311/",
-            "name": "George Felix"
+            "name": "George Felix",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0520998/",
-            "name": "Eva Loring"
+            "name": "Eva Loring",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0151606/",
-            "name": "Lon Chaney"
+            "name": "Lon Chaney",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0864559/",
+            "name": "Lydia Yeamans Titus",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Languages": [
-            "None",
-            "English"
+        "Stars": [
+            "George Felix",
+            "Eva Loring",
+            "Lon Chaney"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Harry Wulze"
+        ],
+        "Director": [
+            "George Felix"
         ],
         "Release date": [
-            "October 31, 1916 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Victor Film Company"
+            "1916"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0927434/",
-            "name": "Harry Wulze"
+            "name": "Harry Wulze",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        "farce"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0271311/",
-            "name": "George Felix"
+            "name": "George Felix",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0006674/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Felix goes to work on the fatal morn that is the time setting of this film. He finally gets to his work after taking a forced ride on a moving &quot;dolly.&quot; His work for that day consists of shingling a roof belonging to Tad. He goes t...",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1916-10-31",
+    "datePublished": "1916",
+    "original_title": "Felix on the Job",
     "imdb_rating_average": 0,
-    "update_at": "2026-06-29T23:21:41"
+    "update_at": "2026-12-02T19:00:15"
 }
