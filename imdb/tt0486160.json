@@ -4,71 +4,102 @@
     "name": "T-Rex: A Dinosaur in Hollywood",
     "site": "imdb",
     "year": "2005",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1807024/",
-            "name": "Robert Bakker"
+            "name": "Robert Bakker",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1179500/",
-            "name": "Adam Blaug"
+            "name": "Adam Blaug",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0323304/",
-            "name": "Donald F. Glut"
+            "name": "Donald F. Glut",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0366063/",
+            "name": "Ray Harryhausen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000611/",
+            "name": "Ariana Richards",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001816/",
+            "name": "Robert Vaughn",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjc5MDRhM2ItMDUzZS00OGQwLWExZDctNzZjMGZmYjNmYzQ2XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/o15xrcd04XheYsO3WYNftyMG9ua.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Robert Bakker",
+            "Adam Blaug",
+            "Donald F. Glut"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Writer": [
+            "Michael Davies"
+        ],
+        "Runtime": [
+            "42 min"
+        ],
+        "Director": [
+            "Michael Davies"
         ],
         "Release date": [
-            "October 5, 2005 (United Kingdom)"
-        ],
-        "Also known as": [
-            "Tyrannosaurus Rex - Aufstieg eines Monsters"
-        ],
-        "Country of origin": [
-            "United Kingdom"
-        ],
-        "Production companies": [
-            "British Broadcasting Corporation (BBC)",
-            "Granada International",
-            "Impossible Pictures"
+            "2005-01-01"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1844080/",
-            "name": "Michael Davies"
+            "name": "Michael Davies",
+            "@type": "Person"
         }
     ],
-    "duration": "PT1H",
+    "duration": "PT42M",
     "keywords": [
-        ""
+        "tyrannosaurus rex",
+        "dinosaur"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1844080/",
-            "name": "Michael Davies"
+            "name": "Michael Davies",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0486160/",
     "metascore": null,
-    "imdb_votes": 51,
+    "imdb_votes": 52,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "7.5/10 from 51 users",
-    "release_date": [],
+    "description": "To celebrate the 100th anniversary of paleontologist Barnum T. Brown's discovery of a Tyrannosaurus Rex skeleton, Discovery Channel presents this amusing and intriguing \"biography\" of the huge dinosaur and his life as a media darling. Through archival footage, movie excerpts and interviews with scientists and grumpy rivals such as King Kong, the portrayal of the Lizard King through the decades and his influence on modern culture are scrutinized.",
+    "imdb_rating": "7.6/10 from 52 users",
+    "release_date": [
+        {
+            "date": "2005-01-01",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2005-10-05",
-    "imdb_rating_average": 7.5,
-    "update_at": "2026-02-23T14:07:27"
+    "datePublished": "2005-01-01",
+    "original_title": "T-Rex: A Dinosaur in Hollywood",
+    "imdb_rating_average": 7.6,
+    "update_at": "2026-12-03T09:28:49"
 }

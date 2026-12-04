@@ -4,78 +4,131 @@
     "name": "The Nashville Grab",
     "site": "imdb",
     "year": "1981",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0001063/",
-            "name": "Jeff Conaway"
+            "name": "Jeff Conaway",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0707043/",
-            "name": "Cristina Raines"
+            "name": "Cristina Raines",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0443027/",
-            "name": "Dianne Kay"
+            "name": "Dianne Kay",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001620/",
+            "name": "Slim Pickens",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0002099/",
+            "name": "Henry Gibson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0858525/",
+            "name": "Betty Thomas",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0331100/",
+            "name": "Mari Gorman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0762466/",
+            "name": "Gary Sandy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0147738/",
+            "name": "Larry Cedar",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0174768/",
+            "name": "Darlene Conley",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZmYwY2I4ZTAtZTMyNy00NjkxLWFiZmUtNDc0OWQ1ZjQ3MGU4XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/8oQUAnOhdeSTVfX75q6jOVeGKBn.jpg",
     "details": {
+        "Stars": [
+            "Jeff Conaway",
+            "Cristina Raines",
+            "Dianne Kay"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Thomas C. Chapman",
+            "David O'Malley"
+        ],
+        "Runtime": [
+            "120 min"
+        ],
+        "Director": [
+            "James L. Conway"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "October 18, 1981 (United States)"
-        ],
-        "Also known as": [
-            "Enlèvement à Nashville"
+            "1981-10-18"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Filming locations": [
-            "Nashville, Tennessee, USA"
-        ],
-        "Production company": [
-            "Taft International Pictures"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0152539/",
-            "name": "Thomas C. Chapman"
+            "name": "Thomas C. Chapman",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0641714/",
-            "name": "David O&apos;Malley"
+            "name": "David O'Malley",
+            "@type": "Person"
         }
     ],
     "duration": "PT2H",
-    "keywords": [
-        "singer",
-        "prison",
-        "hostage"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0176702/",
-            "name": "James L. Conway"
+            "name": "James L. Conway",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0082798/",
     "metascore": null,
-    "imdb_votes": 27,
+    "imdb_votes": 28,
     "popularity": 0,
-    "description": "A country singer is kidnapped by two female convicts who plan to use him as their ticket out of stir.",
-    "imdb_rating": "5.2/10 from 27 users",
-    "release_date": [],
+    "description": "A dashing, fast-living country singer almost turns Nashville upside-down after he is kidnapped by a pair of conniving female convicts determined to use him as a passport to freedom.",
+    "imdb_rating": "5.1/10 from 28 users",
+    "release_date": [
+        {
+            "date": "1981-10-18",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1981-10-18",
-    "imdb_rating_average": 5.2,
-    "update_at": "2025-06-28T01:43:41"
+    "original_title": "The Nashville Grab",
+    "imdb_rating_average": 5.1,
+    "update_at": "2026-12-03T05:35:06"
 }

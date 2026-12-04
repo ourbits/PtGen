@@ -4,70 +4,81 @@
     "name": "Gary Makes a Sandwich",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Comedy"
+        "Comedy",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3141789/",
-            "name": "Garret Roosa"
+            "name": "Garret Roosa",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3408500/",
-            "name": "Bart Walsh"
+            "name": "Bart Walsh",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3410157/",
-            "name": "Andy Chase"
+            "name": "Andy Chase",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Garret Roosa",
+            "Bart Walsh",
+            "Andy Chase"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Andy Chase"
+        ],
+        "Runtime": [
+            "3 min"
+        ],
+        "Director": [
+            "Andy Chase"
         ],
         "Release date": [
-            "March 20, 2007 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Boston, Massachusetts, USA"
-        ],
-        "Production company": [
-            "Back Corner Films"
+            "2007"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3410157/",
-            "name": "Andy Chase"
+            "name": "Andy Chase",
+            "@type": "Person"
         }
     ],
     "duration": "PT3M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3410157/",
-            "name": "Andy Chase"
+            "name": "Andy Chase",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1418876/",
     "metascore": null,
-    "imdb_votes": 13,
+    "imdb_votes": 14,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "6.4/10 from 13 users",
+    "imdb_rating": "6.5/10 from 14 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2007-03-20",
-    "imdb_rating_average": 6.4,
-    "update_at": "2025-09-17T02:07:41"
+    "datePublished": "2007",
+    "original_title": "Gary Makes a Sandwich",
+    "imdb_rating_average": 6.5,
+    "update_at": "2026-12-03T13:42:22"
 }

@@ -4,42 +4,68 @@
     "name": "Hooter Heaven",
     "site": "imdb",
     "year": "2002",
-    "@type": "Movie",
-    "genre": null,
+    "@type": "VideoObject",
+    "genre": [
+        "Adult"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0028587/",
-            "name": "Brittany Andrews"
+            "name": "Brittany Andrews",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0446483/",
-            "name": "Jill Kelly"
+            "name": "Jill Kelly",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1346685/",
-            "name": "Sweet Leaf"
+            "name": "Sweet Leaf",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0582597/",
+            "name": "Alec Metro",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0584309/",
+            "name": "Damien Michaels",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0842306/",
+            "name": "Shay Sweet",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0882946/",
+            "name": "Inari Vachs",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Brittany Andrews",
+            "Jill Kelly",
+            "Sweet Leaf"
+        ],
+        "Genres": [
+            "Adult"
         ],
         "Release date": [
-            "June 5, 2002 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
+            "2002"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": null,
-    "keywords": [
-        "sex",
-        "breasts",
-        "buxom"
-    ],
+    "keywords": [],
+    "directors": [],
     "imdb_link": "https://www.imdb.com/title/tt0359430/",
     "metascore": null,
     "imdb_votes": 0,
@@ -47,8 +73,9 @@
     "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
-    "contentRating": "X",
-    "datePublished": "2002-06-05",
+    "contentRating": null,
+    "datePublished": "2002",
+    "original_title": "Hooter Heaven",
     "imdb_rating_average": 0,
-    "update_at": "2026-06-09T10:42:31"
+    "update_at": "2026-12-03T13:28:20"
 }

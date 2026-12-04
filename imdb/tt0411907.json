@@ -4,7 +4,7 @@
     "name": "Spin",
     "site": "imdb",
     "year": "2004",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Drama",
         "Short"
@@ -12,66 +12,78 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0120802/",
-            "name": "Jesse Burch"
+            "name": "Jesse Burch",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0773298/",
-            "name": "Mary Samuels"
+            "name": "Mary Samuels",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0670564/",
-            "name": "Robert Pierce"
+            "name": "Robert Pierce",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2032997/",
+            "name": "Manuel Bermudez",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Jesse Burch",
+            "Mary Samuels",
+            "Robert Pierce"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "David Marmor"
+        ],
+        "Runtime": [
+            "15 min"
+        ],
+        "Director": [
+            "David Marmor"
         ],
         "Release date": [
-            "March 7, 2004 (United States)"
-        ],
-        "Official site": [
-            "Official site - http://www.spin-film.com/"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Long Beach, California, USA"
+            "2004"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1646024/",
-            "name": "David Marmor"
+            "name": "David Marmor",
+            "@type": "Person"
         }
     ],
     "duration": "PT15M",
-    "keywords": [
-        "scientist",
-        "quantum physics",
-        "mortality",
-        "bicycle",
-        "subatomic particle"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1646024/",
-            "name": "David Marmor"
+            "name": "David Marmor",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0411907/",
     "metascore": null,
     "imdb_votes": 44,
     "popularity": 0,
-    "description": "After a near-fatal accident, a scientist&apos;s growing obsession with the physics of mortality threatens to unravel the fabric of his life.",
-    "imdb_rating": "8/10 from 44 users",
+    "description": null,
+    "imdb_rating": "8.0/10 from 44 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2004-03-07",
-    "imdb_rating_average": 8,
-    "update_at": "2025-03-21T04:14:32"
+    "datePublished": "2004",
+    "original_title": "Spin",
+    "imdb_rating_average": 8.0,
+    "update_at": "2026-12-03T08:00:19"
 }

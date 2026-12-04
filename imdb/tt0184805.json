@@ -4,70 +4,134 @@
     "name": "Le paradis absolument",
     "site": "imdb",
     "year": "1994",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0539022/",
-            "name": "Christophe Malavoy"
+            "name": "Christophe Malavoy",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001567/",
-            "name": "Connie Nielsen"
+            "name": "Connie Nielsen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0427134/",
-            "name": "Marc Jolivet"
+            "name": "Marc Jolivet",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0099084/",
+            "name": "Patrick Bouchitey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0369202/",
+            "name": "Sabine Haudepin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0276457/",
+            "name": "Patrick Fierry",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0290420/",
+            "name": "Carole Franck",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0771701/",
+            "name": "Laurent Schilling",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0299694/",
+            "name": "Laurence Février",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0759828/",
+            "name": "Céline Samie",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOWJiYzk1ZTctOGU5Mi00MGNlLTk0MWUtNDI2NTUwYjBiMTllXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/1hZC64J3oyyX0DcGqoH7P2saLJb.jpg",
     "details": {
+        "Stars": [
+            "Christophe Malavoy",
+            "Connie Nielsen",
+            "Marc Jolivet"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Pierre Colin-Thibert",
+            "Jean-Claude Islert"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Patrick Volson"
+        ],
         "Language": [
             "French"
         ],
         "Release date": [
-            "January 8, 1994 (France)"
+            "1994-01-08"
         ],
         "Country of origin": [
             "France"
         ],
-        "Production company": [
+        "Production companies": [
             "Canal+"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0171528/",
-            "name": "Pierre Colin-Thibert"
+            "name": "Pierre Colin-Thibert",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0411306/",
-            "name": "Jean-Claude Islert"
+            "name": "Jean-Claude Islert",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0901799/",
-            "name": "Patrick Volson"
+            "name": "Patrick Volson",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0184805/",
     "metascore": null,
-    "imdb_votes": 19,
+    "imdb_votes": 21,
     "popularity": 0,
-    "description": "Gérard, a commercial agent, has just lost his job. By accident, he falls from a bridge and is saved by a beautiful young woman: Sarah, who thought he wanted to commit suicide.",
-    "imdb_rating": "6.5/10 from 19 users",
-    "release_date": [],
+    "description": "Gerard has just lost his job and his marital life is falling apart. He accidentally falls off a bridge and meets Sarah who believes he wanted to commit suicide.",
+    "imdb_rating": "6.3/10 from 21 users",
+    "release_date": [
+        {
+            "date": "1994-01-08",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1994-01-08",
-    "imdb_rating_average": 6.5,
-    "update_at": "2025-05-06T19:14:32"
+    "original_title": "Le paradis absolument",
+    "imdb_rating_average": 6.3,
+    "update_at": "2026-12-03T06:49:18"
 }

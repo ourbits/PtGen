@@ -5,31 +5,86 @@
     "site": "imdb",
     "year": "1970",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Comedy"
+    ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0040911/",
+            "name": "Mari Atsumi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0034889/",
+            "name": "Ichirô Arishima",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0848993/",
+            "name": "Kunie Tanaka",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0605449/",
+            "name": "Shin Morikawa",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0946588/",
+            "name": "Junko Yashiro",
+            "@type": "Person"
+        }
+    ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzNmYWQ3NTctM2I0YS00MGZiLWFiODctYmIzNzhlNjQyZmQ0XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
+        "Stars": [
+            "Mari Atsumi",
+            "Ichirô Arishima",
+            "Kunie Tanaka"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Kimiyuki Hasegawa"
+        ],
+        "Runtime": [
+            "79 min"
+        ],
+        "Director": [
+            "Reijiro Usuzaka"
+        ],
         "Language": [
             "Japanese"
         ],
         "Release date": [
-            "February 7, 1970 (Japan)"
-        ],
-        "Also known as": [
-            "続・いそぎんちゃく"
+            "1970-02-07"
         ],
         "Country of origin": [
             "Japan"
         ],
-        "Production company": [
-            "Daiei Studios"
+        "Production companies": [
+            "Daiei Film"
         ]
     },
     "reviews": 0,
-    "creators": [],
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0367932/",
+            "name": "Kimiyuki Hasegawa",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT1H19M",
-    "keywords": [
-        ""
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0882478/",
+            "name": "Reijiro Usuzaka",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt8223390/",
     "metascore": null,
@@ -37,9 +92,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1970-02-07",
+            "country": "Japan"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1970-02-07",
+    "original_title": "Zoku isoginchaku",
     "imdb_rating_average": 0,
-    "update_at": "2026-05-27T20:35:24"
+    "update_at": "2026-12-03T20:28:13"
 }

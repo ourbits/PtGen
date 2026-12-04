@@ -5,52 +5,76 @@
     "site": "imdb",
     "year": "1922",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0136824/",
-            "name": "Esther Carena"
+            "name": "Esther Carena",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0226189/",
-            "name": "William Dieterle"
+            "name": "William Dieterle",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0543270/",
-            "name": "Philipp Manning"
+            "name": "Philipp Manning",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0541070/",
+            "name": "Emil Mamelok",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0030742/",
+            "name": "Alexander Antalffy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1494218/",
+            "name": "Editha Seidel",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "None"
+        "Stars": [
+            "Esther Carena",
+            "William Dieterle",
+            "Philipp Manning"
+        ],
+        "Writer": [
+            "Rolf E. Vanloo"
+        ],
+        "Director": [
+            "Fred Sauer"
         ],
         "Release date": [
-            "March 2, 1922 (Germany)"
+            "1922-03-02"
         ],
         "Country of origin": [
             "Germany"
-        ],
-        "Production company": [
-            "National-Film"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0889172/",
-            "name": "Rolf E. Vanloo"
+            "name": "Rolf E. Vanloo",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0766581/",
-            "name": "Fred Sauer"
+            "name": "Fred Sauer",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0190003/",
@@ -59,9 +83,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1922-03-02",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1922-03-02",
+    "original_title": "Die Silbermöve",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-25T16:13:14"
+    "update_at": "2026-12-03T18:07:07"
 }

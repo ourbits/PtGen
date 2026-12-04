@@ -4,42 +4,96 @@
     "name": "Jappegem",
     "site": "imdb",
     "year": "2009",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Comedy"
+        "Comedy",
+        "Short"
+    ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0212328/",
+            "name": "Vic de Wachter",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0267441/",
+            "name": "Noureddine Farihi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0400328/",
+            "name": "Daan Hugaert",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1631468/",
+            "name": "Charlotte Vandermeersch",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1576959/",
+            "name": "Tristan Versteven",
+            "@type": "Person"
+        }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTc0NTMyNTkxMF5BMl5BanBnXkFtZTgwNjQwODc0NDE@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Dutch"
+        "Stars": [
+            "Vic de Wachter",
+            "Noureddine Farihi",
+            "Daan Hugaert"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Nico Moolenaar"
+        ],
+        "Runtime": [
+            "15 min"
+        ],
+        "Director": [
+            "Hendrik Verthé"
         ],
         "Release date": [
-            "December 4, 2009 (Belgium)"
-        ],
-        "Country of origin": [
-            "Belgium"
-        ],
-        "Production company": [
-            "A Team Productions"
+            "2009-05-04"
         ]
     },
     "reviews": 0,
-    "creators": [],
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm1954773/",
+            "name": "Nico Moolenaar",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT15M",
-    "keywords": [
-        ""
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm1955419/",
+            "name": "Hendrik Verthé",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1596740/",
     "metascore": null,
     "imdb_votes": 11,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "7/10 from 11 users",
-    "release_date": [],
+    "imdb_rating": "7.0/10 from 11 users",
+    "release_date": [
+        {
+            "date": "2009-05-04",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2009-12-04",
-    "imdb_rating_average": 7,
-    "update_at": "2025-11-27T08:14:20"
+    "datePublished": "2009-05-04",
+    "original_title": "Jappegem",
+    "imdb_rating_average": 7.0,
+    "update_at": "2026-12-03T22:21:09"
 }

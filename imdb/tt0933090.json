@@ -4,80 +4,142 @@
     "name": "Mistrz tanca",
     "site": "imdb",
     "year": "1969",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Horror"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0487493/",
-            "name": "Andrzej Lapicki"
+            "name": "Andrzej Łapicki",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0668037/",
-            "name": "Bronislaw Pawlik"
+            "name": "Bronislaw Pawlik",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0749060/",
-            "name": "Kazimierz Rudzki"
+            "name": "Kazimierz Rudzki",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0097269/",
+            "name": "Kazimierz Borowiec",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0321057/",
+            "name": "Antonina Girycz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0387710/",
+            "name": "Zygmunt Hobot",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0439131/",
+            "name": "Irena Karel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1561598/",
+            "name": "Stefan Knothe",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1296163/",
+            "name": "Roman Kosierkiewicz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0467367/",
+            "name": "Józef Kostecki",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOWU5MzllMzktMjJlMS00ODlmLWFhMmItMDM0M2UzNDg0NDYzXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/cPSU2E0OHXtbi135JcOoF7FuuTA.jpg",
     "details": {
+        "Stars": [
+            "Andrzej Łapicki",
+            "Bronislaw Pawlik",
+            "Kazimierz Rudzki"
+        ],
+        "Genres": [
+            "Horror"
+        ],
+        "Writer": [
+            "Józef Korzeniowski",
+            "Janusz Majewski",
+            "Jerzy Mierzejewski"
+        ],
+        "Runtime": [
+            "28 min"
+        ],
+        "Director": [
+            "Jerzy Gruza"
+        ],
         "Language": [
             "Polish"
         ],
         "Release date": [
-            "April 23, 1969 (Poland)"
-        ],
-        "Also known as": [
-            "Маэстро танца"
+            "1969-04-23"
         ],
         "Country of origin": [
             "Poland"
         ],
-        "Filming locations": [
-            "Poland"
-        ],
-        "Production company": [
-            "Zespól Filmowy \"Studio\""
+        "Production companies": [
+            "Zespół Filmowy \"Studio\""
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2527882/",
-            "name": "Józef Korzeniowski"
+            "name": "Józef Korzeniowski",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0538105/",
-            "name": "Janusz Majewski"
+            "name": "Janusz Majewski",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0585809/",
-            "name": "Jerzy Mierzejewski"
+            "name": "Jerzy Mierzejewski",
+            "@type": "Person"
         }
     ],
     "duration": "PT28M",
     "keywords": [
-        "based on novel"
+        "based on novel or book"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0344761/",
-            "name": "Jerzy Gruza"
+            "name": "Jerzy Gruza",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0933090/",
     "metascore": null,
-    "imdb_votes": 57,
+    "imdb_votes": 63,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "6/10 from 57 users",
-    "release_date": [],
+    "description": "A mysterious man takes a writer back to the 19th century, where they meet Death.",
+    "imdb_rating": "6.0/10 from 63 users",
+    "release_date": [
+        {
+            "date": "1969-04-23",
+            "country": "Poland"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1969-04-23",
-    "imdb_rating_average": 6,
-    "update_at": "2025-05-26T02:35:43"
+    "original_title": "Mistrz tanca",
+    "imdb_rating_average": 6.0,
+    "update_at": "2026-12-03T19:28:27"
 }

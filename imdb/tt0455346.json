@@ -4,7 +4,7 @@
     "name": "La belle dame sans merci",
     "site": "imdb",
     "year": "2005",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Drama",
         "Fantasy",
@@ -13,75 +13,140 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0853573/",
-            "name": "Natassia Malthe"
+            "name": "Natassia Malthe",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0232800/",
-            "name": "Jack Donner"
+            "name": "Jack Donner",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0044974/",
-            "name": "Lucas Babin"
+            "name": "Lucas Babin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0607014/",
+            "name": "Zale Morris",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0256297/",
+            "name": "Gideon Emery",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1402584/",
+            "name": "John Klemantaski",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1908634/",
+            "name": "Jon Mycroft",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1502567/",
+            "name": "Andrew Amondson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1491999/",
+            "name": "Nathan Amondson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2170882/",
+            "name": "Jason Arden",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNTg1NTk3MzQ0N15BMl5BanBnXkFtZTcwMTE0MTAzMQ@@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/rUS5sS6eLwg6Cqv2yMxKjrXnweD.jpg",
     "details": {
+        "Stars": [
+            "Natassia Malthe",
+            "Jack Donner",
+            "Lucas Babin"
+        ],
+        "Genres": [
+            "Drama",
+            "Fantasy",
+            "Mystery"
+        ],
+        "Writer": [
+            "John Keats",
+            "Hidetoshi Oneda",
+            "Mark Smylie"
+        ],
+        "Runtime": [
+            "15 min"
+        ],
+        "Director": [
+            "Hidetoshi Oneda"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "April 24, 2005 (United States)"
-        ],
-        "Official site": [
-            "Official site - http://www.celophaine.com/lbdsm/lbdsm_top.html"
+            "2005-04-24"
         ],
         "Country of origin": [
+            "Japan",
             "United States"
-        ],
-        "Filming locations": [
-            "China"
         ],
         "Production companies": [
             "Ocean Monsters",
             "celophaine"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1563088/",
-            "name": "John Keats"
+            "name": "John Keats",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1901200/",
-            "name": "Hidetoshi Oneda"
+            "name": "Hidetoshi Oneda",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1900953/",
-            "name": "Mark Smylie"
+            "name": "Mark Smylie",
+            "@type": "Person"
         }
     ],
     "duration": "PT15M",
     "keywords": [
-        "knight",
-        "based on poem"
+        "poem",
+        "short film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1901200/",
-            "name": "Hidetoshi Oneda"
+            "name": "Hidetoshi Oneda",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0455346/",
     "metascore": null,
     "imdb_votes": 58,
     "popularity": 0,
-    "description": "Based on the John Keats poem of the same name, this adaptation tells the story of a knight who encounters a mysterious lady and falls in love with her, but becomes paralyzed when her true form horrifies him.",
-    "imdb_rating": "7.6/10 from 58 users",
-    "release_date": [],
-    "contentRating": null,
+    "description": "1819.  A shipwreck-survivor, the Navigator, encounters an Old Knight who recounts his tale:  Long ago, the Knight fell in love with a mysterious Lady. But in a dream he saw her true form and begged his release. Awoken and alone, he realized his failure. Thus he has waited, kept alive for centuries by his regret.  Based on the John Keats poem of the same name.",
+    "imdb_rating": "7.7/10 from 58 users",
+    "release_date": [
+        {
+            "date": "2005-04-24",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
     "datePublished": "2005-04-24",
-    "imdb_rating_average": 7.6,
-    "update_at": "2025-05-25T11:00:45"
+    "original_title": "La belle dame sans merci",
+    "imdb_rating_average": 7.7,
+    "update_at": "2026-12-03T12:28:38"
 }

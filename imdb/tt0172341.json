@@ -1,10 +1,19 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Django - Ein Dollar für den Tod",
+            "country": "Germany"
+        },
+        {
+            "title": "Un mort pour 1 dollar",
+            "country": "France"
+        }
+    ],
     "sid": "tt0172341",
     "name": "Dollar for the Dead",
     "site": "imdb",
     "year": "1998",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Western"
@@ -12,76 +21,124 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000389/",
-            "name": "Emilio Estevez"
+            "name": "Emilio Estevez",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001235/",
-            "name": "William Forsythe"
+            "name": "William Forsythe",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0003244/",
-            "name": "Jordi Mollà"
+            "name": "Jordi Mollà",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0021835/",
+            "name": "Joaquim de Almeida",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0052186/",
+            "name": "Jonathan Banks",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0028487/",
+            "name": "Simón Andreu",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0491590/",
+            "name": "Ed Lauter",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0518989/",
+            "name": "Howie Long",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0455886/",
+            "name": "Lance Kinsey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0677408/",
+            "name": "Steve Peterson",
+            "@type": "Person"
         }
     ],
-    "critic": 10,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjE1NjM2NDY3NF5BMl5BanBnXkFtZTcwMDc4NjUxMQ@@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/cSMRMb2AkukTRsSHfOPnh2DyXO3.jpg",
     "details": {
+        "Stars": [
+            "Emilio Estevez",
+            "William Forsythe",
+            "Jordi Mollà"
+        ],
+        "Genres": [
+            "Drama",
+            "Western"
+        ],
+        "Writer": [
+            "Gene Quintano"
+        ],
+        "Runtime": [
+            "94 min"
+        ],
+        "Director": [
+            "Gene Quintano"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "October 11, 1998 (United States)"
+            "1998-10-11"
         ],
-        "Also known as": [
-            "Un dolar para los muertos"
-        ],
-        "Official sites": [
-            "TNT - http://tnt.turner.com/movies/tntoriginals/dollar/",
-            "TNT Originals - http://alt.tnt.tv/movies/tntoriginals/dollar/index.html"
-        ],
-        "Filming locations": [
-            "Tabernas, Almería, Andalucía, Spain"
-        ],
-        "Countries of origin": [
+        "Country of origin": [
             "Spain",
             "United States"
-        ],
-        "Production companies": [
-            "Endemol Entertainment",
-            "Enrique Cerezo Producciones Cinematográficas S.A.",
-            "Once Upon a Time Films"
         ]
     },
-    "reviews": 26,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0704164/",
-            "name": "Gene Quintano"
+            "name": "Gene Quintano",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H34M",
-    "keywords": [
-        "spaghetti western",
-        "female nudity",
-        "man with no name",
-        "machine gun",
-        "drifter"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0704164/",
-            "name": "Gene Quintano"
+            "name": "Gene Quintano",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0172341/",
     "metascore": null,
-    "imdb_votes": 989,
+    "imdb_votes": 1050,
     "popularity": 0,
-    "description": "&quot;Cowboy&quot; has killed the son of a rancher who is now on his heels. He meets a Confederate soldier searching for a treasure. But others have picked up the scent of the gold as well, and soon the duo is pursued by Union and Mexican s...",
-    "imdb_rating": "5.2/10 from 989 users",
-    "release_date": [],
-    "contentRating": "TV-14",
+    "description": "In this tribute to the old time spaghetti westerns with a liberal dose of modern Hong Kong film-making thrown in, Emilio Estevez assumes Clint Eastwood's \"man with no name\" role. Estevez plays a super-quick gunman on the run from a rancher (Long) and his men out to kill him for killing his son. The gunman gets mixed up with a former Confederate soldier (William Forsythe) who has knowledge of hidden gold. The only trouble is he is also pursued by Union soldiers. When they free a man (Ed Lauter) with part of the map to the gold, they then are also pursued by Spanish soldiers. It all leads to a small Mexican town terrorized by soldiers and led a by a good priest (Joaquim De Almeida) who also has knowledge of the gold.",
+    "imdb_rating": "5.3/10 from 1050 users",
+    "release_date": [
+        {
+            "date": "2001-10-01",
+            "country": "France"
+        },
+        {
+            "date": "1998-10-11",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1998-10-11",
-    "imdb_rating_average": 5.2,
-    "update_at": "2025-03-31T17:11:29"
+    "original_title": "Dollar for the Dead",
+    "imdb_rating_average": 5.3,
+    "update_at": "2026-12-03T10:49:18"
 }

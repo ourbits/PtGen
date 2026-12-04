@@ -4,7 +4,7 @@
     "name": "The Return of Sam McCloud",
     "site": "imdb",
     "year": "1989",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Action",
         "Crime",
@@ -13,69 +13,123 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0915840/",
-            "name": "Dennis Weaver"
+            "name": "Dennis Weaver",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0134201/",
-            "name": "J.D. Cannon"
+            "name": "J.D. Cannon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0141956/",
-            "name": "Terry Carter"
+            "name": "Terry Carter",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0611707/",
+            "name": "Diana Muldaur",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001495/",
+            "name": "Patrick Macnee",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0443871/",
+            "name": "Kerrie Keane",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0715953/",
+            "name": "Roger Rees",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0931702/",
+            "name": "Simon Williams",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000757/",
+            "name": "Melissa Sue Anderson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0564724/",
+            "name": "David McCallum",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZTczNWY0ZDEtMWRmZC00NDE5LWJiMDItNTk0ZTRkYzRmYjExXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/nZj7HMzlEBrkv7Uy0NTvJG4g9Fa.jpg",
     "details": {
+        "Stars": [
+            "Dennis Weaver",
+            "J.D. Cannon",
+            "Terry Carter"
+        ],
+        "Genres": [
+            "Action",
+            "Crime",
+            "Drama"
+        ],
+        "Writer": [
+            "Michael Sloan"
+        ],
+        "Runtime": [
+            "94 min"
+        ],
+        "Director": [
+            "Alan J. Levi"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "November 12, 1989 (United States)"
-        ],
-        "Also known as": [
-            "McCloud rechnet ab"
+            "1989-11-12"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "London, England, UK"
-        ],
-        "Production company": [
+        "Production companies": [
             "Universal Television"
         ]
     },
-    "reviews": 4,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0805994/",
-            "name": "Michael Sloan"
+            "name": "Michael Sloan",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H34M",
-    "keywords": [
-        "1980s",
-        "senator",
-        "united states senator",
-        "new mexico",
-        "united kingdom"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0505420/",
-            "name": "Alan J. Levi"
+            "name": "Alan J. Levi",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0098192/",
     "metascore": null,
-    "imdb_votes": 162,
+    "imdb_votes": 177,
     "popularity": 0,
-    "description": "Ex-Marshal McCloud is now senator of New Mexico, fighting for a new environment law. His enemy is Maitland, unscrupulous owner of Chemtel, the world&apos;s most important chemical manufacturer. Shortly after McCloud gives an inspiring ...",
-    "imdb_rating": "6.2/10 from 162 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "description": "Ex-Marshal McCloud now is senator of New Mexico, fighting for a new environment law. His enemy is Maitland, unscrupulous owner of Chemtel, the world's most important chemical manufacturer. Shortly after McCloud gives an inspiring speech, he barely escapes an bomb in his car and a shooting in a restaurant. When he learns that his niece, medical researcher for Chemtel, was killed, he begins to suspect that the attempts on his life were not made by Arabian terrorists, but by Maitland. He pays him a visit in Britain and starts to research on his own.",
+    "imdb_rating": "6.2/10 from 177 users",
+    "release_date": [
+        {
+            "date": "1989-11-12",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1989-11-12",
+    "original_title": "The Return of Sam McCloud",
     "imdb_rating_average": 6.2,
-    "update_at": "2025-09-06T10:01:20"
+    "update_at": "2026-12-03T10:42:25"
 }

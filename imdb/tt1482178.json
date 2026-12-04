@@ -4,7 +4,7 @@
     "name": "Le malade imaginaire",
     "site": "imdb",
     "year": "1959",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Romance"
@@ -12,56 +12,96 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0782564/",
-            "name": "Louis Seigner"
+            "name": "Louis Seigner",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0150115/",
-            "name": "Georges Chamarat"
+            "name": "Georges Chamarat",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0681284/",
-            "name": "Jean Piat"
+            "name": "Jean Piat",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0544275/",
+            "name": "Robert Manuel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0746085/",
+            "name": "Jean-Paul Roussillon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0154317/",
+            "name": "François Chaumette",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0099136/",
+            "name": "Micheline Boudet",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0176244/",
+            "name": "Louise Conte",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0340151/",
+            "name": "Michèle Grellier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0131952/",
+            "name": "René Camoin",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDc1YzAxMGItMWRlZi00MmE2LThkNmQtODk5ZDAwOTg3NzcyXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "French"
+        "Stars": [
+            "Louis Seigner",
+            "Georges Chamarat",
+            "Jean Piat"
+        ],
+        "Genres": [
+            "Comedy",
+            "Romance"
+        ],
+        "Writer": [
+            "Molière"
+        ],
+        "Runtime": [
+            "107 min"
+        ],
+        "Director": [
+            "Claude Dagues"
         ],
         "Release date": [
-            "July 14, 1959 (France)"
-        ],
-        "Official site": [
-            "madelen.ina.fr - complete film (in French) - https://madelen.ina.fr/programme/le-malade-imaginaire-2"
-        ],
-        "Country of origin": [
-            "France"
-        ],
-        "Production companies": [
-            "1ère chaîne ORTF",
-            "Comédie-Française"
+            "1959"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0596942/",
-            "name": "Molière"
+            "name": "Molière",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H47M",
-    "keywords": [
-        "three word title",
-        "comedie francaise troupe",
-        "17th century",
-        "hypochondriac",
-        "brother brother relationship"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0196837/",
-            "name": "Claude Dagues"
+            "name": "Claude Dagues",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1482178/",
@@ -72,7 +112,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1959-07-14",
+    "datePublished": "1959",
+    "original_title": "Le malade imaginaire",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-13T18:13:07"
+    "update_at": "2026-12-03T13:49:43"
 }

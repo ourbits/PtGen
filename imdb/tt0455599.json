@@ -4,69 +4,84 @@
     "name": "Liminality",
     "site": "imdb",
     "year": "2005",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1246238/",
-            "name": "Valentina de Angelis"
+            "name": "Valentina de Angelis",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000286/",
-            "name": "Stephen Baldwin"
+            "name": "Stephen Baldwin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1886524/",
-            "name": "Stella Maeve"
+            "name": "Stella Maeve",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0819725/",
+            "name": "Gary Springer",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Valentina de Angelis",
+            "Stephen Baldwin",
+            "Stella Maeve"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Jess Bond"
+        ],
+        "Runtime": [
+            "20 min"
+        ],
+        "Director": [
+            "Jess Bond"
         ],
         "Release date": [
-            "January 30, 2005 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "New York City, New York, USA"
-        ],
-        "Production company": [
-            "Mirror Cube Productions"
+            "2005"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1881997/",
-            "name": "Jess Bond"
+            "name": "Jess Bond",
+            "@type": "Person"
         }
     ],
     "duration": "PT20M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1881997/",
-            "name": "Jess Bond"
+            "name": "Jess Bond",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0455599/",
     "metascore": null,
-    "imdb_votes": 50,
+    "imdb_votes": 49,
     "popularity": 0,
-    "description": "Coming of age drama that explores the dynamics of a best friendship between two girls who are both struggling in their own ways with the insecurities of teenage life in New York City.",
-    "imdb_rating": "5.2/10 from 50 users",
+    "description": null,
+    "imdb_rating": "5.2/10 from 49 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2005-01-30",
+    "datePublished": "2005",
+    "original_title": "Liminality",
     "imdb_rating_average": 5.2,
-    "update_at": "2026-05-30T00:49:28"
+    "update_at": "2026-12-03T11:21:40"
 }

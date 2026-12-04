@@ -4,79 +4,94 @@
     "name": "Thirst",
     "site": "imdb",
     "year": "2017",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Drama",
-        "Family"
+        "Family",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0303088/",
-            "name": "Ross Gallo"
+            "name": "Ross Gallo",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5948854/",
-            "name": "Jessica Heller"
+            "name": "Jessica Heller",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0005239/",
-            "name": "Kel Mitchell"
+            "name": "Kel Mitchell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3940484/",
+            "name": "Jake Stormoen",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BN2VmMzQ4ODgtMzI4ZC00Y2FiLWI3YjgtM2Y3MDIwZGJmMmMwXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Ross Gallo",
+            "Jessica Heller",
+            "Kel Mitchell"
+        ],
+        "Genres": [
+            "Drama",
+            "Family",
+            "Short"
+        ],
+        "Writer": [
+            "Korstiaan Vandiver",
+            "Dwight Wilson II"
+        ],
+        "Runtime": [
+            "18 min"
+        ],
+        "Director": [
+            "Dwight Wilson II"
         ],
         "Release date": [
-            "January 19, 2017 (United States)"
-        ],
-        "Also known as": [
-            "Soif"
-        ],
-        "Official site": [
-            "Official site - http://www.innervisionfilms.com/"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production companies": [
-            "Blue Angel Entertainment",
-            "Innervision Filmworks"
+            "2017"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2569438/",
-            "name": "Korstiaan Vandiver"
+            "name": "Korstiaan Vandiver",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1599679/",
-            "name": "Dwight Wilson II"
+            "name": "Dwight Wilson II",
+            "@type": "Person"
         }
     ],
     "duration": "PT18M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1599679/",
-            "name": "Dwight Wilson II"
+            "name": "Dwight Wilson II",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt3188486/",
     "metascore": null,
-    "imdb_votes": 12,
+    "imdb_votes": 13,
     "popularity": 0,
-    "description": "A short-film, based on its original screenplay. It tells the story about a struggling French actress who encounters a unique guy, who ultimately saves her from going down the wrong path in life.",
-    "imdb_rating": "8.1/10 from 12 users",
+    "description": null,
+    "imdb_rating": "8.1/10 from 13 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2017-01-19",
+    "datePublished": "2017",
+    "original_title": "Thirst",
     "imdb_rating_average": 8.1,
-    "update_at": "2025-01-30T11:35:31"
+    "update_at": "2026-12-03T07:14:24"
 }
