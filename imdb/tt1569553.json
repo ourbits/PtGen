@@ -4,7 +4,7 @@
     "name": "With All Due Respect",
     "site": "imdb",
     "year": "2009",
-    "@type": "Movie",
+    "@type": "TVSpecial",
     "genre": [
         "News",
         "Talk-Show"
@@ -12,49 +12,81 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0026364/",
-            "name": "Anthony Anderson"
+            "name": "Anthony Anderson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0004725/",
-            "name": "Charles Barkley"
+            "name": "Charles Barkley",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0248594/",
-            "name": "Dennis Eckersley"
+            "name": "Dennis Eckersley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000490/",
+            "name": "Spike Lee",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1738583/",
+            "name": "Robin Meade",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0678799/",
+            "name": "Kyle Petty",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0832314/",
+            "name": "Eric Stonestreet",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Anthony Anderson",
+            "Charles Barkley",
+            "Dennis Eckersley"
+        ],
+        "Genres": [
+            "News",
+            "Talk-Show"
+        ],
+        "Writer": [
+            "Mike Leonardo"
+        ],
+        "Runtime": [
+            "60 min"
+        ],
+        "Director": [
+            "Steve Fiorello"
         ],
         "Release date": [
-            "December 20, 2009 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production companies": [
-            "Banks Applegate Media (BAM)",
-            "Turner Sports"
+            "2009"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0502837/",
-            "name": "Mike Leonardo"
+            "name": "Mike Leonardo",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H",
-    "keywords": [
-        "tv special"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3732313/",
-            "name": "Steve Fiorello"
+            "name": "Steve Fiorello",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1569553/",
@@ -65,7 +97,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2009-12-20",
+    "datePublished": "2009",
+    "original_title": "With All Due Respect",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-21T08:13:38"
+    "update_at": "2026-12-04T23:00:14"
 }

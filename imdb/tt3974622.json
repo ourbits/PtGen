@@ -4,74 +4,115 @@
     "name": "Silent Asylum",
     "site": "imdb",
     "year": "2013",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1301770/",
-            "name": "Joana Preiss"
+            "name": "Joana Preiss",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4724700/",
-            "name": "Shin-Hong Wang"
+            "name": "Shin-Hong Wang",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5374530/",
-            "name": "Ke-Xi Wu"
+            "name": "Ke-Xi Wu",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/osnNs4eviAYFAJHeTQifyxCMUgD.jpg",
     "details": {
-        "Release date": [
-            "July 14, 2013 (Taiwan)"
+        "Stars": [
+            "Joana Preiss",
+            "Shin-Hong Wang",
+            "Ke-Xi Wu"
         ],
-        "Also known as": [
-            "沉默庇護"
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Joana Preiss",
+            "Midi Z"
+        ],
+        "Runtime": [
+            "16 min"
+        ],
+        "Director": [
+            "Joana Preiss",
+            "Midi Z"
+        ],
+        "Language": [
+            "Burmese",
+            "Chinese",
+            "French"
+        ],
+        "Release date": [
+            "2013-07-14"
         ],
         "Country of origin": [
             "Taiwan"
         ],
-        "Production company": [
+        "Production companies": [
             "Taipei Film Commission"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1301770/",
-            "name": "Joana Preiss"
+            "name": "Joana Preiss",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4725010/",
-            "name": "Midi Z"
+            "name": "Midi Z",
+            "@type": "Person"
         }
     ],
     "duration": "PT16M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1301770/",
-            "name": "Joana Preiss"
+            "name": "Joana Preiss",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4725010/",
-            "name": "Midi Z"
+            "name": "Midi Z",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt3974622/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "An empty apartment in Taipei, many residents have moved out already. A group of Burmese refugees are trapped inside. A documentary director from France is filming these refugees who recounting their experiences and suffering.",
+    "description": "A film director interviews Burmese refugees about their experiences encountering oppression and cruelty in their homeland, and reads aloud poetry about the destruction of Hiroshima by atomic bomb.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2014-06-29",
+            "country": "France"
+        },
+        {
+            "date": "2015-01-24",
+            "country": "Hong Kong SAR China"
+        },
+        {
+            "date": "2013-07-14",
+            "country": "Taiwan"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2013-07-14",
+    "original_title": "Silent Asylum",
     "imdb_rating_average": 0,
-    "update_at": "2026-05-24T10:28:22"
+    "update_at": "2026-12-04T15:21:10"
 }

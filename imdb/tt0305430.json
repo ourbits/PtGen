@@ -4,7 +4,7 @@
     "name": "Dick Whittington",
     "site": "imdb",
     "year": "2002",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Family",
@@ -13,65 +13,117 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0057360/",
-            "name": "Amanda Barrie"
+            "name": "Amanda Barrie",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0080276/",
-            "name": "Sanjeev Bhaskar"
+            "name": "Sanjeev Bhaskar",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0084107/",
-            "name": "Kevin Bishop"
+            "name": "Kevin Bishop",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0165138/",
+            "name": "Julian Clary",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0271676/",
+            "name": "Vanessa Feltz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0281424/",
+            "name": "James Fleet",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0384314/",
+            "name": "Harry Hill",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1056947/",
+            "name": "Lee Mack",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0581615/",
+            "name": "Paul Merton",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0639854/",
+            "name": "Tina O'Brien",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BODM2NDgxNzAtZjViMC00ZGNjLTk5MmMtOGY2ZTgwODRjODMxXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/irkRRaCGBzajKRzWZb4NoQTyZK8.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Amanda Barrie",
+            "Sanjeev Bhaskar",
+            "Kevin Bishop"
+        ],
+        "Genres": [
+            "Comedy",
+            "Family",
+            "Fantasy"
+        ],
+        "Writer": [
+            "Simon Nye"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Geoff Posner"
         ],
         "Release date": [
-            "January 1, 2002 (United Kingdom)"
-        ],
-        "Also known as": [
-            "ITV Pantomime: Dick Whittington"
-        ],
-        "Country of origin": [
-            "United Kingdom"
-        ],
-        "Filming locations": [
-            "Wimbledon Theatre, London, England, UK"
-        ],
-        "Production company": [
-            "Pozzitive Productions"
+            "2002-01-01"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0638586/",
-            "name": "Simon Nye"
+            "name": "Simon Nye",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
     "keywords": [
-        "character name in title"
+        "pantomime",
+        "comic pantomime"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0692714/",
-            "name": "Geoff Posner"
+            "name": "Geoff Posner",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0305430/",
     "metascore": null,
-    "imdb_votes": 59,
+    "imdb_votes": 66,
     "popularity": 0,
     "description": "An adaptation of the folktale about a lonely boy, his beloved cat, and the hard decisions that come with their adventures.",
-    "imdb_rating": "7.9/10 from 59 users",
-    "release_date": [],
+    "imdb_rating": "7.7/10 from 66 users",
+    "release_date": [
+        {
+            "date": "2002-01-01",
+            "country": "United Kingdom"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2002-01-01",
-    "imdb_rating_average": 7.9,
-    "update_at": "2025-06-08T17:43:15"
+    "original_title": "Dick Whittington",
+    "imdb_rating_average": 7.7,
+    "update_at": "2026-12-04T23:56:14"
 }

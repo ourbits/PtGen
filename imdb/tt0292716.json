@@ -4,68 +4,102 @@
     "name": "To Have and to Hold",
     "site": "imdb",
     "year": "2001",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Horror"
+        "Horror",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0521443/",
-            "name": "Susanne Lothar"
+            "name": "Susanne Lothar",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0203887/",
-            "name": "Paul Davies"
+            "name": "Paul Davies",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0101743/",
-            "name": "David Boyd"
+            "name": "David Boyd",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1194571/",
+            "name": "Marc Galanti",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjY4MjZjODUtYTNkZS00ZDRkLWEzNzUtNWU0ZjA3ZGEzMTQxXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/afrCZ9AMRcsaehcYAArItoGUNcg.jpg",
     "details": {
-        "Languages": [
+        "Stars": [
+            "Susanne Lothar",
+            "Paul Davies",
+            "David Boyd"
+        ],
+        "Genres": [
+            "Horror",
+            "Short"
+        ],
+        "Writer": [
+            "John Hardwick"
+        ],
+        "Runtime": [
+            "13 min"
+        ],
+        "Director": [
+            "John Hardwick"
+        ],
+        "Language": [
             "English",
             "German"
         ],
         "Release date": [
-            "July 21, 2001 (Germany)"
+            "2001-07-21"
         ],
         "Country of origin": [
             "United Kingdom"
         ]
     },
-    "reviews": 5,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1034628/",
-            "name": "John Hardwick"
+            "name": "John Hardwick",
+            "@type": "Person"
         }
     ],
     "duration": "PT13M",
     "keywords": [
-        "car",
+        "forest",
         "car accident",
-        "corpse",
-        "forest"
+        "corpse"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1034628/",
-            "name": "John Hardwick"
+            "name": "John Hardwick",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0292716/",
     "metascore": null,
-    "imdb_votes": 68,
+    "imdb_votes": 69,
     "popularity": 0,
     "description": "After a car accident a woman finds herself deep in the woods with her dead stiff friend still holding her hand.",
-    "imdb_rating": "7/10 from 68 users",
-    "release_date": [],
+    "imdb_rating": "7.0/10 from 69 users",
+    "release_date": [
+        {
+            "date": "2001-07-21",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2001-07-21",
-    "imdb_rating_average": 7,
-    "update_at": "2025-08-24T17:21:20"
+    "original_title": "To Have and to Hold",
+    "imdb_rating_average": 7.0,
+    "update_at": "2026-12-04T16:28:32"
 }

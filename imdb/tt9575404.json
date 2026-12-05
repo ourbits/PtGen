@@ -6,52 +6,77 @@
     "year": "2019",
     "@type": "TVEpisode",
     "genre": [
-        "Documentary",
         "Biography",
+        "Documentary",
         "History"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1326945/",
-            "name": "Henry Louis Gates Jr."
+            "name": "Henry Louis Gates Jr.",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0552333/",
-            "name": "George R.R. Martin"
+            "name": "George R.R. Martin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0601012/",
-            "name": "CeCe Moore"
+            "name": "CeCe Moore",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1676221/",
+            "name": "Andy Samberg",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYjY1MWY0NzEtZWY1Mi00MWEyLTgwZTItOTRhNzQ2OTExNWM3XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
+        "Stars": [
+            "Henry Louis Gates Jr.",
+            "George R.R. Martin",
+            "CeCe Moore"
+        ],
+        "Genres": [
+            "Biography",
+            "Documentary",
+            "History"
+        ],
+        "Runtime": [
+            "52 min"
+        ],
+        "Director": [
+            "Sabin Streeter"
+        ],
         "Release date": [
-            "January 8, 2019 (United States)"
+            "2019"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT52M",
-    "keywords": [
-        "family secret",
-        "unsolved mystery"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0834127/",
-            "name": "Sabin Streeter"
+            "name": "Sabin Streeter",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt9575404/",
     "metascore": null,
-    "imdb_votes": 66,
+    "imdb_votes": 72,
     "popularity": 0,
-    "description": "Henry Louis Gates, Jr. and his team use both DNA testing and detective work to uncover the history of a grandparent line and try to find missing relatives for actor Andy Samberg and author George R. R. Martin.",
-    "imdb_rating": "8.2/10 from 66 users",
+    "description": null,
+    "imdb_rating": "8.0/10 from 72 users",
     "release_date": [],
-    "contentRating": "TV-PG",
-    "datePublished": "2019-01-08",
-    "imdb_rating_average": 8.2,
-    "update_at": "2025-08-25T18:00:29"
+    "contentRating": null,
+    "datePublished": "2019",
+    "original_title": "Grandparents and Other Strangers",
+    "imdb_rating_average": 8.0,
+    "update_at": "2026-12-04T23:00:23"
 }

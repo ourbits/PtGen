@@ -4,7 +4,7 @@
     "name": "True Love",
     "site": "imdb",
     "year": "1996",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Drama",
@@ -13,48 +13,97 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0942038/",
-            "name": "Emma Wray"
+            "name": "Emma Wray",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0388061/",
-            "name": "Douglas Hodge"
+            "name": "Douglas Hodge",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0322562/",
-            "name": "Philip Glenister"
+            "name": "Philip Glenister",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0623236/",
+            "name": "Nisha Nayar",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0359710/",
+            "name": "Scott Handy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0428723/",
+            "name": "Maggie Jones",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0247232/",
+            "name": "Elizabeth Earl",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0574678/",
+            "name": "Hannah McVeigh",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0466447/",
+            "name": "Victoria Korner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0228960/",
+            "name": "Richard Dixon",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Emma Wray",
+            "Douglas Hodge",
+            "Philip Glenister"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama",
+            "Family"
+        ],
+        "Writer": [
+            "Simon Nye"
+        ],
+        "Runtime": [
+            "60 min"
+        ],
+        "Director": [
+            "Simon Massey"
         ],
         "Release date": [
-            "February 24, 1996 (United Kingdom)"
-        ],
-        "Country of origin": [
-            "United Kingdom"
-        ],
-        "Production company": [
-            "Granada Television"
+            "1996"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0638586/",
-            "name": "Simon Nye"
+            "name": "Simon Nye",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0557345/",
-            "name": "Simon Massey"
+            "name": "Simon Massey",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0124910/",
@@ -65,7 +114,8 @@
     "imdb_rating": "7.1/10 from 12 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1996-02-24",
+    "datePublished": "1996",
+    "original_title": "True Love",
     "imdb_rating_average": 7.1,
-    "update_at": "2025-04-23T13:34:36"
+    "update_at": "2026-12-04T11:35:25"
 }

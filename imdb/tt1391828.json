@@ -4,78 +4,128 @@
     "name": "My Genie",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Comedy"
+        "Comedy",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0104043/",
-            "name": "Michael Brainard"
+            "name": "Michael Brainard",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3361217/",
-            "name": "Breje"
+            "name": "Breje",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2792635/",
-            "name": "Hailee Denham"
+            "name": "Hailee Denham",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0329538/",
+            "name": "Raven Goodwin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3072147/",
+            "name": "Avi Horowitz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0416177/",
+            "name": "A.J. Jamal",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2640355/",
+            "name": "Vanessa Morman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2640355/",
+            "name": "Vanessa Morman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2382174/",
+            "name": "Clifton Morris",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2193008/",
+            "name": "Sydney Park",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Michael Brainard",
+            "Breje",
+            "Hailee Denham"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Dawn Carter",
+            "Alton Glass"
+        ],
+        "Runtime": [
+            "18 min"
+        ],
+        "Director": [
+            "Dawn Carter",
+            "Alton Glass"
         ],
         "Release date": [
-            "September 15, 2008 (United States)"
-        ],
-        "Also known as": [
-            "Oh My Genie!"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Donlyn Enterprises"
+            "2008"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2095570/",
-            "name": "Dawn Carter"
+            "name": "Dawn Carter",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1519280/",
-            "name": "Alton Glass"
+            "name": "Alton Glass",
+            "@type": "Person"
         }
     ],
     "duration": "PT18M",
-    "keywords": [
-        "genie"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2095570/",
-            "name": "Dawn Carter"
+            "name": "Dawn Carter",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1519280/",
-            "name": "Alton Glass"
+            "name": "Alton Glass",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1391828/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Three young kids play on the beach in Southern California, and stumble across a mysterious bottle. Princess &quot;Princene&quot; Gingi (a 15 year old mischievous Genie) appears whose goal is to grant wishes that amuse herself and reeks havo...",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2008-09-15",
+    "datePublished": "2008",
+    "original_title": "My Genie",
     "imdb_rating_average": 0,
-    "update_at": "2026-03-18T14:35:24"
+    "update_at": "2026-12-04T22:49:06"
 }

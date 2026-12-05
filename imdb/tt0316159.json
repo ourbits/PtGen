@@ -5,64 +5,91 @@
     "site": "imdb",
     "year": "2002",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0154935/",
-            "name": "Stephanie Cheeva"
+            "name": "Stephanie Cheeva",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0739115/",
-            "name": "John Romualdi"
+            "name": "John Romualdi",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm10377202/",
-            "name": "Stephen W. Bowen"
+            "name": "Stephen W. Bowen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2074315/",
+            "name": "Vince Cefalu",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0577668/",
+            "name": "Lilly Melgar",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1046890/",
+            "name": "Chadd Stoops",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTIyOTUzOTMxNF5BMl5BanBnXkFtZTcwOTE4MTgyMQ@@._V1_.jpg",
+    "critic": 0,
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Stephanie Cheeva",
+            "John Romualdi",
+            "Stephen W. Bowen"
+        ],
+        "Writer": [
+            "Kimba Henderson",
+            "Lance Tracy"
+        ],
+        "Director": [
+            "Lance Tracy"
         ],
         "Release date": [
-            "March 1, 2002 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
+            "2002"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1165112/",
-            "name": "Kimba Henderson"
+            "name": "Kimba Henderson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0870538/",
-            "name": "Lance Tracy"
+            "name": "Lance Tracy",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0870538/",
-            "name": "Lance Tracy"
+            "name": "Lance Tracy",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0316159/",
     "metascore": null,
-    "imdb_votes": 20,
+    "imdb_votes": 22,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "6.5/10 from 20 users",
+    "imdb_rating": "6.5/10 from 22 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2002-03-01",
+    "datePublished": "2002",
+    "original_title": "Last Call",
     "imdb_rating_average": 6.5,
-    "update_at": "2025-09-06T12:21:26"
+    "update_at": "2026-12-04T05:07:06"
 }

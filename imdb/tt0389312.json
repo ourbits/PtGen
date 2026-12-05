@@ -4,54 +4,105 @@
     "name": "Recipe for Disaster",
     "site": "imdb",
     "year": "2003",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Action"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0116318/",
-            "name": "Terry Brunk"
+            "name": "Terry Brunk",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0143585/",
-            "name": "David Cash"
+            "name": "David Cash",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0285556/",
-            "name": "Crowbar"
-        }
-    ],
-    "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOWYwMTYxMDMtMzBiYS00YTk0LTgxMDItOTgxOTgxYTQzMDgzXkEyXkFqcGc@._V1_.jpg",
-    "details": {
-        "Language": [
-            "English"
-        ],
-        "Release date": [
-            "August 19, 2003 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ]
-    },
-    "reviews": 0,
-    "duration": "PT2H",
-    "keywords": [
-        ""
-    ],
-    "directors": [
+            "name": "Crowbar",
+            "@type": "Person"
+        },
         {
-            "url": "https://www.imdb.com/name/nm1502093/",
-            "name": "Tod Gordon"
+            "url": "https://www.imdb.com/name/nm0244094/",
+            "name": "Mike Durham",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0298750/",
+            "name": "Terry Funk",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0738423/",
-            "name": "Brian Heffron"
+            "name": "Brian Heffron",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0506610/",
+            "name": "Scott Levy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0678815/",
+            "name": "Ted Petty",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0820580/",
-            "name": "Jasmin St. Claire"
+            "name": "Jasmin St. Claire",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0910464/",
+            "name": "Sean Waltman",
+            "@type": "Person"
+        }
+    ],
+    "critic": 0,
+    "poster": null,
+    "details": {
+        "Stars": [
+            "Terry Brunk",
+            "David Cash",
+            "Crowbar"
+        ],
+        "Genres": [
+            "Action"
+        ],
+        "Runtime": [
+            "120 min"
+        ],
+        "Director": [
+            "Tod Gordon",
+            "Brian Heffron",
+            "Jasmin St. Claire"
+        ],
+        "Release date": [
+            "2003"
+        ]
+    },
+    "reviews": 0,
+    "tagline": null,
+    "creators": [],
+    "duration": "PT2H",
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm1502093/",
+            "name": "Tod Gordon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0738423/",
+            "name": "Brian Heffron",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0820580/",
+            "name": "Jasmin St. Claire",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0389312/",
@@ -62,7 +113,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2003-08-19",
+    "datePublished": "2003",
+    "original_title": "Recipe for Disaster",
     "imdb_rating_average": 0,
-    "update_at": "2026-05-03T08:49:18"
+    "update_at": "2026-12-04T22:42:08"
 }

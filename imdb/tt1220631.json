@@ -4,59 +4,108 @@
     "name": "Little Miss Perkins",
     "site": "imdb",
     "year": "1982",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0048468/",
-            "name": "George Baker"
+            "name": "George Baker",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0101175/",
-            "name": "Judi Bowker"
+            "name": "Judi Bowker",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0141997/",
-            "name": "Anna Carteret"
+            "name": "Anna Carteret",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0277410/",
+            "name": "Felicity Finch",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0341720/",
+            "name": "Mary Griffiths",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0414544/",
+            "name": "Martin Jacobs",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0713561/",
+            "name": "Diana Rayworth",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0789656/",
+            "name": "Christine Shaw",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0792451/",
+            "name": "Geraldine Sherman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0831006/",
+            "name": "Malcolm Stoddard",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "George Baker",
+            "Judi Bowker",
+            "Anna Carteret"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Penelope Mortimer",
+            "Fay Weldon"
+        ],
+        "Runtime": [
+            "60 min"
+        ],
+        "Director": [
+            "Philip Casson"
         ],
         "Release date": [
-            "January 3, 1982 (United Kingdom)"
-        ],
-        "Country of origin": [
-            "United Kingdom"
-        ],
-        "Production company": [
-            "London Weekend Television (LWT)"
+            "1982"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0607890/",
-            "name": "Penelope Mortimer"
+            "name": "Penelope Mortimer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0919720/",
-            "name": "Fay Weldon"
+            "name": "Fay Weldon",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0144353/",
-            "name": "Philip Casson"
+            "name": "Philip Casson",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1220631/",
@@ -67,7 +116,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1982-01-03",
+    "datePublished": "1982",
+    "original_title": "Little Miss Perkins",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-18T18:36:23"
+    "update_at": "2026-12-04T13:35:07"
 }

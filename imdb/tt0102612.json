@@ -4,66 +4,125 @@
     "name": "Our Shining Moment",
     "site": "imdb",
     "year": "1991",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0681882/",
-            "name": "Cindy Pickett"
+            "name": "Cindy Pickett",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0301178/",
-            "name": "Max Gail"
+            "name": "Max Gail",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000970/",
-            "name": "Jonathan Brandis"
+            "name": "Jonathan Brandis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001293/",
+            "name": "Seth Green",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0690282/",
+            "name": "LuAnne Ponce",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000747/",
+            "name": "Don Ameche",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0506613/",
+            "name": "Shawn Levy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0052285/",
+            "name": "Sonia Banman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0085312/",
+            "name": "Jack Black",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0120915/",
+            "name": "Alec Burden",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Cindy Pickett",
+            "Max Gail",
+            "Jonathan Brandis"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Patrick Hasburgh"
+        ],
+        "Runtime": [
+            "60 min"
+        ],
+        "Director": [
+            "Mark Tinker"
         ],
         "Release date": [
-            "June 2, 1991 (United States)"
+            "1991-06-02"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Vancouver, British Columbia, Canada"
+        "Production companies": [
+            "Touchstone Television"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0367895/",
-            "name": "Patrick Hasburgh"
+            "name": "Patrick Hasburgh",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0863990/",
-            "name": "Mark Tinker"
+            "name": "Mark Tinker",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0102612/",
     "metascore": null,
-    "imdb_votes": 55,
+    "imdb_votes": 60,
     "popularity": 0,
-    "description": "A bittersweet look at life in Middle America in 1963 as seen through the experiences of the McGuire family. This was a pilot which was not picked up as a TV-series.",
-    "imdb_rating": "5.4/10 from 55 users",
-    "release_date": [],
+    "description": "A bittersweet look at life in Middle America in 1963 as seen through the experiences of the McGuire family.",
+    "imdb_rating": "5.2/10 from 60 users",
+    "release_date": [
+        {
+            "date": "1991-06-02",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1991-06-02",
-    "imdb_rating_average": 5.4,
-    "update_at": "2025-02-11T11:27:31"
+    "original_title": "Our Shining Moment",
+    "imdb_rating_average": 5.2,
+    "update_at": "2026-12-04T13:28:08"
 }

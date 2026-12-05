@@ -4,63 +4,106 @@
     "name": "Halfway to Heaven",
     "site": "imdb",
     "year": "1944",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Comedy",
-        "Music"
+        "Music",
+        "Romance"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0426708/",
-            "name": "Johnny Johnston"
+            "name": "Johnny Johnston",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0722384/",
-            "name": "Betty Jane Rhodes"
+            "name": "Betty Jane Rhodes",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0642679/",
-            "name": "Oscar O&apos;Shea"
+            "name": "Oscar O'Shea",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2066604/",
+            "name": "Ray Riggs",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1935139/",
+            "name": "The Copelands",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2069840/",
+            "name": "Anna Copeland",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2070068/",
+            "name": "Betty Copeland",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2063762/",
+            "name": "Donna Copeland",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0178647/",
+            "name": "Ray Copeland",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0426250/",
+            "name": "Stan Johnson",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Johnny Johnston",
+            "Betty Jane Rhodes",
+            "Oscar O'Shea"
+        ],
+        "Genres": [
+            "Comedy",
+            "Music",
+            "Romance"
+        ],
+        "Writer": [
+            "Robert Stephen Brode"
+        ],
+        "Runtime": [
+            "19 min"
+        ],
+        "Director": [
+            "Noel Madison"
         ],
         "Release date": [
-            "August 25, 1944 (United States)"
-        ],
-        "Also known as": [
-            "Musical Parade (1943-1944 season) #6: Halfway to Heaven"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Paramount Studios - 5555 Melrose Avenue, Hollywood, Los Angeles, California, USA"
-        ],
-        "Production company": [
-            "Paramount Pictures"
+            "1944"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0110782/",
-            "name": "Robert Stephen Brode"
+            "name": "Robert Stephen Brode",
+            "@type": "Person"
         }
     ],
     "duration": "PT19M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0535006/",
-            "name": "Noel Madison"
+            "name": "Noel Madison",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0405002/",
@@ -70,8 +113,9 @@
     "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
-    "contentRating": "Approved",
-    "datePublished": "1944-08-25",
+    "contentRating": null,
+    "datePublished": "1944",
+    "original_title": "Halfway to Heaven",
     "imdb_rating_average": 0,
-    "update_at": "2025-05-23T22:33:35"
+    "update_at": "2026-12-04T21:21:13"
 }

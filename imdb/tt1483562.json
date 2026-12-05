@@ -4,62 +4,77 @@
     "name": "Maso",
     "site": "imdb",
     "year": "2009",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3557859/",
-            "name": "Gaby Fragnaud"
+            "name": "Gaby Fragnaud",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3341915/",
-            "name": "Clara Symchowicz"
+            "name": "Clara Symchowicz",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3456221/",
-            "name": "Mathieu Barbet"
+            "name": "Mathieu Barbet",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3557928/",
+            "name": "Hadrien Nabad",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6945658/",
+            "name": "Eddy Frogeais",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYTcxODQ5YmUtNTEwZS00YzFiLTgwNTQtYmI1YTM4ZTAyYmY2XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "French"
+        "Stars": [
+            "Gaby Fragnaud",
+            "Clara Symchowicz",
+            "Mathieu Barbet"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Rodolphe Tissot"
+        ],
+        "Runtime": [
+            "28 min"
+        ],
+        "Director": [
+            "Rodolphe Tissot"
         ],
         "Release date": [
-            "April 11, 2009 (France)"
-        ],
-        "Official site": [
-            "Official site - http://www.lunaprod.fr/films/265"
-        ],
-        "Country of origin": [
-            "France"
-        ],
-        "Filming locations": [
-            "Brittany, France"
-        ],
-        "Production company": [
-            "La Luna Productions"
+            "2009-04-11"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0864418/",
-            "name": "Rodolphe Tissot"
+            "name": "Rodolphe Tissot",
+            "@type": "Person"
         }
     ],
     "duration": "PT28M",
-    "keywords": [
-        "coming of age",
-        "psychiatry"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0864418/",
-            "name": "Rodolphe Tissot"
+            "name": "Rodolphe Tissot",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1483562/",
@@ -68,9 +83,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "7.1/10 from 11 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2009-04-11",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2009-04-11",
+    "original_title": "Maso",
     "imdb_rating_average": 7.1,
-    "update_at": "2025-08-16T16:39:38"
+    "update_at": "2026-12-04T03:35:09"
 }

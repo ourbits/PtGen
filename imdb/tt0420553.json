@@ -4,71 +4,97 @@
     "name": "The Circus",
     "site": "imdb",
     "year": "1990",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Family"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0410347/",
-            "name": "Bill Irwin"
+            "name": "Bill Irwin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0410347/",
+            "name": "Bill Irwin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0826523/",
-            "name": "Helen Stenborg"
+            "name": "Helen Stenborg",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Bill Irwin",
+            "Bill Irwin",
+            "Helen Stenborg"
+        ],
+        "Genres": [
+            "Family"
+        ],
+        "Writer": [
+            "Ken Harrison",
+            "Jordan Pecile",
+            "Katherine Anne Porter"
+        ],
+        "Runtime": [
+            "22 min"
+        ],
+        "Director": [
+            "Ken Harrison",
+            "Calvin Skaggs"
         ],
         "Release date": [
-            "May 1, 1990 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
+            "1990"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1093781/",
-            "name": "Ken Harrison"
+            "name": "Ken Harrison",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1017133/",
-            "name": "Jordan Pecile"
+            "name": "Jordan Pecile",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0692188/",
-            "name": "Katherine Anne Porter"
+            "name": "Katherine Anne Porter",
+            "@type": "Person"
         }
     ],
     "duration": "PT22M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1093781/",
-            "name": "Ken Harrison"
+            "name": "Ken Harrison",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0803761/",
-            "name": "Calvin Skaggs"
+            "name": "Calvin Skaggs",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0420553/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Adaptation of Katherine Anne Porter short story.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1990-05-01",
+    "datePublished": "1990",
+    "original_title": "The Circus",
     "imdb_rating_average": 0,
-    "update_at": "2025-03-30T15:13:39"
+    "update_at": "2026-12-04T20:56:06"
 }

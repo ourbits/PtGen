@@ -4,32 +4,93 @@
     "name": "Ritter napja",
     "site": "imdb",
     "year": "2005",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Crime",
         "Drama"
     ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm8836026/",
+            "name": "György Benyó",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0299715/",
+            "name": "László Földi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0394740/",
+            "name": "Péter Horkay",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1685963/",
+            "name": "Ferenc Horváth",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0961550/",
+            "name": "Gerda Pikali",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm17683504/",
+            "name": "Béla Szalay",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm17683503/",
+            "name": "Lóránt Thuróczy",
+            "@type": "Person"
+        }
+    ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Hungarian"
+        "Stars": [
+            "György Benyó",
+            "László Földi",
+            "Péter Horkay"
+        ],
+        "Genres": [
+            "Crime",
+            "Drama"
+        ],
+        "Writer": [
+            "István Kalász",
+            "Szilveszter Siklósi"
+        ],
+        "Director": [
+            "Szilveszter Siklósi"
         ],
         "Release date": [
-            "July 9, 2005 (Hungary)"
-        ],
-        "Country of origin": [
-            "Hungary"
-        ],
-        "Production company": [
-            "Super Plan Film"
+            "2005"
         ]
     },
     "reviews": 0,
-    "creators": [],
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm1976711/",
+            "name": "István Kalász",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0797731/",
+            "name": "Szilveszter Siklósi",
+            "@type": "Person"
+        }
+    ],
     "duration": null,
-    "keywords": [
-        "bank robbery"
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0797731/",
+            "name": "Szilveszter Siklósi",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0405277/",
     "metascore": null,
@@ -39,7 +100,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2005-07-09",
+    "datePublished": "2005",
+    "original_title": "Ritter napja",
     "imdb_rating_average": 0,
-    "update_at": "2025-11-29T20:40:23"
+    "update_at": "2026-12-05T00:35:05"
 }

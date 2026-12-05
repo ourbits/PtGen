@@ -4,54 +4,150 @@
     "name": "Descending Angel",
     "site": "imdb",
     "year": "1990",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Thriller",
         "War"
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOGQyNjJjZGEtNDUxMC00ZGQ5LThiYmQtMWI3NzdkMGFkNjYxXkEyXkFqcGc@._V1_.jpg",
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0001715/",
+            "name": "George C. Scott",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000178/",
+            "name": "Diane Lane",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000616/",
+            "name": "Eric Roberts",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0546797/",
+            "name": "Mark Margolis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0749490/",
+            "name": "Vyto Ruginis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0032628/",
+            "name": "Amy Aquino",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0420898/",
+            "name": "Ken Jenkins",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0712341/",
+            "name": "Elsa Raven",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0420955/",
+            "name": "Richard Jenkins",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0747962/",
+            "name": "Jan Rubes",
+            "@type": "Person"
+        }
+    ],
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/3mD8NkRnLEDmS4jZSK5VD5uqNHf.jpg",
     "details": {
+        "Stars": [
+            "George C. Scott",
+            "Diane Lane",
+            "Eric Roberts"
+        ],
+        "Genres": [
+            "Drama",
+            "Thriller",
+            "War"
+        ],
+        "Writer": [
+            "Robert J. Siegel",
+            "Grace Woodard",
+            "Alan Sharp"
+        ],
+        "Runtime": [
+            "98 min"
+        ],
+        "Director": [
+            "Jeremy Kagan"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "November 25, 1990 (United States)"
+            "1990-11-25"
         ],
-        "Also known as": [
-            "Blutiger Engel"
-        ],
-        "Filming locations": [
-            "952 Green Valley Crescent, Ottawa, Ontario, Canada"
-        ],
-        "Production company": [
-            "Home Box Office (HBO)"
-        ],
-        "Countries of origin": [
-            "Canada",
+        "Country of origin": [
             "United States"
+        ],
+        "Production companies": [
+            "HBO Films"
         ]
     },
-    "reviews": 10,
-    "creators": [],
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0790957/",
+            "name": "Robert J. Siegel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0940138/",
+            "name": "Grace Woodard",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0788991/",
+            "name": "Alan Sharp",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT1H38M",
     "keywords": [
-        "father in law son in law relationship",
-        "world war two",
-        "nazi war criminal",
-        "nazi collaborator",
-        "nazi salute"
+        "nazi"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0434571/",
+            "name": "Jeremy Kagan",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0099405/",
     "metascore": null,
-    "imdb_votes": 461,
+    "imdb_votes": 487,
     "popularity": 0,
     "description": "A recently engaged man getting to know his future father-in-law better unearths clues that the man may have been a Nazi collaborator and a mass murderer.",
-    "imdb_rating": "5.9/10 from 461 users",
-    "release_date": [],
-    "contentRating": "R",
+    "imdb_rating": "6.0/10 from 487 users",
+    "release_date": [
+        {
+            "date": "1992-04-10",
+            "country": "Germany"
+        },
+        {
+            "date": "1990-11-25",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1990-11-25",
-    "imdb_rating_average": 5.9,
-    "update_at": "2025-10-28T06:52:46"
+    "original_title": "Descending Angel",
+    "imdb_rating_average": 6.0,
+    "update_at": "2026-12-04T09:14:16"
 }

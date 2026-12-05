@@ -5,66 +5,124 @@
     "site": "imdb",
     "year": "1962",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Drama"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0597192/",
-            "name": "Tibor Molnár"
+            "name": "Tibor Molnár",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0699646/",
-            "name": "Irén Psota"
+            "name": "Irén Psota",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0890756/",
-            "name": "Éva Vass"
+            "name": "Éva Vass",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0457340/",
+            "name": "Gábor Kiss",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0081976/",
+            "name": "József Bihari",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0867910/",
+            "name": "Géza Tordy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0223455/",
+            "name": "Sándor Deák",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0395787/",
+            "name": "Gyula Horváth",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0091959/",
+            "name": "Vera Bogáthy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1785196/",
+            "name": "Eszter Felkay",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDYwMmVlNWItNWI1OS00ODYzLTk0YjEtNmQzZWE1MjUwYTgzXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/eublbhOm9SJAiyfnl4TKSc1jGMv.jpg",
     "details": {
+        "Stars": [
+            "Tibor Molnár",
+            "Irén Psota",
+            "Éva Vass"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Lajos H. Barta"
+        ],
+        "Runtime": [
+            "99 min"
+        ],
+        "Director": [
+            "László Nádasy"
+        ],
         "Language": [
             "Hungarian"
         ],
         "Release date": [
-            "October 11, 1962 (Hungary)"
-        ],
-        "Also known as": [
-            "Varastettu onni"
+            "1962-01-01"
         ],
         "Country of origin": [
             "Hungary"
-        ],
-        "Production company": [
-            "Hunnia Filmstúdió"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1523374/",
-            "name": "Lajos H. Barta"
+            "name": "Lajos H. Barta",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H39M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0638952/",
-            "name": "László Nádasy"
+            "name": "László Nádasy",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0056198/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": null,
+    "description": "Sándor is loved by his wife, but they cannot have children. He is already tired of his marriage.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1962-01-01",
+            "country": "Hungary"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1962-10-11",
+    "datePublished": "1962-01-01",
+    "original_title": "Lopott boldogság",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-06T22:42:34"
+    "update_at": "2026-12-04T08:28:29"
 }
