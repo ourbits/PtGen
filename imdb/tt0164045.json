@@ -3,65 +3,101 @@
     "sid": "tt0164045",
     "name": "Happenstance",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1997",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Comedy",
-        "Romance"
+        "Romance",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0322237/",
-            "name": "Douglas Glazer"
+            "name": "Douglas Glazer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0412238/",
-            "name": "Terri Ivens"
+            "name": "Terri Ivens",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0518718/",
-            "name": "Jeremy London"
+            "name": "Jeremy London",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001694/",
+            "name": "Meredith Salenger",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2111364/",
+            "name": "Irving Sand",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0938495/",
+            "name": "Jason Wolk",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0948813/",
+            "name": "Wayne Thomas Yorke",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Douglas Glazer",
+            "Terri Ivens",
+            "Jeremy London"
+        ],
+        "Genres": [
+            "Comedy",
+            "Romance",
+            "Short"
+        ],
+        "Writer": [
+            "Brad Carlson",
+            "Eddie Schmidt"
+        ],
+        "Director": [
+            "Brad Carlson",
+            "Eddie Schmidt"
         ],
         "Release date": [
-            "April 1997 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Dayjob Films"
+            "1997"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0137868/",
-            "name": "Brad Carlson"
+            "name": "Brad Carlson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0772907/",
-            "name": "Eddie Schmidt"
+            "name": "Eddie Schmidt",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0137868/",
-            "name": "Brad Carlson"
+            "name": "Brad Carlson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0772907/",
-            "name": "Eddie Schmidt"
+            "name": "Eddie Schmidt",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0164045/",
@@ -72,7 +108,8 @@
     "imdb_rating": "7.2/10 from 61 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1997",
+    "original_title": "Happenstance",
     "imdb_rating_average": 7.2,
-    "update_at": "2025-06-11T02:22:58"
+    "update_at": "2026-12-05T06:56:27"
 }

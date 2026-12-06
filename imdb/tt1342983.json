@@ -4,54 +4,67 @@
     "name": "The Brain",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0860121/",
-            "name": "Erik Thompson"
+            "name": "Erik Thompson",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTk4NzU2NTcwOV5BMl5BanBnXkFtZTcwMDQyNzMzMg@@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/njpxkMiwL83r9HIfYs5zhZdu7EH.jpg",
     "details": {
+        "Stars": [
+            "Erik Thompson"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "November 10, 2008 (United States)"
-        ],
-        "Also known as": [
-            "O engefalos"
+            "2008-11-10"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
-            "Darlow Smithson Productions"
+        "Production companies": [
+            "DSP"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT1H30M",
     "keywords": [
-        "two word title",
-        "brain",
-        "scientist",
-        "educational",
-        "neurosurgery"
+        "biology",
+        "anatomy",
+        "neurology"
     ],
+    "directors": [],
     "imdb_link": "https://www.imdb.com/title/tt1342983/",
     "metascore": null,
     "imdb_votes": 79,
     "popularity": 0,
-    "description": "Scientists are only now beginning to understand the most complex machine in the known universe - the brain. Go on a voyage of discovery into the evolutionary history of our last biological frontier. From early civilizations&apos; attem...",
-    "imdb_rating": "7/10 from 79 users",
-    "release_date": [],
-    "contentRating": null,
+    "description": "THE BRAIN is an astonishing voyage of discovery into our last biological frontier. Although today s computers can make calculations in one-100th of a second and technology can transport us outside the bonds of Earth, only now are we beginning to understand the most complex machine in the universe. Using simple analogies, real-life case studies, and state-of-the-art CGI, this special shows how the brain works, explains the frequent battle between instinct and reason, and unravels the mysteries of memory and decision-making. It takes us inside the mind of a soldier under fire to see how decisions are made in extreme situations, examines how an autistic person like Rain Man develops remarkable skills, and takes on the age-old question of what makes one person good and another evil. Research is rushing forward. We’ve learned more about the workings of the brain in the last five years than in the previous one hundred.",
+    "imdb_rating": "7.0/10 from 79 users",
+    "release_date": [
+        {
+            "date": "2008-11-10",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "G",
     "datePublished": "2008-11-10",
-    "imdb_rating_average": 7,
-    "update_at": "2025-04-28T23:29:08"
+    "original_title": "The Brain",
+    "imdb_rating_average": 7.0,
+    "update_at": "2026-12-05T20:35:14"
 }

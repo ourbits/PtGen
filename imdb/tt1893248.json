@@ -4,46 +4,88 @@
     "name": "Hatch",
     "site": "imdb",
     "year": "2009",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Comedy",
-        "Horror"
+        "Horror",
+        "Short"
+    ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm4339861/",
+            "name": "Barry Callan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4417697/",
+            "name": "Denis O'Conor",
+            "@type": "Person"
+        }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/xDbIVKjwh7T4ITngfht9Dmdl4F.jpg",
     "details": {
+        "Stars": [
+            "Barry Callan",
+            "Denis O'Conor"
+        ],
+        "Genres": [
+            "Comedy",
+            "Horror",
+            "Short"
+        ],
+        "Writer": [
+            "Damian McCarthy"
+        ],
+        "Runtime": [
+            "9 min"
+        ],
+        "Director": [
+            "Damian McCarthy"
+        ],
         "Language": [
-            "None"
+            "No Language"
         ],
         "Release date": [
-            "November 21, 2009 (United States)"
+            "2009-11-03"
         ],
         "Country of origin": [
             "Ireland"
-        ],
-        "Filming locations": [
-            "Cork, County Cork, Ireland"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm2163762/",
+            "name": "Damian McCarthy",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT9M",
-    "keywords": [
-        "bar",
-        "egg",
-        "taking a bath",
-        "barman",
-        "pint"
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm2163762/",
+            "name": "Damian McCarthy",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1893248/",
     "metascore": null,
-    "imdb_votes": 50,
+    "imdb_votes": 86,
     "popularity": 0,
-    "description": "A man lays an egg taking a bath and he takes it to a bar where it begins to behave strangely.",
-    "imdb_rating": "6/10 from 50 users",
-    "release_date": [],
+    "description": "A man lays an egg while taking a bath. He then takes it with him to a bar where it begins to behave strangely.",
+    "imdb_rating": "5.8/10 from 86 users",
+    "release_date": [
+        {
+            "date": "2009-11-03",
+            "country": "Ireland"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2009-11-21",
-    "imdb_rating_average": 6,
-    "update_at": "2026-04-13T19:07:25"
+    "datePublished": "2009-11-03",
+    "original_title": "Hatch",
+    "imdb_rating_average": 5.8,
+    "update_at": "2026-12-05T19:21:25"
 }

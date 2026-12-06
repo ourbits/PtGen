@@ -4,61 +4,105 @@
     "name": "Der Schelm von Istanbul",
     "site": "imdb",
     "year": "1969",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0202474/",
-            "name": "Dirk Dautzenberg"
+            "name": "Dirk Dautzenberg",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0415586/",
-            "name": "Kurt Jaggberg"
+            "name": "Kurt Jaggberg",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0240005/",
-            "name": "Gernot Duda"
+            "name": "Gernot Duda",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0009393/",
+            "name": "Werner Abrolat",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0911169/",
+            "name": "Gerold Wanke",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0294838/",
+            "name": "Gerd Frickhöffer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0418424/",
+            "name": "Jürgen Janza",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0778345/",
+            "name": "Friedrich Schütter",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0476534/",
+            "name": "Franz Kutschera",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0342906/",
+            "name": "Dieter Groest",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Dirk Dautzenberg",
+            "Kurt Jaggberg",
+            "Gernot Duda"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Fritz-Wolfgang Schlüter"
+        ],
+        "Runtime": [
+            "85 min"
+        ],
+        "Director": [
+            "Otto Meyer"
         ],
         "Release date": [
-            "October 17, 1969 (West Germany)"
-        ],
-        "Also known as": [
-            "Der Schelm von Istanbul - Die Gaunereien des Sülün Osman"
+            "1969-10-16"
         ],
         "Country of origin": [
-            "West Germany"
-        ],
-        "Filming locations": [
-            "Istanbul, Turkey"
-        ],
-        "Production company": [
-            "Zweites Deutsches Fernsehen (ZDF)"
+            "Germany"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2367937/",
-            "name": "Fritz-Wolfgang Schlüter"
+            "name": "Fritz-Wolfgang Schlüter",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H25M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0583302/",
-            "name": "Otto Meyer"
+            "name": "Otto Meyer",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1092619/",
@@ -67,9 +111,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1969-10-16",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1969-10-17",
+    "datePublished": "1969-10-16",
+    "original_title": "Der Schelm von Istanbul",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-19T04:49:22"
+    "update_at": "2026-12-05T11:00:16"
 }

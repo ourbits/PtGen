@@ -5,58 +5,121 @@
     "site": "imdb",
     "year": "1967",
     "@type": "TVSeries",
-    "genre": null,
+    "genre": [
+        "Drama",
+        "Family"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0694918/",
-            "name": "Rudolf Prack"
+            "name": "Rudolf Prack",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0307661/",
-            "name": "Gardy Granass"
+            "name": "Gardy Granass",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0783422/",
-            "name": "Erna Sellmer"
+            "name": "Erna Sellmer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0344152/",
+            "name": "Kurt Großkurth",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0433821/",
+            "name": "Gerda-Maria Jürgens",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0771111/",
+            "name": "Margitta Scherr",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0490797/",
+            "name": "Kurt Lauermann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0828094/",
+            "name": "Erhart Stettner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0385874/",
+            "name": "Carl Hinrichs",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0902030/",
+            "name": "Ingrid von Bothmer",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BY2Y3YzJhZTEtNTNlZi00MTRlLWJkYzEtMjYwZDllZWNlYTFlXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/8tyHYyFqDAsvOkeAADYKwnXI3K4.jpg",
     "details": {
+        "Stars": [
+            "Rudolf Prack",
+            "Gardy Granass",
+            "Erna Sellmer"
+        ],
+        "Genres": [
+            "Drama",
+            "Family"
+        ],
+        "Writer": [
+            "Rolf Schulz"
+        ],
+        "Runtime": [
+            "25 min"
+        ],
+        "Director": [
+            "Ralph Lothar"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "August 5, 1967 (West Germany)"
+            "1967-08-05"
         ],
         "Country of origin": [
-            "West Germany"
-        ],
-        "Filming locations": [
-            "Bendestorf, Lower Saxony, Germany"
-        ],
-        "Production companies": [
-            "Chamier-Film",
-            "Berliner Werbefunk"
+            "Germany"
         ]
     },
-    "reviews": 2,
-    "creators": [],
-    "duration": null,
-    "keywords": [
-        "medical",
-        "soap",
-        "character name in title"
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0776520/",
+            "name": "Rolf Schulz",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT25M",
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0521441/",
+            "name": "Ralph Lothar",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0061274/",
     "metascore": null,
-    "imdb_votes": 61,
+    "imdb_votes": 56,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "8.6/10 from 61 users",
+    "description": "Landarzt Dr. Brock is a German television series.",
+    "imdb_rating": "8.5/10 from 56 users",
     "release_date": [],
     "contentRating": null,
     "datePublished": "1967-08-05",
-    "imdb_rating_average": 8.6,
-    "update_at": "2025-02-26T16:55:42"
+    "original_title": "Landarzt Dr. Brock",
+    "imdb_rating_average": 8.5,
+    "update_at": "2026-12-05T13:49:07"
 }

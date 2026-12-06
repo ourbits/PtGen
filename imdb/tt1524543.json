@@ -4,7 +4,7 @@
     "name": "Idealnaya zhena",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Fantasy",
@@ -13,69 +13,130 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3226341/",
-            "name": "Elena Biryukova"
+            "name": "Elena Biryukova",
+            "@type": "Person"
         },
         {
-            "url": "https://www.imdb.com/name/nm3640857/",
-            "name": "Andrey Kuznetsov"
+            "url": "https://www.imdb.com/name/nm3226341/",
+            "name": "Elena Biryukova",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3226341/",
+            "name": "Elena Biryukova",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2439771/",
+            "name": "Andrey Kuznetsov",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0625986/",
-            "name": "Svetlana Nemolyaeva"
+            "name": "Svetlana Nemolyaeva",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0689842/",
+            "name": "Galina Polskikh",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1465494/",
+            "name": "Mikhail Politseymako",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0636467/",
+            "name": "Vladimir Nosik",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0555728/",
+            "name": "Dmitriy Maryanov",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3512200/",
+            "name": "Valentina Losovskaya",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZGNiZjM0MGMtZjJmMS00MTE3LWEzYjItZmVhY2JjOWY0NDhmXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/gVB1eUm4PzCH5HLXOHnwPChGYmL.jpg",
     "details": {
+        "Stars": [
+            "Elena Biryukova",
+            "Elena Biryukova",
+            "Elena Biryukova"
+        ],
+        "Genres": [
+            "Comedy",
+            "Fantasy",
+            "Romance"
+        ],
+        "Writer": [
+            "Galina Salgarelly",
+            "Elena Serova"
+        ],
+        "Runtime": [
+            "95 min"
+        ],
+        "Director": [
+            "Vladimir Yankovskiy"
+        ],
         "Language": [
             "Russian"
         ],
         "Release date": [
-            "December 24, 2007 (Russia)"
+            "2007-12-23"
         ],
-        "Also known as": [
-            "The Perfect Wife"
-        ],
-        "Countries of origin": [
-            "Russia",
-            "Ukraine"
+        "Country of origin": [
+            "Russia"
         ],
         "Production companies": [
-            "Nonstop MEDIA",
             "Star Media",
-            "Kapital Film"
+            "Nonstop MEDIA"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3584104/",
-            "name": "Galina Salgarelly"
+            "name": "Galina Salgarelly",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3584014/",
-            "name": "Elena Serova"
+            "name": "Elena Serova",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H35M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3092953/",
-            "name": "Vladimir Yankovskiy"
+            "name": "Vladimir Yankovskiy",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1524543/",
     "metascore": null,
-    "imdb_votes": 43,
+    "imdb_votes": 45,
     "popularity": 0,
-    "description": "When an angel grants his wish that his wife Viktoriya was a successful businesswoman at work, a culinary expert in the kitchen, and a sexy mistress in the bedroom, Oleg learns that she is already the perfect wife just as she is.",
-    "imdb_rating": "5.7/10 from 43 users",
-    "release_date": [],
+    "description": "Valentine's day can fulfill our dreams, and then the perfect woman will appear in front of a man in the form of an unexpected trio of Housewives, sex bombs and a business lady, and a modest Secretary will forever win the heart of the notorious don Juan. All the characters of the film suddenly find themselves in a modern fairy tale and get a unique chance to see the world in a new way — through the eyes of lovers…",
+    "imdb_rating": "5.8/10 from 45 users",
+    "release_date": [
+        {
+            "date": "2007-12-23",
+            "country": "Russia"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2007-12-24",
-    "imdb_rating_average": 5.7,
-    "update_at": "2025-09-08T04:14:12"
+    "datePublished": "2007-12-23",
+    "original_title": "Idealnaya zhena",
+    "imdb_rating_average": 5.8,
+    "update_at": "2026-12-05T19:14:13"
 }

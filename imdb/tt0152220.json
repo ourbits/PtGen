@@ -4,83 +4,133 @@
     "name": "Rodeo Romeo",
     "site": "imdb",
     "year": "1946",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Animation",
-        "Short",
-        "Comedy"
+        "Comedy",
+        "Family"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0065159/",
-            "name": "Jackson Beck"
+            "name": "Jackson Beck",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0065159/",
+            "name": "Jackson Beck",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0580271/",
+            "name": "Jack Mercer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0703362/",
-            "name": "Mae Questel"
+            "name": "Mae Questel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0703362/",
+            "name": "Mae Questel",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0919555/",
-            "name": "Harry Welch"
+            "name": "Harry Welch",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0919555/",
+            "name": "Harry Welch",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BY2M4NzIyMzYtZjc3YS00OTViLThlMzktOGJlM2MwZDJiZGY0XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/3GNfUarExoyjCv5A07C5H6OIE7G.jpg",
     "details": {
+        "Stars": [
+            "Jackson Beck",
+            "Jackson Beck",
+            "Jack Mercer"
+        ],
+        "Genres": [
+            "Animation",
+            "Comedy",
+            "Family"
+        ],
+        "Writer": [
+            "Isadore Klein",
+            "Joe Stultz"
+        ],
+        "Runtime": [
+            "7 min"
+        ],
+        "Director": [
+            "Izzy Sparber",
+            "Dave Tendlar"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "August 16, 1946 (United States)"
-        ],
-        "Also known as": [
-            "Romeo z rodeo"
+            "1946-08-16"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
             "Famous Studios"
         ]
     },
-    "reviews": 4,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0458783/",
-            "name": "Isadore Klein"
+            "name": "Isadore Klein",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0836177/",
-            "name": "Joe Stultz"
+            "name": "Joe Stultz",
+            "@type": "Person"
         }
     ],
     "duration": "PT7M",
     "keywords": [
-        "popeye the sailor character",
-        "olive oyl character",
-        "bluto character",
         "rodeo",
-        "love"
+        "bull",
+        "locoweed"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0816917/",
-            "name": "Izzy Sparber"
+            "name": "Izzy Sparber",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0854910/",
-            "name": "Dave Tendlar"
+            "name": "Dave Tendlar",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0152220/",
     "metascore": null,
-    "imdb_votes": 128,
+    "imdb_votes": 148,
     "popularity": 0,
-    "description": "Popeye and Olive are at the rodeo, starring Badlands Bluto. Olive is impressed by Bluto&apos;s stunts, many of them designed to make Popeye look bad. Dynamite, the bronco that&apos;s never been ridden busts out and Popeye, seeing his chance...",
-    "imdb_rating": "7/10 from 128 users",
-    "release_date": [],
+    "description": "Popeye and Olive are at the rodeo, starring Badlands Bluto. Olive is impressed by Bluto's stunts, many of them designed to make Popeye look bad. Dynamite, the bronco that's never been ridden busts out and Popeye, seeing his chance, downs some spinach and manages an impressive series of tricks, culminating in firing a bullet at Bluto and lassoing it just in time. Bluto's had enough, and he substitutes loco weed for Popeye's spinach, then challenges him to throw the bull. Popeye's fried brain sees the bull as a beautiful woman; he tries to dance with it. The bull throws Popeye against the box where Bluto is now sitting and throws the remaining loco weed into Bluto's open mouth; he sees Olive as a bull and grabs her. He tries to brand her; her cries of help arouse Popeye, who pulls out a fresh can of spinach and goes to work.",
+    "imdb_rating": "7.1/10 from 148 users",
+    "release_date": [
+        {
+            "date": "1946-08-16",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1946-08-16",
-    "imdb_rating_average": 7,
-    "update_at": "2025-02-10T12:09:02"
+    "original_title": "Rodeo Romeo",
+    "imdb_rating_average": 7.1,
+    "update_at": "2026-12-05T09:35:47"
 }

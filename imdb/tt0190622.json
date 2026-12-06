@@ -1,64 +1,101 @@
 {
     "aka": [],
     "sid": "tt0190622",
-    "name": "Le petit chose",
+    "name": "The Little Thing",
     "site": "imdb",
     "year": "1923",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0726426/",
-            "name": "Max de Rieux"
+            "name": "Max de Rieux",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0018962/",
-            "name": "Alexiane"
+            "name": "Alexiane",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0213581/",
-            "name": "Jean Debucourt"
+            "name": "Jean Debucourt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0580656/",
+            "name": "Claude Mérelle",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0198078/",
+            "name": "Gilbert Dalleu",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0130633/",
+            "name": "André Calmettes",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0126885/",
+            "name": "Jeanne Bérangère",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1701825/",
+            "name": "Dilly",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1705365/",
+            "name": "Lanson",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Languages": [
-            "None",
-            "French"
+        "Stars": [
+            "Max de Rieux",
+            "Alexiane",
+            "Jean Debucourt"
+        ],
+        "Writer": [
+            "Alphonse Daudet",
+            "André Hugon"
+        ],
+        "Runtime": [
+            "115 min"
+        ],
+        "Director": [
+            "André Hugon"
         ],
         "Release date": [
-            "December 21, 1923 (France)"
-        ],
-        "Also known as": [
-            "The Little Thing"
-        ],
-        "Country of origin": [
-            "France"
-        ],
-        "Production company": [
-            "Films André Hugon"
+            "1923-12-21"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0202264/",
-            "name": "Alphonse Daudet"
+            "name": "Alphonse Daudet",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0401081/",
-            "name": "André Hugon"
+            "name": "André Hugon",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H55M",
-    "keywords": [
-        "based on novel"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0401081/",
-            "name": "André Hugon"
+            "name": "André Hugon",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0190622/",
@@ -67,9 +104,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1923-12-21",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1923-12-21",
+    "original_title": "Le petit chose",
     "imdb_rating_average": 0,
-    "update_at": "2025-04-09T07:07:05"
+    "update_at": "2026-12-05T23:21:08"
 }

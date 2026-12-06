@@ -4,59 +4,117 @@
     "name": "The Mating Season",
     "site": "imdb",
     "year": "1976",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0287028/",
-            "name": "Bruce Forsyth"
+            "name": "Bruce Forsyth",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0817790/",
-            "name": "Joy Stewart"
+            "name": "Joy Stewart",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0086285/",
-            "name": "Joyce Blair"
+            "name": "Joyce Blair",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0905344/",
+            "name": "Bill Waddington",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3415794/",
+            "name": "Dorothy Dampier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1478603/",
+            "name": "Sarah Maxwell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0192378/",
+            "name": "Linda Cunningham",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0255837/",
+            "name": "Rosalyn Elvin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1250359/",
+            "name": "Keith Morris",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0323964/",
+            "name": "Brian Godfrey",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
+        "Stars": [
+            "Bruce Forsyth",
+            "Joy Stewart",
+            "Joyce Blair"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Sam Cree"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Bill Robertson",
+            "William G. Stewart"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "December 27, 1976 (United Kingdom)"
+            "1976-12-27"
         ],
         "Country of origin": [
             "United Kingdom"
         ],
-        "Production company": [
+        "Production companies": [
             "Thames Television"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1639957/",
-            "name": "Sam Cree"
+            "name": "Sam Cree",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0731739/",
-            "name": "Bill Robertson"
+            "name": "Bill Robertson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0829903/",
-            "name": "William G. Stewart"
+            "name": "William G. Stewart",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1417770/",
@@ -65,9 +123,15 @@
     "popularity": 0,
     "description": "Bruce is a widower being pursued by an amorous woman. But is she after him, or his business?",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1976-12-27",
+            "country": "United Kingdom"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1976-12-27",
+    "original_title": "The Mating Season",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-03T23:49:17"
+    "update_at": "2026-12-05T03:35:06"
 }

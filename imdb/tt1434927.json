@@ -4,7 +4,7 @@
     "name": "Breaking the Mould",
     "site": "imdb",
     "year": "2009",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "History"
@@ -12,62 +12,122 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0922035/",
-            "name": "Dominic West"
+            "name": "Dominic West",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0493200/",
-            "name": "Denis Lawson"
+            "name": "Denis Lawson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1472522/",
-            "name": "Oliver Dimsdale"
+            "name": "Oliver Dimsdale",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1006297/",
+            "name": "Joe Armstrong",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0785938/",
+            "name": "John Sessions",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0281448/",
+            "name": "Kate Fleetwood",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0101540/",
+            "name": "Stephen Boxer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0234807/",
+            "name": "Amanda Douge",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1537825/",
+            "name": "Sam Heughan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1044562/",
+            "name": "Peter McNeil O'Connor",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDdiOWY2Y2EtMzQ3Yi00YjlhLWIwMTUtNDIzMGYxZmM3Nzg3XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/oftWTQXUOYL3rfqW9RV5k1GOfL3.jpg",
     "details": {
+        "Stars": [
+            "Dominic West",
+            "Denis Lawson",
+            "Oliver Dimsdale"
+        ],
+        "Genres": [
+            "Drama",
+            "History"
+        ],
+        "Writer": [
+            "Kate Brooke"
+        ],
+        "Runtime": [
+            "80 min"
+        ],
+        "Director": [
+            "Peter Hoar"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "July 29, 2009 (United Kingdom)"
-        ],
-        "Also known as": [
-            "Breaking the Mould: The Story of Penicillin"
+            "2009-07-29"
         ],
         "Country of origin": [
             "United Kingdom"
         ],
-        "Production company": [
-            "British Broadcasting Corporation (BBC)"
+        "Production companies": [
+            "BBC"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": "The Story of Penicillin",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1358357/",
-            "name": "Kate Brooke"
+            "name": "Kate Brooke",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H20M",
-    "keywords": [
-        "school"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0387486/",
-            "name": "Peter Hoar"
+            "name": "Peter Hoar",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1434927/",
     "metascore": null,
-    "imdb_votes": 389,
+    "imdb_votes": 408,
     "popularity": 0,
-    "description": "A historical drama that tells the story of the development of penicillin in the 1930&apos;s/40&apos;s, by a group of scientists in Oxford at The Dunn School of Pathology",
-    "imdb_rating": "7/10 from 389 users",
-    "release_date": [],
+    "description": "A historical drama that tells the story of the development of penicillin in the 1930's/40's, by a group of scientists in Oxford at The Dunn School of Pathology",
+    "imdb_rating": "7.1/10 from 408 users",
+    "release_date": [
+        {
+            "date": "2009-07-29",
+            "country": "United Kingdom"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2009-07-29",
-    "imdb_rating_average": 7,
-    "update_at": "2026-06-01T13:56:23"
+    "original_title": "Breaking the Mould",
+    "imdb_rating_average": 7.1,
+    "update_at": "2026-12-06T00:00:24"
 }

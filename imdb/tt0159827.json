@@ -5,74 +5,139 @@
     "site": "imdb",
     "year": "1942",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Comedy"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0667310/",
-            "name": "Harald Paulsen"
+            "name": "Harald Paulsen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0751784/",
-            "name": "Carla Rust"
+            "name": "Carla Rust",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0375727/",
-            "name": "Erika Helmke"
+            "name": "Erika Helmke",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0530701/",
+            "name": "Günther Lüders",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0530910/",
+            "name": "Alfred Maack",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0023577/",
+            "name": "Käte Alving",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0393819/",
+            "name": "Fritz Hoopts",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0282632/",
+            "name": "Albert Florath",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0543270/",
+            "name": "Philipp Manning",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0916565/",
+            "name": "Franz Weber",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOWNjMGJlYjEtMmFlZC00YTA2LWFiZWYtNzkwZDA5YzJhY2JhXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/hMGLLvCy8axoSvfgvExJBPIhCDM.jpg",
     "details": {
+        "Stars": [
+            "Harald Paulsen",
+            "Carla Rust",
+            "Erika Helmke"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Edgar Kahn",
+            "Paul Schurek",
+            "Felix von Eckardt"
+        ],
+        "Runtime": [
+            "94 min"
+        ],
+        "Director": [
+            "Paul Heidemann"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "September 22, 1942 (Germany)"
+            "1942-09-22"
         ],
         "Country of origin": [
             "Germany"
         ],
-        "Filming locations": [
-            "Glückstadt, Schleswig-Holstein, Germany"
-        ],
-        "Production company": [
+        "Production companies": [
             "Tobis Filmkunst"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0434817/",
-            "name": "Edgar Kahn"
+            "name": "Edgar Kahn",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0776777/",
-            "name": "Paul Schurek"
+            "name": "Paul Schurek",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0902212/",
-            "name": "Felix von Eckardt"
+            "name": "Felix von Eckardt",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H34M",
-    "keywords": [
-        "based on play"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0373928/",
-            "name": "Paul Heidemann"
+            "name": "Paul Heidemann",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0159827/",
     "metascore": null,
-    "imdb_votes": 6,
+    "imdb_votes": 8,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "6.8/10 from 6 users",
-    "release_date": [],
+    "description": "Musician Eduard Boeckel wants to settle down and marries laundry owner Lisbeth Timm. He brings his friend August Garfs into the marriage, and the housekeeper Alwine quickly sets her sights on him. In his new position, Boeckel invents a laundry detergent with unfortunately disastrous consequences: the laundry becomes brittle, and the first major marital spat ensues. Eduard flees to his fellow musicians, gets drunk, and seeks solace with Alwine. When she drives him away, he returns contritely to his wife, who forgives him. And now she also knows what is truly wrong with their marriage: her Eduard misses his profession. From now on, he makes music, and she does the laundry.",
+    "imdb_rating": "6.8/10 from 8 users",
+    "release_date": [
+        {
+            "date": "1942-09-22",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1942-09-22",
+    "original_title": "Weiße Wäsche",
     "imdb_rating_average": 6.8,
-    "update_at": "2025-04-24T13:01:10"
+    "update_at": "2026-12-05T22:42:27"
 }

@@ -11,57 +11,110 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0390395/",
-            "name": "Evelyn Holt"
+            "name": "Evelyn Holt",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0835711/",
-            "name": "Henry Stuart"
+            "name": "Henry Stuart",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0902494/",
-            "name": "Egon von Jordan"
+            "name": "Egon von Jordan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0656084/",
+            "name": "Sophie Pagay",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0486938/",
+            "name": "Margarete Lanner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0107979/",
+            "name": "Colette Brettel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0857986/",
+            "name": "Robert Thiem",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0436922/",
+            "name": "Fritz Kampers",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0617050/",
+            "name": "John Mylong",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0877998/",
+            "name": "Nico Turoff",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Languages": [
-            "None",
-            "German"
+        "Stars": [
+            "Evelyn Holt",
+            "Henry Stuart",
+            "Egon von Jordan"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Ernst von Wildenbruch",
+            "Max Jungk"
+        ],
+        "Director": [
+            "Jacob Fleck",
+            "Luise Fleck"
         ],
         "Release date": [
-            "November 17, 1927 (Germany)"
+            "1927-11-17"
         ],
         "Country of origin": [
             "Germany"
         ],
-        "Production company": [
+        "Production companies": [
             "Hegewald Film"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1761159/",
-            "name": "Ernst von Wildenbruch"
+            "name": "Ernst von Wildenbruch",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0432653/",
-            "name": "Max Jungk"
+            "name": "Max Jungk",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        "based on play"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0281383/",
-            "name": "Jacob Fleck"
+            "name": "Jacob Fleck",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0281389/",
-            "name": "Luise Fleck"
+            "name": "Luise Fleck",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0432380/",
@@ -70,9 +123,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1927-11-17",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1927-11-17",
+    "original_title": "Wenn Menschen reif zur Liebe werden",
     "imdb_rating_average": 0,
-    "update_at": "2026-02-12T13:35:49"
+    "update_at": "2026-12-06T01:35:12"
 }

@@ -4,7 +4,7 @@
     "name": "The Legend of Valentino",
     "site": "imdb",
     "year": "1975",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Biography",
         "Drama"
@@ -12,69 +12,125 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0626259/",
-            "name": "Franco Nero"
+            "name": "Franco Nero",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0687189/",
-            "name": "Suzanne Pleshette"
+            "name": "Suzanne Pleshette",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0002139/",
-            "name": "Judd Hirsch"
+            "name": "Judd Hirsch",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000690/",
+            "name": "Lesley Ann Warren",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000926/",
+            "name": "Milton Berle",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0590796/",
+            "name": "Yvette Mimieux",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0831905/",
+            "name": "Harold J. Stone",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0093880/",
+            "name": "Alicia Bond",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0858391/",
+            "name": "Michael Thoma",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0286876/",
+            "name": "Constance Forslund",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDIyNjA2MzYtNmQ3MS00NWFkLWIwMWQtNDU0ZTQ2ZDcwMzM4XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/pfQVLM8axSk0aFh9kbiscUNx1c2.jpg",
     "details": {
+        "Stars": [
+            "Franco Nero",
+            "Suzanne Pleshette",
+            "Judd Hirsch"
+        ],
+        "Genres": [
+            "Biography",
+            "Drama"
+        ],
+        "Writer": [
+            "Melville Shavelson"
+        ],
+        "Runtime": [
+            "100 min"
+        ],
+        "Director": [
+            "Melville Shavelson"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "November 23, 1975 (United States)"
-        ],
-        "Also known as": [
-            "La leyenda de Valentino"
+            "1975-11-23"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "20th Century Fox Studios - 10201 Pico Blvd., Century City, Los Angeles, California, USA"
-        ],
-        "Production company": [
-            "Spelling-Goldberg Productions"
+        "Production companies": [
+            "Spelling-Goldberg Productions",
+            "ABC"
         ]
     },
-    "reviews": 6,
+    "reviews": 0,
+    "tagline": "A Romantic Fiction",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0789520/",
-            "name": "Melville Shavelson"
+            "name": "Melville Shavelson",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H40M",
     "keywords": [
-        "screenwriter",
-        "1920s",
-        "pet monkey",
-        "italian immigrant",
-        "pet parrot"
+        "biography"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0789520/",
-            "name": "Melville Shavelson"
+            "name": "Melville Shavelson",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0073274/",
     "metascore": null,
-    "imdb_votes": 144,
+    "imdb_votes": 155,
     "popularity": 0,
-    "description": "A &quot;dramatization&quot; of the life of actor Rudolph Valentino, widely regarded as the screen&apos;s first male sex symbol.",
-    "imdb_rating": "5.4/10 from 144 users",
-    "release_date": [],
-    "contentRating": "Unrated",
+    "description": "An embellished dramatization of the career and personal life of actor Rudolph Valentino, widely regarded as the screen's first male sex symbol.",
+    "imdb_rating": "5.4/10 from 155 users",
+    "release_date": [
+        {
+            "date": "1975-11-23",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
     "datePublished": "1975-11-23",
+    "original_title": "The Legend of Valentino",
     "imdb_rating_average": 5.4,
-    "update_at": "2025-09-09T02:26:10"
+    "update_at": "2026-12-05T21:42:34"
 }

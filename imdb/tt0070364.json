@@ -4,7 +4,7 @@
     "name": "The Man Without a Country",
     "site": "imdb",
     "year": "1973",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Adventure",
         "Drama"
@@ -12,74 +12,133 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0731772/",
-            "name": "Cliff Robertson"
+            "name": "Cliff Robertson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000977/",
-            "name": "Beau Bridges"
+            "name": "Beau Bridges",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0005471/",
-            "name": "Peter Strauss"
+            "name": "Peter Strauss",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0752813/",
+            "name": "Robert Ryan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0008496/",
+            "name": "Walter Abel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0390305/",
+            "name": "Geoffrey Holder",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0791805/",
+            "name": "Shepperd Strudwick",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0191633/",
+            "name": "John Cullum",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0254579/",
+            "name": "Patricia Elliott",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0163630/",
+            "name": "Alexander Clark",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjUyMjg5ODI5MV5BMl5BanBnXkFtZTcwNTkzOTAzMQ@@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/haXZVbFk3jo2VfYTnTtW5ffLlO4.jpg",
     "details": {
+        "Stars": [
+            "Cliff Robertson",
+            "Beau Bridges",
+            "Peter Strauss"
+        ],
+        "Genres": [
+            "Adventure",
+            "Drama"
+        ],
+        "Writer": [
+            "Sidney Carroll",
+            "Edward Everett Hale"
+        ],
+        "Runtime": [
+            "78 min"
+        ],
+        "Director": [
+            "Delbert Mann"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "April 24, 1973 (United States)"
-        ],
-        "Also known as": [
-            "Der Mann ohne Vaterland"
+            "1973-04-24"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Newport, Rhode Island, USA"
-        ],
         "Production companies": [
-            "American Broadcasting Company (ABC)",
-            "Norman Rosemont Enterprises Inc."
+            "ABC",
+            "Norman Rosemont Productions"
         ]
     },
-    "reviews": 5,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0140987/",
-            "name": "Sidney Carroll"
+            "name": "Sidney Carroll",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0354894/",
-            "name": "Edward Everett Hale"
+            "name": "Edward Everett Hale",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H18M",
     "keywords": [
-        "warship",
-        "rowboat",
-        "ship",
-        "injustice",
-        "naval vessel"
+        "rebellious youth",
+        "patriot",
+        "amnesty"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0542720/",
-            "name": "Delbert Mann"
+            "name": "Delbert Mann",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0070364/",
     "metascore": null,
-    "imdb_votes": 235,
+    "imdb_votes": 244,
     "popularity": 0,
-    "description": "During the 1800s, American Army officer Phillip Nolan renounces his country. During his court-martial, he is sentenced to sail the seas on American warships without ever setting foot on American soil again or hearing news of America.",
-    "imdb_rating": "7.1/10 from 235 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "description": "At his court-martial, an American Army officer renounces his country. For his punishment he is ordered to spend the rest of his life on a ship that sails all over the world, but he will never be allowed to set foot on his country's soil, nor come within sight of it, nor be allowed to know anything about the country.",
+    "imdb_rating": "7.2/10 from 244 users",
+    "release_date": [
+        {
+            "date": "1973-04-24",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1973-04-24",
-    "imdb_rating_average": 7.1,
-    "update_at": "2025-08-29T10:14:05"
+    "original_title": "The Man Without a Country",
+    "imdb_rating_average": 7.2,
+    "update_at": "2026-12-06T01:00:16"
 }

@@ -4,56 +4,89 @@
     "name": "Hace tiempo pasó un forastero",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1015934/",
-            "name": "José Luis Díaz"
+            "name": "José Luis Díaz",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2606943/",
-            "name": "Sonia Lázaro"
+            "name": "Sonia Lázaro",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0617799/",
-            "name": "Elvira Mínguez"
+            "name": "Elvira Mínguez",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2377722/",
+            "name": "Íñigo Navares",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0637181/",
+            "name": "Nancho Novo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1254805/",
+            "name": "Manolo Solo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1073816/",
+            "name": "Oriol Vila",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNjkxOTE3ODktOGM5Ni00M2ZhLThjYmEtN2I0ZDEwNWMyNjEwXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Spanish"
+        "Stars": [
+            "José Luis Díaz",
+            "Sonia Lázaro",
+            "Elvira Mínguez"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Elvira Mínguez"
+        ],
+        "Runtime": [
+            "20 min"
+        ],
+        "Director": [
+            "Jose Carrasco"
         ],
         "Release date": [
-            "October 29, 2008 (Spain)"
-        ],
-        "Country of origin": [
-            "Spain"
-        ],
-        "Production company": [
-            "Sabela Producciones"
+            "2008"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0617799/",
-            "name": "Elvira Mínguez"
+            "name": "Elvira Mínguez",
+            "@type": "Person"
         }
     ],
     "duration": "PT20M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2906975/",
-            "name": "Jose Carrasco"
+            "name": "Jose Carrasco",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1305121/",
@@ -64,7 +97,8 @@
     "imdb_rating": "5.9/10 from 8 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2008-10-29",
+    "datePublished": "2008",
+    "original_title": "Hace tiempo pasó un forastero",
     "imdb_rating_average": 5.9,
-    "update_at": "2025-04-24T04:12:58"
+    "update_at": "2026-12-05T08:49:43"
 }

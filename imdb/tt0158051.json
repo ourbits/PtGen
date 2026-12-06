@@ -4,7 +4,7 @@
     "name": "Only Love",
     "site": "imdb",
     "year": "1998",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Romance"
@@ -12,74 +12,135 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000673/",
-            "name": "Marisa Tomei"
+            "name": "Marisa Tomei",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001555/",
-            "name": "Rob Morrow"
+            "name": "Rob Morrow",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000528/",
-            "name": "Mathilda May"
+            "name": "Mathilda May",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0469103/",
+            "name": "Jeroen Krabbé",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0004248/",
+            "name": "Georges Chorafas",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0511943/",
+            "name": "Natacha Lindinger",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0293550/",
+            "name": "Paul Freeman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0637666/",
+            "name": "Cyril Nri",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0034877/",
+            "name": "Jonathan Aris",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0634816/",
+            "name": "Michiel Nooter",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjE0MDM1Njc0MV5BMl5BanBnXkFtZTcwNzQyNzAwMQ@@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/1Whuoa6pQKSw3g6yiSyW5eOTCVs.jpg",
     "details": {
+        "Stars": [
+            "Marisa Tomei",
+            "Rob Morrow",
+            "Mathilda May"
+        ],
+        "Genres": [
+            "Drama",
+            "Romance"
+        ],
+        "Writer": [
+            "Erich Segal",
+            "Gerald Christopher"
+        ],
+        "Runtime": [
+            "215 min"
+        ],
+        "Director": [
+            "John Erman"
+        ],
         "Language": [
-            "English"
+            "English",
+            "Spanish"
         ],
         "Release date": [
-            "May 10, 1998 (United States)"
-        ],
-        "Also known as": [
-            "Por amor"
+            "1998-05-10"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Amsterdam, Noord-Holland, Netherlands"
-        ],
         "Production companies": [
-            "Film Afrika Worldwide",
-            "Hallmark Entertainment"
+            "Hallmark Entertainment",
+            "Film Afrika"
         ]
     },
-    "reviews": 15,
+    "reviews": 0,
+    "tagline": "A story of friendship, sacrifice and second chances.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0781777/",
-            "name": "Erich Segal"
+            "name": "Erich Segal",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0160568/",
-            "name": "Gerald Christopher"
+            "name": "Gerald Christopher",
+            "@type": "Person"
         }
     ],
     "duration": "PT3H35M",
     "keywords": [
         "brain tumor",
-        "africa",
-        "engagement ring",
         "cello",
-        "insecurity"
+        "insecurity",
+        "engagement ring"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0259589/",
-            "name": "John Erman"
+            "name": "John Erman",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0158051/",
     "metascore": null,
-    "imdb_votes": 618,
+    "imdb_votes": 650,
     "popularity": 0,
-    "description": "Nico Rinaldi gets Dr. Matthew Heller to see his wife Silvia, born D&apos;Alessandro, privately, about a tumor. This stirs doc&apos;s memory how they met 15 years before, as young medical idealists, postulating for a relief expedition to (fi...",
-    "imdb_rating": "6.4/10 from 618 users",
-    "release_date": [],
-    "contentRating": "TV-PG",
+    "description": "Two young lovers whose romantic dreams were shattered, are reunited years later in this sweeping story of fobidden love.",
+    "imdb_rating": "6.5/10 from 650 users",
+    "release_date": [
+        {
+            "date": "1998-05-10",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1998-05-10",
-    "imdb_rating_average": 6.4,
-    "update_at": "2025-02-23T00:52:05"
+    "original_title": "Only Love",
+    "imdb_rating_average": 6.5,
+    "update_at": "2026-12-05T17:21:54"
 }

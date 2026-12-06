@@ -4,76 +4,121 @@
     "name": "Onionhead",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Horror"
+        "Horror",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2904566/",
-            "name": "Frank Austin"
+            "name": "Frank Austin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2901209/",
-            "name": "Jason Burnell"
+            "name": "Jason Burnell",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2625300/",
-            "name": "Alex Pack"
+            "name": "Alex Pack",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1659172/",
+            "name": "Austin Rogers",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2904596/",
+            "name": "Aslan Scardina",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2781604/",
+            "name": "Michael Taber",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2366201/",
+            "name": "Andrew J. West",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BN2QwMGRkZjQtMmQwNC00ZmYwLTg1YWEtMTYwMDFmZGYyOWMzXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/4345dPMH9K7DgJcMgky1mSrIuDG.jpg",
     "details": {
+        "Stars": [
+            "Frank Austin",
+            "Jason Burnell",
+            "Alex Pack"
+        ],
+        "Genres": [
+            "Horror",
+            "Short"
+        ],
+        "Writer": [
+            "Catero Alain Colbert",
+            "Anthony Garriga Jr."
+        ],
+        "Runtime": [
+            "5 min"
+        ],
+        "Director": [
+            "Catero Alain Colbert"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "October 13, 2007 (United States)"
+            "2007-10-13"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Santa Clarita, California, USA"
-        ],
-        "Production company": [
+        "Production companies": [
             "Oretac Studios"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0170266/",
-            "name": "Catero Alain Colbert"
+            "name": "Catero Alain Colbert",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1159017/",
-            "name": "Anthony Garriga Jr."
+            "name": "Anthony Garriga Jr.",
+            "@type": "Person"
         }
     ],
     "duration": "PT5M",
-    "keywords": [
-        "monster",
-        "rural legend",
-        "cemetery"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0170266/",
-            "name": "Catero Alain Colbert"
+            "name": "Catero Alain Colbert",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1176909/",
     "metascore": null,
-    "imdb_votes": 0,
+    "imdb_votes": 8,
     "popularity": 0,
-    "description": "A teenage couple is attacked when a group of mischievous children release a monster from it&apos;s burial ground, unwittingly breaking the curse that trapped him there.",
-    "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "description": null,
+    "imdb_rating": "7.4/10 from 8 users",
+    "release_date": [
+        {
+            "date": "2007-10-13",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2007-10-13",
-    "imdb_rating_average": 0,
-    "update_at": "2025-08-05T04:26:30"
+    "original_title": "Onionhead",
+    "imdb_rating_average": 7.4,
+    "update_at": "2026-12-05T04:42:15"
 }

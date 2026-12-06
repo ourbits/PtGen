@@ -4,70 +4,105 @@
     "name": "Out in That Deep Blue Sea",
     "site": "imdb",
     "year": "2009",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3202283/",
-            "name": "Peter Bavis"
+            "name": "Peter Bavis",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3574117/",
-            "name": "Jeanne Souter"
+            "name": "Jeanne Souter",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3424331/",
-            "name": "Carmen Craig"
+            "name": "Carmen Craig",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3122415/",
+            "name": "Marta Legrady",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0727541/",
+            "name": "Joe Ring",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNGI0NDA4Y2MtNzYwZC00Y2NhLWIyYmUtNmU2YTgzMGVkZjUzXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/kv7fgS1LebOp1e2iGJ2NNpxHJtx.jpg",
     "details": {
+        "Stars": [
+            "Peter Bavis",
+            "Jeanne Souter",
+            "Carmen Craig"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Kazik Radwanski"
+        ],
+        "Runtime": [
+            "16 min"
+        ],
+        "Director": [
+            "Kazik Radwanski"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "September 10, 2009 (Canada)"
+            "2009-09-10"
         ],
         "Country of origin": [
             "Canada"
         ],
-        "Filming locations": [
-            "Toronto, Ontario, Canada"
-        ],
-        "Production company": [
+        "Production companies": [
             "Medium Density Fibreboard Films"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3079439/",
-            "name": "Kazik Radwanski"
+            "name": "Kazik Radwanski",
+            "@type": "Person"
         }
     ],
     "duration": "PT16M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3079439/",
-            "name": "Kazik Radwanski"
+            "name": "Kazik Radwanski",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1493062/",
     "metascore": null,
-    "imdb_votes": 64,
+    "imdb_votes": 66,
     "popularity": 0,
-    "description": "A real estate agent encounters a slump late in his career, struggling to balance his professional obligations and personal relationships.",
-    "imdb_rating": "7.2/10 from 64 users",
-    "release_date": [],
+    "description": "A real estate agent encounters a slump late in his career. Exhibiting questionable behaviour, he struggles to find balance between his professional obligations and personal relationships.",
+    "imdb_rating": "7.3/10 from 66 users",
+    "release_date": [
+        {
+            "date": "2009-09-10",
+            "country": "Canada"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2009-09-10",
-    "imdb_rating_average": 7.2,
-    "update_at": "2025-07-14T19:14:46"
+    "original_title": "Out in That Deep Blue Sea",
+    "imdb_rating_average": 7.3,
+    "update_at": "2026-12-06T01:21:26"
 }
