@@ -4,75 +4,112 @@
     "name": "The Ballad of an Artist",
     "site": "imdb",
     "year": "2024",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Comedy",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm16498755/",
-            "name": "Alex Acosta"
+            "name": "Alex Acosta",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm15114047/",
-            "name": "Gabriel Díaz"
+            "name": "Gabriel Díaz",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm15114046/",
-            "name": "Yolanda Lara"
+            "name": "Yolanda Lara",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm15114045/",
+            "name": "Ricardo Morfín",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5962744/",
+            "name": "Frederick Navarro",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm15138743/",
+            "name": "Sebastián Santacruz Vera",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZThhNTI1Y2ItZGEwMi00MTY3LWIxN2EtMWFlOGY2ODdlNmRkXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/1xTYl6JKvDCpl3aXPYKgejDDizo.jpg",
     "details": {
+        "Stars": [
+            "Alex Acosta",
+            "Gabriel Díaz",
+            "Yolanda Lara"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Julián Acosta Vera",
+            "Lucas Martín del Campo"
+        ],
+        "Director": [
+            "Julián Acosta Vera"
+        ],
         "Language": [
             "Spanish"
         ],
         "Release date": [
-            "May 11, 2024 (Mexico)"
+            "2024-05-11"
         ],
-        "Official site": [
-            "Instagram oficial - https://www.instagram.com/balada_de_un_artista_shortfilm/"
-        ],
-        "Country of origin": [
-            "Mexico"
-        ],
-        "Production company": [
-            "Luna Cine"
+        "Production companies": [
+            "LUNA"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm10822281/",
-            "name": "Julián Acosta Vera"
+            "name": "Julián Acosta Vera",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm15114048/",
-            "name": "Lucas Martín del Campo"
+            "name": "Lucas Martín del Campo",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm10822281/",
-            "name": "Julián Acosta Vera"
+            "name": "Julián Acosta Vera",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt28555262/",
     "metascore": null,
-    "imdb_votes": 29,
+    "imdb_votes": 30,
     "popularity": 0,
-    "description": "After Ricardo, a guitarist, loses his only safe gig, he must search for another one in order to pay his rent and keep his girlfriend happy.",
-    "imdb_rating": "7.6/10 from 29 users",
-    "release_date": [],
+    "description": null,
+    "imdb_rating": "8.2/10 from 30 users",
+    "release_date": [
+        {
+            "date": "2024-05-11",
+            "country": "Mexico"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2024-05-11",
-    "imdb_rating_average": 7.6,
-    "update_at": "2026-01-25T20:56:29"
+    "original_title": "The Ballad of an Artist",
+    "imdb_rating_average": 8.2,
+    "update_at": "2026-12-06T11:28:05"
 }

@@ -4,67 +4,86 @@
     "name": "Her Times",
     "site": "imdb",
     "year": "2023",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm10039295/",
-            "name": "Wei Wenyi"
+            "name": "Wei Wenyi",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm10424434/",
-            "name": "Ruguang Wei"
+            "name": "Ruguang Wei",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm10307962/",
-            "name": "Anneliese Charek"
+            "name": "Anneliese Charek",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm10611444/",
+            "name": "Zhichun Huang",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZGI1MDM3Y2EtNjJkNS00NDlmLWFmNmMtNTUzOTY3ZmU3ZjQ1XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Chinese"
+        "Stars": [
+            "Wei Wenyi",
+            "Ruguang Wei",
+            "Anneliese Charek"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Ziyi Jin"
+        ],
+        "Runtime": [
+            "14 min"
+        ],
+        "Director": [
+            "Ziyi Jin"
         ],
         "Release date": [
-            "October 12, 2023 (United States)"
-        ],
-        "Country of origin": [
-            "China"
-        ],
-        "Production company": [
-            "In Between Production"
+            "2023"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm9814617/",
-            "name": "Ziyi Jin"
+            "name": "Ziyi Jin",
+            "@type": "Person"
         }
     ],
     "duration": "PT14M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm9814617/",
-            "name": "Ziyi Jin"
+            "name": "Ziyi Jin",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt29237619/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Capturing three moments in a day of a young actress in the cafe where she works.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2023-10-12",
+    "datePublished": "2023",
+    "original_title": "Her Times",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-07T09:21:26"
+    "update_at": "2026-12-06T09:14:05"
 }

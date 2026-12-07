@@ -3,49 +3,64 @@
     "sid": "tt14690494",
     "name": "Yuan",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2021",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm12591526/",
-            "name": "Enyou Yang"
+            "name": "Enyou Yang",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm11547834/",
-            "name": "Feng Yi"
+            "name": "Feng Yi",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMzk0MDRkYmYtNmYxMy00MmUxLTgzYTctZTNmOGY0Nzg5YmFkXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Chinese"
+        "Stars": [
+            "Enyou Yang",
+            "Feng Yi"
         ],
-        "Country of origin": [
-            "China"
+        "Genres": [
+            "Drama",
+            "Short"
         ],
-        "Filming locations": [
-            "168 Fuchen St, Mianyang, Sichuan, China"
+        "Writer": [
+            "Ruiyan Li"
+        ],
+        "Runtime": [
+            "24 min"
+        ],
+        "Director": [
+            "Ruiyan Li"
+        ],
+        "Release date": [
+            "2021"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm10066027/",
-            "name": "Ruiyan Li"
+            "name": "Ruiyan Li",
+            "@type": "Person"
         }
     ],
     "duration": "PT24M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm10066027/",
-            "name": "Ruiyan Li"
+            "name": "Ruiyan Li",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt14690494/",
@@ -56,7 +71,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2021",
+    "original_title": "Yuan",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-12T23:42:27"
+    "update_at": "2026-12-06T19:35:18"
 }

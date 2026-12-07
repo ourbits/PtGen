@@ -5,35 +5,67 @@
     "site": "imdb",
     "year": "1920",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0221352/",
+            "name": "Gaby Deslys",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0653425/",
+            "name": "Félix Oudart",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0874575/",
+            "name": "Georges Tréville",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0683348/",
+            "name": "Harry Pilcer",
+            "@type": "Person"
+        }
+    ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMWY0ZmVkNGEtZTBhMi00ZjMyLTg2MWUtNDI5MmVhN2E3MDAyXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/791BCUicZpZReubcDzZGYSKCUK5.jpg",
     "details": {
-        "Languages": [
-            "None",
-            "French"
+        "Stars": [
+            "Gaby Deslys",
+            "Félix Oudart",
+            "Georges Tréville"
+        ],
+        "Writer": [
+            "Fernand Nozière"
+        ],
+        "Runtime": [
+            "94 min"
+        ],
+        "Director": [
+            "Henri Pouctal"
         ],
         "Release date": [
-            "April 2, 1920 (France)"
-        ],
-        "Also known as": [
-            "Livets hasard"
-        ],
-        "Country of origin": [
-            "France"
-        ],
-        "Filming locations": [
-            "Deauville, Calvados, France"
-        ],
-        "Production company": [
-            "Société Générale des Cinématographes Éclipse"
+            "1920-04-02"
         ]
     },
     "reviews": 0,
-    "creators": [],
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm1847927/",
+            "name": "Fernand Nozière",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT1H34M",
-    "keywords": [
-        ""
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0693516/",
+            "name": "Henri Pouctal",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0330215/",
     "metascore": null,
@@ -41,9 +73,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1920-04-02",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1920-04-02",
+    "original_title": "Le Dieu du hasard",
     "imdb_rating_average": 0,
-    "update_at": "2025-10-24T21:00:37"
+    "update_at": "2026-12-06T21:49:05"
 }

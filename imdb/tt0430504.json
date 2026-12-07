@@ -3,8 +3,8 @@
     "sid": "tt0430504",
     "name": "Qui mange quand?",
     "site": "imdb",
-    "year": "2005",
-    "@type": "Movie",
+    "year": "2004",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Romance"
@@ -12,69 +12,144 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0414185/",
-            "name": "Catherine Jacob"
+            "name": "Catherine Jacob",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0347453/",
-            "name": "Julien Guiomar"
+            "name": "Julien Guiomar",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0173548/",
-            "name": "Jean-Paul Comart"
+            "name": "Jean-Paul Comart",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0071114/",
+            "name": "Jean Benguigui",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0499459/",
+            "name": "Lucienne Legrand",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0900116/",
+            "name": "Mathilde Vitry",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1747697/",
+            "name": "Clément Kerzulec",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1747698/",
+            "name": "Thomas Kerzulec",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0635157/",
+            "name": "Jean-Gabriel Nordmann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0303145/",
+            "name": "Jean-François Gallotte",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BODBiNmVmMmQtN2NhYS00OWE5LTk2ZGYtNWJhNDk4ZjVmZDhhXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/ijYu7otBWxUmP9dzH5YjYV1AR1F.jpg",
     "details": {
+        "Stars": [
+            "Catherine Jacob",
+            "Julien Guiomar",
+            "Jean-Paul Comart"
+        ],
+        "Genres": [
+            "Comedy",
+            "Romance"
+        ],
+        "Writer": [
+            "Brigitte Peskine",
+            "Jean-Paul Lilienfeld",
+            "Catherine Jacob"
+        ],
+        "Runtime": [
+            "94 min"
+        ],
+        "Director": [
+            "Jean-Paul Lilienfeld"
+        ],
         "Language": [
             "French"
         ],
         "Release date": [
-            "February 22, 2005 (France)"
+            "2004-10-20"
         ],
         "Country of origin": [
-            "France"
+            "France",
+            "Belgium"
         ],
         "Production companies": [
             "Expand Drama",
-            "Radio Télévision Luxembourg - Télévision Indépendante (RTL-TVI)",
-            "Mars"
+            "RTL-TVi"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0043904/",
-            "name": "Brigitte Peskine"
+            "name": "Brigitte Peskine",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0510233/",
-            "name": "Jean-Paul Lilienfeld"
+            "name": "Jean-Paul Lilienfeld",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0414185/",
-            "name": "Catherine Jacob"
+            "name": "Catherine Jacob",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H34M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0510233/",
-            "name": "Jean-Paul Lilienfeld"
+            "name": "Jean-Paul Lilienfeld",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0430504/",
     "metascore": null,
-    "imdb_votes": 21,
+    "imdb_votes": 22,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "5.1/10 from 21 users",
-    "release_date": [],
+    "description": "Two young parents are desperate to regain more defined roles when they realize that their son does not know his father from his mother.",
+    "imdb_rating": "5.4/10 from 22 users",
+    "release_date": [
+        {
+            "date": "2004-10-20",
+            "country": "Belgium"
+        },
+        {
+            "date": "2004-11-02",
+            "country": "Switzerland"
+        },
+        {
+            "date": "2005-02-22",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2005-02-22",
-    "imdb_rating_average": 5.1,
-    "update_at": "2025-08-12T01:39:29"
+    "datePublished": "2004-10-20",
+    "original_title": "Qui mange quand?",
+    "imdb_rating_average": 5.4,
+    "update_at": "2026-12-06T07:21:47"
 }

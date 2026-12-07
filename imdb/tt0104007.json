@@ -3,76 +3,105 @@
     "sid": "tt0104007",
     "name": "Contact",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1992",
+    "@type": "Short",
     "genre": [
+        "Drama",
         "Short",
         "War"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000480/",
-            "name": "Elias Koteas"
+            "name": "Elias Koteas",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000093/",
-            "name": "Brad Pitt"
+            "name": "Brad Pitt",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000687/",
-            "name": "J.T. Walsh"
+            "name": "J.T. Walsh",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0100590/",
+            "name": "Brad Bovee",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0503911/",
+            "name": "Ken Lesco",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNDg0YTkxNDQtYzJjNS00OTliLTkzOTYtOWU5ZjNiNDFiYTBlXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/fKqAHydNB7DkOJP7xdUnjWVsncs.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Elias Koteas",
+            "Brad Pitt",
+            "J.T. Walsh"
+        ],
+        "Genres": [
+            "Drama",
+            "Short",
+            "War"
+        ],
+        "Writer": [
+            "Jonathan Darby"
+        ],
+        "Runtime": [
+            "30 min"
+        ],
+        "Director": [
+            "Jonathan Darby"
         ],
         "Release date": [
-            "April 1993 (United States)"
-        ],
-        "Also known as": [
-            "Kontakt med fienden"
+            "1992-07-23"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Vasquez Rocks Natural Area Park - 10700 W. Escondido Canyon Rd., Agua Dulce, California, USA"
-        ],
-        "Production company": [
+        "Production companies": [
             "Chanticleer Films"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0200978/",
-            "name": "Jonathan Darby"
+            "name": "Jonathan Darby",
+            "@type": "Person"
         }
     ],
     "duration": "PT30M",
-    "keywords": [
-        "soldier",
-        "desert",
-        "enemies bonding",
-        "gulf war"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0200978/",
-            "name": "Jonathan Darby"
+            "name": "Jonathan Darby",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0104007/",
     "metascore": null,
-    "imdb_votes": 808,
+    "imdb_votes": 864,
     "popularity": 0,
     "description": "An American soldier and an Arab soldier confront each other during wartime in the desert, each hoping to kill the other. But in order to survive, they must lay down their arms and cooperate.",
-    "imdb_rating": "6.1/10 from 808 users",
-    "release_date": [],
+    "imdb_rating": "6.1/10 from 864 users",
+    "release_date": [
+        {
+            "date": "1992-07-23",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1992-07-23",
+    "original_title": "Contact",
     "imdb_rating_average": 6.1,
-    "update_at": "2025-03-09T12:22:59"
+    "update_at": "2026-12-06T12:00:29"
 }

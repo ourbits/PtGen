@@ -5,55 +5,73 @@
     "site": "imdb",
     "year": "1916",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0280765/",
-            "name": "Peter Fjelstrup"
+            "name": "Peter Fjelstrup",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2492821/",
-            "name": "Peter Jørgensen"
+            "name": "Peter Jørgensen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1069712/",
-            "name": "Agnes Lorentzen"
+            "name": "Agnes Lorentzen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0578358/",
+            "name": "Svend Melsing",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0860895/",
+            "name": "Ebba Thomsen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0927690/",
+            "name": "Carlo Wieth",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "None"
+        "Stars": [
+            "Peter Fjelstrup",
+            "Peter Jørgensen",
+            "Agnes Lorentzen"
+        ],
+        "Writer": [
+            "Harriet Bloch"
+        ],
+        "Director": [
+            "Holger-Madsen"
         ],
         "Release date": [
-            "October 19, 1916 (Denmark)"
-        ],
-        "Also known as": [
-            "Tanssijattaren kosto"
-        ],
-        "Country of origin": [
-            "Denmark"
-        ],
-        "Production company": [
-            "Nordisk Film Kompagni"
+            "1916"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0088618/",
-            "name": "Harriet Bloch"
+            "name": "Harriet Bloch",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0390479/",
-            "name": "Holger-Madsen"
+            "name": "Holger-Madsen",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0128153/",
@@ -64,7 +82,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1916-10-19",
+    "datePublished": "1916",
+    "original_title": "Danserindens hævn",
     "imdb_rating_average": 0,
-    "update_at": "2025-05-22T00:13:28"
+    "update_at": "2026-12-06T08:21:42"
 }

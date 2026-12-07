@@ -4,47 +4,123 @@
     "name": "Recipe",
     "site": "imdb",
     "year": "2013",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0851848/",
+            "name": "Zoe Tay",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1181762/",
+            "name": "Yinzhu Li",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5456037/",
+            "name": "Jayley Woo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0510578/",
+            "name": "Moses Lim",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8543317/",
+            "name": "Desmond Shen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0848822/",
+            "name": "Bernard Tan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4278935/",
+            "name": "Grace Chong",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8843632/",
+            "name": "Seck Mui Kwan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm11717111/",
+            "name": "Zhi Guang Chen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6595257/",
+            "name": "Louis Wu",
+            "@type": "Person"
+        }
+    ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMzEzNzRiZTEtNWNkMy00YjczLWJkMmUtOTI5NGY1ZjY2OTUyXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/hsOFrkj89k0PkmHMrjePzPr3auP.jpg",
     "details": {
-        "Language": [
-            "Mandarin"
+        "Stars": [
+            "Zoe Tay",
+            "Yinzhu Li",
+            "Jayley Woo"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Kim Hoh Wong"
+        ],
+        "Runtime": [
+            "46 min"
+        ],
+        "Director": [
+            "Eric Khoo"
         ],
         "Release date": [
-            "September 29, 2013 (Singapore)"
-        ],
-        "Also known as": [
-            "回味"
-        ],
-        "Country of origin": [
-            "Singapore"
-        ],
-        "Filming locations": [
-            "Singapore"
-        ],
-        "Production company": [
-            "Zhao Wei Films (I)"
+            "2013-09-29"
         ]
     },
     "reviews": 0,
-    "creators": [],
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm1953819/",
+            "name": "Kim Hoh Wong",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT46M",
-    "keywords": [
-        ""
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0451799/",
+            "name": "Eric Khoo",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt3764266/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": null,
+    "description": "Eric Khoo's tv-movie about the relationship between a young girl and her mother with dementia.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2014-09-23",
+            "country": "Spain"
+        },
+        {
+            "date": "2013-09-29",
+            "country": "Singapore"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2013-09-29",
+    "original_title": "Recipe",
     "imdb_rating_average": 0,
-    "update_at": "2026-04-12T01:14:17"
+    "update_at": "2026-12-06T03:49:25"
 }

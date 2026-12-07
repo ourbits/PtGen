@@ -1,62 +1,102 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "A spagetti banda",
+            "country": "Hungary"
+        }
+    ],
     "sid": "tt6177252",
     "name": "Die Spaghettibande",
     "site": "imdb",
     "year": "1982",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1936375/",
-            "name": "Alexej Resnik"
+            "name": "Alexej Resnik",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0592313/",
-            "name": "Erich Mirek"
+            "name": "Erich Mirek",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0477999/",
-            "name": "Ostara Körner"
+            "name": "Ostara Körner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1420364/",
+            "name": "Ekkehard Hahn",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2635899/",
+            "name": "Rolf-Martin Kruckenberg",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0647576/",
+            "name": "Herbert Olschok",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZjFiMjcwMjUtMmU2ZS00MGZhLThjYTEtZmFjNzMzYmZiNGJmXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/7KQb8k3AWBq1Hr2q7Xt4vuZKeWb.jpg",
     "details": {
+        "Stars": [
+            "Alexej Resnik",
+            "Erich Mirek",
+            "Ostara Körner"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Gert Billing",
+            "Anne Goßens"
+        ],
+        "Runtime": [
+            "65 min"
+        ],
+        "Director": [
+            "Dieter Wien"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "January 17, 1982 (East Germany)"
-        ],
-        "Also known as": [
-            "A spagetti banda"
+            "1982-01-17"
         ],
         "Country of origin": [
             "East Germany"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0082442/",
-            "name": "Gert Billing"
+            "name": "Gert Billing",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0333146/",
-            "name": "Anne Goßens"
+            "name": "Anne Goßens",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H5M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0927453/",
-            "name": "Dieter Wien"
+            "name": "Dieter Wien",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt6177252/",
@@ -65,9 +105,19 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1982-01-17",
+            "country": "Germany"
+        },
+        {
+            "date": "1985-09-01",
+            "country": "Hungary"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1982-01-17",
+    "original_title": "Die Spaghettibande",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-10T13:07:13"
+    "update_at": "2026-12-06T16:07:17"
 }

@@ -4,66 +4,122 @@
     "name": "Die Zauberflöte",
     "site": "imdb",
     "year": "1964",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Music"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm5162033/",
-            "name": "Walter Kreppel"
+            "name": "Walter Kreppel",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0460373/",
-            "name": "Waldemar Kmentt"
+            "name": "Waldemar Kmentt",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1742452/",
-            "name": "Paul Schöffler"
+            "name": "Paul Schöffler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3744004/",
+            "name": "Paul Späni",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0460497/",
+            "name": "Josef Knapp",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0676654/",
+            "name": "Roberta Peters",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0520621/",
+            "name": "Pilar Lorengar",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5171988/",
+            "name": "Maria van Dongen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4103208/",
+            "name": "Cvetka Ahlin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1092690/",
+            "name": "Vera Little",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Walter Kreppel",
+            "Waldemar Kmentt",
+            "Paul Schöffler"
+        ],
+        "Genres": [
+            "Music"
+        ],
+        "Writer": [
+            "Emanuel Schikaneder"
+        ],
+        "Runtime": [
+            "168 min"
+        ],
+        "Director": [
+            "Otto Schenk"
         ],
         "Release date": [
-            "August 2, 1964 (Austria)"
+            "1964-01-01"
         ],
-        "Filming locations": [
-            "Salzburg, Austria"
-        ],
-        "Production company": [
-            "Österreichischer Rundfunk (ORF)"
+        "Country of origin": [
+            "Austria"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0771554/",
-            "name": "Emanuel Schikaneder"
+            "name": "Emanuel Schikaneder",
+            "@type": "Person"
         }
     ],
     "duration": "PT2H48M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0770902/",
-            "name": "Otto Schenk"
+            "name": "Otto Schenk",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt2270748/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Mozart&apos;s classic opera about Prince Tamino and Papageno&apos;s quest and trials, staged by Otto Schenck for the 1964 Salzburg Festival and filmed live.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1964-01-01",
+            "country": "Austria"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1964-08-02",
+    "datePublished": "1964-01-01",
+    "original_title": "Die Zauberflöte",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-28T17:39:27"
+    "update_at": "2026-12-06T19:56:06"
 }

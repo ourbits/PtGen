@@ -5,40 +5,57 @@
     "site": "imdb",
     "year": "2019",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm16220056/",
-            "name": "Zhuoning Dai"
+            "name": "Zhuoning Dai",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5114745/",
-            "name": "Guangping Guo"
+            "name": "Guangping Guo",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm10234074/",
-            "name": "Junjia Hong"
+            "name": "Junjia Hong",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1275982/",
+            "name": "Tao Hong",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOTA5YWI3MzctZDdjNC00MDM0LTg0YjctZDY3NzA2YTI2MmZhXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Release date": [
-            "September 6, 2019 (China)"
+        "Stars": [
+            "Zhuoning Dai",
+            "Guangping Guo",
+            "Junjia Hong"
         ],
-        "Also known as": [
-            "樵夫·廖俊波"
+        "Runtime": [
+            "100 min"
+        ],
+        "Director": [
+            "Jingwu Ning"
+        ],
+        "Release date": [
+            "2019"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT1H40M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3153335/",
-            "name": "Jingwu Ning"
+            "name": "Jingwu Ning",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt10942028/",
@@ -49,7 +66,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2019-09-06",
+    "datePublished": "2019",
+    "original_title": "Liao Junbo",
     "imdb_rating_average": 0,
-    "update_at": "2025-02-11T18:28:32"
+    "update_at": "2026-12-06T03:14:20"
 }
