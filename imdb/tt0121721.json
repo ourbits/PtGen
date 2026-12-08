@@ -4,56 +4,97 @@
     "name": "Schloß mit späten Gästen",
     "site": "imdb",
     "year": "1982",
-    "@type": "Movie",
-    "genre": null,
+    "@type": "TVMovie",
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0718616/",
-            "name": "Alfred Reiterer"
+            "name": "Alfred Reiterer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0295067/",
-            "name": "Fritz von Friedl"
+            "name": "Fritz von Friedl",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0537484/",
-            "name": "Ulli Maier"
+            "name": "Ulli Maier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0222057/",
+            "name": "Erika Deutinger",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0626797/",
+            "name": "Peter Neubauer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0857032/",
+            "name": "Johannes Thanheiser",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0627077/",
+            "name": "Justus Neumann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0266228/",
+            "name": "Uwe Falkenbach",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0277079/",
+            "name": "Nicola Filippelli",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0938697/",
+            "name": "Peter Wolsdorff",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Alfred Reiterer",
+            "Fritz von Friedl",
+            "Ulli Maier"
+        ],
+        "Writer": [
+            "Gerhard Amanshauser"
+        ],
+        "Runtime": [
+            "75 min"
+        ],
+        "Director": [
+            "Alois Hawlik"
         ],
         "Release date": [
-            "December 16, 1982 (Austria)"
-        ],
-        "Country of origin": [
-            "Austria"
-        ],
-        "Filming locations": [
-            "Schloß Wildegg bei Stift Heiligenkreuz, Niederösterreich, Austria"
-        ],
-        "Production company": [
-            "Österreichischer Rundfunk (ORF)"
+            "1982"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0023928/",
-            "name": "Gerhard Amanshauser"
+            "name": "Gerhard Amanshauser",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H15M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0370353/",
-            "name": "Alois Hawlik"
+            "name": "Alois Hawlik",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0121721/",
@@ -64,7 +105,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1982-12-16",
+    "datePublished": "1982",
+    "original_title": "Schloß mit späten Gästen",
     "imdb_rating_average": 0,
-    "update_at": "2025-05-14T16:28:33"
+    "update_at": "2026-12-07T03:07:14"
 }

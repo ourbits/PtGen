@@ -4,7 +4,7 @@
     "name": "The Wedding Veil Journey",
     "site": "imdb",
     "year": "2023",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Romance"
@@ -12,85 +12,143 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0842081/",
-            "name": "Alison Sweeney"
+            "name": "Alison Sweeney",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0005543/",
-            "name": "Victor Webster"
+            "name": "Victor Webster",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000327/",
-            "name": "Lacey Chabert"
+            "name": "Lacey Chabert",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1032208/",
+            "name": "Autumn Reeser",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0038870/",
+            "name": "Jane Asher",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm14485521/",
+            "name": "Ché Grant",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3053646/",
+            "name": "Katerina Geronikolou",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6309468/",
+            "name": "Alexander Nicolaou",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4874451/",
+            "name": "Nicholas Banks",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0681146/",
+            "name": "Andreas Karras",
+            "@type": "Person"
         }
     ],
-    "critic": 3,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNmI0ZDk2ZjgtMjU1Ni00ZGU1LThlNGQtNDgyMDM2YTQ5N2NmXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/uTjk3NTwKWlsMEjWKPKNxCyywTs.jpg",
     "details": {
-        "Languages": [
-            "English",
-            "Greek",
-            "Italian"
+        "Stars": [
+            "Alison Sweeney",
+            "Victor Webster",
+            "Lacey Chabert"
+        ],
+        "Genres": [
+            "Comedy",
+            "Romance"
+        ],
+        "Writer": [
+            "Karen Berger",
+            "Lori Wilde",
+            "Judith Berg"
+        ],
+        "Runtime": [
+            "84 min"
+        ],
+        "Director": [
+            "Ron Oliver"
+        ],
+        "Language": [
+            "English"
         ],
         "Release date": [
-            "January 21, 2023 (United States)"
+            "2023-01-21"
         ],
-        "Also known as": [
-            "Il velo nuziale - Luna di miele in Grecia"
-        ],
-        "Official site": [
-            "The Hallmark Channel (United States) - https://www.hallmarkchannel.com/the-wedding-veil-journey"
-        ],
-        "Filming locations": [
-            "Rhodes, Greece"
-        ],
-        "Countries of origin": [
-            "United States",
-            "Canada"
+        "Country of origin": [
+            "Canada",
+            "United States"
         ],
         "Production companies": [
-            "Hallmark Channel",
+            "Veil Road Productions",
             "Front Street Pictures",
-            "Lisa Demberg Productions"
+            "Beth Grossbard Productions",
+            "UFO International Productions",
+            "Lisa Demberg Productions",
+            "BUFO"
         ]
     },
-    "reviews": 18,
+    "reviews": 0,
+    "tagline": "Set veil to somewhere new.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0073392/",
-            "name": "Karen Berger"
+            "name": "Karen Berger",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm13285912/",
-            "name": "Lori Wilde"
+            "name": "Lori Wilde",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0723200/",
-            "name": "Judith Berg"
+            "name": "Judith Berg",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H24M",
     "keywords": [
-        "four word title",
-        "triple f rated",
-        "romantic comedy",
-        "rom com",
-        "holiday romance"
+        "adoption",
+        "wedding"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0646987/",
-            "name": "Ron Oliver"
+            "name": "Ron Oliver",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt25134270/",
     "metascore": null,
-    "imdb_votes": 1151,
+    "imdb_votes": 1330,
     "popularity": 0,
-    "description": "Tracy and Nick agree to set aside work to make time for a long overdue honeymoon to Greece. When they are stranded on a secluded island, they confront their life choices.",
-    "imdb_rating": "7.3/10 from 1151 users",
-    "release_date": [],
-    "contentRating": "TV-G",
+    "description": "Tracy and Nick agree to set aside work to make time for a long overdue honeymoon to Greece. However, they soon find themselves confronting life choices when they get stranded on a secluded island.",
+    "imdb_rating": "7.3/10 from 1330 users",
+    "release_date": [
+        {
+            "date": "2023-01-21",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2023-01-21",
+    "original_title": "The Wedding Veil Journey",
     "imdb_rating_average": 7.3,
-    "update_at": "2025-04-28T03:01:44"
+    "update_at": "2026-12-07T11:28:16"
 }

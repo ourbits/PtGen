@@ -4,7 +4,7 @@
     "name": "One Against the Wind",
     "site": "imdb",
     "year": "1991",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Biography",
         "Drama"
@@ -12,68 +12,133 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0001114/",
-            "name": "Judy Davis"
+            "name": "Judy Davis",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000554/",
-            "name": "Sam Neill"
+            "name": "Sam Neill",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001891/",
-            "name": "Anthony Higgins"
+            "name": "Anthony Higgins",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0030021/",
+            "name": "Christien Anholt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000295/",
+            "name": "Kate Beckinsale",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001186/",
+            "name": "Denholm Elliott",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0585460/",
+            "name": "Frank Middlemass",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0752379/",
+            "name": "David Ryall",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0148149/",
+            "name": "Peter Cellier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0934983/",
+            "name": "Mark Wing-Davey",
+            "@type": "Person"
         }
     ],
-    "critic": 4,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNDk0NDg1MzI1NV5BMl5BanBnXkFtZTcwMzcyNDUyMQ@@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/1Skrl0Zev0NYX02V3DLdTqcPs9p.jpg",
     "details": {
+        "Stars": [
+            "Judy Davis",
+            "Sam Neill",
+            "Anthony Higgins"
+        ],
+        "Genres": [
+            "Biography",
+            "Drama"
+        ],
+        "Writer": [
+            "Chris Bryant"
+        ],
+        "Runtime": [
+            "96 min"
+        ],
+        "Director": [
+            "Larry Elikann"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "December 1, 1991 (United States)"
+            "1991-12-01"
         ],
-        "Also known as": [
-            "Hallmark Hall of Fame: One Against the Wind (#41.1)"
-        ],
-        "Filming locations": [
+        "Country of origin": [
+            "United States",
             "Luxembourg"
         ],
-        "Countries of origin": [
-            "Luxembourg",
-            "United States"
-        ],
         "Production companies": [
-            "Centurion",
+            "Karen Mack Productions",
             "Delux Productions",
-            "Hallmark Hall of Fame Productions"
+            "Hallmark Hall of Fame Productions",
+            "CBS"
         ]
     },
-    "reviews": 11,
+    "reviews": 0,
+    "tagline": "She faced dangers she never knew existed with courage she never knew she had",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0117068/",
-            "name": "Chris Bryant"
+            "name": "Chris Bryant",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H36M",
     "keywords": [
-        "historical event"
+        "biography",
+        "based on true story",
+        "german officer",
+        "extramarital affair",
+        "historical event",
+        "red cross"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0253605/",
-            "name": "Larry Elikann"
+            "name": "Larry Elikann",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0102591/",
     "metascore": null,
-    "imdb_votes": 599,
+    "imdb_votes": 620,
     "popularity": 0,
-    "description": "Mary Lindell works for the French Red Cross in occupied France during World War II and helps Allied airmen who have been shot down to escape to the unoccupied side. Her activities are complicated by her high profile and her daught...",
-    "imdb_rating": "6.7/10 from 599 users",
-    "release_date": [],
-    "contentRating": "PG",
+    "description": "Mary Linden works for the French Red Cross in Occupied France during World War II and helps allied soldiers who have been shot down to escape to the unoccupied side. Her activities are complicated by her high profile and her daughter's love affair with a German officer. Based on the true story.",
+    "imdb_rating": "6.8/10 from 620 users",
+    "release_date": [
+        {
+            "date": "1991-12-01",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1991-12-01",
-    "imdb_rating_average": 6.7,
-    "update_at": "2025-05-29T12:00:07"
+    "original_title": "One Against the Wind",
+    "imdb_rating_average": 6.8,
+    "update_at": "2026-12-07T20:00:15"
 }

@@ -1,5 +1,14 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Ohtlikud mängud",
+            "country": "Estonia"
+        },
+        {
+            "title": "Dangerous Games",
+            "country": "United Kingdom"
+        }
+    ],
     "sid": "tt0447333",
     "name": "Ohtlikud mängud",
     "site": "imdb",
@@ -11,63 +20,94 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1846221/",
-            "name": "René Urmet"
+            "name": "René Urmet",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1845713/",
-            "name": "Sven-Erik Nielsen"
+            "name": "Sven-Erik Nielsen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1845799/",
-            "name": "Viktor Perebeinos"
+            "name": "Viktor Perebeinos",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0433525/",
+            "name": "Jüri Järvet",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0581727/",
+            "name": "Leonhard Merzin",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMWY0NmZmZjktNTc3OS00MzA2LWExOGItYjcxNTk2OTBlMTEzXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/uhQJwgh4vwfPSubeG4dzs9uV4YK.jpg",
     "details": {
+        "Stars": [
+            "René Urmet",
+            "Sven-Erik Nielsen",
+            "Viktor Perebeinos"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Veljo Käsper"
+        ],
+        "Director": [
+            "Veljo Käsper"
+        ],
         "Language": [
-            "Estonian"
+            "Estonian",
+            "German"
         ],
         "Release date": [
-            "August 22, 1974 (Estonia)"
+            "1974-08-22"
         ],
-        "Also known as": [
-            "Опасные игры"
+        "Country of origin": [
+            "Soviet Union"
         ],
-        "Production company": [
+        "Production companies": [
             "Tallinnfilm"
-        ],
-        "Countries of origin": [
-            "Soviet Union",
-            "Estonia"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1300469/",
-            "name": "Veljo Käsper"
+            "name": "Veljo Käsper",
+            "@type": "Person"
         }
     ],
-    "duration": null,
-    "keywords": [
-        ""
-    ],
+    "duration": "PT1H22M",
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1300469/",
-            "name": "Veljo Käsper"
+            "name": "Veljo Käsper",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0447333/",
     "metascore": null,
-    "imdb_votes": 14,
+    "imdb_votes": 16,
     "popularity": 0,
-    "description": "The capital of Estonia is occupied by the Germans. Three local boys plan to blow up the cinema where German soldiers often spend time. However, their plans change when they accidentally meet a mysterious stranger. A complicated an...",
-    "imdb_rating": "4.6/10 from 14 users",
-    "release_date": [],
+    "description": "The capital of Estonia is occupied by Germans. Three local boys plan to blow up the cinema where the German soldiers often spend time at. However, their plans will change when they accidentally meet a mysterious stranger. A complicated and dangerous game begins where the rules are not set by the schoolkids.",
+    "imdb_rating": "4.5/10 from 16 users",
+    "release_date": [
+        {
+            "date": "1974-08-22",
+            "country": "Estonia"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1974-08-22",
-    "imdb_rating_average": 4.6,
-    "update_at": "2025-08-14T05:28:26"
+    "original_title": "Ohtlikud mängud",
+    "imdb_rating_average": 4.5,
+    "update_at": "2026-12-07T23:49:21"
 }

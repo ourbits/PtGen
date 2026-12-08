@@ -4,7 +4,7 @@
     "name": "I Scream",
     "site": "imdb",
     "year": "2003",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Comedy",
         "Short"
@@ -12,49 +12,83 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1477074/",
-            "name": "Emily Benz"
+            "name": "Emily Benz",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1477086/",
-            "name": "Morgan Bowen"
+            "name": "Morgan Bowen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1389160/",
-            "name": "Roger Donzelli"
+            "name": "Roger Donzelli",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1470501/",
+            "name": "Michael Drake",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1463539/",
+            "name": "Cory Gecht",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1463597/",
+            "name": "Reid Godshaw",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1466595/",
+            "name": "Lauren Patten",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0849394/",
+            "name": "Adam Tanguay",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Emily Benz",
+            "Morgan Bowen",
+            "Roger Donzelli"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Gregory Veeser"
+        ],
+        "Director": [
+            "Gregory Veeser"
         ],
         "Release date": [
-            "October 13, 2003 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "La Grange, Illinois, USA"
+            "2003"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0891759/",
-            "name": "Gregory Veeser"
+            "name": "Gregory Veeser",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        "ice cream",
-        "heist"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0891759/",
-            "name": "Gregory Veeser"
+            "name": "Gregory Veeser",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0383401/",
@@ -65,7 +99,8 @@
     "imdb_rating": "8.1/10 from 11 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2003-10-13",
+    "datePublished": "2003",
+    "original_title": "I Scream",
     "imdb_rating_average": 8.1,
-    "update_at": "2025-06-13T22:11:11"
+    "update_at": "2026-12-08T00:14:24"
 }

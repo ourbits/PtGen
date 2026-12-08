@@ -4,38 +4,48 @@
     "name": "Island of the Sea Wolves",
     "site": "imdb",
     "year": "2022",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
-        "Documentary",
         "Action",
-        "Adventure"
+        "Adventure",
+        "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0004715/",
-            "name": "Will Arnett"
+            "name": "Will Arnett",
+            "@type": "Person"
         }
     ],
-    "critic": 7,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTk3ZGZmNDEtYTYwNS00ZmZlLTkxN2EtMTRiMmIwNmJiMTgyXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/czorJe5tld7NUBwZubwxDZksxrL.jpg",
     "details": {
+        "Stars": [
+            "Will Arnett"
+        ],
+        "Genres": [
+            "Action",
+            "Adventure",
+            "Documentary"
+        ],
+        "Writer": [
+            "David Fowler"
+        ],
+        "Runtime": [
+            "45 min"
+        ],
+        "Director": [
+            "Alex Burr",
+            "Louise Ferguson",
+            "Chelsea Turner"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "October 11, 2022 (United States)"
+            "2022-10-11"
         ],
-        "Also known as": [
-            "جزيرة ذئاب البحر"
-        ],
-        "Official sites": [
-            "Freeborn Media - https://www.freebornemedia.com/",
-            "Netflix - https://www.netflix.com/title/81341781"
-        ],
-        "Filming locations": [
-            "Vancouver Island, British Columbia, Canada"
-        ],
-        "Countries of origin": [
+        "Country of origin": [
             "Canada",
             "United Kingdom"
         ],
@@ -45,24 +55,55 @@
             "Freeborne Media"
         ]
     },
-    "reviews": 20,
-    "creators": [],
-    "duration": null,
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm1470516/",
+            "name": "David Fowler",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT45M",
     "keywords": [
+        "canada",
+        "wolf",
+        "island",
+        "miniseries",
+        "nature",
+        "british columbia",
         "nature documentary",
-        "wilderness",
-        "five word series title",
-        "animal in series title"
+        "fauna",
+        "animal documentary",
+        "vancouver island"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm1363148/",
+            "name": "Alex Burr",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2563526/",
+            "name": "Louise Ferguson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5302984/",
+            "name": "Chelsea Turner",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt22180926/",
     "metascore": null,
-    "imdb_votes": 1156,
+    "imdb_votes": 1345,
     "popularity": 0,
-    "description": "Where the Pacific meets the wilderness of Canada lies a mysterious island. But peer a little deeper and we find something even more remarkable: a community full of charismatic animal residents, waiting to show you around.",
-    "imdb_rating": "7.8/10 from 1156 users",
+    "description": "Explore wild, wondrous Vancouver Island, where the ocean nurtures all life, from bald eagles who go fishing to sea wolves who swim in frigid waters.",
+    "imdb_rating": "7.8/10 from 1345 users",
     "release_date": [],
     "contentRating": "TV-PG",
     "datePublished": "2022-10-11",
+    "original_title": "Island of the Sea Wolves",
     "imdb_rating_average": 7.8,
-    "update_at": "2025-02-12T01:27:37"
+    "update_at": "2026-12-07T03:28:12"
 }

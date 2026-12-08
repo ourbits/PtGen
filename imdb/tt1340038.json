@@ -4,7 +4,7 @@
     "name": "BrainStorm",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Fantasy"
@@ -12,70 +12,125 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0873396/",
-            "name": "Ivan Trojan"
+            "name": "Ivan Trojan",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0117505/",
-            "name": "Radoslav Brzobohatý"
+            "name": "Radoslav Brzobohatý",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1294207/",
-            "name": "Tatiana Pauhofová"
+            "name": "Tatiana Pauhofová",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0161729/",
+            "name": "Ivana Chýlková",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2144988/",
+            "name": "Tereza Ramba",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3243458/",
+            "name": "Marek Galló",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0722120/",
+            "name": "Pavel Reznícek",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0623158/",
+            "name": "Oldřich Navrátil",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0465457/",
+            "name": "Naďa Konvalinková",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0473162/",
+            "name": "Pavel Kríz",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/jJeTJsl70eBZ9BFWGj1axhsOmVZ.jpg",
     "details": {
+        "Stars": [
+            "Ivan Trojan",
+            "Radoslav Brzobohatý",
+            "Tatiana Pauhofová"
+        ],
+        "Genres": [
+            "Drama",
+            "Fantasy"
+        ],
+        "Writer": [
+            "Marek Epstein",
+            "Jan Otčenášek"
+        ],
+        "Director": [
+            "Jiří Strach"
+        ],
         "Language": [
             "Czech"
         ],
         "Release date": [
-            "March 23, 2008 (Czech Republic)"
-        ],
-        "Also known as": [
-            "BrainStar"
+            "2008-03-23"
         ],
         "Country of origin": [
             "Czech Republic"
         ],
-        "Production company": [
-            "Ceská Televize"
+        "Production companies": [
+            "Česká televize"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1215153/",
-            "name": "Marek Epstein"
+            "name": "Marek Epstein",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0970565/",
-            "name": "Jan Otcenásek"
+            "name": "Jan Otčenášek",
+            "@type": "Person"
         }
     ],
-    "duration": null,
-    "keywords": [
-        "czech science fiction",
-        "psychologist",
-        "father son relationship",
-        "old man",
-        "medication"
-    ],
+    "duration": "PT1H20M",
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0833027/",
-            "name": "Jirí Strach"
+            "name": "Jiří Strach",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1340038/",
     "metascore": null,
-    "imdb_votes": 118,
+    "imdb_votes": 125,
     "popularity": 0,
-    "description": "The hero of this comedy is Jakub, who is a psychologist. He tries to help others, but is less successful in solving his own problems. He is in debt, has a mortgage to pay as well as alimony and child maintenance, and is refurbishi...",
-    "imdb_rating": "7.5/10 from 118 users",
-    "release_date": [],
+    "description": "Private psychologist Jakub tries to help others, but he has his own problems. Then he gets to take care of his old father which starts a lot of funny situations due to fathers starting dementia. Then this new medication appears...",
+    "imdb_rating": "7.5/10 from 125 users",
+    "release_date": [
+        {
+            "date": "2008-03-23",
+            "country": "Czech Republic"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2008-03-23",
+    "original_title": "BrainStorm",
     "imdb_rating_average": 7.5,
-    "update_at": "2025-09-23T14:42:14"
+    "update_at": "2026-12-07T17:21:29"
 }

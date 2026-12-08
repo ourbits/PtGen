@@ -3,7 +3,7 @@
     "sid": "tt0050570",
     "name": "Jonas",
     "site": "imdb",
-    "year": "1959",
+    "year": "1957",
     "@type": "Movie",
     "genre": [
         "Drama"
@@ -11,69 +11,94 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0333746/",
-            "name": "Robert Graf"
+            "name": "Robert Graf",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0258382/",
-            "name": "Dieter Eppler"
+            "name": "Dieter Eppler",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0091999/",
-            "name": "Elisabeth Bohaty"
+            "name": "Elisabeth Bohaty",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0717129/",
+            "name": "Willy Reichmann",
+            "@type": "Person"
         }
     ],
-    "critic": 3,
-    "poster": "https://m.media-amazon.com/images/M/MV5BY2QzMDk1YzctNjNkYy00Y2Q5LTg0OWMtYTJkNWYzMTAwNWY3XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/hE48mgYk8YTJAFm3bLCsUTfWc7S.jpg",
     "details": {
+        "Stars": [
+            "Robert Graf",
+            "Dieter Eppler",
+            "Elisabeth Bohaty"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Ottomar Domnick",
+            "Hans Magnus Enzensberger"
+        ],
+        "Runtime": [
+            "81 min"
+        ],
+        "Director": [
+            "Ottomar Domnick"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "January 23, 1959 (Netherlands)"
-        ],
-        "Also known as": [
-            "Ciudad X Hora 0"
+            "1957-06-25"
         ],
         "Country of origin": [
-            "West Germany"
-        ],
-        "Filming locations": [
-            "Stuttgart, Baden-Württemberg, Germany"
-        ],
-        "Production company": [
-            "Dr. Ottomar Domnick Verlag und Film"
+            "Germany"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0231671/",
-            "name": "Ottomar Domnick"
+            "name": "Ottomar Domnick",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0258234/",
-            "name": "Hans Magnus Enzensberger"
+            "name": "Hans Magnus Enzensberger",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H21M",
-    "keywords": [
-        "loneliness"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0231671/",
-            "name": "Ottomar Domnick"
+            "name": "Ottomar Domnick",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0050570/",
     "metascore": null,
-    "imdb_votes": 78,
+    "imdb_votes": 83,
     "popularity": 0,
-    "description": "Thus experimentally told story of pathos and loneliness centers on a man who steals a hat, after he has lost his own.",
-    "imdb_rating": "7.6/10 from 78 users",
-    "release_date": [],
+    "description": "Ottomar Domnick′s experimental feature film is a portrait of the print shop employee Jonas who lives in a large city and suffers from feelings of guilt and fear for his existence. When he finds a hat that bears the initials of a friend that he left during the war when he fled from a detention camp, his sense of guilt becomes a severe paranoia.",
+    "imdb_rating": "7.5/10 from 83 users",
+    "release_date": [
+        {
+            "date": "1957-06-25",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1959-01-23",
-    "imdb_rating_average": 7.6,
-    "update_at": "2025-07-14T18:56:56"
+    "datePublished": "1957-06-25",
+    "original_title": "Jonas",
+    "imdb_rating_average": 7.5,
+    "update_at": "2026-12-07T07:42:07"
 }

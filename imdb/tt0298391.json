@@ -4,59 +4,73 @@
     "name": "Junqueira",
     "site": "imdb",
     "year": "1984",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0675146/",
-            "name": "João Perry"
+            "name": "João Perry",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0685108/",
-            "name": "António Caldeira Pires"
+            "name": "António Caldeira Pires",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0369514/",
-            "name": "Cristina Hauser"
+            "name": "Cristina Hauser",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Portuguese"
+        "Stars": [
+            "João Perry",
+            "António Caldeira Pires",
+            "Cristina Hauser"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Maria João Brilhante",
+            "Cristina Hauser"
+        ],
+        "Runtime": [
+            "30 min"
+        ],
+        "Director": [
+            "Cristina Hauser"
         ],
         "Release date": [
-            "September 8, 1984 (Portugal)"
-        ],
-        "Country of origin": [
-            "Portugal"
-        ],
-        "Production company": [
-            "A Quimera do Ouro"
+            "1984"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2119174/",
-            "name": "Maria João Brilhante"
+            "name": "Maria João Brilhante",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0369514/",
-            "name": "Cristina Hauser"
+            "name": "Cristina Hauser",
+            "@type": "Person"
         }
     ],
     "duration": "PT30M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0369514/",
-            "name": "Cristina Hauser"
+            "name": "Cristina Hauser",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0298391/",
@@ -67,7 +81,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1984-09-08",
+    "datePublished": "1984",
+    "original_title": "Junqueira",
     "imdb_rating_average": 0,
-    "update_at": "2025-05-04T13:13:05"
+    "update_at": "2026-12-07T07:42:14"
 }

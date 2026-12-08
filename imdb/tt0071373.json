@@ -4,7 +4,7 @@
     "name": "Cry Rape",
     "site": "imdb",
     "year": "1973",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Crime",
         "Drama"
@@ -12,71 +12,134 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0546004/",
-            "name": "Andrea Marcovicci"
+            "name": "Andrea Marcovicci",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0168908/",
-            "name": "Peter Coffield"
+            "name": "Peter Coffield",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0611976/",
-            "name": "Greg Mullavey"
+            "name": "Greg Mullavey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0802903/",
+            "name": "Joseph Sirola",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0051459/",
+            "name": "Lawrence Bame",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0068724/",
+            "name": "Jana Bellan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000946/",
+            "name": "Whit Bissell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0173815/",
+            "name": "Paul Comi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0182508/",
+            "name": "Anthony Costello",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0263154/",
+            "name": "Richard Evans",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjI0MDUwODE2Nl5BMl5BanBnXkFtZTcwNzQ3NjYxNA@@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/b99zpUMqvF6PpTpmNR6atVF6WB7.jpg",
     "details": {
+        "Stars": [
+            "Andrea Marcovicci",
+            "Peter Coffield",
+            "Greg Mullavey"
+        ],
+        "Genres": [
+            "Crime",
+            "Drama"
+        ],
+        "Writer": [
+            "Leonard Freeman",
+            "Will Lorin"
+        ],
+        "Runtime": [
+            "75 min"
+        ],
+        "Director": [
+            "Corey Allen"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "November 27, 1973 (United States)"
-        ],
-        "Also known as": [
-            "Consegne a domicilio"
+            "1973-11-27"
         ],
         "Country of origin": [
             "United States"
         ],
         "Production companies": [
-            "Leonard Freeman Pictures",
+            "Leonard Freeman Production",
             "Warner Bros. Television"
         ]
     },
-    "reviews": 6,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0293480/",
-            "name": "Leonard Freeman"
+            "name": "Leonard Freeman",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0520981/",
-            "name": "Will Lorin"
+            "name": "Will Lorin",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H15M",
     "keywords": [
-        "medical examination",
-        "brother sister relationship",
-        "foot chase",
-        "lawyer",
-        "freeze frame"
+        "rape",
+        "mistaken identity",
+        "rape victim",
+        "sexual assault"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0001904/",
-            "name": "Corey Allen"
+            "name": "Corey Allen",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0071373/",
     "metascore": null,
-    "imdb_votes": 132,
+    "imdb_votes": 147,
     "popularity": 0,
-    "description": "A man who is arrested for rape swears it wasn&apos;t him but somebody who looks just like him, but the victim insists it was him.",
-    "imdb_rating": "6/10 from 132 users",
-    "release_date": [],
-    "contentRating": null,
+    "description": "A man who is arrested for rape swears it wasn't him but somebody who looks just like him, but the victim insists it was him.",
+    "imdb_rating": "6.1/10 from 147 users",
+    "release_date": [
+        {
+            "date": "1973-11-27",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
     "datePublished": "1973-11-27",
-    "imdb_rating_average": 6,
-    "update_at": "2025-03-05T19:33:51"
+    "original_title": "Cry Rape!",
+    "imdb_rating_average": 6.1,
+    "update_at": "2026-12-07T04:56:05"
 }

@@ -4,7 +4,7 @@
     "name": "Vlácek kolejácek",
     "site": "imdb",
     "year": "1959",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Animation",
         "Short"
@@ -12,55 +12,78 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0405859/",
-            "name": "Karel Höger"
+            "name": "Karel Höger",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzdkYjg5MDMtNTAzOS00NDMyLTgyZDEtZTIxNDJiZDllOTU3XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/cBIoY9QXkEmplJKTMRPQJETAdOA.jpg",
     "details": {
+        "Stars": [
+            "Karel Höger"
+        ],
+        "Genres": [
+            "Animation",
+            "Short"
+        ],
+        "Writer": [
+            "Hermína Týrlová"
+        ],
+        "Runtime": [
+            "14 min"
+        ],
+        "Director": [
+            "Hermína Týrlová"
+        ],
         "Language": [
             "Czech"
         ],
         "Release date": [
-            "July 10, 1959 (Czechoslovakia)"
-        ],
-        "Also known as": [
-            "機関車くん"
+            "1959-01-01"
         ],
         "Country of origin": [
             "Czechoslovakia"
         ],
-        "Production company": [
-            "Krátký Film Praha"
+        "Production companies": [
+            "Krátký film Praha – Filmové studio Gottwaldov"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0879624/",
-            "name": "Hermína Týrlová"
+            "name": "Hermína Týrlová",
+            "@type": "Person"
         }
     ],
     "duration": "PT14M",
     "keywords": [
-        "train",
-        "fairy tale"
+        "based on children's book",
+        "woman director"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0879624/",
-            "name": "Hermína Týrlová"
+            "name": "Hermína Týrlová",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0428025/",
     "metascore": null,
-    "imdb_votes": 36,
+    "imdb_votes": 37,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "6.5/10 from 36 users",
-    "release_date": [],
+    "description": "A puppet fairy tale about a disobedient train that did not just want to carry coal and drove to return to his work after a sad experience.",
+    "imdb_rating": "6.6/10 from 37 users",
+    "release_date": [
+        {
+            "date": "1959-01-01",
+            "country": "Czechoslovakia"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1959-07-10",
-    "imdb_rating_average": 6.5,
-    "update_at": "2025-08-21T13:28:09"
+    "datePublished": "1959-01-01",
+    "original_title": "Vlácek kolejácek",
+    "imdb_rating_average": 6.6,
+    "update_at": "2026-12-07T19:42:23"
 }

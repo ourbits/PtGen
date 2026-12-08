@@ -4,62 +4,107 @@
     "name": "Der Befehl",
     "site": "imdb",
     "year": "1967",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0727210/",
-            "name": "Walter Rilla"
+            "name": "Walter Rilla",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0836706/",
-            "name": "Emil Stöhr"
+            "name": "Emil Stöhr",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2012208/",
-            "name": "Maria Mayen"
+            "name": "Maria Mayen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0624291/",
+            "name": "Dorothea Neff",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0698247/",
+            "name": "Herbert Propst",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0003267/",
+            "name": "Oskar Sima",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0816388/",
+            "name": "Kurt Sowinetz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0398686/",
+            "name": "Karl Hruschka",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2176890/",
+            "name": "Karl Hellmich",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0470492/",
+            "name": "Hans Kraßnitzer",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Walter Rilla",
+            "Emil Stöhr",
+            "Maria Mayen"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Fritz Hochwälder"
+        ],
+        "Runtime": [
+            "80 min"
+        ],
+        "Director": [
+            "Edwin Zbonek"
         ],
         "Release date": [
-            "January 20, 1967 (Austria)"
+            "1967-01-20"
         ],
-        "Also known as": [
-            "Käsky"
-        ],
-        "Countries of origin": [
+        "Country of origin": [
             "Switzerland",
-            "West Germany",
+            "Germany",
             "Austria"
-        ],
-        "Production companies": [
-            "Schweizer Fernsehen (SF)",
-            "Zweites Deutsches Fernsehen (ZDF)",
-            "Österreichischer Rundfunk (ORF)"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0387877/",
-            "name": "Fritz Hochwälder"
+            "name": "Fritz Hochwälder",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H20M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0953960/",
-            "name": "Edwin Zbonek"
+            "name": "Edwin Zbonek",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1291113/",
@@ -68,9 +113,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1967-01-20",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1967-01-20",
+    "original_title": "Der Befehl",
     "imdb_rating_average": 0,
-    "update_at": "2025-03-19T15:43:47"
+    "update_at": "2026-12-08T01:21:24"
 }

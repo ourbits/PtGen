@@ -1,10 +1,19 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "When It Rains It Pours",
+            "country": "United States"
+        },
+        {
+            "title": "Прогноз на любовь",
+            "country": "Russia"
+        }
+    ],
     "sid": "tt11836852",
     "name": "Love in the Forecast",
     "site": "imdb",
     "year": "2020",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Romance"
@@ -12,75 +21,140 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1223545/",
-            "name": "Cindy Busby"
+            "name": "Cindy Busby",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0751076/",
-            "name": "Christopher Russell"
+            "name": "Christopher Russell",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm6297445/",
-            "name": "Donna Benedicto"
+            "name": "Donna Benedicto",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1468333/",
+            "name": "Ryan McDonell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0178838/",
+            "name": "Jennifer Copping",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0068160/",
+            "name": "Doron Bell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0007103/",
+            "name": "Mark Brandon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0465959/",
+            "name": "Michael Kopsa",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1148932/",
+            "name": "Pete Graham",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0024780/",
+            "name": "Kwesi Ameyaw",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNDAwMzI4YzQtZGRjMS00YTIzLWFmYjYtMTBkZWI0NzNhNGIzXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/jM2D5NgBvl7ifSJ5PsreYAxO9vA.jpg",
     "details": {
+        "Stars": [
+            "Cindy Busby",
+            "Christopher Russell",
+            "Donna Benedicto"
+        ],
+        "Genres": [
+            "Comedy",
+            "Romance"
+        ],
+        "Writer": [
+            "Barbara Kymlicka"
+        ],
+        "Runtime": [
+            "82 min"
+        ],
+        "Director": [
+            "Christie Will"
+        ],
         "Language": [
-            "English"
+            "English",
+            "German"
         ],
         "Release date": [
-            "June 13, 2020 (United States)"
+            "2020-06-13"
         ],
-        "Also known as": [
-            "When It Rains It Pours"
-        ],
-        "Official sites": [
-            "Hallmark Channel Press (United States) - https://www.crownmediapress.com/Shows/PRShowDetail?SiteID=142&FeedBoxID=845&NodeID=302&ShowType=&ShowTitle=Love+in+the+Forecast",
-            "Johnson Production Group (Canada) - https://johnsonproductiongroup.com/index.php?option=com_sppagebuilder&view=page&id=155"
-        ],
-        "Filming locations": [
-            "Vancouver, British Columbia, Canada"
-        ],
-        "Countries of origin": [
-            "United States",
-            "Canada"
+        "Country of origin": [
+            "Canada",
+            "United States"
         ],
         "Production companies": [
             "Johnson Production Group",
-            "Novus Ordo Seclorum"
+            "Novus Ordo Seclorum Entertainment"
         ]
     },
-    "reviews": 29,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1672013/",
-            "name": "Barbara Kymlicka"
+            "name": "Barbara Kymlicka",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H22M",
     "keywords": [
-        "dating",
-        "weather girl",
-        "television station",
-        "dating moratorium",
-        "dog"
+        "weather forecaster",
+        "romance"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1592228/",
-            "name": "Christie Will Wolf"
+            "name": "Christie Will",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt11836852/",
     "metascore": null,
-    "imdb_votes": 1350,
+    "imdb_votes": 1436,
     "popularity": 0,
     "description": "After swearing off dating for a full year, Leah quickly learns her new commitment has made her a magnet for men.",
-    "imdb_rating": "6.2/10 from 1350 users",
-    "release_date": [],
-    "contentRating": "TV-G",
+    "imdb_rating": "6.3/10 from 1436 users",
+    "release_date": [
+        {
+            "date": "2021-10-27",
+            "country": "Brazil"
+        },
+        {
+            "date": "2021-06-14",
+            "country": "Germany"
+        },
+        {
+            "date": "2021-04-27",
+            "country": "France"
+        },
+        {
+            "date": "2020-06-13",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "G",
     "datePublished": "2020-06-13",
-    "imdb_rating_average": 6.2,
-    "update_at": "2025-04-26T05:14:18"
+    "original_title": "Love in the Forecast",
+    "imdb_rating_average": 6.3,
+    "update_at": "2026-12-07T10:35:33"
 }
