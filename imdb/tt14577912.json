@@ -4,60 +4,71 @@
     "name": "Self Portrait",
     "site": "imdb",
     "year": "2021",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm12541016/",
-            "name": "Henry Shankweiler"
+            "name": "Henry Shankweiler",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm12541017/",
-            "name": "Jake Stiel"
+            "name": "Jake Stiel",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMGE5NzFiYzMtYTg1OS00NjhlLWE4YmEtYTVlZGQ2MTMzMDEyXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/bTdjjZXmCoFjmNSjwDRxGe7aZ9S.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Henry Shankweiler",
+            "Jake Stiel"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Runtime": [
+            "13 min"
+        ],
+        "Director": [
+            "Gus Aronson"
         ],
         "Release date": [
-            "February 23, 2021 (United States)"
-        ],
-        "Official site": [
-            "Official Site - https://www.gusaronson.com/films"
-        ],
-        "Country of origin": [
-            "United States"
+            "2021-02-23"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT13M",
     "keywords": [
-        "gay",
-        "gay interest",
-        "gay character",
-        "photographer",
-        "gay oral sex"
+        "gay theme"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm8462402/",
-            "name": "Gus Aronson"
+            "name": "Gus Aronson",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt14577912/",
     "metascore": null,
-    "imdb_votes": 32,
+    "imdb_votes": 35,
     "popularity": 0,
     "description": "A young photographer is forced to question his sexuality when, during a portrait session, his model makes a surprising romantic advance.",
-    "imdb_rating": "5.9/10 from 32 users",
-    "release_date": [],
+    "imdb_rating": "5.7/10 from 35 users",
+    "release_date": [
+        {
+            "date": "2021-02-23",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2021-02-23",
-    "imdb_rating_average": 5.9,
-    "update_at": "2025-09-24T04:00:24"
+    "original_title": "Self Portrait",
+    "imdb_rating_average": 5.7,
+    "update_at": "2026-12-09T01:14:12"
 }

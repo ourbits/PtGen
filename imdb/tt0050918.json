@@ -5,52 +5,110 @@
     "site": "imdb",
     "year": "1957",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Comedy"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0512432/",
-            "name": "Carl-Gustaf Lindstedt"
+            "name": "Carl-Gustaf Lindstedt",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0477651/",
-            "name": "Arne Källerud"
+            "name": "Arne Källerud",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0481270/",
-            "name": "Sture Lagerwall"
+            "name": "Sture Lagerwall",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0678534/",
+            "name": "Hjördis Petterson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0247955/",
+            "name": "Elsa Ebbesen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0027633/",
+            "name": "Birgitta Andersson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0116598/",
+            "name": "Bengt Brunskog",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0469802/",
+            "name": "Lasse Krantz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0038089/",
+            "name": "Ragnar Arvedson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0588705/",
+            "name": "Karin Miller",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNTU1OGQ2M2EtMDVkZS00OTMzLWE0YWMtNDAyNjNmZmFhZWMwXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/mFJeeI1j2stKnBxg3PEQhDExp2m.jpg",
     "details": {
+        "Stars": [
+            "Carl-Gustaf Lindstedt",
+            "Arne Källerud",
+            "Sture Lagerwall"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Bengt Linder"
+        ],
+        "Runtime": [
+            "97 min"
+        ],
+        "Director": [
+            "Rolf Husberg"
+        ],
         "Language": [
             "Swedish"
         ],
         "Release date": [
-            "August 5, 1957 (Sweden)"
+            "1957-08-04"
         ],
         "Country of origin": [
             "Sweden"
         ],
-        "Production company": [
+        "Production companies": [
             "Terrafilm"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0511688/",
-            "name": "Bengt Linder"
+            "name": "Bengt Linder",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H37M",
-    "keywords": [
-        "eastern europe"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0403855/",
-            "name": "Rolf Husberg"
+            "name": "Rolf Husberg",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0050918/",
@@ -59,9 +117,15 @@
     "popularity": 0,
     "description": "A common shoe-shiner inherits a castle. Something his mean relatives dislikes. They try to scare him away with the help of fictional ghosts and other pranks.",
     "imdb_rating": "5.2/10 from 40 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1957-08-04",
+            "country": "Sweden"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1957-08-05",
+    "datePublished": "1957-08-04",
+    "original_title": "Räkna med bråk",
     "imdb_rating_average": 5.2,
-    "update_at": "2025-06-23T06:13:25"
+    "update_at": "2026-12-08T06:35:18"
 }

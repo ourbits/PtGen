@@ -3,7 +3,8 @@
     "sid": "tt0460405",
     "name": "Bakomfilm Smultronstället",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1957",
+    "@type": "Short",
     "genre": [
         "Documentary",
         "Short"
@@ -11,58 +12,110 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000761/",
-            "name": "Bibi Andersson"
+            "name": "Bibi Andersson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0074822/",
-            "name": "Lena Bergman"
+            "name": "Lena Bergman",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0084761/",
-            "name": "Björn Bjelfvenstam"
+            "name": "Björn Bjelfvenstam",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0085038/",
+            "name": "Gunnar Björnstrand",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0251392/",
+            "name": "Monica Ehrling",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0267026/",
+            "name": "Katinka Faragó",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0005705/",
+            "name": "Gunnar Fischer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0294892/",
+            "name": "Gertrud Fridh",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0454247/",
+            "name": "Jullan Kindahl",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0511458/",
+            "name": "Gunnel Lindblom",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZTE4YzBkZWQtNmYwMi00MjUxLWFhNzctYTkxMDlhZWRkNjc5XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/7gEfbAh4IAdzFZyjNHwGIF4irjf.jpg",
     "details": {
+        "Stars": [
+            "Bibi Andersson",
+            "Lena Bergman",
+            "Björn Bjelfvenstam"
+        ],
+        "Genres": [
+            "Documentary",
+            "Short"
+        ],
+        "Runtime": [
+            "14 min"
+        ],
+        "Director": [
+            "Ingmar Bergman"
+        ],
         "Language": [
-            "None"
+            "Swedish"
         ],
         "Release date": [
-            "1957 (Sweden)"
-        ],
-        "Also known as": [
-            "На съемках фильма «Земляничная поляна»"
+            "1957-09-01"
         ],
         "Country of origin": [
-            "Sweden"
-        ],
-        "Filming locations": [
             "Sweden"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT14M",
-    "keywords": [
-        "making of",
-        "behind the scenes",
-        "movie connection in title"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0000005/",
-            "name": "Ingmar Bergman"
+            "name": "Ingmar Bergman",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0460405/",
     "metascore": null,
-    "imdb_votes": 112,
+    "imdb_votes": 122,
     "popularity": 0,
-    "description": "Behind the scenes of the well known film Wild Strawberries written and directed by Ingmar Bergman",
-    "imdb_rating": "6.4/10 from 112 users",
-    "release_date": [],
+    "description": "A short documentary capturing behind-the-scenes footage from the production of Wild Strawberries, offering a glimpse of Ingmar Bergman at work with his cast and crew during the making of one of his most celebrated films.",
+    "imdb_rating": "6.3/10 from 122 users",
+    "release_date": [
+        {
+            "date": "1957-09-01",
+            "country": "Sweden"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 6.4,
-    "update_at": "2025-02-11T23:26:40"
+    "datePublished": "1957-09-01",
+    "original_title": "Bakomfilm Smultronstället",
+    "imdb_rating_average": 6.3,
+    "update_at": "2026-12-08T07:21:10"
 }

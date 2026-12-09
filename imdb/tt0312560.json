@@ -1,10 +1,19 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Los Ninos Del Sol",
+            "country": "Spain"
+        },
+        {
+            "title": "Les Enfants Du Soleil",
+            "country": "France"
+        }
+    ],
     "sid": "tt0312560",
     "name": "Children of the Sun",
     "site": "imdb",
     "year": "1960",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Animation",
         "Short"
@@ -12,67 +21,95 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0399520/",
-            "name": "Emily Hubley"
+            "name": "Emily Hubley",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0399522/",
-            "name": "Georgia Hubley"
+            "name": "Georgia Hubley",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm9674033/",
-            "name": "Hampy Hubley"
+            "name": "Hampy Hubley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0399526/",
+            "name": "Mark Hubley",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/novNEuG7IkcK9oAhXAWZwWR5RpE.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Emily Hubley",
+            "Georgia Hubley",
+            "Hampy Hubley"
+        ],
+        "Genres": [
+            "Animation",
+            "Short"
+        ],
+        "Writer": [
+            "John Hubley"
+        ],
+        "Runtime": [
+            "10 min"
+        ],
+        "Director": [
+            "Faith Hubley",
+            "John Hubley"
         ],
         "Release date": [
-            "October 4, 1960 (United States)"
-        ],
-        "Also known as": [
-            "Los niños del sol"
+            "1960-10-04"
         ],
         "Country of origin": [
             "United States"
         ],
         "Production companies": [
-            "Storyboard",
-            "United Nations Children's Fund (UNICEF)"
+            "Storyboard Studios"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0399524/",
-            "name": "John Hubley"
+            "name": "John Hubley",
+            "@type": "Person"
         }
     ],
     "duration": "PT10M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0254454/",
-            "name": "Faith Hubley"
+            "name": "Faith Hubley",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0399524/",
-            "name": "John Hubley"
+            "name": "John Hubley",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0312560/",
     "metascore": null,
-    "imdb_votes": 12,
+    "imdb_votes": 17,
     "popularity": 0,
-    "description": "On the one hand, a healthy child who has enough to eat. On the other hand, a poor, undernourished kid. On the one had, a quarter of the blue planet&apos;s children. On the other hand, the remaining three quarters.",
-    "imdb_rating": "5.2/10 from 12 users",
-    "release_date": [],
+    "description": "On the one hand, a healthy child who has enough to eat. On the other hand, a poor, undernourished kid. On the one hand, a quarter of the blue planet's children. On the other hand, the remaining three quarters.",
+    "imdb_rating": "5.1/10 from 17 users",
+    "release_date": [
+        {
+            "date": "1960-10-04",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1960-10-04",
-    "imdb_rating_average": 5.2,
-    "update_at": "2025-05-16T08:39:22"
+    "original_title": "Children of the Sun",
+    "imdb_rating_average": 5.1,
+    "update_at": "2026-12-08T08:42:26"
 }

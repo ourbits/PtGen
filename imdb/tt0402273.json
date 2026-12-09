@@ -4,69 +4,114 @@
     "name": "Hunger",
     "site": "imdb",
     "year": "1986",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1632464/",
-            "name": "Robyn Archer"
+            "name": "Robyn Archer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2594264/",
-            "name": "Bob Barrett"
+            "name": "Bob Barrett",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1568899/",
-            "name": "Corinne Bassett"
+            "name": "Corinne Bassett",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1568900/",
+            "name": "Evette Bassett",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0062811/",
+            "name": "Robert Baxter",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0066909/",
+            "name": "Briony Behets",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0068292/",
+            "name": "John Bell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0092546/",
+            "name": "Ewa Bok",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1584478/",
+            "name": "Marco Carlo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0160945/",
+            "name": "Paul Chubb",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNzUzZDIwY2MtODczOS00N2ZkLTliOGQtNGI5NjVkNjJhNmY2XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Robyn Archer",
+            "Bob Barrett",
+            "Corinne Bassett"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Louis Nowra"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Stephen Wallace"
         ],
         "Release date": [
-            "October 10, 1986 (Australia)"
-        ],
-        "Country of origin": [
-            "Australia"
-        ],
-        "Filming locations": [
-            "Kingsford Smith International Airport, Sydney, New South Wales, Australia"
-        ],
-        "Production company": [
-            "Australian Broadcasting Corporation (ABC)"
+            "1986"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0637491/",
-            "name": "Louis Nowra"
+            "name": "Louis Nowra",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        "hunger strike"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0908870/",
-            "name": "Stephen Wallace"
+            "name": "Stephen Wallace",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0402273/",
     "metascore": null,
-    "imdb_votes": 8,
+    "imdb_votes": 9,
     "popularity": 0,
-    "description": "A young man escapes from communist Romania and finds a new life in Australia. However, his attempts to get his wife to join him come to nothing and he decides to go on a hunger strike to force the authorities to act.",
-    "imdb_rating": "8/10 from 8 users",
+    "description": null,
+    "imdb_rating": "8.0/10 from 9 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1986-10-10",
-    "imdb_rating_average": 8,
-    "update_at": "2025-08-07T04:26:07"
+    "datePublished": "1986",
+    "original_title": "Hunger",
+    "imdb_rating_average": 8.0,
+    "update_at": "2026-12-08T21:28:13"
 }

@@ -4,62 +4,84 @@
     "name": "Ainahan ne palaa",
     "site": "imdb",
     "year": "2014",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm4155975/",
-            "name": "Kajsa Ek"
+            "name": "Kajsa Ek",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1571767/",
-            "name": "Pelle Heikkilä"
+            "name": "Pelle Heikkilä",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzhiMGFkNDctYWY3MC00YWYyLTkxZWYtMjI1YTM0YjEyNzM5XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/bzygiJfB9AVbyLPUyjyBbEXllz1.jpg",
     "details": {
+        "Stars": [
+            "Kajsa Ek",
+            "Pelle Heikkilä"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Salla Sorri"
+        ],
+        "Runtime": [
+            "17 min"
+        ],
+        "Director": [
+            "Salla Sorri"
+        ],
         "Language": [
             "Finnish"
         ],
         "Release date": [
-            "November 13, 2014 (Finland)"
+            "2014-11-13"
         ],
         "Country of origin": [
             "Finland"
-        ],
-        "Production company": [
-            "Aalto University"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1859314/",
-            "name": "Salla Sorri"
+            "name": "Salla Sorri",
+            "@type": "Person"
         }
     ],
     "duration": "PT17M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1859314/",
-            "name": "Salla Sorri"
+            "name": "Salla Sorri",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt4183722/",
     "metascore": null,
     "imdb_votes": 12,
     "popularity": 0,
-    "description": null,
+    "description": "While inviting her ex for a cup of tea, Tanja opens the gate to the past.  It’s all about crossing the line into the grey areas of violence in a close relationship.",
     "imdb_rating": "7.3/10 from 12 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2014-11-13",
+            "country": "Finland"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2014-11-13",
+    "original_title": "Ainahan ne palaa",
     "imdb_rating_average": 7.3,
-    "update_at": "2026-05-08T08:42:18"
+    "update_at": "2026-12-08T02:07:24"
 }

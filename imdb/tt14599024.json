@@ -4,66 +4,87 @@
     "name": "Covid Summer",
     "site": "imdb",
     "year": "2021",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm6152875/",
-            "name": "James Kleinmann"
+            "name": "James Kleinmann",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0894812/",
-            "name": "Todd Verow"
+            "name": "Todd Verow",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMDBhOGM4NGYtY2ZjYS00NWU3LTlhMzAtMjNlZDY2OTljZjI5XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/7pTLNvHx8UVKkYyIyoFxEuoYH8q.jpg",
     "details": {
+        "Stars": [
+            "James Kleinmann",
+            "Todd Verow"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Todd Verow"
+        ],
+        "Runtime": [
+            "3 min"
+        ],
+        "Director": [
+            "Todd Verow"
+        ],
         "Language": [
-            "None"
+            "No Language"
         ],
         "Release date": [
-            "August 13, 2021 (United States)"
+            "2021-05-27"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
             "Bangor Films"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0894812/",
-            "name": "Todd Verow"
+            "name": "Todd Verow",
+            "@type": "Person"
         }
     ],
     "duration": "PT3M",
-    "keywords": [
-        "super 8",
-        "beach",
-        "covid 19",
-        "summer",
-        "erection"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0894812/",
-            "name": "Todd Verow"
+            "name": "Todd Verow",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt14599024/",
     "metascore": null,
-    "imdb_votes": 23,
+    "imdb_votes": 22,
     "popularity": 0,
-    "description": "A condensed snapshot of all the anxiety and stir crazy sexual tension of the COVID-19 summer of 2020.",
-    "imdb_rating": "5.2/10 from 23 users",
-    "release_date": [],
+    "description": "Shot on super8 film using single frame photography, Covid Summer condenses all the anxiety, insanity, and stir-crazy sexual tension of the summer of 2020.",
+    "imdb_rating": "5.2/10 from 22 users",
+    "release_date": [
+        {
+            "date": "2021-05-27",
+            "country": "Canada"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2021-08-13",
+    "datePublished": "2021-05-27",
+    "original_title": "Covid Summer",
     "imdb_rating_average": 5.2,
-    "update_at": "2025-04-17T03:00:36"
+    "update_at": "2026-12-08T13:14:08"
 }

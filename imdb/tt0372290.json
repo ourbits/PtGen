@@ -4,54 +4,100 @@
     "name": "Frédéric II",
     "site": "imdb",
     "year": "1972",
-    "@type": "Movie",
-    "genre": null,
+    "@type": "TVMovie",
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0537557/",
-            "name": "Maxence Mailfort"
+            "name": "Maxence Mailfort",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0112804/",
-            "name": "Jean-Louis Broust"
+            "name": "Jean-Louis Broust",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0042104/",
-            "name": "Michel Aumont"
+            "name": "Michel Aumont",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0933447/",
+            "name": "Georges Wilson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0305478/",
+            "name": "Luce Garcia-Ville",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0894563/",
+            "name": "Claire Vernet",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0039884/",
+            "name": "Pierre Asso",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0877256/",
+            "name": "Jean Turlier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0675525/",
+            "name": "Fred Personne",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0079551/",
+            "name": "Gilbert Beugniot",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOTA3ZmExNWItY2IwYS00NDNlLWI4NWItYmJkOGNmZDMyYWFkXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "French"
+        "Stars": [
+            "Maxence Mailfort",
+            "Jean-Louis Broust",
+            "Michel Aumont"
+        ],
+        "Writer": [
+            "Pierre Gaxotte",
+            "Jacques Tournier"
+        ],
+        "Director": [
+            "Olivier Ricard"
         ],
         "Release date": [
-            "April 15, 1972 (France)"
-        ],
-        "Country of origin": [
-            "France"
+            "1972"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1402173/",
-            "name": "Pierre Gaxotte"
+            "name": "Pierre Gaxotte",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0756656/",
-            "name": "Jacques Tournier"
+            "name": "Jacques Tournier",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0723080/",
-            "name": "Olivier Ricard"
+            "name": "Olivier Ricard",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0372290/",
@@ -62,7 +108,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1972-04-15",
+    "datePublished": "1972",
+    "original_title": "Frédéric II",
     "imdb_rating_average": 0,
-    "update_at": "2026-01-18T11:14:28"
+    "update_at": "2026-12-08T13:14:18"
 }

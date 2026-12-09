@@ -3,56 +3,70 @@
     "sid": "tt0963317",
     "name": "Ninna nanna",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1914",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0137706/",
-            "name": "Ida Carloni Talli"
+            "name": "Ida Carloni Talli",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0579618/",
-            "name": "Pina Menichelli"
+            "name": "Pina Menichelli",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0632423/",
-            "name": "Annibale Ninchi"
+            "name": "Annibale Ninchi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1295384/",
+            "name": "Raffaello Vinci",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Languages": [
-            "None",
-            "Italian"
+        "Stars": [
+            "Ida Carloni Talli",
+            "Pina Menichelli",
+            "Annibale Ninchi"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Jules Clarétie"
+        ],
+        "Director": [
+            "Guglielmo Zorzi"
         ],
         "Release date": [
-            "July 1914 (Italy)"
-        ],
-        "Country of origin": [
-            "Italy"
-        ],
-        "Production company": [
-            "Società Italiana Cines"
+            "1914"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0165149/",
-            "name": "Jules Clarétie"
+            "name": "Jules Clarétie",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        "based on novel"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0957995/",
-            "name": "Guglielmo Zorzi"
+            "name": "Guglielmo Zorzi",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0963317/",
@@ -63,7 +77,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1914",
+    "original_title": "Ninna nanna",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-05T04:39:11"
+    "update_at": "2026-12-08T23:56:17"
 }

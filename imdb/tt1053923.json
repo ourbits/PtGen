@@ -4,7 +4,7 @@
     "name": "Sotamies Jokisen vihkiloma",
     "site": "imdb",
     "year": "1981",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Drama",
@@ -13,74 +13,132 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0702555/",
-            "name": "Tom Pöysti"
+            "name": "Tom Pöysti",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0874830/",
-            "name": "Martti Tschokkinen"
+            "name": "Martti Tschokkinen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0468295/",
-            "name": "Jyrki Kovaleff"
+            "name": "Jyrki Kovaleff",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0404705/",
+            "name": "Hannu Huuska",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0897521/",
+            "name": "Aapo Vilhunen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0489953/",
+            "name": "Leo Lastumäki",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0014410/",
+            "name": "Tuija Ahvonen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0880409/",
+            "name": "Birgitta Ulfsson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0672044/",
+            "name": "Martti Pennanen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0374682/",
+            "name": "Kari Heiskanen",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNmIwNWE0NDctMzIyOS00NmMxLWFlMWYtODE1MzEwZDBkNTRiXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/zetC502xZHWC6Gvcm33T4tng95Z.jpg",
     "details": {
+        "Stars": [
+            "Tom Pöysti",
+            "Martti Tschokkinen",
+            "Jyrki Kovaleff"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama",
+            "War"
+        ],
+        "Writer": [
+            "Matti-Juhani Karila",
+            "Veijo Meri",
+            "Pauli Virtanen"
+        ],
+        "Runtime": [
+            "89 min"
+        ],
+        "Director": [
+            "Pauli Virtanen"
+        ],
         "Language": [
             "Finnish"
         ],
         "Release date": [
-            "January 26, 1981 (Finland)"
-        ],
-        "Also known as": [
-            "Aitiopaikka - Sotamies Jokisen vihkiloma"
+            "1981-01-26"
         ],
         "Country of origin": [
             "Finland"
-        ],
-        "Production company": [
-            "MTV Teatteritoimitus"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0439277/",
-            "name": "Matti-Juhani Karila"
+            "name": "Matti-Juhani Karila",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0580737/",
-            "name": "Veijo Meri"
+            "name": "Veijo Meri",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0899466/",
-            "name": "Pauli Virtanen"
+            "name": "Pauli Virtanen",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H29M",
-    "keywords": [
-        "absurdism",
-        "death",
-        "black humor",
-        "marriage certificate",
-        "fiance fiancee relationship"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0899466/",
-            "name": "Pauli Virtanen"
+            "name": "Pauli Virtanen",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1053923/",
     "metascore": null,
-    "imdb_votes": 11,
+    "imdb_votes": 14,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "5.3/10 from 11 users",
-    "release_date": [],
+    "imdb_rating": "4.5/10 from 14 users",
+    "release_date": [
+        {
+            "date": "1981-01-26",
+            "country": "Finland"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1981-01-26",
-    "imdb_rating_average": 5.3,
-    "update_at": "2025-05-03T17:33:32"
+    "original_title": "Sotamies Jokisen vihkiloma",
+    "imdb_rating_average": 4.5,
+    "update_at": "2026-12-08T17:00:18"
 }

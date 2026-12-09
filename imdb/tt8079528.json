@@ -4,54 +4,57 @@
     "name": "The Audition",
     "site": "imdb",
     "year": "2017",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm8327008/",
-            "name": "Ayaleh Bogoreh"
+            "name": "Ayaleh Bogoreh",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm6252520/",
-            "name": "Cara Halseth"
+            "name": "Cara Halseth",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm8139893/",
-            "name": "Albert Kent Lin"
+            "name": "Albert Kent Lin",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Ayaleh Bogoreh",
+            "Cara Halseth",
+            "Albert Kent Lin"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Director": [
+            "Christian Paul"
         ],
         "Release date": [
-            "November 21, 2017 (Canada)"
-        ],
-        "Official site": [
-            "Official site - https://www.youtube.com/channel/UCGr7CLtkYeG0WS5jD6QgxTg"
-        ],
-        "Country of origin": [
-            "Canada"
-        ],
-        "Production company": [
-            "The Vancouver B Movie Factory"
+            "2017"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm9666199/",
-            "name": "Christian Paul"
+            "name": "Christian Paul",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt8079528/",
@@ -62,7 +65,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2017-11-21",
+    "datePublished": "2017",
+    "original_title": "The Audition",
     "imdb_rating_average": 0,
-    "update_at": "2026-03-07T20:21:27"
+    "update_at": "2026-12-08T04:07:20"
 }

@@ -1,67 +1,128 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Bob Ross The Happy Painter",
+            "country": "United States"
+        },
+        {
+            "title": "The Happy Painter",
+            "country": "United States"
+        }
+    ],
     "sid": "tt2155259",
     "name": "Bob Ross: The Happy Painter",
     "site": "imdb",
     "year": "2011",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary"
     ],
     "actors": [
         {
-            "url": "https://www.imdb.com/name/nm4899862/",
-            "name": "William Alexander"
-        },
-        {
             "url": "https://www.imdb.com/name/nm4830200/",
-            "name": "Bill Bryant"
+            "name": "Bill Bryant",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4829748/",
-            "name": "Alice Cheney"
+            "name": "Alice Cheney",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4524211/",
+            "name": "Richard Collins",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4829938/",
+            "name": "Nancy Cox",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0004882/",
+            "name": "Phil Donahue",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2374406/",
+            "name": "Larry Dyer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4830191/",
+            "name": "Audrey Golden",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2272400/",
+            "name": "Duff Goldman",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZTFhYmNhZmMtYjY0My00NjUzLTllYzEtYTExZDc0Yzk4YzM0XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/yhV6rSv8Ry80lyDL8sjZpu8hzph.jpg",
     "details": {
+        "Stars": [
+            "Bill Bryant",
+            "Alice Cheney",
+            "Richard Collins"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Runtime": [
+            "64 min"
+        ],
+        "Director": [
+            "Sherry Spradlin"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "December 3, 2011 (United States)"
-        ],
-        "Official site": [
-            "Official site - http://www.blueridgepbs.org/videos/local-productions/bob-ross-the-happy-painter"
+            "2011-12-03"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
+            "American Public Television",
             "Blue Ridge PBS"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": "Host of television's favorite art show The Joy of Painting",
     "creators": [],
     "duration": "PT1H4M",
     "keywords": [
-        ""
+        "painting",
+        "art school",
+        "public television",
+        "art",
+        "mother nature"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm4829953/",
-            "name": "Sherry Spradlin"
+            "name": "Sherry Spradlin",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt2155259/",
     "metascore": null,
-    "imdb_votes": 227,
+    "imdb_votes": 237,
     "popularity": 0,
-    "description": "The start of career, rise to fame, and death of the legendary TV painter Bob Ross.",
-    "imdb_rating": "7.6/10 from 227 users",
-    "release_date": [],
-    "contentRating": "TV-G",
+    "description": "A behind-the-scenes look at the beloved public television personality's journey from humble beginnings to an American pop-culture icon. \"The Happy Painter\" reveals the public and private sides of Bob Ross through loving accounts from close friends and family, childhood photographs and rare archival footage.  Interviewees recount his gentle, mild-mannered demeanor and unwavering dedication to wildlife, and disclose little-known facts about his hair, his fascination with fast cars and more.  Film clips feature Bob Ross with mentor William Alexander and the rough-cut of the first \"Joy of Painting\" episode from 1982. Famous Bob Ross enthusiasts, including talk-show pioneer Phil Donahue, film stars Jane Seymour and Terrence Howard, chef Duff Goldman and country music favorites Brad Paisley and Jerrod Niemann, provide fascinating insights into the man, the artist and his legacy.",
+    "imdb_rating": "7.6/10 from 237 users",
+    "release_date": [
+        {
+            "date": "2011-12-03",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "G",
     "datePublished": "2011-12-03",
+    "original_title": "Bob Ross: The Happy Painter",
     "imdb_rating_average": 7.6,
-    "update_at": "2025-05-06T19:39:31"
+    "update_at": "2026-12-08T17:49:27"
 }
