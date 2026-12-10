@@ -3,56 +3,75 @@
     "sid": "tt8230818",
     "name": "Flux",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2003",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm8786907/",
-            "name": "Automne Zingg"
+            "name": "Automne Zingg",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/9d5yWUBse9D4Mwtp4SM7KBAPS0Z.jpg",
     "details": {
+        "Stars": [
+            "Automne Zingg"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Denah Johnston"
+        ],
+        "Runtime": [
+            "6 min"
+        ],
+        "Director": [
+            "Denah Johnston"
+        ],
         "Release date": [
-            "2003 (United States)"
-        ],
-        "Official site": [
-            "Director's website - http://www.denahjohnston.com/filmography.html"
-        ],
-        "Country of origin": [
-            "United States"
+            "2003-08-05"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3968284/",
-            "name": "Denah Johnston"
+            "name": "Denah Johnston",
+            "@type": "Person"
         }
     ],
     "duration": "PT6M",
-    "keywords": [
-        "title directed by female"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3968284/",
-            "name": "Denah Johnston"
+            "name": "Denah Johnston",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt8230818/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": null,
+    "description": "The spaces between memory and perception, dream and waking reveal themselves on the film surface. Glimpses, impressions, momentary clarity shifts to obscurity and afterimage. This is a film about film, a film that is process-oriented and takes its time. Finding a language without speech, communication is possible by other means.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2003-08-05",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2003-08-05",
+    "original_title": "Flux",
     "imdb_rating_average": 0,
-    "update_at": "2025-02-24T22:44:02"
+    "update_at": "2026-12-09T11:07:15"
 }

@@ -4,56 +4,122 @@
     "name": "Olla",
     "site": "imdb",
     "year": "2019",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Comedy",
-        "Drama"
+        "Drama",
+        "Short"
     ],
-    "critic": 4,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYjQ2ZDJjMDYtOGIzOS00MDg1LTk2NTYtYTQ4MTE0NTA1MDFkXkEyXkFqcGc@._V1_.jpg",
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm1748587/",
+            "name": "Romanna Lobach",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1025359/",
+            "name": "Grégoire Tachnakian",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1278519/",
+            "name": "Jenny Bellay",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm9837645/",
+            "name": "Gall Gaspard",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4239921/",
+            "name": "Ginger Romàn",
+            "@type": "Person"
+        }
+    ],
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/71J4r662Mm7QjjXhVa9ncpDEWUt.jpg",
     "details": {
+        "Stars": [
+            "Romanna Lobach",
+            "Grégoire Tachnakian",
+            "Jenny Bellay"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Ariane Labed"
+        ],
+        "Runtime": [
+            "27 min"
+        ],
+        "Director": [
+            "Ariane Labed"
+        ],
         "Language": [
-            "French"
+            "French",
+            "Romanian"
         ],
         "Release date": [
-            "August 30, 2019 (United States)"
+            "2019-05-19"
         ],
-        "Also known as": [
-            "Όλλα"
-        ],
-        "Filming locations": [
-            "Nevers, Nièvre, France"
-        ],
-        "Countries of origin": [
-            "France",
-            "United Kingdom"
+        "Country of origin": [
+            "France"
         ],
         "Production companies": [
-            "Apsara Films",
-            "Limp Films",
-            "Région Bourgogne-Franche-Comté"
+            "Apsara Films"
         ]
     },
-    "reviews": 6,
-    "creators": [],
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm3987673/",
+            "name": "Ariane Labed",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT27M",
     "keywords": [
-        "male nudity",
-        "female nudity",
-        "oral sex",
-        "dancing woman",
-        "female full frontal nudity"
+        "short film"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm3987673/",
+            "name": "Ariane Labed",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt10384208/",
     "metascore": null,
-    "imdb_votes": 2102,
+    "imdb_votes": 2131,
     "popularity": 0,
-    "description": "OLLA answers an ad on a dating website for Eastern European women. Shortly thereafter, she moves in with Pierre who lives with his elderly mother and things don&apos;t go as expected.",
-    "imdb_rating": "6.8/10 from 2102 users",
-    "release_date": [],
+    "description": "After answering an ad on a dating website for Eastern European women, Olla leaves Ukraine and heads to French suburbia to move in with Pierre, who lives with his elderly mother. However, the suburbia cannot temper her desires, and nothing goes as expected.",
+    "imdb_rating": "6.7/10 from 2131 users",
+    "release_date": [
+        {
+            "date": "2020-01-23",
+            "country": "Czech Republic"
+        },
+        {
+            "date": "2019-05-19",
+            "country": "France"
+        },
+        {
+            "date": "2019-10-02",
+            "country": "United Kingdom"
+        },
+        {
+            "date": "2019-08-30",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2019-08-30",
-    "imdb_rating_average": 6.8,
-    "update_at": "2025-10-17T16:35:35"
+    "datePublished": "2019-05-19",
+    "original_title": "Olla",
+    "imdb_rating_average": 6.7,
+    "update_at": "2026-12-09T20:14:11"
 }

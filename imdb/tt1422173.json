@@ -3,44 +3,52 @@
     "sid": "tt1422173",
     "name": "Ídem",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2003",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
+    "actors": [],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Spanish"
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Runtime": [
+            "30 min"
+        ],
+        "Director": [
+            "Georgina Barreiro",
+            "Carolina Cappa",
+            "Fernando Castro Maruñak"
         ],
         "Release date": [
-            "2003 (Argentina)"
-        ],
-        "Country of origin": [
-            "Argentina"
-        ],
-        "Filming locations": [
-            "Buenos Aires, Federal District, Argentina"
+            "2003"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT30M",
-    "keywords": [
-        "independent film"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1943241/",
-            "name": "Georgina Barreiro"
+            "name": "Georgina Barreiro",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1803031/",
-            "name": "Carolina Cappa"
+            "name": "Carolina Cappa",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3428207/",
-            "name": "Fernando Castro Maruñak"
+            "name": "Fernando Castro Maruñak",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1422173/",
@@ -51,7 +59,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2003",
+    "original_title": "Ídem",
     "imdb_rating_average": 0,
-    "update_at": "2026-02-16T20:20:19"
+    "update_at": "2026-12-09T20:21:27"
 }

@@ -4,7 +4,7 @@
     "name": "Criminal Hearts",
     "site": "imdb",
     "year": "1996",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Action",
         "Crime",
@@ -13,66 +13,128 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0001143/",
-            "name": "Kevin Dillon"
+            "name": "Kevin Dillon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000504/",
-            "name": "Amy Locane"
+            "name": "Amy Locane",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001826/",
-            "name": "M. Emmet Walsh"
+            "name": "M. Emmet Walsh",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0567912/",
+            "name": "Michael McDonald",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0835144/",
+            "name": "Don Stroud",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0658735/",
+            "name": "Carlos Palomino",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000392/",
+            "name": "Morgan Fairchild",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0535020/",
+            "name": "Chelsea Madison-Ciu",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0193115/",
+            "name": "Michael Todd Curry",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0254579/",
+            "name": "Patricia Elliott",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNWM5MDNmYjEtYWIwZS00NmE4LTkzNjAtMTM2MzQxMTIxODE1XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/o2gugOvmdN24rHykWT577lcc4UJ.jpg",
     "details": {
+        "Stars": [
+            "Kevin Dillon",
+            "Amy Locane",
+            "M. Emmet Walsh"
+        ],
+        "Genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+        ],
+        "Writer": [
+            "Dave Payne"
+        ],
+        "Runtime": [
+            "92 min"
+        ],
+        "Director": [
+            "Dave Payne"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "February 15, 1996 (Greece)"
-        ],
-        "Also known as": [
-            "High Desert Run"
+            "1996-02-15"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
             "Capital Arts Entertainment"
         ]
     },
-    "reviews": 5,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0668292/",
-            "name": "Dave Payne"
+            "name": "Dave Payne",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H32M",
     "keywords": [
-        "fbi federal bureau of investigation",
-        "female rear nudity",
-        "female topless nudity",
         "mexico",
-        "female accomplice"
+        "fbi",
+        "border",
+        "accomplice"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0668292/",
-            "name": "Dave Payne"
+            "name": "Dave Payne",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0112739/",
     "metascore": null,
-    "imdb_votes": 312,
+    "imdb_votes": 317,
     "popularity": 0,
-    "description": "Having witnessed the activities of a federal corruption ring in the American Southwest, an aspiring actress and a hitchhiker must get away alive...unless they can turn the situation to their advantage.",
-    "imdb_rating": "4.6/10 from 312 users",
-    "release_date": [],
+    "description": "An aspiring actress hits the highway through the American Southwest looking to confront her cheating boyfriend when she picks up a charming, small-time robber on the run after hitting gas stations linked to a drug money laundering operation. Their spontaneous road trip quickly ignites into a high-stakes Bonnie-and-Clyde-style adventure as the pair gets tangled in a web of federal corruption involving crooked FBI agents.",
+    "imdb_rating": "4.6/10 from 317 users",
+    "release_date": [
+        {
+            "date": "1996-02-15",
+            "country": "United States"
+        }
+    ],
     "contentRating": "R",
     "datePublished": "1996-02-15",
+    "original_title": "Criminal Hearts",
     "imdb_rating_average": 4.6,
-    "update_at": "2025-06-11T09:00:14"
+    "update_at": "2026-12-09T19:42:30"
 }

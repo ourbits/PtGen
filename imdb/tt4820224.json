@@ -1,10 +1,43 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Ania z Zielonego Wzgórza",
+            "country": "Poland"
+        },
+        {
+            "title": "Anna dai capelli rossi - Una nuova vita",
+            "country": "Italy"
+        },
+        {
+            "title": "Anne auf Green Gables",
+            "country": "Germany"
+        },
+        {
+            "title": "Anne van het Groene Huis",
+            "country": "Netherlands"
+        },
+        {
+            "title": "Аня из Зелёных Мезонинов",
+            "country": "Russia"
+        },
+        {
+            "title": "Anne auf Green Gables - Teil 1",
+            "country": "Germany"
+        },
+        {
+            "title": "清秀佳人",
+            "country": "China"
+        },
+        {
+            "title": "绿山墙安妮",
+            "country": "China"
+        }
+    ],
     "sid": "tt4820224",
     "name": "Anne of Green Gables",
     "site": "imdb",
     "year": "2016",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Family"
@@ -12,80 +45,150 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm4940633/",
-            "name": "Ella Ballentine"
+            "name": "Ella Ballentine",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000640/",
-            "name": "Martin Sheen"
+            "name": "Martin Sheen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0098597/",
-            "name": "Sara Botsford"
+            "name": "Sara Botsford",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4793359/",
+            "name": "Julia Lalonde",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0377350/",
+            "name": "Kate Hennig",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3636174/",
+            "name": "Stefani Kimber",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0440514/",
+            "name": "Linda Kash",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6640686/",
+            "name": "Drew Haytaoglu",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2497549/",
+            "name": "Kyle Gatehouse",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0122440/",
+            "name": "Tannis Burnett",
+            "@type": "Person"
         }
     ],
-    "critic": 4,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMzIyOTI5MjMxMl5BMl5BanBnXkFtZTgwODE4NDY3NzE@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/naohj9jmNggrodVingNs1veCwXJ.jpg",
     "details": {
+        "Stars": [
+            "Ella Ballentine",
+            "Martin Sheen",
+            "Sara Botsford"
+        ],
+        "Genres": [
+            "Drama",
+            "Family"
+        ],
+        "Writer": [
+            "Susan Coyne",
+            "Lucy Maud Montgomery",
+            "Dan Dillabough"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "John Kent Harrison"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "February 15, 2016 (Canada)"
-        ],
-        "Also known as": [
-            "Lucy Maud Montgomery's Anne of Green Gables"
-        ],
-        "Official site": [
-            "Official site (Japan) - http://anne-movie.jp/"
+            "2016-02-15"
         ],
         "Country of origin": [
             "Canada"
         ],
-        "Filming locations": [
-            "Milton, Ontario, Canada"
-        ],
-        "Production company": [
+        "Production companies": [
             "Breakthrough Entertainment"
         ]
     },
-    "reviews": 35,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0185452/",
-            "name": "Susan Coyne"
+            "name": "Susan Coyne",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0599844/",
-            "name": "Lucy Maud Montgomery"
+            "name": "Lucy Maud Montgomery",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm8125080/",
-            "name": "Dan Dillabough"
+            "name": "Dan Dillabough",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
     "keywords": [
-        "boy",
-        "prince edward island",
-        "anne of green gables character",
-        "anne shirley",
+        "based on novel or book",
+        "remake",
         "orphan"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0006867/",
-            "name": "John Kent Harrison"
+            "name": "John Kent Harrison",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt4820224/",
     "metascore": null,
-    "imdb_votes": 1734,
+    "imdb_votes": 1887,
     "popularity": 0,
-    "description": "A retelling of L.M. Montgomery&apos;s story of Anne Shirley, an orphan who is accidentally sent to a couple looking to adopt a boy instead",
-    "imdb_rating": "6.4/10 from 1734 users",
-    "release_date": [],
-    "contentRating": "TV-G",
+    "description": "Anne Shirley, an orphan, is fostered by farmer Matthew Cuthbert and his sister Marilla, who were expecting a boy to be sent them to help with their farm work. They accept Anne, who quickly endears herself to them and to the local villagers.",
+    "imdb_rating": "6.5/10 from 1887 users",
+    "release_date": [
+        {
+            "date": "2016-02-15",
+            "country": "Canada"
+        },
+        {
+            "date": "2016-07-18",
+            "country": "Germany"
+        },
+        {
+            "date": "2017-05-06",
+            "country": "Japan"
+        },
+        {
+            "date": "2016-11-24",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "G",
     "datePublished": "2016-02-15",
-    "imdb_rating_average": 6.4,
-    "update_at": "2025-04-29T09:42:13"
+    "original_title": "Anne of Green Gables",
+    "imdb_rating_average": 6.5,
+    "update_at": "2026-12-09T06:56:34"
 }

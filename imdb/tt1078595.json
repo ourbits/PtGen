@@ -4,60 +4,104 @@
     "name": "Shoot",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Action",
-        "Comedy"
+        "Comedy",
+        "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1438266/",
-            "name": "Jared Adams"
+            "name": "Jared Adams",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2735776/",
-            "name": "Morrie Cramer"
+            "name": "Morrie Cramer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2547587/",
-            "name": "Heather Davis"
+            "name": "Heather Davis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1424572/",
+            "name": "Adam C. Edwards",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1889736/",
+            "name": "Alex Haney",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1865047/",
+            "name": "Josh Medeiros",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2508747/",
+            "name": "Kyra Walters",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2736980/",
+            "name": "Braman Ariana Warren",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1938686/",
+            "name": "Breven Angaelica Warren",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjE0NTY2OTMxMV5BMl5BanBnXkFtZTcwMTE5ODM1MQ@@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Jared Adams",
+            "Morrie Cramer",
+            "Heather Davis"
+        ],
+        "Genres": [
+            "Action",
+            "Comedy",
+            "Drama"
+        ],
+        "Runtime": [
+            "30 min"
+        ],
+        "Director": [
+            "Bryan Cardenas",
+            "Iris B. Cegarra",
+            "Morrie Cramer"
         ],
         "Release date": [
-            "October 7, 2007 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Sogno Productions"
+            "2007"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT30M",
-    "keywords": [
-        "one word title"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2730900/",
-            "name": "Bryan Cardenas"
+            "name": "Bryan Cardenas",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2303557/",
-            "name": "Iris B. Cegarra"
+            "name": "Iris B. Cegarra",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2735776/",
-            "name": "Morrie Cramer"
+            "name": "Morrie Cramer",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1078595/",
@@ -68,7 +112,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2007-10-07",
+    "datePublished": "2007",
+    "original_title": "Shoot",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-27T13:27:04"
+    "update_at": "2026-12-09T07:00:36"
 }

@@ -4,78 +4,131 @@
     "name": "Every 9 Seconds",
     "site": "imdb",
     "year": "1997",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0641097/",
-            "name": "Gail O&apos;Grady"
+            "name": "Gail O'Grady",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0682970/",
-            "name": "Amy Pietz"
+            "name": "Amy Pietz",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0727120/",
-            "name": "Michael Riley"
+            "name": "Michael Riley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0358922/",
+            "name": "Emily Hampshire",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0005454/",
+            "name": "Scott Speedman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0780758/",
+            "name": "Djanet Sears",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0005221/",
+            "name": "Christopher Meloni",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0888325/",
+            "name": "Cass Van Wyck",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0175008/",
+            "name": "Lindsey Connell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0718310/",
+            "name": "Diana Reis",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTUyMWIwOTEtZWI0NC00ODE2LWI5ZjgtZWI5ODliMzNjZmMyXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/68sGGWakS1X13m9gUPza6zmLyzE.jpg",
     "details": {
+        "Stars": [
+            "Gail O'Grady",
+            "Amy Pietz",
+            "Michael Riley"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Adam Greenman"
+        ],
+        "Runtime": [
+            "96 min"
+        ],
+        "Director": [
+            "Kenneth Fink"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "October 12, 1997 (United States)"
-        ],
-        "Also known as": [
-            "Cada nueve segundos una llamada de auxilio"
+            "1997-10-12"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Toronto, Ontario, Canada"
-        ],
         "Production companies": [
+            "Jean Abounader Productions",
             "Freyda Rothstein Productions",
-            "Hearst Entertainment Productions",
-            "Jean Abounader Productions"
+            "Power Pictures",
+            "Hearst Entertainment Productions"
         ]
     },
-    "reviews": 4,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0339140/",
-            "name": "Adam Greenman"
+            "name": "Adam Greenman",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H36M",
-    "keywords": [
-        "telephone call",
-        "help line",
-        "abusive ex husband",
-        "writer",
-        "teenage girl"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0277830/",
-            "name": "Kenneth Fink"
+            "name": "Kenneth Fink",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0127545/",
     "metascore": null,
-    "imdb_votes": 357,
+    "imdb_votes": 266,
     "popularity": 0,
-    "description": "A crisis line worker searches for an abused woman who calls the hotline proclaiming her revenge against her abusive ex-husband. In a second story, a teen who declined help from the crisis center is attacked by her boyfriend.",
-    "imdb_rating": "4.7/10 from 357 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "description": "Domestic violence drama, with Gail O'Grady as a distraught young mother, finding herself stalked by her newly paroled ex and armed with a loaded gun, and Ami Pietz as a journalist volunteering at a crisis hotline to do an \"inside\" story.",
+    "imdb_rating": "4.7/10 from 266 users",
+    "release_date": [
+        {
+            "date": "1997-10-12",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1997-10-12",
+    "original_title": "Every 9 Seconds",
     "imdb_rating_average": 4.7,
-    "update_at": "2026-01-26T15:49:41"
+    "update_at": "2026-12-09T11:28:06"
 }

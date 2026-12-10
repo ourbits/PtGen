@@ -4,60 +4,111 @@
     "name": "Don Ranudo",
     "site": "imdb",
     "year": "1998",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0715866/",
-            "name": "Jørgen Reenberg"
+            "name": "Jørgen Reenberg",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0627023/",
-            "name": "Birthe Neumann"
+            "name": "Birthe Neumann",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0406042/",
-            "name": "Marianne Høgsbro"
+            "name": "Marianne Høgsbro",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0423591/",
+            "name": "Kristian Holm Joensen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2672659/",
+            "name": "Rute Kaltoft",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2647723/",
+            "name": "Anders G. Koch",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0462724/",
+            "name": "Henrik Koefoed",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0489815/",
+            "name": "Bodil Lassen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0488822/",
+            "name": "Kjeld Nørgaard",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0775724/",
+            "name": "Bolette Schrøder",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOTVmMWRlMWUtMjU5Mi00NTc0LWI4MjAtYjNlYTBhN2U0YTA2XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Danish"
+        "Stars": [
+            "Jørgen Reenberg",
+            "Birthe Neumann",
+            "Marianne Høgsbro"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Ludvig Holberg",
+            "Camilla Hübbe",
+            "Jørgen Reenberg"
+        ],
+        "Director": [
+            "Alexa Ther"
         ],
         "Release date": [
-            "September 21, 1998 (Denmark)"
-        ],
-        "Country of origin": [
-            "Denmark"
+            "1998"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0390004/",
-            "name": "Ludvig Holberg"
+            "name": "Ludvig Holberg",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1209956/",
-            "name": "Camilla Hübbe"
+            "name": "Camilla Hübbe",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0715866/",
-            "name": "Jørgen Reenberg"
+            "name": "Jørgen Reenberg",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        "based on play"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2650312/",
-            "name": "Alexa Ther"
+            "name": "Alexa Ther",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1038963/",
@@ -68,7 +119,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1998-09-21",
+    "datePublished": "1998",
+    "original_title": "Don Ranudo",
     "imdb_rating_average": 0,
-    "update_at": "2026-02-20T17:42:39"
+    "update_at": "2026-12-09T04:14:24"
 }

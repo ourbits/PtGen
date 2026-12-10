@@ -4,88 +4,150 @@
     "name": "Deadline Torp",
     "site": "imdb",
     "year": "2005",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Action",
-        "Drama",
-        "Thriller"
+        "Crime",
+        "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0067351/",
-            "name": "Danilo Bejarano"
+            "name": "Danilo Bejarano",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0286836/",
-            "name": "Emil Forselius"
+            "name": "Emil Forselius",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0486433/",
-            "name": "Jørgen Langhelle"
+            "name": "Jørgen Langhelle",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0030153/",
+            "name": "Sverre Anker Ousdal",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0561318/",
+            "name": "Gørild Mauseth",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0854408/",
+            "name": "Rut Tellefsen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0386335/",
+            "name": "Ingvar Hirdwall",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0635109/",
+            "name": "Sven Nordin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0007412/",
+            "name": "Thor Michael Aamodt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1865712/",
+            "name": "Thea Aursnes",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDA5MDcxZTgtNjEyNi00M2UzLTkwM2ItODg0M2VmNjI4MzZjXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/n7EBTJNG3XFACgk5yXGJTh4yxxM.jpg",
     "details": {
-        "Languages": [
+        "Stars": [
+            "Danilo Bejarano",
+            "Emil Forselius",
+            "Jørgen Langhelle"
+        ],
+        "Genres": [
+            "Action",
+            "Crime",
+            "Drama"
+        ],
+        "Writer": [
+            "Nils Gaup",
+            "Håkan Lindhé",
+            "Jo Nesbø"
+        ],
+        "Runtime": [
+            "116 min"
+        ],
+        "Director": [
+            "Nils Gaup"
+        ],
+        "Language": [
             "Norwegian",
+            "Serbian",
             "Swedish"
         ],
         "Release date": [
-            "January 13, 2005 (Norway)"
-        ],
-        "Also known as": [
-            "Torp-Dramaet"
-        ],
-        "Official site": [
-            "Official NRK - https://tv.nrk.no/serie/deadline-torp"
+            "2005-01-13"
         ],
         "Country of origin": [
             "Norway"
         ],
-        "Filming locations": [
-            "Larvik, Norway"
-        ],
         "Production companies": [
-            "NRK Drama",
-            "Nordisk Film & TV-Fond",
-            "Nordiska TV-Samarbetsfonden"
+            "NRK Drama"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0310168/",
-            "name": "Nils Gaup"
+            "name": "Nils Gaup",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0511933/",
-            "name": "Håkan Lindhé"
+            "name": "Håkan Lindhé",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1867674/",
-            "name": "Jo Nesbø"
+            "name": "Jo Nesbø",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H56M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0310168/",
-            "name": "Nils Gaup"
+            "name": "Nils Gaup",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0448189/",
     "metascore": null,
-    "imdb_votes": 236,
+    "imdb_votes": 249,
     "popularity": 0,
-    "description": "A faithful dramatization of the real-life hostage drama that shook Norway in 1994. On September 28th, 1994, two Swedish men robbed a bank in the small Norwegian town of Larvik. With a massive police hunt underway, the robbers ende...",
-    "imdb_rating": "6.7/10 from 236 users",
-    "release_date": [],
+    "description": "On September 28th, 1994, two Swedish men robbed a bank in the small Norwegian town of Larvik. Soon, with a massive police hunt underway, the robbers ended up taking two civilians and two police officers hostage. Next morning the drama would come to a deadly halt at nearby Torp Airport, where for the first time in history, a Norwegian police chief was forced to give the order to shoot to kill.",
+    "imdb_rating": "6.7/10 from 249 users",
+    "release_date": [
+        {
+            "date": "2005-01-13",
+            "country": "Norway"
+        },
+        {
+            "date": "2005-10-31",
+            "country": "Sweden"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2005-01-13",
+    "original_title": "Deadline Torp",
     "imdb_rating_average": 6.7,
-    "update_at": "2025-09-22T04:42:26"
+    "update_at": "2026-12-09T03:07:23"
 }

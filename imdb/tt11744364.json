@@ -4,63 +4,115 @@
     "name": "Boneyard",
     "site": "imdb",
     "year": "2020",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Horror"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm11333179/",
-            "name": "Helen Von Bretzke"
+            "name": "Helen Von Bretzke",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm11333180/",
-            "name": "Jason Bowen"
+            "name": "Jason Bowen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm8260804/",
-            "name": "Sue Del-Mei"
+            "name": "Sue Del-Mei",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3651823/",
+            "name": "Steve VanVolkingburgh",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3435420/",
+            "name": "Krista Garrett",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0385457/",
+            "name": "Ilke Hincer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4911513/",
+            "name": "Dann Bertrand",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm9982506/",
+            "name": "Meghan Wilmott",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4760773/",
+            "name": "Alex Hanes",
+            "@type": "Person"
         }
     ],
-    "critic": 3,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOWJjMDIzYTctMGEyOS00NzE2LTllMTgtNjNiMTM0ZTQxMWViXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/yWDMMIYUKdKZIoM0IhqrIlPMwpZ.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Helen Von Bretzke",
+            "Jason Bowen",
+            "Sue Del-Mei"
+        ],
+        "Genres": [
+            "Horror"
+        ],
+        "Runtime": [
+            "98 min"
+        ],
+        "Director": [
+            "Brent Nurse",
+            "Steven Spencer"
         ],
         "Release date": [
-            "January 14, 2020 (United States)"
+            "2020-01-14"
         ],
-        "Production company": [
-            "World Wide Multi Media"
+        "Production companies": [
+            "Virgil Films",
+            "bNice Films"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT1H38M",
-    "keywords": [
-        "suspense",
-        "paranormal phenomenon"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3430411/",
-            "name": "Brent Nurse"
+            "name": "Brent Nurse",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4484514/",
-            "name": "Steven Spencer"
+            "name": "Steven Spencer",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt11744364/",
     "metascore": null,
-    "imdb_votes": 25,
+    "imdb_votes": 29,
     "popularity": 0,
-    "description": "A married couple flees to a farmhouse ahead of a scandal that threatens to ruin them. After the discovery of an ancient graveyard, Jane becomes plagued by a nefarious haunting apparition that is unraveling her soul and sanity.",
-    "imdb_rating": "3.2/10 from 25 users",
-    "release_date": [],
-    "contentRating": "Unrated",
+    "description": "Jane and David Morrison flee to a secluded farmhouse ahead of a mounting scandal that threatens to ruin them. Jane, unsure of her husband’s guilt or innocence, takes a fateful walk in the woods, and discovers an ancient graveyard. In the wake of her discovery, Jane is plagued by visions, but is her mind falling apart or is the haunting apparition from the woods reaching out to her, scratching on the walls of our reality?",
+    "imdb_rating": "3.3/10 from 29 users",
+    "release_date": [
+        {
+            "date": "2020-01-14",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2020-01-14",
-    "imdb_rating_average": 3.2,
-    "update_at": "2025-09-22T00:00:17"
+    "original_title": "Boneyard",
+    "imdb_rating_average": 3.3,
+    "update_at": "2026-12-09T23:00:23"
 }
