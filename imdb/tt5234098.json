@@ -4,7 +4,7 @@
     "name": "Tessa",
     "site": "imdb",
     "year": "2015",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Comedy",
         "Drama"
@@ -12,53 +12,142 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0720671/",
-            "name": "Thekla Reuten"
+            "name": "Thekla Reuten",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3463927/",
-            "name": "Niels Gomperts"
+            "name": "Niels Gomperts",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3781950/",
-            "name": "Stefanie van Leersum"
+            "name": "Stefanie van Leersum",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4759729/",
+            "name": "Joes Brauers",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2573496/",
+            "name": "Bo Maerten",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4630988/",
+            "name": "Esmée van Kampen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1759443/",
+            "name": "Guido Pollemans",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0899703/",
+            "name": "Lies Visschedijk",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0124453/",
+            "name": "Reinout Bussemaker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0722054/",
+            "name": "Alice Reijs",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYWM5NzNkNzUtYmRhZS00MWU0LWJmMzItMmQxZTYzNTAwYWY0XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/u8fkygp6ahLCFGNGv3yy13wGop4.jpg",
     "details": {
+        "Stars": [
+            "Thekla Reuten",
+            "Niels Gomperts",
+            "Stefanie van Leersum"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama"
+        ],
+        "Writer": [
+            "Marnie Blok",
+            "Christian Torpe",
+            "Karen van Holst Pellekaan"
+        ],
+        "Runtime": [
+            "45 min"
+        ],
+        "Director": [
+            "Anne de Clercq",
+            "Pieter van Rijn"
+        ],
         "Language": [
-            "Dutch"
+            "Dutch; Flemish"
         ],
         "Release date": [
-            "November 26, 2015 (Netherlands)"
-        ],
-        "Official sites": [
-            "Official website - http://programma.bnn.nl/tessa",
-            "Website - http://programma.bnn.nl/tessa/media/349774"
+            "2015-11-26"
         ],
         "Country of origin": [
             "Netherlands"
         ],
-        "Filming locations": [
-            "Herschelstraat 2-4, Amsterdam"
+        "Production companies": [
+            "Warner Bros. International Television Production Netherlands",
+            "BNN"
         ]
     },
     "reviews": 0,
-    "duration": null,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0088858/",
+            "name": "Marnie Blok",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1311535/",
+            "name": "Christian Torpe",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0392288/",
+            "name": "Karen van Holst Pellekaan",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT45M",
     "keywords": [
-        "tv mini series",
-        "woman",
-        "teacher as protagonist"
+        "single parent",
+        "high school",
+        "male homosexuality",
+        "single mother",
+        "high school teacher"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0166393/",
+            "name": "Anne de Clercq",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0887852/",
+            "name": "Pieter van Rijn",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt5234098/",
     "metascore": null,
     "imdb_votes": 164,
     "popularity": 0,
-    "description": "Single mother and teacher in a high school Tessa struggles with life after her son turns out to be gay.",
-    "imdb_rating": "7/10 from 164 users",
+    "description": "Dutch remake of the Danish show Rita. Tessa is a single mom and high school teacher. Her students love having her as a teacher, but the adults think she's a piece of work.",
+    "imdb_rating": "7.0/10 from 164 users",
     "release_date": [],
     "contentRating": null,
     "datePublished": "2015-11-26",
-    "imdb_rating_average": 7,
-    "update_at": "2026-04-11T00:07:16"
+    "original_title": "Tessa",
+    "imdb_rating_average": 7.0,
+    "update_at": "2026-12-10T23:21:26"
 }

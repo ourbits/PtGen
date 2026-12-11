@@ -1,9 +1,10 @@
 {
     "aka": [],
     "sid": "tt0084328",
-    "name": "A Midsummer Night&apos;s Dream",
+    "name": "A Midsummer Night's Dream",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1985",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Fantasy"
@@ -11,69 +12,117 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0893204/",
-            "name": "Diane Venora"
+            "name": "Diane Venora",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0403354/",
-            "name": "James Hurdle"
+            "name": "James Hurdle",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0419633/",
-            "name": "Ricky Jay"
+            "name": "Ricky Jay",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0237979/",
+            "name": "Ralph Drischell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0750658/",
+            "name": "Deborah Rush",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0509408/",
+            "name": "Rick Lieberman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0175834/",
+            "name": "Kevin Conroy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0004724/",
+            "name": "Christine Baranski",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0899079/",
+            "name": "Steve Vinovich",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0218810/",
+            "name": "Jeffrey DeMunn",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNWU5NjMxMGUtMDM5OS00ZWE0LWI4YTUtMDJmYjQxOWVhMjFmXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/muFNRBDgkfPi2yl2GsuK5ELuzi3.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Diane Venora",
+            "James Hurdle",
+            "Ricky Jay"
+        ],
+        "Genres": [
+            "Comedy",
+            "Fantasy"
+        ],
+        "Writer": [
+            "William Shakespeare"
+        ],
+        "Director": [
+            "Emile Ardolino"
         ],
         "Release date": [
-            "1982 (United States)"
+            "1985-12-19"
         ],
-        "Also known as": [
-            "Сън в лятна нощ"
-        ],
-        "Official site": [
-            "arabuloku.com - https://www.arabuloku.com/bir-yaz-gecesi-ruyasi-ozet-ve-karakter-analizi.html"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
+        "Production companies": [
             "New York Shakespeare Festival"
         ]
     },
-    "reviews": 14,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0000636/",
-            "name": "William Shakespeare"
+            "name": "William Shakespeare",
+            "@type": "Person"
         }
     ],
-    "duration": null,
-    "keywords": [
-        "new york",
-        "live performance",
-        "stage",
-        "shakespeare&apos;s a midsummer night&apos;s dream",
-        "based on play"
-    ],
+    "duration": "PT2H28M",
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0001915/",
-            "name": "Emile Ardolino"
+            "name": "Emile Ardolino",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0084328/",
     "metascore": null,
-    "imdb_votes": 109,
+    "imdb_votes": 114,
     "popularity": 0,
-    "description": "Theseus has defeated Hippolyta in battle, and now claims her as his bride. But before the nuptials begin, a pair of young lovers flee into the forest to be married, pursued by a pair of not-lovers. There, in the forest, live the f...",
-    "imdb_rating": "7.8/10 from 109 users",
-    "release_date": [],
-    "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 7.8,
-    "update_at": "2025-05-15T00:00:48"
+    "description": "Theseus has defeated Hippolyta in battle, and now claims her as his bride. But before the nuptials begin, a pair of young lovers flee into the forest to be married, pursued by a pair of not-lovers. There, in the forest, live the fairies whose lives are in turmoil, due to the heated lovers' quarrels between their rulers, Oberon and Titania. Between the fairies, an ass's head, the lovers, a troupe of unsuspecting would-be actors, and a magic flower that can make people fall in love at first sight, it's a merry night of chaos and comedy until everything is put to rights.",
+    "imdb_rating": "7.6/10 from 114 users",
+    "release_date": [
+        {
+            "date": "1985-12-19",
+            "country": "Australia"
+        },
+        {
+            "date": "1982-01-01",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
+    "datePublished": "1985-12-19",
+    "original_title": "A Midsummer Night's Dream",
+    "imdb_rating_average": 7.6,
+    "update_at": "2026-12-10T05:28:08"
 }

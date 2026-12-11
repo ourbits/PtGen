@@ -4,7 +4,7 @@
     "name": "Autumn",
     "site": "imdb",
     "year": "2003",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Sci-Fi",
         "Short"
@@ -12,56 +12,84 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1443371/",
-            "name": "Pete Giovine"
+            "name": "Pete Giovine",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1517506/",
-            "name": "Garth Donovan"
+            "name": "Garth Donovan",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1517893/",
-            "name": "Tom Morin"
+            "name": "Tom Morin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1513806/",
+            "name": "Tova Dann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2180606/",
+            "name": "Victoria Matlock",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1861930/",
+            "name": "Elizabeth Oliver",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1442663/",
+            "name": "Louis Scheele",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Pete Giovine",
+            "Garth Donovan",
+            "Tom Morin"
+        ],
+        "Genres": [
+            "Sci-Fi",
+            "Short"
+        ],
+        "Runtime": [
+            "10 min"
+        ],
+        "Director": [
+            "Mike Pecci"
         ],
         "Release date": [
-            "November 30, 2003 (United States)"
-        ],
-        "Official site": [
-            "Online trailer and poster - http://www.pmpecciart.com/HTMLFiles/MikePecciAutumnMain.html"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Boston, Massachusetts, USA"
+            "2003"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT10M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1442396/",
-            "name": "Mike Pecci"
+            "name": "Mike Pecci",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0393065/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Moses is forced to take a new partner under his wing. He can&apos;t afford to screw this one up.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2003-11-30",
+    "datePublished": "2003",
+    "original_title": "Autumn",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-04T22:21:29"
+    "update_at": "2026-12-10T02:49:21"
 }

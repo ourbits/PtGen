@@ -4,71 +4,83 @@
     "name": "Grave Encounter",
     "site": "imdb",
     "year": "2011",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Drama",
-        "Mystery"
+        "Mystery",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0719355/",
-            "name": "Sal Rendino"
+            "name": "Sal Rendino",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4142397/",
-            "name": "Alex Bremmer"
+            "name": "Alex Bremmer",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTM4Njk1MDI3MV5BMl5BanBnXkFtZTcwMzcyOTAxNA@@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Sal Rendino",
+            "Alex Bremmer"
+        ],
+        "Genres": [
+            "Drama",
+            "Mystery",
+            "Short"
+        ],
+        "Writer": [
+            "Rich Docherty",
+            "Sal Rendino"
+        ],
+        "Runtime": [
+            "9 min"
+        ],
+        "Director": [
+            "James Perkins"
         ],
         "Release date": [
-            "October 28, 2011 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Corinth, Vermont, USA"
-        ],
-        "Production company": [
-            "Veras Films"
+            "2011"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2808596/",
-            "name": "Rich Docherty"
+            "name": "Rich Docherty",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0719355/",
-            "name": "Sal Rendino"
+            "name": "Sal Rendino",
+            "@type": "Person"
         }
     ],
     "duration": "PT9M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3075321/",
-            "name": "James Perkins"
+            "name": "James Perkins",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1753877/",
     "metascore": null,
-    "imdb_votes": 61,
+    "imdb_votes": 62,
     "popularity": 0,
-    "description": "Otis Harte is about to find out that choices sometimes have consequences that are difficult to accept.",
-    "imdb_rating": "5.8/10 from 61 users",
+    "description": null,
+    "imdb_rating": "5.9/10 from 62 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2011-10-28",
-    "imdb_rating_average": 5.8,
-    "update_at": "2025-07-31T20:35:53"
+    "datePublished": "2011",
+    "original_title": "Grave Encounter",
+    "imdb_rating_average": 5.9,
+    "update_at": "2026-12-10T05:28:09"
 }

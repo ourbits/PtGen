@@ -11,66 +11,95 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0063086/",
-            "name": "Blanche Bayliss"
+            "name": "Blanche Bayliss",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0183823/",
-            "name": "William Courtenay"
+            "name": "William Courtenay",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1309758/",
-            "name": "Chauncey Depew"
+            "name": "Chauncey Depew",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0574726/",
+            "name": "Sarah McVicker",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMzA4OWYwOTctYmViNy00MmU2LWIzNzgtMzZjMGE2MGFlOTc0XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/eDRXkbGYQf4TIrha6Akg24mZuXN.jpg",
     "details": {
+        "Stars": [
+            "Blanche Bayliss",
+            "William Courtenay",
+            "Chauncey Depew"
+        ],
+        "Genres": [
+            "Romance"
+        ],
+        "Writer": [
+            "Alexander Black"
+        ],
+        "Runtime": [
+            "45 min"
+        ],
+        "Director": [
+            "Alexander Black"
+        ],
         "Language": [
-            "None"
+            "English"
         ],
         "Release date": [
-            "October 9, 1894 (United States)"
-        ],
-        "Also known as": [
-            "Fräulein Jerry"
+            "1894-10-08"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
             "Alexander Black Photoplays"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0085156/",
-            "name": "Alexander Black"
+            "name": "Alexander Black",
+            "@type": "Person"
         }
     ],
     "duration": "PT45M",
     "keywords": [
-        "character name as title",
-        "two word title",
-        "nickname as title",
-        "photoplay",
-        "partially lost film"
+        "reporter",
+        "editor",
+        "lost film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0085156/",
-            "name": "Alexander Black"
+            "name": "Alexander Black",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0000009/",
     "metascore": null,
-    "imdb_votes": 235,
+    "imdb_votes": 242,
     "popularity": 0,
     "description": "The adventures of a female reporter in the 1890s.",
-    "imdb_rating": "5.3/10 from 235 users",
-    "release_date": [],
+    "imdb_rating": "5.3/10 from 242 users",
+    "release_date": [
+        {
+            "date": "1894-10-08",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1894-10-09",
+    "datePublished": "1894-10-08",
+    "original_title": "Miss Jerry",
     "imdb_rating_average": 5.3,
-    "update_at": "2026-02-11T00:56:35"
+    "update_at": "2026-12-10T18:28:12"
 }

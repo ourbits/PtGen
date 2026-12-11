@@ -4,49 +4,144 @@
     "name": "Awayy",
     "site": "imdb",
     "year": "2022",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Drama",
-        "Sci-Fi"
+        "Sci-Fi",
+        "Short"
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZmYyZjAzYWMtNWI4Zi00ODEyLWE4OGMtMzA5YzcxNDVlZWY2XkEyXkFqcGc@._V1_.jpg",
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm3046788/",
+            "name": "Jed Alexander",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm12088301/",
+            "name": "Megan Alexandra",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6666779/",
+            "name": "Brenny Bravos",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7408602/",
+            "name": "Annelise Cepero",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm11948068/",
+            "name": "Ally Cleveland",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3938816/",
+            "name": "Phillip-Charlie Daniell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm11203217/",
+            "name": "Chitra Jagannathan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8616148/",
+            "name": "Michael Lippman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm13012635/",
+            "name": "Kathy Lopez",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8895665/",
+            "name": "Mason Lopez",
+            "@type": "Person"
+        }
+    ],
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/ccnwnSxLZSLTa0mYkFiB4Wic5.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Jed Alexander",
+            "Megan Alexandra",
+            "Brenny Bravos"
+        ],
+        "Genres": [
+            "Drama",
+            "Sci-Fi",
+            "Short"
+        ],
+        "Writer": [
+            "Aqsa Altaf",
+            "John X. Carey"
+        ],
+        "Runtime": [
+            "12 min"
+        ],
+        "Director": [
+            "Aqsa Altaf",
+            "John X. Carey"
         ],
         "Release date": [
-            "March 11, 2022 (United States)"
-        ],
-        "Official site": [
-            "Official Site For Creators - http://www.aqsajohnx.com/"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Los Angeles, California, USA"
-        ],
-        "Production company": [
-            "The Hope Street Company"
+            "2022-03-01"
         ]
     },
     "reviews": 0,
-    "creators": [],
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm8639451/",
+            "name": "Aqsa Altaf",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4619096/",
+            "name": "John X. Carey",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT12M",
     "keywords": [
-        ""
+        "new york city",
+        "small town",
+        "waitress",
+        "solar flare",
+        "moving to a city",
+        "moving",
+        "short film",
+        "proof of concept"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm8639451/",
+            "name": "Aqsa Altaf",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4619096/",
+            "name": "John X. Carey",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt15597634/",
     "metascore": null,
     "imdb_votes": 13,
     "popularity": 0,
-    "description": "On the eve of a small-town waitress moving to New York City, a solar flare disrupts her plans. A proof of concept for a longer story.",
-    "imdb_rating": "8/10 from 13 users",
-    "release_date": [],
+    "description": "On the eve of a small-town waitress moving to New York City, a solar flare disrupts her plans.",
+    "imdb_rating": "8.0/10 from 13 users",
+    "release_date": [
+        {
+            "date": "2022-03-01",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2022-03-11",
-    "imdb_rating_average": 8,
-    "update_at": "2025-12-03T08:28:14"
+    "datePublished": "2022-03-01",
+    "original_title": "Awayy",
+    "imdb_rating_average": 8.0,
+    "update_at": "2026-12-10T07:14:13"
 }

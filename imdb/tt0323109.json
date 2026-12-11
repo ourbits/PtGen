@@ -4,7 +4,7 @@
     "name": "Crossing the Line",
     "site": "imdb",
     "year": "2002",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Drama",
@@ -13,75 +13,132 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000395/",
-            "name": "Terry Farrell"
+            "name": "Terry Farrell",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0664499/",
-            "name": "Adrian Pasdar"
+            "name": "Adrian Pasdar",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0443184/",
-            "name": "Sumela Kay"
+            "name": "Sumela Kay",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0589334/",
+            "name": "Sherry Miller",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0281284/",
+            "name": "Barry Flatman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0199325/",
+            "name": "Lawrence Dane",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1168821/",
+            "name": "Josh Buckle",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1430201/",
+            "name": "Amy Rutherford",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0370261/",
+            "name": "Courtney Hawkrigg",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1250706/",
+            "name": "Courtenay Betts",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTk0NDkzMTM4NF5BMl5BanBnXkFtZTcwMjMwNjYyMQ@@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/6HciMtt8x0C69t0Bi9nDYP1K67H.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Terry Farrell",
+            "Adrian Pasdar",
+            "Sumela Kay"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama",
+            "Family"
+        ],
+        "Writer": [
+            "Susanna Styron",
+            "Bridget Terry"
+        ],
+        "Runtime": [
+            "91 min"
+        ],
+        "Director": [
+            "Graeme Clifford"
         ],
         "Release date": [
-            "July 15, 2002 (United States)"
-        ],
-        "Also known as": [
-            "Sobrepasando el límite"
+            "2002-07-15"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Mississauga, Ontario, Canada"
-        ],
         "Production companies": [
-            "BEI Losing It Productions Inc.",
             "Hearst Entertainment Productions",
+            "Lifetime",
             "MEDEACOM Productions"
         ]
     },
-    "reviews": 3,
+    "reviews": 0,
+    "tagline": "... between winning it and losing it.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0836610/",
-            "name": "Susanna Styron"
+            "name": "Susanna Styron",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0855954/",
-            "name": "Bridget Terry"
+            "name": "Bridget Terry",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H31M",
     "keywords": [
-        "basketball sport",
-        "motherhood",
-        "basketball",
-        "restaurant",
-        "kitchen"
+        "basketball coach",
+        "high school basketball",
+        "poor sportsmanship"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0166625/",
-            "name": "Graeme Clifford"
+            "name": "Graeme Clifford",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0323109/",
     "metascore": null,
-    "imdb_votes": 199,
+    "imdb_votes": 221,
     "popularity": 0,
-    "description": "When former college basketball star Laura Mosbach moves to a small town to assist legendary coach Tommy Holliday with his high school championship girls&apos; basketball team, all is not what it seems.",
-    "imdb_rating": "5.6/10 from 199 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "description": "A former basketball star moves to a small town to assistant coach for a high school championship-winning basketball team.",
+    "imdb_rating": "5.6/10 from 221 users",
+    "release_date": [
+        {
+            "date": "2002-07-15",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2002-07-15",
+    "original_title": "Crossing the Line",
     "imdb_rating_average": 5.6,
-    "update_at": "2025-05-28T14:55:51"
+    "update_at": "2026-12-10T19:14:06"
 }

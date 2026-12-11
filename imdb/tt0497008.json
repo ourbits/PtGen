@@ -4,7 +4,7 @@
     "name": "Criminal",
     "site": "imdb",
     "year": "2005",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Crime",
         "Mystery",
@@ -13,52 +13,109 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0673391/",
-            "name": "Diego Peretti"
+            "name": "Diego Peretti",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0261957/",
-            "name": "Inés Estévez"
+            "name": "Inés Estévez",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2628082/",
-            "name": "Luz Estrada"
+            "name": "Luz Estrada",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4390594/",
+            "name": "Lis Blanco",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm9048868/",
+            "name": "Walter Quiroz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0785627/",
+            "name": "Tina Serrano",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0060287/",
+            "name": "Valentina Bassi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0532721/",
+            "name": "Luis Machín",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0785612/",
+            "name": "Roly Serrano",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0051822/",
+            "name": "Cristina Banegas",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDA2MWQ2OTktYWNjOS00MTI4LWI5NDQtZmY2MzA1YzM2ZjA5XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Spanish"
+        "Stars": [
+            "Diego Peretti",
+            "Inés Estévez",
+            "Luz Estrada"
+        ],
+        "Genres": [
+            "Crime",
+            "Mystery",
+            "Thriller"
+        ],
+        "Writer": [
+            "Alejandro Maci"
+        ],
+        "Runtime": [
+            "60 min"
+        ],
+        "Director": [
+            "Eduardo Ripari"
         ],
         "Release date": [
-            "September 19, 2005 (Argentina)"
-        ],
-        "Country of origin": [
-            "Argentina"
-        ],
-        "Filming locations": [
-            "Buenos Aires, Federal District, Argentina"
-        ],
-        "Production company": [
-            "Ideas del Sur"
+            "2005"
         ]
     },
     "reviews": 0,
-    "creators": [],
-    "duration": null,
-    "keywords": [
-        "robin hood",
-        "tv mini series"
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0532723/",
+            "name": "Alejandro Maci",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT1H",
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0727972/",
+            "name": "Eduardo Ripari",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0497008/",
     "metascore": null,
-    "imdb_votes": 47,
+    "imdb_votes": 49,
     "popularity": 0,
-    "description": "A normal taxi driver is present at the murder of his father by a couple of young thieves. That change his life and the revenge thirst is waiting for him. Soon he becomes in &quot;The Justice Man&quot;, a kind of criminal Robin Hood.",
-    "imdb_rating": "7.2/10 from 47 users",
+    "description": null,
+    "imdb_rating": "7.0/10 from 49 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2005-09-19",
-    "imdb_rating_average": 7.2,
-    "update_at": "2025-04-15T16:49:43"
+    "datePublished": "2005",
+    "original_title": "Criminal",
+    "imdb_rating_average": 7.0,
+    "update_at": "2026-12-10T18:35:35"
 }

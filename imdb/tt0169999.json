@@ -3,7 +3,8 @@
     "sid": "tt0169999",
     "name": "Hervanta Homicide",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2000",
+    "@type": "VideoObject",
     "genre": [
         "Action",
         "Comedy",
@@ -12,77 +13,135 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0654999/",
-            "name": "Aatto Paasonen"
+            "name": "Aatto Paasonen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0476644/",
-            "name": "Matti Kuusniemi"
+            "name": "Matti Kuusniemi",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0529494/",
-            "name": "Ville Lähde"
+            "name": "Ville Lähde",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0664769/",
+            "name": "Andres Pass",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0615471/",
+            "name": "Antti Murtonen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0410103/",
+            "name": "Tomi Irri",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0754370/",
+            "name": "Sami Saarinen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0552814/",
+            "name": "Mikko Martin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1588494/",
+            "name": "Pekka Lehtimäki",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7821600/",
+            "name": "Jukka Saarinen",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/cFWx3WfhHwwN6OnkEG4BDh6XlIQ.jpg",
     "details": {
+        "Stars": [
+            "Aatto Paasonen",
+            "Matti Kuusniemi",
+            "Ville Lähde"
+        ],
+        "Genres": [
+            "Action",
+            "Comedy",
+            "Drama"
+        ],
+        "Writer": [
+            "Ville Lähde"
+        ],
+        "Runtime": [
+            "45 min"
+        ],
+        "Director": [
+            "Antti Kiuru",
+            "Matti Kuusniemi",
+            "Ville Lähde"
+        ],
         "Language": [
             "Finnish"
         ],
         "Release date": [
-            "1998 (Finland)"
-        ],
-        "Official site": [
-            "Official site - http://www.angelfire.com/hi/trashvideo/homicide.html"
+            "2000-01-01"
         ],
         "Country of origin": [
             "Finland"
         ],
-        "Filming locations": [
-            "Hervanta, Tampere, Finland"
-        ],
-        "Production company": [
+        "Production companies": [
             "Trash Video"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": "To the bad guys they were certain to die. For women they were an extreme pleasure.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0529494/",
-            "name": "Ville Lähde"
+            "name": "Ville Lähde",
+            "@type": "Person"
         }
     ],
     "duration": "PT45M",
-    "keywords": [
-        "gore",
-        "heroic bloodshed",
-        "police",
-        "buddy",
-        "martial arts"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2192216/",
-            "name": "Antti Kiuru"
+            "name": "Antti Kiuru",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0476644/",
-            "name": "Matti Kuusniemi"
+            "name": "Matti Kuusniemi",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0529494/",
-            "name": "Ville Lähde"
+            "name": "Ville Lähde",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0169999/",
     "metascore": null,
-    "imdb_votes": 41,
+    "imdb_votes": 50,
     "popularity": 0,
-    "description": "Kallinen from Hervanta homicide, and his new partner, Kuokka, fight against the evil crimelord of Hervanta, known as Kunkku (The King), who has killed a teacher who stole drugs from him.",
-    "imdb_rating": "6.8/10 from 41 users",
-    "release_date": [],
+    "description": "Hervanta is being stalked by a mysterious serial killer who uses his video camera to film the murders he commits. For some reason, this sneaky psychopath sends the murder videos he made to inspector Kallinen. Kallinen goes to solve the crime with his partner detective Kuokka. A lot of people have to die before the story gets into the solved cases folder...",
+    "imdb_rating": "7.2/10 from 50 users",
+    "release_date": [
+        {
+            "date": "2000-01-01",
+            "country": "Finland"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 6.8,
-    "update_at": "2026-06-09T11:42:43"
+    "datePublished": "2000-01-01",
+    "original_title": "Hervanta Homicide",
+    "imdb_rating_average": 7.2,
+    "update_at": "2026-12-10T11:00:26"
 }

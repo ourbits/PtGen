@@ -4,7 +4,7 @@
     "name": "A Hollywood Star",
     "site": "imdb",
     "year": "1929",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Comedy",
         "Short"
@@ -12,70 +12,134 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0340807/",
-            "name": "Harry Gribbon"
+            "name": "Harry Gribbon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0167395/",
-            "name": "Andy Clyde"
+            "name": "Andy Clyde",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0066259/",
-            "name": "Marjorie Beebe"
+            "name": "Marjorie Beebe",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0641619/",
+            "name": "Patsy O'Leary",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0842887/",
+            "name": "Bert Swor",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0227126/",
+            "name": "Hubert Diltz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0692088/",
+            "name": "Del Porter",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0746758/",
+            "name": "Art Rowlands",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0746758/",
+            "name": "Art Rowlands",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0821271/",
+            "name": "Earl Stafford",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
+        "Stars": [
+            "Harry Gribbon",
+            "Andy Clyde",
+            "Marjorie Beebe"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Earle Rodney",
+            "John A. Waldron",
+            "Phil Whitman"
+        ],
+        "Runtime": [
+            "20 min"
+        ],
+        "Director": [
+            "Mack Sennett"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "October 13, 1929 (United States)"
-        ],
-        "Also known as": [
-            "The Movie Star"
+            "1929-10-13"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
             "Mack Sennett Comedies"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0734931/",
-            "name": "Earle Rodney"
+            "name": "Earle Rodney",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0907279/",
-            "name": "John A. Waldron"
+            "name": "John A. Waldron",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0926171/",
-            "name": "Phil Whitman"
+            "name": "Phil Whitman",
+            "@type": "Person"
         }
     ],
     "duration": "PT20M",
-    "keywords": [
-        "reference to shakespeare&apos;s romeo and juliet"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0784407/",
-            "name": "Mack Sennett"
+            "name": "Mack Sennett",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0019994/",
     "metascore": null,
-    "imdb_votes": 21,
+    "imdb_votes": 18,
     "popularity": 0,
-    "description": "A movie star at the premiere of his new talking picture faces technical glitches, hecklers and a talking horse.",
-    "imdb_rating": "6.3/10 from 21 users",
-    "release_date": [],
-    "contentRating": null,
+    "description": "Sennett's studio had been mocking cowboy movies for more than a decade, and the introduction of sound gave them more things to make fun of. There are also the issues of dealing with sound equipment and the Vitaphone discs.",
+    "imdb_rating": "6.4/10 from 18 users",
+    "release_date": [
+        {
+            "date": "1929-10-13",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
     "datePublished": "1929-10-13",
-    "imdb_rating_average": 6.3,
-    "update_at": "2025-07-23T11:01:45"
+    "original_title": "A Hollywood Star",
+    "imdb_rating_average": 6.4,
+    "update_at": "2026-12-10T18:42:40"
 }

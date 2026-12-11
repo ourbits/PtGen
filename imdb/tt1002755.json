@@ -4,7 +4,7 @@
     "name": "Close to Saskia",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Animation",
         "Short"
@@ -12,66 +12,75 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2610902/",
-            "name": "Saskia Flores"
+            "name": "Saskia Flores",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2616251/",
-            "name": "Gabriel González"
+            "name": "Gabriel González",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOGI3MzQ5NGUtMjg1Zi00YzdkLTg3MTQtZDI4YTMxM2E5YTA1XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
+        "Stars": [
+            "Saskia Flores",
+            "Gabriel González"
+        ],
+        "Genres": [
+            "Animation",
+            "Short"
+        ],
+        "Writer": [
+            "Ricardo Neri"
+        ],
+        "Runtime": [
+            "2 min"
+        ],
+        "Director": [
+            "Ricardo Neri"
+        ],
         "Language": [
-            "Spanish"
+            "No Language"
         ],
         "Release date": [
-            "March 22, 2007 (Mexico)"
-        ],
-        "Official site": [
-            "Official site - http://www.frantica.com/saskia"
-        ],
-        "Country of origin": [
-            "Mexico"
-        ],
-        "Filming locations": [
-            "Guadalajara, Jalisco, Mexico"
-        ],
-        "Production companies": [
-            "Placebo Films",
-            "Ricardo Neri Producciones"
+            "2007-03-22"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1712999/",
-            "name": "Ricardo Neri"
+            "name": "Ricardo Neri",
+            "@type": "Person"
         }
     ],
     "duration": "PT2M",
-    "keywords": [
-        "photograph",
-        "trapped in a photograh",
-        "surrealism",
-        "dream",
-        "love"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1712999/",
-            "name": "Ricardo Neri"
+            "name": "Ricardo Neri",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1002755/",
     "metascore": null,
     "imdb_votes": 10,
     "popularity": 0,
-    "description": "The adventure of Gabriel, trapped in a Polaroid, who longs to be close to Saskia.",
+    "description": null,
     "imdb_rating": "8.1/10 from 10 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2007-03-22",
+            "country": "Mexico"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2007-03-22",
+    "original_title": "Close to Saskia",
     "imdb_rating_average": 8.1,
-    "update_at": "2025-05-11T05:01:31"
+    "update_at": "2026-12-10T16:49:06"
 }

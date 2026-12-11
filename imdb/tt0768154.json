@@ -5,45 +5,108 @@
     "site": "imdb",
     "year": "2005",
     "@type": "TVSeries",
-    "genre": null,
+    "genre": [
+        "Drama"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2410161/",
-            "name": "Gabriel Marrer"
+            "name": "Gabriel Marrer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0266352/",
-            "name": "Karina Fallenstein"
+            "name": "Karina Fallenstein",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0342292/",
-            "name": "Michael A. Grimm"
+            "name": "Michael A. Grimm",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0679513/",
+            "name": "Loretta Pflaum",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0684236/",
+            "name": "Patrick Pinheiro",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0126643/",
+            "name": "Ulrich Bähnk",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1760284/",
+            "name": "Pilu Lydlow",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1106841/",
+            "name": "Markus Böker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0543876/",
+            "name": "Wilhelm Manske",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1888361/",
+            "name": "Rhon Diels",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Gabriel Marrer",
+            "Karina Fallenstein",
+            "Michael A. Grimm"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Michael Freund"
+        ],
+        "Director": [
+            "Volker Schmidt-Sondermann",
+            "Juri Köster"
         ],
         "Release date": [
-            "October 21, 2005 (Germany)"
+            "2005-10-20"
         ],
         "Country of origin": [
             "Germany"
-        ],
-        "Filming locations": [
-            "Arena AufSchalke, Gelsenkirchen, North Rhine-Westphalia, Germany"
-        ],
-        "Production company": [
-            "Tellux Film"
         ]
     },
     "reviews": 0,
-    "creators": [],
-    "duration": null,
-    "keywords": [
-        ""
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm3786449/",
+            "name": "Michael Freund",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT30M",
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm1026210/",
+            "name": "Volker Schmidt-Sondermann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2191527/",
+            "name": "Juri Köster",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0768154/",
     "metascore": null,
@@ -53,7 +116,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2005-10-21",
+    "datePublished": "2005-10-20",
+    "original_title": "Das Kreuz mit der Schrift",
     "imdb_rating_average": 0,
-    "update_at": "2025-10-01T04:29:19"
+    "update_at": "2026-12-10T07:56:23"
 }
