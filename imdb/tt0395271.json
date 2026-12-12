@@ -4,55 +4,87 @@
     "name": "Die Spielerin",
     "site": "imdb",
     "year": "1991",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0065049/",
-            "name": "Sven-Eric Bechtolf"
+            "name": "Sven-Eric Bechtolf",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm18263367/",
+            "name": "Simon Grunert",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0471115/",
+            "name": "Walter Kreye",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0617875/",
+            "name": "Gunnar Möller",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0766607/",
+            "name": "Viola Sauer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0709847/",
-            "name": "Marie-Charlott Schüler"
+            "name": "Marie-Charlott Schüler",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0862754/",
-            "name": "Max Tidof"
+            "name": "Max Tidof",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Sven-Eric Bechtolf",
+            "Simon Grunert",
+            "Walter Kreye"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Manfred Grunert"
+        ],
+        "Runtime": [
+            "101 min"
+        ],
+        "Director": [
+            "Manfred Grunert"
         ],
         "Release date": [
-            "June 10, 1991 (Germany)"
-        ],
-        "Country of origin": [
-            "Germany"
-        ],
-        "Filming locations": [
-            "Berlin, Germany"
+            "1991"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0344613/",
-            "name": "Manfred Grunert"
+            "name": "Manfred Grunert",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H41M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0344613/",
-            "name": "Manfred Grunert"
+            "name": "Manfred Grunert",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0395271/",
@@ -63,7 +95,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1991-06-10",
+    "datePublished": "1991",
+    "original_title": "Die Spielerin",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-05T04:00:30"
+    "update_at": "2026-12-11T13:21:49"
 }

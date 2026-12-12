@@ -1,10 +1,23 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Abenteuer in Atlantis",
+            "country": "Germany"
+        },
+        {
+            "title": "The Return of Captain Nemo",
+            "country": "United States"
+        },
+        {
+            "title": "Πλοίαρχος Νέμο: Αποστολή Ατλαντίς",
+            "country": "Greece"
+        }
+    ],
     "sid": "tt0077156",
     "name": "The Return of Captain Nemo",
     "site": "imdb",
     "year": "1978",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Adventure",
         "Drama",
@@ -13,82 +26,151 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0001207/",
-            "name": "José Ferrer"
+            "name": "José Ferrer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0580565/",
-            "name": "Burgess Meredith"
+            "name": "Burgess Meredith",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0356535/",
-            "name": "Tom Hallick"
+            "name": "Tom Hallick",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0213392/",
+            "name": "Burr DeBenning",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0313519/",
+            "name": "Lynda Day George",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0002072/",
+            "name": "Mel Ferrer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0029409/",
+            "name": "Richard Angarola",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001976/",
+            "name": "Horst Buchholz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0828838/",
+            "name": "Warren Stevens",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0283095/",
+            "name": "Med Flory",
+            "@type": "Person"
         }
     ],
-    "critic": 21,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNTMyZTJlMjYtZjhiMC00MWRhLWJkNGYtMzBkN2UzMzJlNWFjXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/19VzZoyC0udUZ6bLI3xsA3gcV9M.jpg",
     "details": {
+        "Stars": [
+            "José Ferrer",
+            "Burgess Meredith",
+            "Tom Hallick"
+        ],
+        "Genres": [
+            "Adventure",
+            "Drama",
+            "Sci-Fi"
+        ],
+        "Writer": [
+            "Irwin Allen",
+            "Norman Katkov",
+            "Preston Wood"
+        ],
+        "Runtime": [
+            "102 min"
+        ],
+        "Director": [
+            "Alex March",
+            "Paul Stader"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "March 8, 1978 (United States)"
-        ],
-        "Also known as": [
-            "Return of Captain Nemo"
+            "1978-05-12"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Filming locations": [
-            "Warner Brothers Burbank Studios - 4000 Warner Boulevard, Burbank, California, USA"
         ],
         "Production companies": [
             "Irwin Allen Productions",
             "Warner Bros. Television"
         ]
     },
-    "reviews": 13,
+    "reviews": 0,
+    "tagline": "His goal was Atlantis - but first he must conquer the menace of the depths!",
     "creators": [
         {
-            "url": "https://www.imdb.com/name/nm0018563/",
-            "name": "Larry Alexander"
-        },
-        {
             "url": "https://www.imdb.com/name/nm0000740/",
-            "name": "Irwin Allen"
+            "name": "Irwin Allen",
+            "@type": "Person"
         },
         {
-            "url": "https://www.imdb.com/name/nm0088645/",
-            "name": "Robert Bloch"
+            "url": "https://www.imdb.com/name/nm0441328/",
+            "name": "Norman Katkov",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0939942/",
+            "name": "Preston Wood",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H42M",
     "keywords": [
-        "mission",
-        "telephone",
-        "island",
-        "uninhabited island",
-        "ocean"
+        "exotic island",
+        "submarine",
+        "underwater",
+        "captain nemo"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0545273/",
-            "name": "Alex March"
+            "name": "Alex March",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0821126/",
-            "name": "Paul Stader"
+            "name": "Paul Stader",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0077156/",
     "metascore": null,
-    "imdb_votes": 468,
+    "imdb_votes": 501,
     "popularity": 0,
-    "description": "After a century of being in suspended animation, the mysterious submarine commander is revived in modern times for new adventures.",
-    "imdb_rating": "4.8/10 from 468 users",
-    "release_date": [],
-    "contentRating": null,
-    "datePublished": "1978-03-08",
+    "description": "Captain Nemo is found in suspended animation under the sea and revived by modern-day Navy men in order to battle a fiendish mad scientist.",
+    "imdb_rating": "4.8/10 from 501 users",
+    "release_date": [
+        {
+            "date": "1978-05-12",
+            "country": "Germany"
+        },
+        {
+            "date": "1978-03-08",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "G",
+    "datePublished": "1978-05-12",
+    "original_title": "The Return of Captain Nemo",
     "imdb_rating_average": 4.8,
-    "update_at": "2025-02-21T01:49:13"
+    "update_at": "2026-12-12T00:00:31"
 }

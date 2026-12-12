@@ -4,35 +4,108 @@
     "name": "Behind the Life of Chris Gaines",
     "site": "imdb",
     "year": "1999",
-    "@type": "Movie",
-    "genre": null,
+    "@type": "TVMovie",
+    "genre": [
+        "Documentary",
+        "Music"
+    ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0004779/",
+            "name": "Garth Brooks",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0182252/",
+            "name": "María Costa",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1101814/",
+            "name": "Martin Joseph",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2028706/",
+            "name": "Ted Larkin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0576879/",
+            "name": "Anthony Meindl",
+            "@type": "Person"
+        }
+    ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/xBfyHE0Pau7tgQbXrRz9CUrN9ib.jpg",
     "details": {
+        "Stars": [
+            "Garth Brooks",
+            "María Costa",
+            "Martin Joseph"
+        ],
+        "Genres": [
+            "Documentary",
+            "Music"
+        ],
+        "Director": [
+            "Michael McNamara",
+            "Christopher Meindl"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "November 24, 1999 (United States)"
+            "1999-11-24"
         ],
         "Country of origin": [
             "United States"
+        ],
+        "Production companies": [
+            "VH1 Productions"
         ]
     },
     "reviews": 0,
-    "duration": null,
+    "tagline": "Garth Brooks unveils his alter ego Chris Gaines.",
+    "creators": [],
+    "duration": "PT44M",
     "keywords": [
-        "character name in title"
+        "sex addiction",
+        "comeback",
+        "alter ego",
+        "cancer",
+        "car accident",
+        "solo artist",
+        "plane crash",
+        "behind the music"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm1349378/",
+            "name": "Michael McNamara",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0576880/",
+            "name": "Christopher Meindl",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0331880/",
     "metascore": null,
-    "imdb_votes": 15,
+    "imdb_votes": 16,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "5/10 from 15 users",
-    "release_date": [],
+    "description": "To promote the release of his album Garth Brooks in... The Life of Chris Gaines, Garth Brooks appeared as Chris Gaines in a television \"mockumentary,\" a version of VH1's seminal cable classic Behind the Music, featuring a totally made-up tale that just may be the greatest rock n' roll documentary ever made.  This piece of art has everything that makes the story of being a rockstar fucking cool. It has childhood trauma, record label trauma, death, disfigurement, a plane crash, a car crash, sex addiction, redemption, a house fire, random unexplained commentary from Billy Joel, and more sex addiction.",
+    "imdb_rating": "5.0/10 from 16 users",
+    "release_date": [
+        {
+            "date": "1999-11-24",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1999-11-24",
-    "imdb_rating_average": 5,
-    "update_at": "2025-10-19T03:00:03"
+    "original_title": "Behind the Life of Chris Gaines",
+    "imdb_rating_average": 5.0,
+    "update_at": "2026-12-11T03:07:07"
 }

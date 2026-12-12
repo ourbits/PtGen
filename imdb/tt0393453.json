@@ -4,77 +4,141 @@
     "name": "Der Mann von der Cap Arcona",
     "site": "imdb",
     "year": "1982",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0315116/",
-            "name": "Erwin Geschonneck"
+            "name": "Erwin Geschonneck",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0647429/",
-            "name": "Vít Olmer"
+            "name": "Vít Olmer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0108361/",
-            "name": "Jana Brezková"
+            "name": "Jana Břežková",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0903656/",
+            "name": "Václav Voska",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0774218/",
+            "name": "Barbara Schnitzler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0541377/",
+            "name": "Klaus Manchen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0436730/",
+            "name": "Roman Kaminski",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0462442/",
+            "name": "Wilhelm Koch-Hooge",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0311822/",
+            "name": "Klaus Gehrke",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2741026/",
+            "name": "Heinrich Schmidt",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzE1NGE4NjctZjIwOC00MzYxLWJiYmItYjc2Yzk1OWQ3NjBmXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/hOcTQqGE6dL418ekQDZ38SwKRDU.jpg",
     "details": {
+        "Stars": [
+            "Erwin Geschonneck",
+            "Vít Olmer",
+            "Jana Břežková"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Lothar Bellag",
+            "Werner Bergmann",
+            "Hans Jürgen Faschina"
+        ],
+        "Runtime": [
+            "98 min"
+        ],
+        "Director": [
+            "Lothar Bellag"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "September 12, 1982 (East Germany)"
-        ],
-        "Also known as": [
-            "Człowiek z Cap Arcony"
+            "1982-09-12"
         ],
         "Country of origin": [
             "East Germany"
         ],
-        "Production company": [
-            "Deutscher Fernsehfunk (DFF)"
+        "Production companies": [
+            "DEFA-Studio für Spielfilme",
+            "Fernsehen der DDR"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0068648/",
-            "name": "Lothar Bellag"
+            "name": "Lothar Bellag",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0074929/",
-            "name": "Werner Bergmann"
+            "name": "Werner Bergmann",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0268670/",
-            "name": "Hans Jürgen Faschina"
+            "name": "Hans Jürgen Faschina",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H38M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0068648/",
-            "name": "Lothar Bellag"
+            "name": "Lothar Bellag",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0393453/",
     "metascore": null,
-    "imdb_votes": 9,
+    "imdb_votes": 10,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "5.3/10 from 9 users",
-    "release_date": [],
+    "description": "1982: East German actor Erwin Gregorek travels to Hamburg to shoot screen tests for a film about the sinking of the ocean-liner Cap Arcona in 1945 - a catastrophe he himself survived as a concentration camp prisoner.",
+    "imdb_rating": "5.2/10 from 10 users",
+    "release_date": [
+        {
+            "date": "1982-09-12",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1982-09-12",
-    "imdb_rating_average": 5.3,
-    "update_at": "2025-08-07T09:21:22"
+    "original_title": "Der Mann von der Cap Arcona",
+    "imdb_rating_average": 5.2,
+    "update_at": "2026-12-11T09:07:18"
 }

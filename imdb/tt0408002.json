@@ -3,7 +3,8 @@
     "sid": "tt0408002",
     "name": "More About the Condor",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2003",
+    "@type": "VideoObject",
     "genre": [
         "Documentary",
         "Short"
@@ -11,59 +12,75 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000602/",
-            "name": "Robert Redford"
+            "name": "Robert Redford",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001628/",
-            "name": "Sydney Pollack"
+            "name": "Sydney Pollack",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMzU0YWIzYzMtNTJkMy00ODVhLWEwMzUtOTQ1YzY1NDI4OTYzXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
+        "Stars": [
+            "Robert Redford",
+            "Sydney Pollack"
+        ],
+        "Genres": [
+            "Documentary",
+            "Short"
+        ],
+        "Writer": [
+            "Harold Manning"
+        ],
+        "Runtime": [
+            "26 min"
+        ],
+        "Director": [
+            "Harold Manning"
+        ],
         "Language": [
             "English"
         ],
-        "Also known as": [
-            "À propos du Condor"
-        ],
-        "Country of origin": [
-            "France"
-        ],
-        "Filming locations": [
-            "Beverly Hills, California, USA"
-        ],
-        "Production company": [
-            "Point du Jour"
+        "Release date": [
+            "2003-01-01"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0543283/",
-            "name": "Harold Manning"
+            "name": "Harold Manning",
+            "@type": "Person"
         }
     ],
     "duration": "PT26M",
-    "keywords": [
-        "making of",
-        "condor"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0543283/",
-            "name": "Harold Manning"
+            "name": "Harold Manning",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0408002/",
     "metascore": null,
-    "imdb_votes": 25,
+    "imdb_votes": 24,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "5.9/10 from 25 users",
-    "release_date": [],
+    "description": "Robert Redford discusses his involvement with 3 Days of the Condor, his interest in politics, how cinema has changed since the '70s, etc. Additionally, director Sidney Pollack recalls how 3 Days of the Condor came to exist.",
+    "imdb_rating": "5.9/10 from 24 users",
+    "release_date": [
+        {
+            "date": "2003-01-01",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2003-01-01",
+    "original_title": "More About the Condor",
     "imdb_rating_average": 5.9,
-    "update_at": "2025-09-05T00:26:33"
+    "update_at": "2026-12-11T22:49:15"
 }

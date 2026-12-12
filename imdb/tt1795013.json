@@ -4,46 +4,71 @@
     "name": "The Music Show",
     "site": "imdb",
     "year": "2011",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1024933/",
-            "name": "Nana Katase"
+            "name": "Nana Katase",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0443563/",
-            "name": "Tôru Kazama"
+            "name": "Tôru Kazama",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2962268/",
-            "name": "Mirei Kiritani"
+            "name": "Mirei Kiritani",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0594073/",
+            "name": "Ken Mitsuishi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0768027/",
+            "name": "Ikki Sawamura",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0865078/",
+            "name": "Keiko Toda",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1904410/",
+            "name": "Ken Yasuda",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNDFlMjVlYzQtZDQ5NC00Zjc0LThkZjQtMDhmN2M1ZDNjNDUyXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Japanese"
+        "Stars": [
+            "Nana Katase",
+            "Tôru Kazama",
+            "Mirei Kiritani"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Runtime": [
+            "56 min"
         ],
         "Release date": [
-            "January 2, 2011 (Japan)"
-        ],
-        "Country of origin": [
-            "Japan"
-        ],
-        "Production company": [
-            "Nippon Television Network (NTV)"
+            "2011"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT56M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
+    "directors": [],
     "imdb_link": "https://www.imdb.com/title/tt1795013/",
     "metascore": null,
     "imdb_votes": 0,
@@ -52,7 +77,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2011-01-02",
+    "datePublished": "2011",
+    "original_title": "The Music Show",
     "imdb_rating_average": 0,
-    "update_at": "2025-02-10T12:59:53"
+    "update_at": "2026-12-11T22:14:07"
 }

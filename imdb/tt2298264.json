@@ -4,7 +4,7 @@
     "name": "The Secret River",
     "site": "imdb",
     "year": "2015",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Adventure",
         "Drama",
@@ -13,56 +13,134 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2719825/",
-            "name": "Oliver Jackson-Cohen"
+            "name": "Oliver Jackson-Cohen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3512758/",
-            "name": "Sarah Snook"
+            "name": "Sarah Snook",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0401522/",
-            "name": "Lachy Hulme"
+            "name": "Lachy Hulme",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2423358/",
+            "name": "Tim Minchin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0417142/",
+            "name": "Trevor Jamieson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0383520/",
+            "name": "Huw Higginson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6622874/",
+            "name": "Rory Potter",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7073477/",
+            "name": "Finn Scicluna-O'Prey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2639584/",
+            "name": "Angus Pilakui",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0611761/",
+            "name": "Rhys Muldoon",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTQzMzcwMzE0Nl5BMl5BanBnXkFtZTgwOTU5OTc3NTE@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/fusRpgjzAwitNAAhDPLxTH215d6.jpg",
     "details": {
-        "Languages": [
-            "English",
-            "Aboriginal"
+        "Stars": [
+            "Oliver Jackson-Cohen",
+            "Sarah Snook",
+            "Lachy Hulme"
+        ],
+        "Genres": [
+            "Adventure",
+            "Drama",
+            "History"
+        ],
+        "Writer": [
+            "Kate Grenville",
+            "Mac Gudgeon",
+            "Jan Sardi"
+        ],
+        "Director": [
+            "Daina Reid"
+        ],
+        "Language": [
+            "English"
         ],
         "Release date": [
-            "June 14, 2015 (Australia)"
+            "2015-06-14"
         ],
-        "Also known as": [
-            "Тайная река"
-        ],
-        "Country of origin": [
-            "Australia"
-        ],
-        "Production company": [
-            "Ruby Entertainment"
+        "Production companies": [
+            "Ruby Entertainment",
+            "Cato Logistics",
+            "Screen Australia",
+            "Australian Broadcasting Corporation"
         ]
     },
-    "reviews": 3,
-    "creators": [],
-    "duration": null,
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0340300/",
+            "name": "Kate Grenville",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0345637/",
+            "name": "Mac Gudgeon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0764982/",
+            "name": "Jan Sardi",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT1H20M",
     "keywords": [
-        "1800s",
-        "convict",
-        "colony",
-        "aboriginal",
-        "australian aboriginal"
+        "australia",
+        "miniseries",
+        "woman director",
+        "historical drama",
+        "aborigine",
+        "australian history"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0717225/",
+            "name": "Daina Reid",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt2298264/",
     "metascore": null,
-    "imdb_votes": 728,
+    "imdb_votes": 768,
     "popularity": 0,
     "description": "In 1806, William Thornhill is sentenced to New South Wales for life where he is drawn into a terrifying conflict that will leave a bloody and indelible stain.",
-    "imdb_rating": "7.1/10 from 728 users",
+    "imdb_rating": "7.2/10 from 768 users",
     "release_date": [],
     "contentRating": null,
     "datePublished": "2015-06-14",
-    "imdb_rating_average": 7.1,
-    "update_at": "2025-08-19T15:35:32"
+    "original_title": "The Secret River",
+    "imdb_rating_average": 7.2,
+    "update_at": "2026-12-11T03:49:18"
 }

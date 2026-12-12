@@ -4,7 +4,7 @@
     "name": "Rainy Days",
     "site": "imdb",
     "year": "1928",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Comedy",
         "Family",
@@ -13,72 +13,132 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0167782/",
-            "name": "Joe Cobb"
+            "name": "Joe Cobb",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0174393/",
-            "name": "Jackie Condon"
+            "name": "Jackie Condon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0201371/",
-            "name": "Jean Darling"
+            "name": "Jean Darling",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0396012/",
+            "name": "Allen 'Farina' Hoskins",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0404257/",
+            "name": "Bobby 'Wheezer' Hutchins",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0466506/",
+            "name": "Mildred Kornman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0808646/",
+            "name": "Jay R. Smith",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0817300/",
+            "name": "Harry Spear",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2944131/",
+            "name": "The Wonder Dog Pal",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0212716/",
+            "name": "Bobby Dean",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYmQxNDFhMTktNzhkMC00N2I2LTg1MmQtMTE2YzRmMTc5NDc1XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/9z3NzbMXszGwK5FPgaZUZe1KHXK.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Joe Cobb",
+            "Jackie Condon",
+            "Jean Darling"
+        ],
+        "Genres": [
+            "Comedy",
+            "Family",
+            "Short"
+        ],
+        "Writer": [
+            "Reed Heustis",
+            "Robert A. McGowan"
+        ],
+        "Runtime": [
+            "20 min"
+        ],
+        "Director": [
+            "Robert A. McGowan",
+            "Charles Oelze"
         ],
         "Release date": [
-            "February 11, 1928 (United States)"
+            "1928-02-12"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Hal Roach Studios - 8822 Washington Blvd., Culver City, California, USA"
-        ],
-        "Production company": [
+        "Production companies": [
             "Hal Roach Studios"
         ]
     },
-    "reviews": 4,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0381902/",
-            "name": "Reed Heustis"
+            "name": "Reed Heustis",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0569696/",
-            "name": "Robert A. McGowan"
+            "name": "Robert A. McGowan",
+            "@type": "Person"
         }
     ],
     "duration": "PT20M",
-    "keywords": [
-        "children",
-        "our gang",
-        "actor shares first name with character"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0569696/",
-            "name": "Robert A. McGowan"
+            "name": "Robert A. McGowan",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0644271/",
-            "name": "Charles Oelze"
+            "name": "Charles Oelze",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0234561/",
     "metascore": null,
-    "imdb_votes": 52,
+    "imdb_votes": 54,
     "popularity": 0,
     "description": "Jay and Wheezer are left alone on a rainy afternoon when Mom goes out to run errands. But when their friends drop by and trash the place, the boys must struggle to clean up before Mom returns.",
-    "imdb_rating": "7/10 from 52 users",
-    "release_date": [],
+    "imdb_rating": "6.8/10 from 54 users",
+    "release_date": [
+        {
+            "date": "1928-02-12",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1928-02-11",
-    "imdb_rating_average": 7,
-    "update_at": "2025-06-25T03:21:14"
+    "datePublished": "1928-02-12",
+    "original_title": "Rainy Days",
+    "imdb_rating_average": 6.8,
+    "update_at": "2026-12-11T03:14:26"
 }

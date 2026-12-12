@@ -1,80 +1,154 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Die Welle",
+            "country": "Germany"
+        },
+        {
+            "title": "A Onda",
+            "country": "Brazil"
+        }
+    ],
     "sid": "tt0083316",
     "name": "The Wave",
     "site": "imdb",
     "year": "1981",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0001117/",
-            "name": "Bruce Davison"
+            "name": "Bruce Davison",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0504681/",
-            "name": "Lori Lethin"
+            "name": "Lori Lethin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0003289/",
-            "name": "John Putch"
+            "name": "John Putch",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0233380/",
+            "name": "Johnny Doran",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1016357/",
+            "name": "Pasha Gray",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0679467/",
+            "name": "Wesley Pfenning",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0178527/",
+            "name": "Marc Copage",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0216455/",
+            "name": "Robert DeLapp",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0242683/",
+            "name": "Matthew Dunn",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0515980/",
+            "name": "Frank Lloyd",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOGU2OTg0ZjUtZGEzNy00YjE3LWE3ZDItNzdhODA5YzczNTcwXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/ua2Z4aWCF2NBk3MuMP0JfCMqlys.jpg",
     "details": {
+        "Stars": [
+            "Bruce Davison",
+            "Lori Lethin",
+            "John Putch"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Johnny Dawkins",
+            "Ron Jones"
+        ],
+        "Runtime": [
+            "46 min"
+        ],
+        "Director": [
+            "Alexander Grasshoff"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "October 4, 1981 (United States)"
-        ],
-        "Also known as": [
-            "Волна"
+            "1981-10-04"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
             "TAT Communications Company"
         ]
     },
-    "reviews": 43,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0205972/",
-            "name": "Johnny Dawkins"
+            "name": "Johnny Dawkins",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0429168/",
-            "name": "Ron Jones"
+            "name": "Ron Jones",
+            "@type": "Person"
         }
     ],
     "duration": "PT46M",
     "keywords": [
-        "social experiment",
-        "school newspaper",
-        "discipline",
-        "after school special",
-        "education"
+        "experiment",
+        "based on true story",
+        "teacher"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0335883/",
-            "name": "Alexander Grasshoff"
+            "name": "Alexander Grasshoff",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0083316/",
     "metascore": null,
-    "imdb_votes": 3553,
+    "imdb_votes": 3667,
     "popularity": 0,
-    "description": "An experiment in an American High School where students learn how easy it is to be seduced by the same social forces which led to the horrors of Nazi Germany. Based on a true story.",
-    "imdb_rating": "7.1/10 from 3553 users",
-    "release_date": [],
-    "contentRating": "TV-G",
+    "description": "A teacher conducts an experiment in an American high school where students learn how easy it is to be seduced by the same social forces which led to the horrors of Nazi Germany.",
+    "imdb_rating": "7.1/10 from 3667 users",
+    "release_date": [
+        {
+            "date": "1982-07-14",
+            "country": "Germany"
+        },
+        {
+            "date": "1981-10-04",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1981-10-04",
+    "original_title": "The Wave",
     "imdb_rating_average": 7.1,
-    "update_at": "2026-05-12T18:42:20"
+    "update_at": "2026-12-11T10:14:12"
 }

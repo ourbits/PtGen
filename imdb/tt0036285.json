@@ -5,56 +5,107 @@
     "site": "imdb",
     "year": "1943",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Comedy"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0889246/",
-            "name": "Vanna Vanni"
+            "name": "Vanna Vanni",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0181305/",
-            "name": "Valentina Cortese"
+            "name": "Valentina Cortese",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0307197/",
-            "name": "Luisa Garella"
+            "name": "Luisa Garella",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0316299/",
+            "name": "Yvonne Giannini",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0832375/",
+            "name": "Paolo Stoppa",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0323010/",
+            "name": "Enrico Glori",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0667611/",
+            "name": "Luigi Pavese",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0796222/",
+            "name": "Stefano Sibaldi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0754636/",
+            "name": "Ernesto Sabbatini",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0049652/",
+            "name": "Emilio Baldanello",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZjkxOGJlZTctNDE0OC00NTk0LTg3MWItZjFmMTZjOTUwYmE5XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Italian"
+        "Stars": [
+            "Vanna Vanni",
+            "Valentina Cortese",
+            "Luisa Garella"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Guglielmo Giannini"
+        ],
+        "Runtime": [
+            "66 min"
+        ],
+        "Director": [
+            "Guglielmo Giannini"
         ],
         "Release date": [
-            "August 5, 1943 (Italy)"
+            "1943-08-05"
         ],
         "Country of origin": [
             "Italy"
         ],
-        "Filming locations": [
-            "Cinecittà Studios, Cinecittà, Rome, Lazio, Italy"
-        ],
         "Production companies": [
-            "Juventus Film",
-            "Società Italiana Cines"
+            "Juventus Film"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0316287/",
-            "name": "Guglielmo Giannini"
+            "name": "Guglielmo Giannini",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H6M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0316287/",
-            "name": "Guglielmo Giannini"
+            "name": "Guglielmo Giannini",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0036285/",
@@ -62,10 +113,16 @@
     "imdb_votes": 12,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "5/10 from 12 users",
-    "release_date": [],
+    "imdb_rating": "5.0/10 from 12 users",
+    "release_date": [
+        {
+            "date": "1943-08-05",
+            "country": "Italy"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1943-08-05",
-    "imdb_rating_average": 5,
-    "update_at": "2025-10-06T03:26:05"
+    "original_title": "4 ragazze sognano",
+    "imdb_rating_average": 5.0,
+    "update_at": "2026-12-11T20:35:24"
 }

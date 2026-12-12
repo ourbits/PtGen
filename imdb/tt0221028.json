@@ -3,7 +3,8 @@
     "sid": "tt0221028",
     "name": "Bon Jovi: Live from London",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1995",
+    "@type": "VideoObject",
     "genre": [
         "Documentary",
         "Music"
@@ -11,56 +12,112 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000954/",
-            "name": "Jon Bon Jovi"
+            "name": "Jon Bon Jovi",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0116924/",
-            "name": "David Bryan"
+            "name": "David Bryan",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000181/",
-            "name": "Heather Locklear"
+            "name": "Heather Locklear",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2212764/",
+            "name": "Hugh McDonald",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1059359/",
+            "name": "Richie Sambora",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1138285/",
+            "name": "Alec John Such",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1139309/",
+            "name": "Tico Torres",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOTY0ODUwNjQ0OV5BMl5BanBnXkFtZTcwNDE4MDEyMQ@@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/vgBqr91Njda7mTLWQEOl1OWAlSQ.jpg",
     "details": {
+        "Stars": [
+            "Jon Bon Jovi",
+            "David Bryan",
+            "Heather Locklear"
+        ],
+        "Genres": [
+            "Documentary",
+            "Music"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "David Mallet",
+            "Brian Lockwood"
+        ],
         "Language": [
             "English"
         ],
+        "Release date": [
+            "1995-06-25"
+        ],
         "Country of origin": [
             "United Kingdom"
-        ],
-        "Filming locations": [
-            "Wembley Stadium, Wembley, London, England, UK"
         ]
     },
-    "reviews": 3,
+    "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT1H30M",
     "keywords": [
-        "rock music",
-        "live performance",
-        "concert film"
+        "concert",
+        "rock band",
+        "hard rock",
+        "glam metal",
+        "bon jovi",
+        "wembley stadion"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0539950/",
-            "name": "David Mallet"
+            "name": "David Mallet",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1201539/",
-            "name": "Brian Lockwood"
+            "name": "Brian Lockwood",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0221028/",
     "metascore": null,
-    "imdb_votes": 223,
+    "imdb_votes": 232,
     "popularity": 0,
-    "description": "Bon Jovi live at London&apos;s Wembley Stadium, part of the These Days Tour.",
-    "imdb_rating": "8.4/10 from 223 users",
-    "release_date": [],
+    "description": "Shot at Wembley Stadium on June 25th, 1995 in front of 72,000 cheering fans, this is the first 'live' concert video from Bon Jovi. A stunning performance which includes all their hits to date plus new tracks off there 'These Days' album.",
+    "imdb_rating": "8.4/10 from 232 users",
+    "release_date": [
+        {
+            "date": "2004-05-01",
+            "country": "Australia"
+        },
+        {
+            "date": "1995-06-25",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1995-06-25",
+    "original_title": "Bon Jovi: Live from London",
     "imdb_rating_average": 8.4,
-    "update_at": "2025-08-07T01:28:25"
+    "update_at": "2026-12-11T23:49:14"
 }

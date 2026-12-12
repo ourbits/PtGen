@@ -3,27 +3,78 @@
     "sid": "tt1634854",
     "name": "Recycle Me",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2011",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Comedy",
-        "Romance"
+        "Romance",
+        "Short"
+    ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm3871647/",
+            "name": "Dylan Gelula",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5998585/",
+            "name": "Jason Smiley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3234545/",
+            "name": "Mark Waters",
+            "@type": "Person"
+        }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/iPCp7jKjK0Lo0GkhcW6ekQbEXLs.jpg",
     "details": {
+        "Stars": [
+            "Dylan Gelula",
+            "Jason Smiley",
+            "Mark Waters"
+        ],
+        "Genres": [
+            "Comedy",
+            "Romance",
+            "Short"
+        ],
+        "Writer": [
+            "Gab Taraboulsy"
+        ],
+        "Runtime": [
+            "14 min"
+        ],
+        "Director": [
+            "Gab Taraboulsy"
+        ],
         "Language": [
             "English"
         ],
-        "Countries of origin": [
-            "United States",
-            "Canada"
+        "Release date": [
+            "2011-02-27"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0850157/",
+            "name": "Gab Taraboulsy",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT14M",
     "keywords": [
-        ""
+        "short film"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0850157/",
+            "name": "Gab Taraboulsy",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1634854/",
     "metascore": null,
@@ -31,9 +82,15 @@
     "popularity": 0,
     "description": "A young environmentalist sets out to shake the world.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2010-11-05",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2011-02-27",
+    "original_title": "Recycle Me",
     "imdb_rating_average": 0,
-    "update_at": "2025-11-28T20:35:05"
+    "update_at": "2026-12-11T21:35:11"
 }

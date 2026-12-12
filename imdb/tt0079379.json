@@ -3,7 +3,8 @@
     "sid": "tt0079379",
     "name": "Julius Caesar",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1979",
+    "@type": "VideoObject",
     "genre": [
         "Drama",
         "History"
@@ -11,63 +12,80 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000151/",
-            "name": "Morgan Freeman"
+            "name": "Morgan Freeman",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0301355/",
-            "name": "Sonny Jim Gaines"
+            "name": "Sonny Jim Gaines",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0405165/",
-            "name": "Earle Hyman"
+            "name": "Earle Hyman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0650207/",
+            "name": "Roscoe Orman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0844969/",
+            "name": "Jaime Sánchez",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Morgan Freeman",
+            "Sonny Jim Gaines",
+            "Earle Hyman"
         ],
-        "Also known as": [
-            "Юлий Цезар"
+        "Genres": [
+            "Drama",
+            "History"
         ],
-        "Country of origin": [
-            "United States"
+        "Writer": [
+            "William Shakespeare"
         ],
-        "Production company": [
-            "New York Shakespeare Festival"
+        "Director": [
+            "Michael Langham"
+        ],
+        "Release date": [
+            "1979"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0000636/",
-            "name": "William Shakespeare"
+            "name": "William Shakespeare",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        "tragedy",
-        "ancient rome",
-        "shakespeare&apos;s julius caesar",
-        "based on play",
-        "independent film"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0486419/",
-            "name": "Michael Langham"
+            "name": "Michael Langham",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0079379/",
     "metascore": null,
-    "imdb_votes": 67,
+    "imdb_votes": 61,
     "popularity": 0,
-    "description": "The growing ambition of Julius Caesar is a source of major concern to his close friend Brutus. Cassius persuades him to participate in his plot to assassinate Caesar but they have both sorely underestimated Mark Antony.",
-    "imdb_rating": "5.9/10 from 67 users",
+    "description": null,
+    "imdb_rating": "5.7/10 from 61 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 5.9,
-    "update_at": "2026-01-22T07:00:48"
+    "datePublished": "1979",
+    "original_title": "Julius Caesar",
+    "imdb_rating_average": 5.7,
+    "update_at": "2026-12-11T06:49:29"
 }

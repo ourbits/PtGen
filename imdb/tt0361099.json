@@ -4,55 +4,99 @@
     "name": "Volt egyszer egy színház",
     "site": "imdb",
     "year": "1978",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0126537/",
-            "name": "András Bálint"
+            "name": "András Bálint",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0866374/",
-            "name": "Nándor Tomanek"
+            "name": "Nándor Tomanek",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0814140/",
-            "name": "Rudolf Somogyvári"
+            "name": "Rudolf Somogyvári",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0051365/",
+            "name": "Lajos Balázsovits",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0904933/",
+            "name": "Tamás Végvári",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0190795/",
+            "name": "László Csákányi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0394622/",
+            "name": "László Horesnyi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0904642/",
+            "name": "Endre Várhelyi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0845246/",
+            "name": "Gábor Sárosi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0285133/",
+            "name": "József Fonyó",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Hungarian"
+        "Stars": [
+            "András Bálint",
+            "Nándor Tomanek",
+            "Rudolf Somogyvári"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Miklós Gyárfás"
+        ],
+        "Director": [
+            "Albert Gaál"
         ],
         "Release date": [
-            "March 9, 1978 (Hungary)"
-        ],
-        "Country of origin": [
-            "Hungary"
-        ],
-        "Production company": [
-            "Magyar Televízió"
+            "1978"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0350563/",
-            "name": "Miklós Gyárfás"
+            "name": "Miklós Gyárfás",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0311172/",
-            "name": "Albert Gaál"
+            "name": "Albert Gaál",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0361099/",
@@ -63,7 +107,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1978-03-09",
+    "datePublished": "1978",
+    "original_title": "Volt egyszer egy színház",
     "imdb_rating_average": 0,
-    "update_at": "2025-04-07T11:56:39"
+    "update_at": "2026-12-11T17:01:02"
 }

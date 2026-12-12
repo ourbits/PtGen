@@ -6,66 +6,113 @@
     "year": "2019",
     "@type": "Movie",
     "genre": [
-        "Documentary",
-        "Adventure"
+        "Adventure",
+        "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm7200037/",
-            "name": "Ben Masters"
+            "name": "Ben Masters",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm10407815/",
-            "name": "Jay Kleberg"
+            "name": "Jay Kleberg",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm10407816/",
-            "name": "Filipe DeAndrade"
+            "name": "Filipe DeAndrade",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm10407817/",
+            "name": "Heather Mackey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm10407818/",
+            "name": "Austin Alvarado",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8894617/",
+            "name": "Beto O'Rourke",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7160804/",
+            "name": "Will Hurd",
+            "@type": "Person"
         }
     ],
-    "critic": 12,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZWE5YWIwYWUtMjZkMy00MWNmLWIyOGItYzYxYmU4YWE0MzI4XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/unK2SyNnfqsfsOVtvE6rLMtsoQ4.jpg",
     "details": {
-        "Languages": [
+        "Stars": [
+            "Ben Masters",
+            "Jay Kleberg",
+            "Filipe DeAndrade"
+        ],
+        "Genres": [
+            "Adventure",
+            "Documentary"
+        ],
+        "Runtime": [
+            "97 min"
+        ],
+        "Director": [
+            "Ben Masters"
+        ],
+        "Language": [
             "English",
             "Spanish"
         ],
         "Release date": [
-            "May 3, 2019 (United States)"
+            "2019-05-05"
         ],
-        "Official site": [
-            "Official site - http://www.theriverandthewall.com/"
-        ],
-        "Countries of origin": [
+        "Country of origin": [
             "Mexico",
             "United States"
         ],
         "Production companies": [
-            "Fin & Fur Films",
-            "Cedar Creek Productions"
+            "Cedar Creek Productions",
+            "Fin & Fur Films"
         ]
     },
-    "reviews": 16,
+    "reviews": 0,
+    "tagline": "It’s a river before it’s a border",
     "creators": [],
     "duration": "PT1H37M",
     "keywords": [
-        ""
+        "river",
+        "texas",
+        "illegal immigration",
+        "wilderness",
+        "mexican border"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm7200037/",
-            "name": "Ben Masters"
+            "name": "Ben Masters",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt8999864/",
-    "metascore": 89,
-    "imdb_votes": 344,
+    "metascore": null,
+    "imdb_votes": 357,
     "popularity": 0,
-    "description": "Five friends travel from El Paso to the Gulf of Mexico along the Rio Grande via bicycle, horseback, and canoe, exploring the relationship between the river and the proposed wall along America&apos;s border with Mexico.",
-    "imdb_rating": "6.6/10 from 344 users",
-    "release_date": [],
+    "description": "Five friends embark on a 1,200 mile journey along the US-Mexico border from El Paso to the Gulf of Mexico to learn first hand what effect a border wall will have on the natural landscape and the wild animals roaming the land.",
+    "imdb_rating": "6.6/10 from 357 users",
+    "release_date": [
+        {
+            "date": "2019-03-09",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2019-05-03",
+    "datePublished": "2019-05-05",
+    "original_title": "The River and the Wall",
     "imdb_rating_average": 6.6,
-    "update_at": "2025-09-09T09:56:32"
+    "update_at": "2026-12-11T21:14:18"
 }

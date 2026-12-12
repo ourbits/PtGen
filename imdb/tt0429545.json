@@ -4,41 +4,72 @@
     "name": "Afterthoughts",
     "site": "imdb",
     "year": "2002",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary"
     ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0000197/",
+            "name": "Jack Nicholson",
+            "@type": "Person"
+        }
+    ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/mX1ocHyJN36BofwZ2pZdroyWBFv.jpg",
     "details": {
+        "Stars": [
+            "Jack Nicholson"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Runtime": [
+            "22 min"
+        ],
+        "Director": [
+            "Bob Rafelson"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "March 14, 2002 (United States)"
+            "2002-03-14"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
-            "Rafelson Media"
+        "Production companies": [
+            "Sony Pictures Home Entertainment"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT22M",
-    "keywords": [
-        "independent filmmaking"
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0706182/",
+            "name": "Bob Rafelson",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0429545/",
     "metascore": null,
-    "imdb_votes": 18,
+    "imdb_votes": 17,
     "popularity": 0,
-    "description": "A retrospective look into the films of independent hollywood filmakers of BBS - late 70&apos;s",
-    "imdb_rating": "6.2/10 from 18 users",
-    "release_date": [],
+    "description": "A 2002 video piece featuring director Bob Rafelson, cinematographer László Kovács, and actor Bruce Dern discussing style and process of the film The King of Marvin Gardens (1972).",
+    "imdb_rating": "6.4/10 from 17 users",
+    "release_date": [
+        {
+            "date": "2002-03-14",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2002-03-14",
-    "imdb_rating_average": 6.2,
-    "update_at": "2025-10-11T06:21:15"
+    "original_title": "Afterthoughts",
+    "imdb_rating_average": 6.4,
+    "update_at": "2026-12-11T23:56:26"
 }

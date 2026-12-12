@@ -4,69 +4,86 @@
     "name": "Giuseppe",
     "site": "imdb",
     "year": "2010",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Comedy"
+        "Comedy",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3080435/",
-            "name": "Peter Barbush"
+            "name": "Peter Barbush",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2642142/",
-            "name": "Shawn Doherty"
+            "name": "Shawn Doherty",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2840359/",
-            "name": "Matthew C. Dumond"
+            "name": "Matthew C. Dumond",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2856679/",
+            "name": "Robert W. Dumond",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Peter Barbush",
+            "Shawn Doherty",
+            "Matthew C. Dumond"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Matthew C. Dumond"
+        ],
+        "Runtime": [
+            "3 min"
+        ],
+        "Director": [
+            "Matthew C. Dumond"
         ],
         "Release date": [
-            "August 1, 2010 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production companies": [
-            "BDDB Films",
-            "Barbush and Dumond Fim Productions",
-            "Jive Turkey Publishing"
+            "2010"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2840359/",
-            "name": "Matthew C. Dumond"
+            "name": "Matthew C. Dumond",
+            "@type": "Person"
         }
     ],
     "duration": "PT3M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2840359/",
-            "name": "Matthew C. Dumond"
+            "name": "Matthew C. Dumond",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1670644/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "An unfortunate situation of circumstance befalls a seriously troubled individual.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2010-08-01",
+    "datePublished": "2010",
+    "original_title": "Giuseppe",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-12T07:00:36"
+    "update_at": "2026-12-11T05:42:21"
 }
