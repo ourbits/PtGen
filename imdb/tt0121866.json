@@ -5,59 +5,78 @@
     "site": "imdb",
     "year": "1984",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3596514/",
-            "name": "Feng Chin"
+            "name": "Feng Chin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1842376/",
-            "name": "Ying Ying"
+            "name": "Ying Ying",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0405062/",
-            "name": "Lee Hye-suk"
+            "name": "Lee Hye-suk",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0497097/",
+            "name": "Danny Lee",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0130271/",
+            "name": "Chia Lun",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0862872/",
+            "name": "Ching Tien",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0398782/",
+            "name": "Hsieh Wang",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BM2E4Y2EyNzQtMmQ4Yi00Y2NkLWI1OTEtNWNiYjdlOGNiYzRhXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Languages": [
-            "Mandarin",
-            "Cantonese"
+        "Stars": [
+            "Feng Chin",
+            "Ying Ying",
+            "Lee Hye-suk"
+        ],
+        "Writer": [
+            "Lei Pan"
+        ],
+        "Director": [
+            "Lei Pan"
         ],
         "Release date": [
-            "June 19, 1984 (Hong Kong)"
-        ],
-        "Also known as": [
-            "The Tattoo"
-        ],
-        "Countries of origin": [
-            "Hong Kong",
-            "Taiwan"
-        ],
-        "Production companies": [
-            "Pan Lei Film Company",
-            "Union Art's Film",
-            "Yi Lin Film Company"
+            "1984"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0659015/",
-            "name": "Lei Pan"
+            "name": "Lei Pan",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0659015/",
-            "name": "Lei Pan"
+            "name": "Lei Pan",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0121866/",
@@ -68,7 +87,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1984-06-19",
+    "datePublished": "1984",
+    "original_title": "Wen shen de nu ren",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-27T05:42:29"
+    "update_at": "2026-12-12T16:56:32"
 }

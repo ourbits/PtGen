@@ -3,71 +3,63 @@
     "sid": "tt0060303",
     "name": "Destination Saturn",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1966",
+    "@type": "TVMovie",
     "genre": [
         "Sci-Fi"
     ],
-    "actors": [
-        {
-            "url": "https://www.imdb.com/name/nm0185568/",
-            "name": "Buster Crabbe"
-        },
-        {
-            "url": "https://www.imdb.com/name/nm0601073/",
-            "name": "Constance Moore"
-        },
-        {
-            "url": "https://www.imdb.com/name/nm0602803/",
-            "name": "Jackie Moran"
-        }
-    ],
-    "critic": 1,
-    "poster": null,
+    "actors": [],
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/gyOUqMwC8n8wM0gHe45j3mMsN79.jpg",
     "details": {
+        "Genres": [
+            "Sci-Fi"
+        ],
+        "Writer": [
+            "Philip Francis Nowlan"
+        ],
         "Language": [
             "English"
         ],
-        "Also known as": [
-            "Buck Rogers: Destination Saturn"
+        "Release date": [
+            "1966-01-01"
         ],
         "Country of origin": [
             "United States"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0637464/",
-            "name": "Philip Francis Nowlan"
+            "name": "Philip Francis Nowlan",
+            "@type": "Person"
         }
     ],
-    "duration": null,
+    "duration": "PT1H30M",
     "keywords": [
-        "buck rogers character",
-        "25th century",
-        "edited from serial",
-        "outer space",
-        "saturn the planet"
+        "future",
+        "based on comic",
+        "feature version of movie serial",
+        "buck rogers"
     ],
-    "directors": [
-        {
-            "url": "https://www.imdb.com/name/nm0066247/",
-            "name": "Ford Beebe"
-        },
-        {
-            "url": "https://www.imdb.com/name/nm0328966/",
-            "name": "Saul A. Goodkind"
-        }
-    ],
+    "directors": [],
     "imdb_link": "https://www.imdb.com/title/tt0060303/",
     "metascore": null,
     "imdb_votes": 25,
     "popularity": 0,
-    "description": "A 20th Century pilot named Buck Rogers and his young friend Buddy Wade awake from 500 years in suspended animation to find that the world has been taken over by the outlaw army of Killer Kane.",
-    "imdb_rating": "5.3/10 from 25 users",
-    "release_date": [],
-    "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 5.3,
-    "update_at": "2026-04-28T02:56:10"
+    "description": "Made-for-TV feature version of the 1940 movie serial, Buck Rogers.",
+    "imdb_rating": "5.4/10 from 25 users",
+    "release_date": [
+        {
+            "date": "1966-01-01",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
+    "datePublished": "1966-01-01",
+    "original_title": "Destination Saturn",
+    "imdb_rating_average": 5.4,
+    "update_at": "2026-12-12T14:42:30"
 }

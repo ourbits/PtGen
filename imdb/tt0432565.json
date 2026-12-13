@@ -4,51 +4,60 @@
     "name": "Le médecin des enfants",
     "site": "imdb",
     "year": "1916",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0221298/",
-            "name": "Maxime Desjardins"
+            "name": "Maxime Desjardins",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1690605/",
-            "name": "Véra Sergine"
+            "name": "Véra Sergine",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1767253/",
-            "name": "Stephen Lemonnier"
+            "name": "Stephen Lemonnier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0746008/",
+            "name": "Henry Roussel",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Languages": [
-            "None",
-            "French"
+        "Stars": [
+            "Maxime Desjardins",
+            "Véra Sergine",
+            "Stephen Lemonnier"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Director": [
+            "Georges Denola"
         ],
         "Release date": [
-            "November 1, 1916 (France)"
-        ],
-        "Country of origin": [
-            "France"
-        ],
-        "Production company": [
-            "Pathé Frères"
+            "1916"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0219685/",
-            "name": "Georges Denola"
+            "name": "Georges Denola",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0432565/",
@@ -59,7 +68,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1916-11-01",
+    "datePublished": "1916",
+    "original_title": "Le médecin des enfants",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-03T01:13:24"
+    "update_at": "2026-12-12T17:07:06"
 }

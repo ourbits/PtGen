@@ -1,58 +1,80 @@
 {
     "aka": [],
     "sid": "tt0310108",
-    "name": "Sam&apos;s Lake",
+    "name": "Sam's Lake",
     "site": "imdb",
     "year": "2002",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0040777/",
-            "name": "Molly Atkinson"
+            "name": "Molly Atkinson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0114928/",
-            "name": "Winston Brown"
+            "name": "Winston Brown",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0265217/",
-            "name": "Megan Fahlenbock"
+            "name": "Megan Fahlenbock",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0259428/",
+            "name": "Andrew C. Erin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0585964/",
+            "name": "Salvatore Antonio",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Molly Atkinson",
+            "Winston Brown",
+            "Megan Fahlenbock"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Andrew C. Erin"
+        ],
+        "Runtime": [
+            "25 min"
+        ],
+        "Director": [
+            "Andrew C. Erin"
         ],
         "Release date": [
-            "March 28, 2002 (Canada)"
-        ],
-        "Country of origin": [
-            "Canada"
-        ],
-        "Production company": [
-            "Osprey Films"
+            "2002"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0259428/",
-            "name": "Andrew C. Erin"
+            "name": "Andrew C. Erin",
+            "@type": "Person"
         }
     ],
     "duration": "PT25M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0259428/",
-            "name": "Andrew C. Erin"
+            "name": "Andrew C. Erin",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0310108/",
@@ -63,7 +85,8 @@
     "imdb_rating": "8.3/10 from 47 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2002-03-28",
+    "datePublished": "2002",
+    "original_title": "Sam's Lake",
     "imdb_rating_average": 8.3,
-    "update_at": "2025-09-02T18:00:31"
+    "update_at": "2026-12-12T02:07:28"
 }

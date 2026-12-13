@@ -4,64 +4,65 @@
     "name": "Summer Movie Magic",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
-    "genre": null,
+    "@type": "TVSpecial",
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0790580/",
-            "name": "David Sheehan"
+            "name": "David Sheehan",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BY2RjY2Y2ODAtYjI5ZC00ZTU4LWI0YTUtOTFlZjhjMjYwMGYxXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "David Sheehan"
+        ],
+        "Writer": [
+            "David Sheehan"
+        ],
+        "Director": [
+            "David Sheehan",
+            "Dara Tallon"
         ],
         "Release date": [
-            "June 1, 2007 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Los Angeles, California, USA"
-        ],
-        "Production company": [
-            "Hollywood Close-ups"
+            "2007"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0790580/",
-            "name": "David Sheehan"
+            "name": "David Sheehan",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        "tv special",
-        "summer"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0790580/",
-            "name": "David Sheehan"
+            "name": "David Sheehan",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1805441/",
-            "name": "Dara Tallon"
+            "name": "Dara Tallon",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1010050/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "This summers hottest stars in the hottest films are interviewed by David Sheehan.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2007-06-01",
+    "datePublished": "2007",
+    "original_title": "Summer Movie Magic",
     "imdb_rating_average": 0,
-    "update_at": "2026-05-05T12:00:12"
+    "update_at": "2026-12-12T02:28:18"
 }

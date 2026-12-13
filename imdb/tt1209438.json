@@ -4,73 +4,101 @@
     "name": "WWE Hall of Fame 2008",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "TVSpecial",
     "genre": [
         "Sport"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0282310/",
-            "name": "Ric Flair"
+            "name": "Ric Flair",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0949848/",
-            "name": "Mae Young"
+            "name": "Mae Young",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0426117/",
-            "name": "Rocky Johnson"
+            "name": "Rocky Johnson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0166334/",
+            "name": "Pat Patterson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1193049/",
+            "name": "Jack Brisco",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0109781/",
+            "name": "Gerald Brisco",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0505391/",
+            "name": "Paul Levesque",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZGZmNGIxNDEtOGFlNS00YzBjLThjMDktOGE3MzE1MzIzNWVjXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/4FcqPoPRRGeHwoBCugSLEtFNIPt.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Ric Flair",
+            "Mae Young",
+            "Rocky Johnson"
+        ],
+        "Genres": [
+            "Sport"
+        ],
+        "Writer": [
+            "Christopher DeJoseph"
+        ],
+        "Director": [
+            "Kevin Dunn"
         ],
         "Release date": [
-            "March 29, 2008 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Orlando, Florida, USA"
-        ],
-        "Production company": [
-            "World Wrestling Entertainment (WWE)"
+            "2008-03-21"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2057866/",
-            "name": "Christopher DeJoseph"
+            "name": "Christopher DeJoseph",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        "world wrestling entertainment",
-        "hall of fame",
-        "wrestling",
-        "tv special",
-        "wrestlemania"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0242658/",
-            "name": "Kevin Dunn"
+            "name": "Kevin Dunn",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1209438/",
     "metascore": null,
-    "imdb_votes": 85,
+    "imdb_votes": 88,
     "popularity": 0,
-    "description": "2008 Honored Esteemed Cast Featured.",
-    "imdb_rating": "7.5/10 from 85 users",
-    "release_date": [],
-    "contentRating": "TV-14",
-    "datePublished": "2008-03-29",
+    "description": "The class of 2008 takes their rightful place in the Hall of Fame, during Wrestlemania 24 weekend. Inductees include The Brisco Brothers, Gordon Solie, Mae Young, Eddie Graham, Peter Maivia, and Ric Flair.",
+    "imdb_rating": "7.5/10 from 88 users",
+    "release_date": [
+        {
+            "date": "2008-03-21",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
+    "datePublished": "2008-03-21",
+    "original_title": "WWE Hall of Fame 2008",
     "imdb_rating_average": 7.5,
-    "update_at": "2026-01-27T21:01:24"
+    "update_at": "2026-12-12T02:21:35"
 }

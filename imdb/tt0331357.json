@@ -1,10 +1,19 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Tornado Warning",
+            "country": "United States"
+        },
+        {
+            "title": "Идеальный торнадо",
+            "country": "Russia"
+        }
+    ],
     "sid": "tt0331357",
     "name": "Tornado Warning",
     "site": "imdb",
     "year": "2002",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Action",
         "Drama"
@@ -12,72 +21,132 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0574468/",
-            "name": "Gerald McRaney"
+            "name": "Gerald McRaney",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0318744/",
-            "name": "Thea Gill"
+            "name": "Thea Gill",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0587778/",
-            "name": "David Millbern"
+            "name": "David Millbern",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0105853/",
+            "name": "Steve Braun",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0005521/",
+            "name": "Joan Van Ark",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0954677/",
+            "name": "Michael Zelniker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0852047/",
+            "name": "Blake Taylor",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1009613/",
+            "name": "Rhiannon Benedict",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0110834/",
+            "name": "Pauline Broderick",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1220752/",
+            "name": "Raimey Gallant",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTU5NTQzMDQ2OV5BMl5BanBnXkFtZTcwMDkyMjYyMQ@@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/sSO3il16x8X3c21NfyC1ivCcfIx.jpg",
     "details": {
+        "Stars": [
+            "Gerald McRaney",
+            "Thea Gill",
+            "David Millbern"
+        ],
+        "Genres": [
+            "Action",
+            "Drama"
+        ],
+        "Writer": [
+            "Lisa Morton",
+            "Brett Thompson"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Tibor Takács"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "September 13, 2002 (United States)"
-        ],
-        "Also known as": [
-            "Alerta tornado"
+            "2002-09-13"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Filming locations": [
-            "Selkirk, Manitoba, Canada"
-        ],
-        "Production companies": [
-            "Lester Beach Entertainment",
-            "Regent Entertainment",
-            "Shavick Entertainment"
         ]
     },
-    "reviews": 19,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0608037/",
-            "name": "Lisa Morton"
+            "name": "Lisa Morton",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0859920/",
-            "name": "Brett Thompson"
+            "name": "Brett Thompson",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
     "keywords": [
-        "disaster film",
-        "tornado"
+        "tornado",
+        "disaster movie"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0847749/",
-            "name": "Tibor Takács"
+            "name": "Tibor Takács",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0331357/",
     "metascore": null,
-    "imdb_votes": 443,
+    "imdb_votes": 484,
     "popularity": 0,
     "description": "A scientist (Gerald McRaney) perfects a tornado-warning system and tries to convince residents of a nearby town that a deadly twister is approaching.",
-    "imdb_rating": "4.1/10 from 443 users",
-    "release_date": [],
+    "imdb_rating": "4.3/10 from 484 users",
+    "release_date": [
+        {
+            "date": "2007-03-05",
+            "country": "Germany"
+        },
+        {
+            "date": "2002-09-13",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2002-09-13",
-    "imdb_rating_average": 4.1,
-    "update_at": "2025-02-03T09:33:50"
+    "original_title": "Tornado Warning",
+    "imdb_rating_average": 4.3,
+    "update_at": "2026-12-12T14:42:18"
 }

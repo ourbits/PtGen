@@ -4,41 +4,107 @@
     "name": "Maude",
     "site": "imdb",
     "year": "2018",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Comedy"
+        "Comedy",
+        "Short"
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTZiYjg3MmItMzFjZC00MDIyLThkN2ItZjkzYjIxNThiMWJmXkEyXkFqcGc@._V1_.jpg",
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm2963850/",
+            "name": "Nico Evers-Swindell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2303079/",
+            "name": "Megan Ferguson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2385935/",
+            "name": "Anna Margaret Hollyman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8120108/",
+            "name": "Nathalie Holmes",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0434526/",
+            "name": "Heather Kafka",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0812336/",
+            "name": "Paul Soileau",
+            "@type": "Person"
+        }
+    ],
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/zOETHoiXMalRH0ApPpWC2YCEWjj.jpg",
     "details": {
+        "Stars": [
+            "Nico Evers-Swindell",
+            "Megan Ferguson",
+            "Anna Margaret Hollyman"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Anna Margaret Hollyman"
+        ],
+        "Runtime": [
+            "10 min"
+        ],
+        "Director": [
+            "Anna Margaret Hollyman"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "January 19, 2018 (United States)"
+            "2018-01-19"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Filming locations": [
-            "Austin, Texas, USA"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm2385935/",
+            "name": "Anna Margaret Hollyman",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT10M",
-    "keywords": [
-        ""
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm2385935/",
+            "name": "Anna Margaret Hollyman",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt7639222/",
     "metascore": null,
     "imdb_votes": 74,
     "popularity": 0,
-    "description": "When Teeny arrives to a gorgeous home for what she thinks is just another routine babysitting job, she is shocked to see who answers the door. Over the course of the day, Teeny decides to become the woman she had no idea she alway...",
-    "imdb_rating": "6.9/10 from 74 users",
-    "release_date": [],
+    "description": "When Teeny arrives to a gorgeous home for what she thinks is just another routine babysitting job, she is shocked to see who answers the door. Over the course of the day, Teeny decides to become the woman she had no idea she always wanted to be. Until she gets caught.",
+    "imdb_rating": "7.0/10 from 74 users",
+    "release_date": [
+        {
+            "date": "2018-01-19",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2018-01-19",
-    "imdb_rating_average": 6.9,
-    "update_at": "2025-12-20T16:56:15"
+    "original_title": "Maude",
+    "imdb_rating_average": 7.0,
+    "update_at": "2026-12-13T00:49:19"
 }

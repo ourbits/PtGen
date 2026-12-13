@@ -3,7 +3,8 @@
     "sid": "tt2856746",
     "name": "Rueda",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2012",
+    "@type": "Short",
     "genre": [
         "Documentary",
         "Short"
@@ -11,48 +12,57 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm5638371/",
-            "name": "Frank Lavallée"
+            "name": "Frank Lavallée",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZjA5Y2VlZGEtOWM3YS00MTVkLWI3NjYtNWE2NmM1ZjA0OWY1XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/4AxEFhC7OhR3O3aRlEV0OYKnFfO.jpg",
     "details": {
+        "Stars": [
+            "Frank Lavallée"
+        ],
+        "Genres": [
+            "Documentary",
+            "Short"
+        ],
+        "Director": [
+            "Jérémy Comte"
+        ],
         "Language": [
             "French"
         ],
         "Release date": [
-            "2012 (Canada)"
-        ],
-        "Also known as": [
-            "Rueda: Un documentaire sur Frank Lavallee"
-        ],
-        "Official site": [
-            "Official site - http://www.ruedafilm.com/"
-        ],
-        "Country of origin": [
-            "Canada"
+            "2012-12-31"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm4478405/",
-            "name": "Jérémy Comte"
+            "name": "Jérémy Comte",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt2856746/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": null,
+    "description": "Konkrete streetwear presents Rueda, a documentary about Frank Lavallee.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2012-12-31",
+            "country": "Canada"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2012-12-31",
+    "original_title": "Rueda",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-24T07:39:26"
+    "update_at": "2026-12-12T08:28:10"
 }

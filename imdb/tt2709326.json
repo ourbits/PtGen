@@ -4,63 +4,72 @@
     "name": "Vallenegro",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Horror"
+        "Horror",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm4639168/",
-            "name": "Roberto Julio Alamo"
+            "name": "Roberto Julio Alamo",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5522840/",
-            "name": "Alba Dorda"
+            "name": "Alba Dorda",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5521700/",
-            "name": "Luis Tovar"
+            "name": "Luis Tovar",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTY2MTMwOTgzNl5BMl5BanBnXkFtZTcwNTkyMTMxOQ@@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Spanish"
+        "Stars": [
+            "Roberto Julio Alamo",
+            "Alba Dorda",
+            "Luis Tovar"
+        ],
+        "Genres": [
+            "Horror",
+            "Short"
+        ],
+        "Writer": [
+            "Roberto Julio Alamo"
+        ],
+        "Director": [
+            "Roberto Julio Alamo",
+            "Raúl Jiménez Gil"
         ],
         "Release date": [
-            "October 30, 2007 (Spain)"
-        ],
-        "Country of origin": [
-            "Spain"
-        ],
-        "Filming locations": [
-            "Segovia, Castilla y León, Spain"
-        ],
-        "Production company": [
-            "VooR Productions"
+            "2007"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm4639168/",
-            "name": "Roberto Julio Alamo"
+            "name": "Roberto Julio Alamo",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm4639168/",
-            "name": "Roberto Julio Alamo"
+            "name": "Roberto Julio Alamo",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5522588/",
-            "name": "Raúl Jiménez Gil"
+            "name": "Raúl Jiménez Gil",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt2709326/",
@@ -71,7 +80,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2007-10-30",
+    "datePublished": "2007",
+    "original_title": "Vallenegro",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-25T00:28:50"
+    "update_at": "2026-12-12T13:14:15"
 }

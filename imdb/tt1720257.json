@@ -4,50 +4,135 @@
     "name": "The Chimes",
     "site": "imdb",
     "year": "1999",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Animation",
-        "Short",
-        "Drama"
+        "Drama",
+        "Family"
+    ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0001394/",
+            "name": "Derek Jacobi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm9521432/",
+            "name": "Ronald France",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0887896/",
+            "name": "Gordon van Rooyen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4060643/",
+            "name": "Cindy Harrison",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0340301/",
+            "name": "Keith Grenville",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4062438/",
+            "name": "Julian Ford",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0694651/",
+            "name": "Neville Powis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3349498/",
+            "name": "Pippa Duffy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0779587/",
+            "name": "Michelle Scott",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4061389/",
+            "name": "Mary Dreyer",
+            "@type": "Person"
+        }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/gdjO8dYTEuGc7PkwTbViSU6WYhy.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Derek Jacobi",
+            "Ronald France",
+            "Gordon van Rooyen"
+        ],
+        "Genres": [
+            "Animation",
+            "Drama",
+            "Family"
+        ],
+        "Writer": [
+            "Charles Dickens",
+            "Frank Moynihan"
+        ],
+        "Runtime": [
+            "23 min"
+        ],
+        "Director": [
+            "Lindsay Van Blerk"
         ],
         "Release date": [
-            "April 19, 1999 (United States)"
-        ],
-        "Countries of origin": [
-            "United States",
-            "South Africa"
+            "1999-04-19"
         ],
         "Production companies": [
             "Billy Budd Films",
-            "The Adelante Project",
             "XYZOO Animation"
         ]
     },
-    "reviews": 1,
-    "creators": [],
+    "reviews": 0,
+    "tagline": "A claymation Christmas story by XYZoo Animation",
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0002042/",
+            "name": "Charles Dickens",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1114786/",
+            "name": "Frank Moynihan",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT23M",
     "keywords": [
-        "hope",
-        "christianity",
-        "holidays",
-        "bell tower",
-        "charity"
+        "christmas"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm1115494/",
+            "name": "Lindsay Van Blerk",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1720257/",
     "metascore": null,
-    "imdb_votes": 23,
+    "imdb_votes": 31,
     "popularity": 0,
-    "description": "Emmy Award winner Derek Jacobi narrates this heartwarming Charles Dickens tale about Toby Veck, a poor porter who takes special joy at the sound of bells. With so much misfortune surrounding him, Toby feels he had &quot;no business bei...",
-    "imdb_rating": "7.5/10 from 23 users",
-    "release_date": [],
-    "contentRating": "TV-PG",
+    "description": "A claymation adaptation of \"The Chimes: A Goblin Story of Some Bells that Rang an Old Year Out and a New Year In\". The Chimes was a short novel by Charles Dickens which was written and published in 1844, one year after A Christmas Carol. It is the second in his series of \"Christmas books\": five short books with strong social and moral messages that he published during the 1840s.",
+    "imdb_rating": "7.0/10 from 31 users",
+    "release_date": [
+        {
+            "date": "1999-04-19",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "G",
     "datePublished": "1999-04-19",
-    "imdb_rating_average": 7.5,
-    "update_at": "2025-10-31T16:00:13"
+    "original_title": "The Chimes",
+    "imdb_rating_average": 7.0,
+    "update_at": "2026-12-12T23:21:23"
 }

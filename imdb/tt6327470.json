@@ -3,63 +3,93 @@
     "sid": "tt6327470",
     "name": "Out to Lunch",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2017",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1517479/",
-            "name": "Dennis Dannel Jr."
+            "name": "Dennis Dannel Jr.",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000374/",
-            "name": "Brad Dourif"
+            "name": "Brad Dourif",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4392949/",
-            "name": "Cleo Handler"
+            "name": "Cleo Handler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5763395/",
+            "name": "Brian Wiles",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzk3NGNkNzEtMzk1NS00OGY4LThkNzItNzE1MjQ3OGU0ZjY4XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/6AEU8WiKZwV4kZL62ZDy1wFoThh.jpg",
     "details": {
+        "Stars": [
+            "Dennis Dannel Jr.",
+            "Brad Dourif",
+            "Cleo Handler"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Cleo Handler"
+        ],
+        "Runtime": [
+            "8 min"
+        ],
+        "Director": [
+            "Katia Koziara"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "2017 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
+            "2017-01-01"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm4392949/",
-            "name": "Cleo Handler"
+            "name": "Cleo Handler",
+            "@type": "Person"
         }
     ],
     "duration": "PT8M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm8437809/",
-            "name": "Katia Koziara"
+            "name": "Katia Koziara",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt6327470/",
     "metascore": null,
-    "imdb_votes": 10,
+    "imdb_votes": 12,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "6.9/10 from 10 users",
-    "release_date": [],
+    "description": "Short by Katia Koziara",
+    "imdb_rating": "7.0/10 from 12 users",
+    "release_date": [
+        {
+            "date": "2017-01-01",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 6.9,
-    "update_at": "2025-08-06T03:22:00"
+    "datePublished": "2017-01-01",
+    "original_title": "Out to Lunch",
+    "imdb_rating_average": 7.0,
+    "update_at": "2026-12-12T19:28:12"
 }

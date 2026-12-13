@@ -1,10 +1,19 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "霍金传",
+            "country": "China"
+        },
+        {
+            "title": "Hawking (La passion n'a pas de limites)",
+            "country": "France"
+        }
+    ],
     "sid": "tt0395571",
     "name": "Hawking",
     "site": "imdb",
     "year": "2004",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Biography",
         "Drama"
@@ -12,72 +21,137 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1212722/",
-            "name": "Benedict Cumberbatch"
+            "name": "Benedict Cumberbatch",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0104787/",
-            "name": "Michael Brandon"
+            "name": "Michael Brandon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0388243/",
-            "name": "Tom Hodgkins"
+            "name": "Tom Hodgkins",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1554995/",
+            "name": "Christian Rubeck",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1373096/",
+            "name": "Lisa Dillon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0629498/",
+            "name": "Phoebe Nicholls",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0550624/",
+            "name": "Matthew Marsh",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0384826/",
+            "name": "Anastasia Hille",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0324134/",
+            "name": "Adam Godley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0278752/",
+            "name": "Peter Firth",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMmRjYjdkYTgtZTUzMC00ODVkLTkzYzYtNGJhNDZkOTc4ODI0XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/zqQZ050fNDnKzRWTo6Q0iLdDLMs.jpg",
     "details": {
+        "Stars": [
+            "Benedict Cumberbatch",
+            "Michael Brandon",
+            "Tom Hodgkins"
+        ],
+        "Genres": [
+            "Biography",
+            "Drama"
+        ],
+        "Writer": [
+            "Peter Moffat"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Philip Martin"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "April 13, 2004 (United Kingdom)"
-        ],
-        "Also known as": [
-            "Гокінґ"
-        ],
-        "Official site": [
-            "TVP VOD - https://vod.tvp.pl/website/hawking,53067243"
+            "2004-12-10"
         ],
         "Country of origin": [
             "United Kingdom"
         ],
-        "Filming locations": [
-            "Cambridge, Cambridgeshire, England, UK"
-        ],
-        "Production company": [
-            "British Broadcasting Corporation (BBC)"
+        "Production companies": [
+            "BBC"
         ]
     },
-    "reviews": 22,
+    "reviews": 0,
+    "tagline": "The story of the search for the beginning of time.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0595584/",
-            "name": "Peter Moffat"
+            "name": "Peter Moffat",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
     "keywords": [
-        "ends with biographical notes",
-        "husband wife relationship",
-        "one word title",
-        "brilliant mind",
-        "based on real person"
+        "physics",
+        "biography",
+        "scientist",
+        "1960s",
+        "phd thesis",
+        "cambridge university"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1530431/",
-            "name": "Philip Martin"
+            "name": "Philip Martin",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0395571/",
     "metascore": null,
-    "imdb_votes": 6464,
+    "imdb_votes": 6689,
     "popularity": 0,
-    "description": "Theoretical physicist/cosmologist Stephen Hawking&apos;s life and search for the beginning of time (1963-6).",
-    "imdb_rating": "7.4/10 from 6464 users",
-    "release_date": [],
-    "contentRating": "TV-G",
-    "datePublished": "2004-04-13",
+    "description": "The story of Professor Stephen Hawking's early years. It is 1963, and our young cosmologist celebrates his 21st birthday. At the party is a new friend, Jane Wilde - there is a strong attraction between the two. Jane is intrigued by Stephen's talk of stars and the Universe. But she realises that there is something very wrong when Stephen suddenly finds that he is unable to stand up.",
+    "imdb_rating": "7.4/10 from 6689 users",
+    "release_date": [
+        {
+            "date": "2004-12-10",
+            "country": "Germany"
+        },
+        {
+            "date": "2015-02-04",
+            "country": "France"
+        },
+        {
+            "date": "2004-04-13",
+            "country": "United Kingdom"
+        }
+    ],
+    "contentRating": null,
+    "datePublished": "2004-12-10",
+    "original_title": "Hawking",
     "imdb_rating_average": 7.4,
-    "update_at": "2025-02-05T13:56:04"
+    "update_at": "2026-12-12T08:49:17"
 }

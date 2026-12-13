@@ -4,59 +4,73 @@
     "name": "Study Date",
     "site": "imdb",
     "year": "2010",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3630978/",
-            "name": "Adam Clinton"
+            "name": "Adam Clinton",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3234843/",
-            "name": "Lexi Sakowitz"
+            "name": "Lexi Sakowitz",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Adam Clinton",
+            "Lexi Sakowitz"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Gursimran Sandhu"
+        ],
+        "Runtime": [
+            "5 min"
+        ],
+        "Director": [
+            "Gursimran Sandhu"
         ],
         "Release date": [
-            "July 1, 2010 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
+            "2010"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2977599/",
-            "name": "Gursimran Sandhu"
+            "name": "Gursimran Sandhu",
+            "@type": "Person"
         }
     ],
     "duration": "PT5M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2977599/",
-            "name": "Gursimran Sandhu"
+            "name": "Gursimran Sandhu",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1517837/",
     "metascore": null,
     "imdb_votes": 12,
     "popularity": 0,
-    "description": "When Ella reveals that she and her boyfriend have just broken up, Adam decides to take their &apos;Study Date&apos; to the next level.",
+    "description": null,
     "imdb_rating": "5.7/10 from 12 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2010-07-01",
+    "datePublished": "2010",
+    "original_title": "Study Date",
     "imdb_rating_average": 5.7,
-    "update_at": "2025-06-11T19:43:19"
+    "update_at": "2026-12-12T12:14:26"
 }

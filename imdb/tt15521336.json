@@ -4,69 +4,100 @@
     "name": "Journey to the East",
     "site": "imdb",
     "year": "2021",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Adventure",
-        "Drama"
+        "Drama",
+        "Fantasy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm12981849/",
-            "name": "Karen Zheng"
+            "name": "Karen Zheng",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4019546/",
-            "name": "Jonathan Ohye"
+            "name": "Jonathan Ohye",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0628744/",
-            "name": "Craig Ng"
+            "name": "Craig Ng",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7387149/",
+            "name": "Mao Sun",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYTc0ODE0NDctZGUzNC00NDc0LTgyMGQtZDNiOGMzZGIzYjc5XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/5dGb6zwDQ1V9AKRdAq88j5VOH5o.jpg",
     "details": {
-        "Languages": [
-            "Mandarin",
+        "Stars": [
+            "Karen Zheng",
+            "Jonathan Ohye",
+            "Craig Ng"
+        ],
+        "Genres": [
+            "Adventure",
+            "Drama",
+            "Fantasy"
+        ],
+        "Writer": [
+            "Eve Liu"
+        ],
+        "Runtime": [
+            "11 min"
+        ],
+        "Director": [
+            "Eve Liu"
+        ],
+        "Language": [
+            "Chinese",
             "English"
         ],
         "Release date": [
-            "August 6, 2021 (United States)"
+            "2021-08-01"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Filming locations": [
-            "Landers, California, USA"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm11896379/",
-            "name": "Eve Liu"
+            "name": "Eve Liu",
+            "@type": "Person"
         }
     ],
     "duration": "PT11M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm11896379/",
-            "name": "Eve Liu"
+            "name": "Eve Liu",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt15521336/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "A Woman with No Name retrieves her husband&apos;s bones from a gang of mythical Chinese Cowboys.",
+    "description": "A Woman with No Name retrieves her husband's bones from a gang of mythical Chinese Cowboys.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2021-08-01",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2021-08-06",
+    "datePublished": "2021-08-01",
+    "original_title": "Journey to the East",
     "imdb_rating_average": 0,
-    "update_at": "2026-02-26T02:00:20"
+    "update_at": "2026-12-12T21:14:17"
 }

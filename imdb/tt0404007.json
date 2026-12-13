@@ -3,7 +3,8 @@
     "sid": "tt0404007",
     "name": "Eclipse",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1979",
+    "@type": "Short",
     "genre": [
         "Fantasy",
         "Short"
@@ -11,54 +12,75 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1621635/",
-            "name": "Phillip Larson"
+            "name": "Phillip Larson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1580072/",
-            "name": "Carol Plantamura"
+            "name": "Carol Plantamura",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0256681/",
-            "name": "Stoney Emshwiller"
+            "name": "Stoney Emshwiller",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/ftZhRVAv0gUnsOFdhuktzpIPZD0.jpg",
     "details": {
+        "Stars": [
+            "Phillip Larson",
+            "Carol Plantamura",
+            "Stoney Emshwiller"
+        ],
+        "Genres": [
+            "Fantasy",
+            "Short"
+        ],
+        "Runtime": [
+            "16 min"
+        ],
+        "Director": [
+            "Ed Emshwiller"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "1979 (United States)"
+            "1979-06-20"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Production company": [
-            "Mode"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT16M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0256680/",
-            "name": "Ed Emshwiller"
+            "name": "Ed Emshwiller",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0404007/",
     "metascore": null,
     "imdb_votes": 13,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "7.9/10 from 13 users",
-    "release_date": [],
+    "description": "Made for Roger Reynolds's Voicescapes performance, containing elements from Emshwiller's previous film \"Sunstone.\"",
+    "imdb_rating": "7.6/10 from 13 users",
+    "release_date": [
+        {
+            "date": "1979-06-20",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 7.9,
-    "update_at": "2025-06-02T14:00:27"
+    "datePublished": "1979-06-20",
+    "original_title": "Eclipse",
+    "imdb_rating_average": 7.6,
+    "update_at": "2026-12-12T17:00:26"
 }

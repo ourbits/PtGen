@@ -3,52 +3,78 @@
     "sid": "tt0385546",
     "name": "Beslutningen",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1994",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0391722/",
-            "name": "Kjersti Holmen"
+            "name": "Kjersti Holmen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0130637/",
-            "name": "Joachim Calmeyer"
+            "name": "Joachim Calmeyer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0582278/",
-            "name": "Henrik Mestad"
+            "name": "Henrik Mestad",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0653157/",
+            "name": "Anne Marie Ottersen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0777526/",
+            "name": "Tone Schwarzott",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZjUzOTI0YjYtZDc1OS00YzFhLWFmZjktMjJiOWU0NjRlYTMyXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Norwegian"
+        "Stars": [
+            "Kjersti Holmen",
+            "Joachim Calmeyer",
+            "Henrik Mestad"
         ],
-        "Country of origin": [
-            "Norway"
+        "Genres": [
+            "Drama"
         ],
-        "Production company": [
-            "Norsk Rikskringkasting (NRK)"
+        "Writer": [
+            "Claire Luckham"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Catrine Telle"
+        ],
+        "Release date": [
+            "1994"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1280213/",
-            "name": "Claire Luckham"
+            "name": "Claire Luckham",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0854397/",
-            "name": "Catrine Telle"
+            "name": "Catrine Telle",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0385546/",
@@ -59,7 +85,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1994",
+    "original_title": "Beslutningen",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-14T18:52:12"
+    "update_at": "2026-12-12T07:56:20"
 }

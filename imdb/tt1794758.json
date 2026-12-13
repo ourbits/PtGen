@@ -4,61 +4,113 @@
     "name": "Cisza",
     "site": "imdb",
     "year": "2010",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0648190/",
-            "name": "Edyta Olszówka"
+            "name": "Edyta Olszówka",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1391086/",
-            "name": "Marcin Perchuc"
+            "name": "Marcin Perchuc",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0755645/",
-            "name": "Przemyslaw Sadowski"
+            "name": "Przemysław Sadowski",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1794414/",
+            "name": "Mateusz Banasiuk",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2529079/",
+            "name": "Antoni Królikowski",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0296811/",
+            "name": "Olga Frycz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2846804/",
+            "name": "Matylda Baczynska",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0472028/",
+            "name": "Pawel Królikowski",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3166680/",
+            "name": "Marta Juras",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4220015/",
+            "name": "Dominika Kojro",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BN2NiYWU3Y2YtMGU2MC00YmNjLTk5ZjgtODJlZWNmZTY0MjA4XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/u4fB4l0ixMzwydupGZC7giPSk7U.jpg",
     "details": {
+        "Stars": [
+            "Edyta Olszówka",
+            "Marcin Perchuc",
+            "Przemysław Sadowski"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Runtime": [
+            "97 min"
+        ],
+        "Director": [
+            "Slawomir Pstrong"
+        ],
         "Language": [
             "Polish"
         ],
         "Release date": [
-            "October 28, 2010 (Poland)"
-        ],
-        "Country of origin": [
-            "Poland"
-        ],
-        "Production company": [
-            "TVN"
+            "2010-10-28"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT1H37M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3653003/",
-            "name": "Slawomir Pstrong"
+            "name": "Slawomir Pstrong",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1794758/",
     "metascore": null,
-    "imdb_votes": 124,
+    "imdb_votes": 134,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "5.6/10 from 124 users",
-    "release_date": [],
+    "description": "\"True Stories\" is a series of stories about ordinary people put in the face of extraordinary challenges. These are stories inspired by life. Without undue pathos and artificial happy ending, but with an optimistic message. The film is based on real events. January 28, 2003, a group of high school students went to climb Rysy. An avalanche killed eight of them. Parents of children who were killed face tragedies. It's hard for them to come to terms with what has happened.",
+    "imdb_rating": "5.5/10 from 134 users",
+    "release_date": [
+        {
+            "date": "2010-10-28",
+            "country": "Poland"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2010-10-28",
-    "imdb_rating_average": 5.6,
-    "update_at": "2026-03-24T16:07:35"
+    "original_title": "Cisza",
+    "imdb_rating_average": 5.5,
+    "update_at": "2026-12-12T04:07:15"
 }

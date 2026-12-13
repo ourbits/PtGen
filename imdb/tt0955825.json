@@ -4,36 +4,70 @@
     "name": "Citizen Ghost",
     "site": "imdb",
     "year": "2002",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Sci-Fi"
+        "Sci-Fi",
+        "Short"
+    ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm2539904/",
+            "name": "Emma Olsén",
+            "@type": "Person"
+        }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTMzOTA5NjQzNF5BMl5BanBnXkFtZTcwODQwNjI0MQ@@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Emma Olsén"
+        ],
+        "Genres": [
+            "Sci-Fi",
+            "Short"
+        ],
+        "Writer": [
+            "Henrik Hallgren",
+            "Petter Wallin"
+        ],
+        "Runtime": [
+            "10 min"
+        ],
+        "Director": [
+            "Henrik Hallgren",
+            "Petter Wallin"
         ],
         "Release date": [
-            "October 20, 2002 (Sweden)"
-        ],
-        "Country of origin": [
-            "Sweden"
-        ],
-        "Filming locations": [
-            "Stockholms län, Sweden"
-        ],
-        "Production companies": [
-            "(a beat) Pictures",
-            "(a beat) pictures"
+            "2002"
         ]
     },
     "reviews": 0,
-    "creators": [],
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm2540170/",
+            "name": "Henrik Hallgren",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2532856/",
+            "name": "Petter Wallin",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT10M",
-    "keywords": [
-        ""
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm2540170/",
+            "name": "Henrik Hallgren",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2532856/",
+            "name": "Petter Wallin",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0955825/",
     "metascore": null,
@@ -43,7 +77,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2002-10-20",
+    "datePublished": "2002",
+    "original_title": "Citizen Ghost",
     "imdb_rating_average": 0,
-    "update_at": "2025-10-29T16:52:16"
+    "update_at": "2026-12-12T18:21:18"
 }
