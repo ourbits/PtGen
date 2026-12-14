@@ -4,7 +4,7 @@
     "name": "Angel in the Family",
     "site": "imdb",
     "year": "2004",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Fantasy"
@@ -12,72 +12,129 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000880/",
-            "name": "Meredith Baxter"
+            "name": "Meredith Baxter",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001074/",
-            "name": "Ronny Cox"
+            "name": "Ronny Cox",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0906031/",
-            "name": "Natasha Gregson Wagner"
+            "name": "Natasha Gregson Wagner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0624121/",
+            "name": "Tracey Needham",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0701561/",
+            "name": "John Pyper-Ferguson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0158306/",
+            "name": "David Chisum",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0385809/",
+            "name": "Tommy Hinkley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0002128/",
+            "name": "Tess Harper",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1675453/",
+            "name": "Alex Scarlis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0471896/",
+            "name": "Kristina Krofft",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzRkMWE5NGUtOTAxZS00N2FhLTk4YmEtMmMyYmQ5MTFjN2UyXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/sN7K0hKpmafcyVv2x6M6Pp7fK4M.jpg",
     "details": {
+        "Stars": [
+            "Meredith Baxter",
+            "Ronny Cox",
+            "Natasha Gregson Wagner"
+        ],
+        "Genres": [
+            "Drama",
+            "Fantasy"
+        ],
+        "Writer": [
+            "Duane Poole"
+        ],
+        "Runtime": [
+            "120 min"
+        ],
+        "Director": [
+            "Georg Stanford Brown"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "December 18, 2004 (United States)"
-        ],
-        "Also known as": [
-            "Home for Christmas"
-        ],
-        "Official site": [
-            "Hallmark Entertainment - http://www.hallmarkent.com/property.php?propertyId=AngelFamily"
+            "2004-11-24"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Fawnskin, California, USA"
-        ],
-        "Production company": [
-            "Larry Levinson Productions"
+        "Production companies": [
+            "Larry Levinson Productions",
+            "Hallmark Media"
         ]
     },
-    "reviews": 10,
+    "reviews": 0,
+    "tagline": "A Miracle Mends A Family Torn Apart",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0690830/",
-            "name": "Duane Poole"
+            "name": "Duane Poole",
+            "@type": "Person"
         }
     ],
     "duration": "PT2H",
     "keywords": [
-        "christmas",
-        "miracle",
-        "love",
-        "sister sister relationship",
-        "father daughter relationship"
+        "christmas"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0113617/",
-            "name": "Georg Stanford Brown"
+            "name": "Georg Stanford Brown",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0403120/",
     "metascore": null,
-    "imdb_votes": 616,
+    "imdb_votes": 657,
     "popularity": 0,
-    "description": "An ailing widowed father and his two estranged daughters experience a miracle when their late matriarch returns to spend Christmas with them.",
-    "imdb_rating": "5.9/10 from 616 users",
-    "release_date": [],
-    "contentRating": "TV-PG",
-    "datePublished": "2004-12-18",
+    "description": "Sisters separated by a lifetime of misunderstanding and their family desperately in need of healing old wounds, find themselves brought back together on one amazing Christmas.",
+    "imdb_rating": "5.9/10 from 657 users",
+    "release_date": [
+        {
+            "date": "2017-11-10",
+            "country": "France"
+        },
+        {
+            "date": "2004-11-24",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
+    "datePublished": "2004-11-24",
+    "original_title": "Angel in the Family",
     "imdb_rating_average": 5.9,
-    "update_at": "2025-05-01T06:21:19"
+    "update_at": "2026-12-13T12:28:06"
 }

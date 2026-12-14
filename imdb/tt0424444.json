@@ -4,79 +4,128 @@
     "name": "Simon",
     "site": "imdb",
     "year": "2004",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
-        "Musical",
         "Comedy",
-        "Drama"
+        "Drama",
+        "Musical"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1272499/",
-            "name": "Anders Matthesen"
+            "name": "Anders Matthesen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0369165/",
-            "name": "Morten Hauch-Fausbøll"
+            "name": "Morten Hauch-Fausbøll",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0369165/",
+            "name": "Morten Hauch-Fausbøll",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0585788/",
-            "name": "Louise Mieritz"
+            "name": "Louise Mieritz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0369166/",
+            "name": "Søren Hauch-Fausbøll",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0377580/",
+            "name": "Bjarne Henriksen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0377580/",
+            "name": "Bjarne Henriksen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1717479/",
+            "name": "Annette Klingenberg",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1189700/",
+            "name": "Jannie Høeg",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1640544/",
+            "name": "Susanne Lana",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYTE5ZTllNTUtMDE1ZS00ZGEyLWI1MWItZjgzZDYzMjkwNWQ1XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/3zRr8prAWZ0mp2nBLrnd8IlB0Bl.jpg",
     "details": {
-        "Languages": [
-            "English",
+        "Stars": [
+            "Anders Matthesen",
+            "Morten Hauch-Fausbøll",
+            "Morten Hauch-Fausbøll"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama",
+            "Musical"
+        ],
+        "Writer": [
+            "Nikolaj Cederholm"
+        ],
+        "Runtime": [
+            "117 min"
+        ],
+        "Director": [
+            "Nikolaj Cederholm"
+        ],
+        "Language": [
             "Danish"
         ],
         "Release date": [
-            "June 28, 2004 (Denmark)"
-        ],
-        "Also known as": [
-            "Simon - Et lufthavnsshow"
-        ],
-        "Country of origin": [
-            "Denmark"
-        ],
-        "Filming locations": [
-            "Østre Gasværk, Østerbro, Copenhagen, Denmark"
-        ],
-        "Production company": [
-            "Østre Gasværk"
+            "2004-06-28"
         ]
     },
-    "reviews": 3,
+    "reviews": 0,
+    "tagline": "Spies, skæg og ballade",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0147776/",
-            "name": "Nikolaj Cederholm"
+            "name": "Nikolaj Cederholm",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H57M",
     "keywords": [
-        "airplane",
-        "business",
-        "wedding",
-        "vicar",
-        "uganda"
+        "musical"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0147776/",
-            "name": "Nikolaj Cederholm"
+            "name": "Nikolaj Cederholm",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0424444/",
     "metascore": null,
-    "imdb_votes": 123,
+    "imdb_votes": 127,
     "popularity": 0,
-    "description": "Comedy stage show portraying the legendary Danish multi-millionaire Simon Spies who lived quite an unusual life in the 70&apos;s and 80&apos;s, filled with sex, ladies, booze, drugs, business, and airplanes. A man who constantly played arou...",
-    "imdb_rating": "7.4/10 from 123 users",
-    "release_date": [],
+    "description": "Comedy stage show portraying the legendary Danish multi-millionaire Simon Spies who lived quite an unusual life in the 70's and 80's, filled with sex, ladies, booze, drugs, business, and airplanes. A man who constantly played around with the medias.",
+    "imdb_rating": "7.3/10 from 127 users",
+    "release_date": [
+        {
+            "date": "2004-06-28",
+            "country": "Denmark"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2004-06-28",
-    "imdb_rating_average": 7.4,
-    "update_at": "2026-05-22T21:00:33"
+    "original_title": "Simon",
+    "imdb_rating_average": 7.3,
+    "update_at": "2026-12-13T06:28:06"
 }

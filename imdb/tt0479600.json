@@ -4,7 +4,7 @@
     "name": "Rebel Salute",
     "site": "imdb",
     "year": "2005",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Documentary",
         "Music"
@@ -12,34 +12,40 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0166580/",
-            "name": "Jimmy Cliff"
+            "name": "Jimmy Cliff",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Jimmy Cliff"
+        ],
+        "Genres": [
+            "Documentary",
+            "Music"
+        ],
+        "Runtime": [
+            "75 min"
+        ],
+        "Director": [
+            "Michel Jankielewicz"
         ],
         "Release date": [
-            "April 15, 2005 (France)"
-        ],
-        "Country of origin": [
-            "France"
-        ],
-        "Filming locations": [
-            "Kingston, Jamaica"
+            "2005"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT1H15M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1990202/",
-            "name": "Michel Jankielewicz"
+            "name": "Michel Jankielewicz",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0479600/",
@@ -49,8 +55,9 @@
     "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
-    "contentRating": "Not Rated",
-    "datePublished": "2005-04-15",
+    "contentRating": null,
+    "datePublished": "2005",
+    "original_title": "Rebel Salute",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-23T15:39:11"
+    "update_at": "2026-12-13T15:14:29"
 }

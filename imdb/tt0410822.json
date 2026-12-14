@@ -4,62 +4,70 @@
     "name": "Den ulydige patient",
     "site": "imdb",
     "year": "2002",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1614856/",
-            "name": "Nonie Hinrichsen"
+            "name": "Nonie Hinrichsen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1614856/",
+            "name": "Nonie Hinrichsen",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Danish"
+        "Stars": [
+            "Nonie Hinrichsen",
+            "Nonie Hinrichsen"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Writer": [
+            "Helle Retbøll Carl"
+        ],
+        "Director": [
+            "Helle Retbøll Carl"
         ],
         "Release date": [
-            "June 23, 2002 (Denmark)"
-        ],
-        "Country of origin": [
-            "Denmark"
-        ],
-        "Production company": [
-            "TV2 Danmark"
+            "2002"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1282641/",
-            "name": "Helle Retbøll Carl"
+            "name": "Helle Retbøll Carl",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        "cancer",
-        "breast cancer",
-        "f rated",
-        "portrait",
-        "interview"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1282641/",
-            "name": "Helle Retbøll Carl"
+            "name": "Helle Retbøll Carl",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0410822/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Documentary about Nonie Hinrichsen who has breast cancer. She is also a medical doctor and questions the way the Danish hospital system and the Ministry of Health works.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2002-06-23",
+    "datePublished": "2002",
+    "original_title": "Den ulydige patient",
     "imdb_rating_average": 0,
-    "update_at": "2025-10-07T02:39:08"
+    "update_at": "2026-12-13T11:14:41"
 }

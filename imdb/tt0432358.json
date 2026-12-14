@@ -4,7 +4,7 @@
     "name": "The Specs",
     "site": "imdb",
     "year": "2004",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Comedy",
         "Short"
@@ -12,55 +12,93 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1211342/",
-            "name": "Patrick Nagle"
+            "name": "Patrick Nagle",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1541426/",
-            "name": "Sarah Ford Smith"
+            "name": "Sarah Ford Smith",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1731899/",
-            "name": "Bailey Hughes"
+            "name": "Bailey Hughes",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1074478/",
+            "name": "Beth Dover",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0249363/",
+            "name": "Jerod Edington",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1175566/",
+            "name": "Pride Grinn",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1763670/",
+            "name": "Patrick Masson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1759109/",
+            "name": "Rafael Kalichstein",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1283745/",
+            "name": "Hugh Mason",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0516594/",
+            "name": "James Locascio",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Patrick Nagle",
+            "Sarah Ford Smith",
+            "Bailey Hughes"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Forest Erickson"
+        ],
+        "Director": [
+            "Forest Erickson"
         ],
         "Release date": [
-            "October 5, 2004 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Santa Monica, California, USA"
-        ],
-        "Production company": [
-            "USC School of Cinema and Television"
+            "2004"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1292094/",
-            "name": "Forest Erickson"
+            "name": "Forest Erickson",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        "smuggling",
-        "single",
-        "police",
-        "miscommunication",
-        "dating"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1292094/",
-            "name": "Forest Erickson"
+            "name": "Forest Erickson",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0432358/",
@@ -71,7 +109,8 @@
     "imdb_rating": "6.1/10 from 15 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2004-10-05",
+    "datePublished": "2004",
+    "original_title": "The Specs",
     "imdb_rating_average": 6.1,
-    "update_at": "2026-03-07T00:42:40"
+    "update_at": "2026-12-14T01:56:11"
 }

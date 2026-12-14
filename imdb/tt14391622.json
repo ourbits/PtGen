@@ -4,7 +4,7 @@
     "name": "Swallow",
     "site": "imdb",
     "year": "2021",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "History",
@@ -12,79 +12,153 @@
     ],
     "actors": [
         {
-            "url": "https://www.imdb.com/name/nm2098764/",
-            "name": "Chioma Chukwuka Akpotha"
+            "url": "https://www.imdb.com/name/nm1875051/",
+            "name": "Kunle Afolayan",
+            "@type": "Person"
         },
         {
-            "url": "https://www.imdb.com/name/nm4592849/",
-            "name": "Deyemi Okanlawon"
+            "url": "https://www.imdb.com/name/nm2098764/",
+            "name": "Chioma Chukwuka Akpotha",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3443150/",
-            "name": "Mercy Aigbe"
+            "name": "Mercy Aigbe",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4592849/",
+            "name": "Deyemi Okanlawon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm13045240/",
+            "name": "Bala Bello",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4177297/",
+            "name": "Ijeoma Grace Agu",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm9043063/",
+            "name": "Frank Donga",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2784211/",
+            "name": "Eniola Badmus",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2375082/",
+            "name": "Kevin Ikeduba",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm9335995/",
+            "name": "Omotunde Adebowale David",
+            "@type": "Person"
         }
     ],
-    "critic": 7,
-    "poster": "https://m.media-amazon.com/images/M/MV5BODE2NDMxN2ItOTYyYi00MjUxLTk5OWItMzcyYTkwM2E4NTc0XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/dS6ZFMGJx7I1JZ6lFoRLP2pQYh0.jpg",
     "details": {
-        "Languages": [
-            "Yoruba",
-            "English"
+        "Stars": [
+            "Kunle Afolayan",
+            "Chioma Chukwuka Akpotha",
+            "Mercy Aigbe"
+        ],
+        "Genres": [
+            "Drama",
+            "History",
+            "Thriller"
+        ],
+        "Writer": [
+            "Kunle Afolayan",
+            "Sefi Atta"
+        ],
+        "Runtime": [
+            "128 min"
+        ],
+        "Director": [
+            "Kunle Afolayan"
+        ],
+        "Language": [
+            "English",
+            "Yoruba"
         ],
         "Release date": [
-            "October 1, 2021 (United States)"
-        ],
-        "Also known as": [
-            "Nuốt trôi"
-        ],
-        "Official site": [
-            "Netflix Site - https://www.netflix.com/title/81392180/"
-        ],
-        "Country of origin": [
-            "Nigeria"
-        ],
-        "Filming locations": [
-            "Lagos, Nigeria"
-        ],
-        "Production companies": [
-            "KAP Motion Picture",
-            "Netflix Studios"
+            "2021-10-01"
         ]
     },
-    "reviews": 9,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1875051/",
-            "name": "Kunle Afolayan"
+            "name": "Kunle Afolayan",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5309158/",
-            "name": "Sefi Atta"
+            "name": "Sefi Atta",
+            "@type": "Person"
         }
     ],
     "duration": "PT2H8M",
-    "keywords": [
-        "1980s",
-        "drug",
-        "friend",
-        "fallout",
-        "lagos"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1875051/",
-            "name": "Kunle Afolayan"
+            "name": "Kunle Afolayan",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt14391622/",
     "metascore": null,
-    "imdb_votes": 234,
+    "imdb_votes": 252,
     "popularity": 0,
-    "description": "A naive secretary whom after a series of career woes, considers her roommate&apos;s offer to work as a drug mule in mid-1980s Lagos.",
-    "imdb_rating": "4/10 from 234 users",
-    "release_date": [],
-    "contentRating": "TV-14",
+    "description": "Set in the 1980s, Tolani Ajao is a bank secretary in Lagos, who finds herself persuaded by her friend Rose Adamson to enter the world of drug trafficking.",
+    "imdb_rating": "4.2/10 from 252 users",
+    "release_date": [
+        {
+            "date": "2021-10-01",
+            "country": "Brazil"
+        },
+        {
+            "date": "2021-10-01",
+            "country": "Spain"
+        },
+        {
+            "date": "2021-10-01",
+            "country": "France"
+        },
+        {
+            "date": "2021-10-01",
+            "country": "United Kingdom"
+        },
+        {
+            "date": "2021-10-01",
+            "country": "Greece"
+        },
+        {
+            "date": "2021-10-01",
+            "country": "Nigeria"
+        },
+        {
+            "date": "2021-10-01",
+            "country": "Poland"
+        },
+        {
+            "date": "2021-10-01",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2021-10-01",
-    "imdb_rating_average": 4,
-    "update_at": "2025-06-20T19:13:24"
+    "original_title": "Swallow",
+    "imdb_rating_average": 4.2,
+    "update_at": "2026-12-13T14:56:14"
 }

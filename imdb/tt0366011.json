@@ -4,59 +4,138 @@
     "name": "Ensayo",
     "site": "imdb",
     "year": "2003",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1631979/",
-            "name": "Nicolás Maiques"
+            "name": "Nicolás Maiques",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0585956/",
-            "name": "Daniel Miglioranza"
+            "name": "Daniel Miglioranza",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0530663/",
-            "name": "Fernando Lúpiz"
+            "name": "Fernando Lúpiz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1391390/",
+            "name": "Carolina Román",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0736534/",
+            "name": "Carlos Roffé",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0274084/",
+            "name": "Gustavo Ferrari",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0992033/",
+            "name": "Matías Sansone",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0440699/",
+            "name": "Carlos Kaspar",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0032807/",
+            "name": "Rodrigo Aragón",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0647434/",
+            "name": "Boy Olmi",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTk0Mjg0NzY1NV5BMl5BanBnXkFtZTcwNzQ2Mzk1MQ@@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Spanish"
+        "Stars": [
+            "Nicolás Maiques",
+            "Daniel Miglioranza",
+            "Fernando Lúpiz"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Bertolt Brecht",
+            "César Gómez Copello",
+            "Nemesio Juárez"
+        ],
+        "Runtime": [
+            "60 min"
+        ],
+        "Director": [
+            "Juan José Jusid",
+            "Nemesio Juárez",
+            "Ezio Massa"
         ],
         "Release date": [
-            "June 22, 2003 (Argentina)"
-        ],
-        "Country of origin": [
-            "Argentina"
-        ],
-        "Filming locations": [
-            "Buenos Aires, Federal District, Argentina"
-        ],
-        "Production companies": [
-            "Canal 7",
-            "Instituto Nacional de Cine y Artes Audiovisuales (INCAA)"
+            "2003"
         ]
     },
     "reviews": 0,
-    "creators": [],
-    "duration": null,
-    "keywords": [
-        "tv mini series"
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0106517/",
+            "name": "Bertolt Brecht",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2476747/",
+            "name": "César Gómez Copello",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0433368/",
+            "name": "Nemesio Juárez",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT1H",
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0433073/",
+            "name": "Juan José Jusid",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0433368/",
+            "name": "Nemesio Juárez",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0994370/",
+            "name": "Ezio Massa",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0366011/",
     "metascore": null,
     "imdb_votes": 15,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "7.3/10 from 15 users",
+    "imdb_rating": "6.8/10 from 15 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2003-06-22",
-    "imdb_rating_average": 7.3,
-    "update_at": "2025-09-20T21:00:33"
+    "datePublished": "2003",
+    "original_title": "Ensayo",
+    "imdb_rating_average": 6.8,
+    "update_at": "2026-12-13T12:07:15"
 }

@@ -4,73 +4,122 @@
     "name": "Stan",
     "site": "imdb",
     "year": "2006",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Biography"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0636235/",
-            "name": "Jim Norton"
+            "name": "Jim Norton",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0178430/",
-            "name": "Trevor Cooper"
+            "name": "Trevor Cooper",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0597047/",
-            "name": "Dearbhla Molloy"
+            "name": "Dearbhla Molloy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0455009/",
+            "name": "Lorelei King",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2287780/",
+            "name": "Nik Howden",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1279508/",
+            "name": "Mike Goodenough",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0549861/",
+            "name": "Martin Marquez",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0256505/",
+            "name": "Charlotte Emmerson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2286796/",
+            "name": "Ashley Brooke",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjM3MDk1NTg5MV5BMl5BanBnXkFtZTgwMjQ3NzkwMzE@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/b1qjgTMIZ3jzJ9neMqs7VX9zpqo.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Jim Norton",
+            "Trevor Cooper",
+            "Dearbhla Molloy"
+        ],
+        "Genres": [
+            "Biography"
+        ],
+        "Writer": [
+            "Neil Brand"
+        ],
+        "Runtime": [
+            "59 min"
+        ],
+        "Director": [
+            "Jon Sen"
         ],
         "Release date": [
-            "June 6, 2006 (United Kingdom)"
+            "2006-06-06"
         ],
         "Country of origin": [
             "United Kingdom"
         ],
-        "Filming locations": [
-            "Shepperton Studios, Shepperton, Surrey, England, UK"
-        ],
-        "Production company": [
-            "British Broadcasting Corporation (BBC)"
+        "Production companies": [
+            "BBC"
         ]
     },
-    "reviews": 12,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0104506/",
-            "name": "Neil Brand"
+            "name": "Neil Brand",
+            "@type": "Person"
         }
     ],
     "duration": "PT59M",
     "keywords": [
-        "knocking on a door",
-        "character name as title",
-        "stan laurel character",
-        "oliver hardy character",
-        "hal roach character"
+        "biography"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0784010/",
-            "name": "Jon Sen"
+            "name": "Jon Sen",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0791338/",
     "metascore": null,
-    "imdb_votes": 281,
+    "imdb_votes": 293,
     "popularity": 0,
-    "description": "Based on the Neil Brand&apos;s critically acclaimed radio play of the same name, the drama follows Stan Laurel&apos;s last visit to his dying friend and comedy partner Oliver &apos;Babe&apos; Hardy and Stan&apos;s subsequent coming to terms with the ghost...",
-    "imdb_rating": "7.1/10 from 281 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "description": "Stanley Laurel's last visit to Oliver Hardy, as originally told in Neil Brand's radio play.",
+    "imdb_rating": "7.1/10 from 293 users",
+    "release_date": [
+        {
+            "date": "2006-06-06",
+            "country": "United Kingdom"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2006-06-06",
+    "original_title": "Stan",
     "imdb_rating_average": 7.1,
-    "update_at": "2025-02-09T22:27:48"
+    "update_at": "2026-12-13T14:42:10"
 }

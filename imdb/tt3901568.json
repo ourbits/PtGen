@@ -4,68 +4,129 @@
     "name": "Cafe Glass",
     "site": "imdb",
     "year": "2015",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Comedy",
-        "Romance"
+        "Romance",
+        "Sci-Fi"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm4140200/",
-            "name": "Devin Goodsell"
+            "name": "Devin Goodsell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4140200/",
+            "name": "Devin Goodsell",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm6666891/",
-            "name": "Rosalyn Alejo"
+            "name": "Rosalyn Alejo",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4252886/",
-            "name": "Gregory Blanche"
+            "name": "Gregory Blanche",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6666890/",
+            "name": "Kristin Famularcano",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4507978/",
+            "name": "Adi Gordan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5304911/",
+            "name": "Alonso Grandío",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6666893/",
+            "name": "Grace Heidig",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5207967/",
+            "name": "Steve Huang",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6666884/",
+            "name": "Alex Arielle Kaye",
+            "@type": "Person"
         }
     ],
-    "critic": 4,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNzE3OTgyMjc0NV5BMl5BanBnXkFtZTgwMTQ3MzY1MjE@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/qO2wwgsHqsPH3EbuYqQ0MZX2RT1.jpg",
     "details": {
+        "Stars": [
+            "Devin Goodsell",
+            "Devin Goodsell",
+            "Rosalyn Alejo"
+        ],
+        "Genres": [
+            "Comedy",
+            "Romance",
+            "Sci-Fi"
+        ],
+        "Writer": [
+            "Wen Ren"
+        ],
+        "Runtime": [
+            "9 min"
+        ],
+        "Director": [
+            "Wen Ren"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "October 3, 2015 (United States)"
+            "2015-10-03"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Production company": [
-            "Black Drone Media"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3620486/",
-            "name": "Wen Ren"
+            "name": "Wen Ren",
+            "@type": "Person"
         }
     ],
     "duration": "PT9M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3620486/",
-            "name": "Wen Ren"
+            "name": "Wen Ren",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt3901568/",
     "metascore": null,
-    "imdb_votes": 19,
+    "imdb_votes": 20,
     "popularity": 0,
     "description": "In a future augmented by wearable tech and online dating, a student must risk offline dating to connect with a mysterious profile due to a failed network.",
-    "imdb_rating": "8.2/10 from 19 users",
-    "release_date": [],
+    "imdb_rating": "8.2/10 from 20 users",
+    "release_date": [
+        {
+            "date": "2015-10-03",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2015-10-03",
+    "original_title": "Cafe Glass",
     "imdb_rating_average": 8.2,
-    "update_at": "2026-01-31T00:00:35"
+    "update_at": "2026-12-13T06:28:07"
 }

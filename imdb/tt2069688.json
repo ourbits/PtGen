@@ -1,9 +1,27 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Segunda Guerra em Cores",
+            "country": "Brazil"
+        },
+        {
+            "title": "World War II in HD Colour",
+            "country": "United Kingdom"
+        },
+        {
+            "title": "World War II in Color",
+            "country": "Sweden"
+        },
+        {
+            "title": "World War II In Color",
+            "country": "United States"
+        }
+    ],
     "sid": "tt2069688",
     "name": "World War II in Colour",
     "site": "imdb",
-    "@type": "TVSeries",
+    "year": "2009",
+    "@type": "TVMiniSeries",
     "genre": [
         "Documentary",
         "History",
@@ -12,52 +30,73 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0694293/",
-            "name": "Robert Powell"
+            "name": "Robert Powell",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm7263882/",
-            "name": "Swaylee Loughnane"
+            "name": "Swaylee Loughnane",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTdkODJmNWYtMjExNy00ZTlmLWIxYTktMGU1MDhjNjZkNmI4XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/1in5DbN4t8a7Osw9hCqWEmNoEZF.jpg",
     "details": {
+        "Stars": [
+            "Robert Powell",
+            "Swaylee Loughnane"
+        ],
+        "Genres": [
+            "Documentary",
+            "History",
+            "War"
+        ],
+        "Writer": [
+            "Jonathan Martin"
+        ],
+        "Runtime": [
+            "51 min"
+        ],
         "Language": [
-            "English"
+            "English",
+            "French",
+            "German"
         ],
         "Release date": [
-            "2009 (United States)"
-        ],
-        "Also known as": [
-            "World War 2 in HD Colour"
+            "2009-09-04"
         ],
         "Country of origin": [
             "United Kingdom"
         ],
         "Production companies": [
-            "World Media Rights Productions",
-            "NM Productions"
+            "World Media Rights"
         ]
     },
-    "reviews": 55,
-    "creators": [],
-    "duration": null,
-    "keywords": [
-        "dead soldier",
-        "world war two",
-        "warfare",
-        "war documentary",
-        "military strategy"
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm1259873/",
+            "name": "Jonathan Martin",
+            "@type": "Person"
+        }
     ],
+    "duration": "PT51M",
+    "keywords": [
+        "world war ii",
+        "miniseries"
+    ],
+    "directors": [],
     "imdb_link": "https://www.imdb.com/title/tt2069688/",
     "metascore": null,
-    "imdb_votes": 7742,
+    "imdb_votes": 8154,
     "popularity": 0,
-    "description": "Recounts the events of world War II in color.",
-    "imdb_rating": "8.7/10 from 7742 users",
+    "description": "Robert Powell narrates this miniseries recounting the events of World War II, covering the Western Front, Eastern Front, and the Pacific War.",
+    "imdb_rating": "8.7/10 from 8154 users",
     "release_date": [],
-    "contentRating": "TV-MA",
-    "datePublished": null,
+    "contentRating": "TV-PG",
+    "datePublished": "2009-09-04",
+    "original_title": "World War II in Colour",
     "imdb_rating_average": 8.7,
-    "update_at": "2026-01-23T14:28:21"
+    "update_at": "2026-12-13T11:49:31"
 }

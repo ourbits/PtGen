@@ -4,72 +4,128 @@
     "name": "Der kühne Schwimmer",
     "site": "imdb",
     "year": "1960",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0589865/",
-            "name": "Willy Millowitsch"
+            "name": "Willy Millowitsch",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0775236/",
-            "name": "Eva Schreiber"
+            "name": "Eva Schreiber",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0543167/",
-            "name": "Renate Mannhardt"
+            "name": "Renate Mannhardt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0639298/",
+            "name": "Margit Nünke",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0070486/",
+            "name": "Karl-Heinz Bender",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0384842/",
+            "name": "Karl-Heinz Hillebrand",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0363252/",
+            "name": "Willy Harlander",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0773810/",
+            "name": "Franz Schneider",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0863235/",
+            "name": "Josef Tilgen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1855226/",
+            "name": "Christian Pippong",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Willy Millowitsch",
+            "Eva Schreiber",
+            "Renate Mannhardt"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Franz Arnold",
+            "Ernst Bach"
+        ],
+        "Runtime": [
+            "120 min"
+        ],
+        "Director": [
+            "Willy Millowitsch"
         ],
         "Release date": [
-            "October 15, 1960 (West Germany)"
+            "1960-10-14"
         ],
         "Country of origin": [
-            "West Germany"
-        ],
-        "Production companies": [
-            "Millowitsch-Theater, Köln",
-            "Nord- und Westdeutscher Rundfunkverband (NWRV)",
-            "Westdeutscher Rundfunk (WDR)"
+            "Germany"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0036445/",
-            "name": "Franz Arnold"
+            "name": "Franz Arnold",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0045310/",
-            "name": "Ernst Bach"
+            "name": "Ernst Bach",
+            "@type": "Person"
         }
     ],
     "duration": "PT2H",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0589865/",
-            "name": "Willy Millowitsch"
+            "name": "Willy Millowitsch",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0447239/",
     "metascore": null,
-    "imdb_votes": 11,
+    "imdb_votes": 13,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "8.5/10 from 11 users",
-    "release_date": [],
+    "imdb_rating": "8.1/10 from 13 users",
+    "release_date": [
+        {
+            "date": "1960-10-14",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1960-10-15",
-    "imdb_rating_average": 8.5,
-    "update_at": "2025-04-03T11:09:11"
+    "datePublished": "1960-10-14",
+    "original_title": "Der kühne Schwimmer",
+    "imdb_rating_average": 8.1,
+    "update_at": "2026-12-13T21:42:14"
 }

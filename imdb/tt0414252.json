@@ -4,49 +4,135 @@
     "name": "Macbeth",
     "site": "imdb",
     "year": "1971",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZWY1YzQyOWQtOTRhMC00Y2I5LTllYTEtNzhlYmFlNDdhMTA5XkEyXkFqcGc@._V1_.jpg",
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm1152521/",
+            "name": "Michael Bolze",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm18507888/",
+            "name": "Christine Ebers",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0599700/",
+            "name": "Magdalena Montezuma",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1146838/",
+            "name": "Sigurd Salto",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm18507890/",
+            "name": "Ingrid Seidenfaden",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0790557/",
+            "name": "Suzanne Sheed",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm18507889/",
+            "name": "Susi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0864238/",
+            "name": "Anette Tirier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm11694973/",
+            "name": "Stefan von Haugk",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1476031/",
+            "name": "Sigurd Wurl",
+            "@type": "Person"
+        }
+    ],
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/1G79fGWk9DMQ4sGQjDZZNIaE6Ig.jpg",
     "details": {
+        "Stars": [
+            "Michael Bolze",
+            "Christine Ebers",
+            "Magdalena Montezuma"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Werner Schroeter",
+            "William Shakespeare"
+        ],
+        "Runtime": [
+            "60 min"
+        ],
+        "Director": [
+            "Werner Schroeter"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "December 18, 1971 (West Germany)"
-        ],
-        "Also known as": [
-            "Макбет"
+            "1971-12-18"
         ],
         "Country of origin": [
-            "West Germany"
+            "Germany"
         ],
         "Production companies": [
-            "Hessischer Rundfunk (HR)",
-            "Werner Schroeter Filmproduktion"
+            "Werner Schroeter Filmproduktion",
+            "HR"
         ]
     },
     "reviews": 0,
-    "creators": [],
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0775573/",
+            "name": "Werner Schroeter",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000636/",
+            "name": "William Shakespeare",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT1H",
-    "keywords": [
-        "german speaking",
-        "power",
-        "stylised",
-        "static",
-        "king of scotland"
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0775573/",
+            "name": "Werner Schroeter",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0414252/",
     "metascore": null,
     "imdb_votes": 13,
     "popularity": 0,
-    "description": "Macbeth, the Thane of Glamis, receives a prophecy from a trio of witches that one day he will become King of Scotland. Consumed by ambition and spurred to action by his wife, Macbeth murders his king and takes the throne for himself.",
+    "description": "Fusing Shakespeare‘s tragedy with the Verdi opera, Schroeter's Macbeth is a fascinating television experiment shot entirely in a studio with several electronic cameras. As Schroeter would recall, \"I arranged the Verdi music for a quartet of violin, accordion, piano and oboe, but modeled the rhythms on Argentinian tangos and boleros. The actors sang with horrifying, shrill voices.... The use of video allowed me to produce extraordinary colors.... Of all my films, Macbeth was most unwelcome: Audiences don’t like their Shakespeare to be presented in this way, but I do not differentiate between kitsch and culture...\". - MoMA",
     "imdb_rating": "6.1/10 from 13 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1971-12-18",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1971-12-18",
+    "original_title": "Macbeth",
     "imdb_rating_average": 6.1,
-    "update_at": "2025-12-31T23:35:14"
+    "update_at": "2026-12-13T16:28:20"
 }

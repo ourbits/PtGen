@@ -4,53 +4,122 @@
     "name": "Tricks",
     "site": "imdb",
     "year": "1997",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
-    "critic": 7,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTQ4NTQ5NDM0OF5BMl5BanBnXkFtZTcwOTAzNjIyMQ@@._V1_.jpg",
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0000211/",
+            "name": "Mimi Rogers",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0002033/",
+            "name": "Tyne Daly",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0719678/",
+            "name": "Callum Keith Rennie",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0443287/",
+            "name": "David Kaye",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0354826/",
+            "name": "Ron Halder",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0574081/",
+            "name": "Kevin McNulty",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0564245/",
+            "name": "Tom McBeath",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0204493/",
+            "name": "Don S. Davis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001827/",
+            "name": "Ray Walston",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0767574/",
+            "name": "Elizabeth Carol Savenkoff",
+            "@type": "Person"
+        }
+    ],
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/ngcCI1C4a0JJdoeznaQ2W62nmVj.jpg",
     "details": {
+        "Stars": [
+            "Mimi Rogers",
+            "Tyne Daly",
+            "Callum Keith Rennie"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Deborah Amelon"
+        ],
+        "Runtime": [
+            "96 min"
+        ],
+        "Director": [
+            "Kenneth Fink"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "December 22, 1997 (United States)"
-        ],
-        "Also known as": [
-            "Truco sucio"
-        ],
-        "Filming locations": [
-            "Vancouver, British Columbia, Canada"
-        ],
-        "Countries of origin": [
-            "Canada",
-            "United States"
-        ],
-        "Production companies": [
-            "Grazka Taylor Productions",
-            "Showtime Networks"
+            "1997-12-27"
         ]
     },
-    "reviews": 3,
-    "creators": [],
+    "reviews": 0,
+    "tagline": "Shattered dreams. Desperate choices. Brutal revenge.",
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0024554/",
+            "name": "Deborah Amelon",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT1H36M",
-    "keywords": [
-        "revenge",
-        "las vegas nevada",
-        "spitting in someone&apos;s face",
-        "prostitution",
-        "single parent"
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0277830/",
+            "name": "Kenneth Fink",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0127328/",
     "metascore": null,
-    "imdb_votes": 263,
+    "imdb_votes": 276,
     "popularity": 0,
-    "description": "Ex-showgirl and part-time hooker Jackie loses her legitimate job at a casino because of an abusive trick. She gets revenge when she is blacklisted and her son is threatened.",
-    "imdb_rating": "4.8/10 from 263 users",
-    "release_date": [],
-    "contentRating": "R",
-    "datePublished": "1997-12-22",
-    "imdb_rating_average": 4.8,
-    "update_at": "2025-11-23T06:21:07"
+    "description": "Ex-showgirl and part-time hooker Rogers loses her legitimate job at a casino because of an abusive trick. She gets revenge when she is blacklisted and her son is threatened.",
+    "imdb_rating": "4.9/10 from 276 users",
+    "release_date": [
+        {
+            "date": "1997-12-27",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
+    "datePublished": "1997-12-27",
+    "original_title": "Tricks",
+    "imdb_rating_average": 4.9,
+    "update_at": "2026-12-13T04:42:50"
 }

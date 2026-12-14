@@ -4,7 +4,7 @@
     "name": "Les dames de la côte",
     "site": "imdb",
     "year": "1979",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Comedy",
         "Drama"
@@ -12,48 +12,116 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0275428/",
-            "name": "Edwige Feuillère"
+            "name": "Edwige Feuillère",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0264554/",
-            "name": "Françoise Fabian"
+            "name": "Françoise Fabian",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0404091/",
-            "name": "Francis Huster"
+            "name": "Francis Huster",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0042104/",
+            "name": "Michel Aumont",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0156660/",
+            "name": "Martine Chevallier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0674877/",
+            "name": "François Perrot",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0802398/",
+            "name": "Annie Sinigalia",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1167127/",
+            "name": "Anne-Marie Quentin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000272/",
+            "name": "Fanny Ardant",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0317957/",
+            "name": "Arlette Gilbert",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTM3NjIxMTEyN15BMl5BanBnXkFtZTYwNDUxNjk5._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/jrbvg3zDLiONbsQot17ABreFRM0.jpg",
     "details": {
+        "Stars": [
+            "Edwige Feuillère",
+            "Françoise Fabian",
+            "Francis Huster"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama"
+        ],
+        "Writer": [
+            "Nina Companeez"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Nina Companeez"
+        ],
         "Language": [
             "French"
         ],
         "Release date": [
-            "December 22, 1979 (France)"
-        ],
-        "Also known as": [
-            "Kustens döttrar"
-        ],
-        "Country of origin": [
-            "France"
+            "1979-12-22"
         ]
     },
-    "reviews": 1,
-    "duration": null,
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0173953/",
+            "name": "Nina Companeez",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT1H30M",
     "keywords": [
-        "normandy france",
-        "tv mini series"
+        "france",
+        "normandy, france",
+        "miniseries",
+        "1910s"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0173953/",
+            "name": "Nina Companeez",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0169432/",
     "metascore": null,
-    "imdb_votes": 102,
+    "imdb_votes": 103,
     "popularity": 0,
-    "description": "Before World War One, Fanny, a naive French bourgeois girl, becomes entangled in a love triangle with her cousins Raoul and Marcel. The war&apos;s devastation will impact both the young trio and their families.",
-    "imdb_rating": "7.8/10 from 102 users",
+    "description": "French miniseries.",
+    "imdb_rating": "7.9/10 from 103 users",
     "release_date": [],
     "contentRating": null,
     "datePublished": "1979-12-22",
-    "imdb_rating_average": 7.8,
-    "update_at": "2026-04-19T23:28:06"
+    "original_title": "Les dames de la côte",
+    "imdb_rating_average": 7.9,
+    "update_at": "2026-12-14T01:07:19"
 }
