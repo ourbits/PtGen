@@ -3,64 +3,103 @@
     "sid": "tt1518798",
     "name": "Agape",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2007",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0042816/",
-            "name": "Jozica Avbelj"
+            "name": "Jozica Avbelj",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0238220/",
-            "name": "Stefka Drolc"
+            "name": "Stefka Drolc",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2726899/",
-            "name": "Nina Ivanisin"
+            "name": "Nina Ivanisin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1473717/",
+            "name": "Alenka Kozolc",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1253649/",
+            "name": "Vladimir Vlaskalic",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzEyMzczZjgtNjhmZi00NmQzLWJlYmEtZmI3ODUxNWZiZjFjXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/eqQio0AVAr7xJCU1JEff769WYoj.jpg",
     "details": {
-        "Language": [
-            "Slovenian"
+        "Stars": [
+            "Jozica Avbelj",
+            "Stefka Drolc",
+            "Nina Ivanisin"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Slobodan Maksimovic"
+        ],
+        "Runtime": [
+            "19 min"
+        ],
+        "Director": [
+            "Slobodan Maksimovic"
+        ],
+        "Release date": [
+            "2007-09-20"
         ],
         "Country of origin": [
             "Slovenia"
         ],
-        "Production company": [
-            "AGRFT Ljubljana"
+        "Production companies": [
+            "UL AGRFT"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2159728/",
-            "name": "Slobodan Maksimovic"
+            "name": "Slobodan Maksimovic",
+            "@type": "Person"
         }
     ],
     "duration": "PT19M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2159728/",
-            "name": "Slobodan Maksimovic"
+            "name": "Slobodan Maksimovic",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1518798/",
     "metascore": null,
-    "imdb_votes": 18,
+    "imdb_votes": 17,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "7.2/10 from 18 users",
-    "release_date": [],
+    "description": "In a remote convent where nuns live, they decide to introduce broadband internet.",
+    "imdb_rating": "7.5/10 from 17 users",
+    "release_date": [
+        {
+            "date": "2007-09-20",
+            "country": "Slovenia"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 7.2,
-    "update_at": "2025-07-30T08:35:17"
+    "datePublished": "2007-09-20",
+    "original_title": "Agape",
+    "imdb_rating_average": 7.5,
+    "update_at": "2026-12-14T15:56:06"
 }

@@ -4,58 +4,79 @@
     "name": "Un tal Servando Gómez",
     "site": "imdb",
     "year": "1982",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0064822/",
-            "name": "Rodolfo Bebán"
+            "name": "Rodolfo Bebán",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0318562/",
-            "name": "Gabriela Gili"
+            "name": "Gabriela Gili",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0321503/",
-            "name": "Héctor Gióvine"
+            "name": "Héctor Gióvine",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0598184/",
+            "name": "José María Monje",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0706567/",
+            "name": "Pablo Rago",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0811904/",
+            "name": "Jorge Sobral",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Spanish"
+        "Stars": [
+            "Rodolfo Bebán",
+            "Gabriela Gili",
+            "Héctor Gióvine"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Samuel Eichelbaum"
+        ],
+        "Director": [
+            "Edgardo Borda"
         ],
         "Release date": [
-            "October 25, 1982 (Argentina)"
-        ],
-        "Country of origin": [
-            "Argentina"
-        ],
-        "Filming locations": [
-            "Buenos Aires, Federal District, Argentina"
-        ],
-        "Production company": [
-            "Canal 13 Buenos Aires"
+            "1982"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0251471/",
-            "name": "Samuel Eichelbaum"
+            "name": "Samuel Eichelbaum",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1206459/",
-            "name": "Edgardo Borda"
+            "name": "Edgardo Borda",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0456710/",
@@ -66,7 +87,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1982-10-25",
+    "datePublished": "1982",
+    "original_title": "Un tal Servando Gómez",
     "imdb_rating_average": 0,
-    "update_at": "2026-03-07T18:49:25"
+    "update_at": "2026-12-14T23:49:07"
 }

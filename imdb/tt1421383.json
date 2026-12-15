@@ -4,68 +4,88 @@
     "name": "The Botany of Desire",
     "site": "imdb",
     "year": "2009",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000531/",
-            "name": "Frances McDormand"
+            "name": "Frances McDormand",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2293679/",
-            "name": "Michael Pollan"
+            "name": "Michael Pollan",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjU0NTE3Mjg4M15BMl5BanBnXkFtZTgwNTQ1MzA2MDE@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/dzTBEIybjGx544mTh1lfIwbhirU.jpg",
     "details": {
+        "Stars": [
+            "Frances McDormand",
+            "Michael Pollan"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Runtime": [
+            "120 min"
+        ],
+        "Director": [
+            "Michael Schwarz",
+            "Edward Gray"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "October 28, 2009 (United States)"
-        ],
-        "Also known as": [
-            "植物的欲望"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Kikim Media"
+            "2009-10-28"
         ]
     },
-    "reviews": 7,
+    "reviews": 0,
+    "tagline": "A plant's-eye view of the world",
     "creators": [],
     "duration": "PT2H",
     "keywords": [
-        "pleasure",
+        "biology",
         "plant",
+        "natural history",
         "marijuana",
-        "tulip",
-        "apple"
+        "food",
+        "apple",
+        "evolution",
+        "tulips",
+        "botany"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1984669/",
-            "name": "Michael Schwarz"
+            "name": "Michael Schwarz",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0336594/",
-            "name": "Edward Gray"
+            "name": "Edward Gray",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1421383/",
     "metascore": null,
-    "imdb_votes": 614,
+    "imdb_votes": 635,
     "popularity": 0,
-    "description": "Michael Pollan, a professor of journalism and a student of food, presents the history of four plants, each of which found a way to make itself essential to humans, thus ensuring widespread propagation. Apples, for sweetness; tulip...",
-    "imdb_rating": "7.6/10 from 614 users",
-    "release_date": [],
-    "contentRating": "TV-14",
+    "description": "Featuring Michael Pollan and based on his best-selling book, this special takes viewers on an exploration of the human relationship with the plant world — seen from the plants' point of view. Narrated by Frances McDormand, the program shows how four familiar species — the apple, the tulip, marijuana and the potato — evolved to satisfy our yearnings for sweetness, beauty, intoxication.",
+    "imdb_rating": "7.6/10 from 635 users",
+    "release_date": [
+        {
+            "date": "2009-10-28",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2009-10-28",
+    "original_title": "The Botany of Desire",
     "imdb_rating_average": 7.6,
-    "update_at": "2025-02-04T09:13:39"
+    "update_at": "2026-12-15T01:21:18"
 }

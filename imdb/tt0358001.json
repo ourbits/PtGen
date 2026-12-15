@@ -3,7 +3,8 @@
     "sid": "tt0358001",
     "name": "The Pantheon",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1978",
+    "@type": "Short",
     "genre": [
         "Documentary",
         "Short"
@@ -11,43 +12,58 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0387583/",
-            "name": "Christopher Hobbs"
+            "name": "Christopher Hobbs",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0698992/",
-            "name": "Jean-Marc Prouveur"
+            "name": "Jean-Marc Prouveur",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMzExNGY5NjItYzA5OC00ZmE1LWI4YWYtNzQ4ZWJhNDEzZmRlXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Christopher Hobbs",
+            "Jean-Marc Prouveur"
         ],
-        "Country of origin": [
-            "United Kingdom"
+        "Genres": [
+            "Documentary",
+            "Short"
+        ],
+        "Runtime": [
+            "3 min"
+        ],
+        "Director": [
+            "Derek Jarman"
+        ],
+        "Release date": [
+            "1978"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT3M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0418746/",
-            "name": "Derek Jarman"
+            "name": "Derek Jarman",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0358001/",
     "metascore": null,
-    "imdb_votes": 12,
+    "imdb_votes": 13,
     "popularity": 0,
-    "description": "An original look at the Pantheon in Rome. The Pantheon is a former Roman temple, now a church, in Rome, Italy, on the site of an earlier temple commissioned by Marcus Agrippa during the reign of Augustus.",
-    "imdb_rating": "4.5/10 from 12 users",
+    "description": "1978 English-language film by Derek Jarman.",
+    "imdb_rating": "4.5/10 from 13 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1978",
+    "original_title": "The Pantheon",
     "imdb_rating_average": 4.5,
-    "update_at": "2026-01-30T15:22:02"
+    "update_at": "2026-12-14T12:14:16"
 }

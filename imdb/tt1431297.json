@@ -4,66 +4,128 @@
     "name": "Oziljak",
     "site": "imdb",
     "year": "1969",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0188287/",
-            "name": "Zlatko Crnkovic"
+            "name": "Zlatko Crnkovic",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0439257/",
-            "name": "Ana Karic"
+            "name": "Ana Karić",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0236620/",
-            "name": "Vanja Drach"
+            "name": "Vanja Drach",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0431343/",
+            "name": "Ljubica Jovic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0816296/",
+            "name": "Fabijan Šovagović",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2979815/",
+            "name": "Darko Smiljanic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0684980/",
+            "name": "Hermina Pipinic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0519589/",
+            "name": "Tonko Lonza",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0587524/",
+            "name": "Dragan Milivojevic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0649730/",
+            "name": "Bozidar Oreskovic",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/bV2vPgbx24UX99rUu6QZHNunwTb.jpg",
     "details": {
+        "Stars": [
+            "Zlatko Crnkovic",
+            "Ana Karić",
+            "Vanja Drach"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Fedor Vidas"
+        ],
+        "Runtime": [
+            "60 min"
+        ],
+        "Director": [
+            "Daniel Marusic"
+        ],
         "Language": [
             "Serbo-Croatian"
         ],
         "Release date": [
-            "April 21, 1969 (Yugoslavia)"
+            "1969-04-21"
         ],
         "Country of origin": [
             "Yugoslavia"
         ],
-        "Production company": [
+        "Production companies": [
             "Televizija Zagreb"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0896447/",
-            "name": "Fedor Vidas"
+            "name": "Fedor Vidas",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0555439/",
-            "name": "Daniel Marusic"
+            "name": "Daniel Marusic",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1431297/",
     "metascore": null,
-    "imdb_votes": 22,
+    "imdb_votes": 25,
     "popularity": 0,
     "description": "The drama questions what would happen in private and professional terms to a man who would start telling his friends and work colleagues everything he really thinks.",
-    "imdb_rating": "8.7/10 from 22 users",
-    "release_date": [],
+    "imdb_rating": "7.5/10 from 25 users",
+    "release_date": [
+        {
+            "date": "1969-04-21",
+            "country": "Yugoslavia"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1969-04-21",
-    "imdb_rating_average": 8.7,
-    "update_at": "2025-06-17T12:12:40"
+    "original_title": "Oziljak",
+    "imdb_rating_average": 7.5,
+    "update_at": "2026-12-14T16:21:27"
 }

@@ -4,45 +4,71 @@
     "name": "Jest of Honor",
     "site": "imdb",
     "year": "1934",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Animation",
         "Short"
     ],
-    "critic": 1,
-    "poster": null,
+    "actors": [],
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/66xDKLLkU4w8TRl8XNrv5CF66uc.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Genres": [
+            "Animation",
+            "Short"
+        ],
+        "Writer": [
+            "Oscar E. Soglow"
+        ],
+        "Runtime": [
+            "7 min"
+        ],
+        "Director": [
+            "Vernon Stallings"
         ],
         "Release date": [
-            "January 19, 1934 (United States)"
-        ],
-        "Also known as": [
-            "Ehrenlast"
+            "1934-01-18"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
             "Van Beuren Studios"
         ]
     },
-    "reviews": 2,
-    "creators": [],
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0812221/",
+            "name": "Oscar E. Soglow",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT7M",
-    "keywords": [
-        "little king"
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0821707/",
+            "name": "Vernon Stallings",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0025328/",
     "metascore": null,
-    "imdb_votes": 38,
+    "imdb_votes": 35,
     "popularity": 0,
-    "description": "The Little King inadvertently causes an uprising in a coastal town after getting busy with a mermaid.",
-    "imdb_rating": "6/10 from 38 users",
-    "release_date": [],
+    "description": "One of half a dozen movie cartoon's based on Soglow's \"Little King\" panel comic strip.",
+    "imdb_rating": "6.0/10 from 35 users",
+    "release_date": [
+        {
+            "date": "1934-01-18",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1934-01-19",
-    "imdb_rating_average": 6,
-    "update_at": "2025-11-25T10:00:13"
+    "datePublished": "1934-01-18",
+    "original_title": "Jest of Honor",
+    "imdb_rating_average": 6.0,
+    "update_at": "2026-12-15T01:00:31"
 }

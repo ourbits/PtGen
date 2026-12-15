@@ -4,74 +4,117 @@
     "name": "Major Barbara",
     "site": "imdb",
     "year": "1966",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0040586/",
-            "name": "Eileen Atkins"
+            "name": "Eileen Atkins",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0514263/",
-            "name": "Moira Lister"
+            "name": "Moira Lister",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0490212/",
-            "name": "Michael Latimer"
+            "name": "Michael Latimer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0557292/",
+            "name": "Daniel Massey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0657728/",
+            "name": "Anna Palk",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0147699/",
+            "name": "Jonathan Cecil",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0701553/",
+            "name": "Keith Pyott",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0932811/",
+            "name": "Douglas Wilmer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0919989/",
+            "name": "Ron Welling",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0574547/",
+            "name": "Carmel McSharry",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Eileen Atkins",
+            "Moira Lister",
+            "Michael Latimer"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Ronald Gow",
+            "George Bernard Shaw"
+        ],
+        "Director": [
+            "John Frankau"
         ],
         "Release date": [
-            "October 10, 1966 (United Kingdom)"
-        ],
-        "Country of origin": [
-            "United Kingdom"
-        ],
-        "Production company": [
-            "Rediffusion"
+            "1966"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0332921/",
-            "name": "Ronald Gow"
+            "name": "Ronald Gow",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0789737/",
-            "name": "George Bernard Shaw"
+            "name": "George Bernard Shaw",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        "superstition",
-        "salvation army",
-        "armament",
-        "christian girl",
-        "parent child relationship"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0291125/",
-            "name": "John Frankau"
+            "name": "John Frankau",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1489916/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Barbara Undershaft (Dame Eileen Atkins) is a girl of unbending principle, a Major in the Salvation Army. Andrew Undershaft (Douglas Wilmer) is a wealthy armaments manufacturer. Their clash has unexpected results.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1966-10-10",
+    "datePublished": "1966",
+    "original_title": "Major Barbara",
     "imdb_rating_average": 0,
-    "update_at": "2026-04-17T23:21:16"
+    "update_at": "2026-12-14T14:14:23"
 }

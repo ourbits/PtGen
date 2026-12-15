@@ -4,7 +4,7 @@
     "name": "Finding Fukue",
     "site": "imdb",
     "year": "2018",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Documentary",
         "Short"
@@ -12,60 +12,92 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm9921833/",
-            "name": "Jessica Stuart"
+            "name": "Jessica Stuart",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm8131328/",
-            "name": "Ryo Ohira"
+            "name": "Ryo Ohira",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BM2QzNzlhYjAtZmQyYy00MTgwLWE0ZWQtYzk4YTY3MzljMDBhXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/7mdu69QDYJxk0aCmdqEWDruytbJ.jpg",
     "details": {
+        "Stars": [
+            "Jessica Stuart",
+            "Ryo Ohira"
+        ],
+        "Genres": [
+            "Documentary",
+            "Short"
+        ],
+        "Writer": [
+            "Daniel Roher"
+        ],
+        "Runtime": [
+            "21 min"
+        ],
+        "Director": [
+            "Daniel Roher",
+            "Edmund Stenson"
+        ],
         "Language": [
-            "English"
+            "English",
+            "Japanese"
         ],
         "Release date": [
-            "November 14, 2018 (Canada)"
+            "2018-11-14"
         ],
-        "Production company": [
-            "Loud Roar Productions"
-        ],
-        "Countries of origin": [
+        "Country of origin": [
             "Canada",
             "Japan"
+        ],
+        "Production companies": [
+            "Loud Roar Productions"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm4173215/",
-            "name": "Daniel Roher"
+            "name": "Daniel Roher",
+            "@type": "Person"
         }
     ],
     "duration": "PT21M",
     "keywords": [
-        ""
+        "reunion",
+        "reunited friends"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm4173215/",
-            "name": "Daniel Roher"
+            "name": "Daniel Roher",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5674015/",
-            "name": "Edmund Stenson"
+            "name": "Edmund Stenson",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt8589820/",
     "metascore": null,
-    "imdb_votes": 65,
+    "imdb_votes": 78,
     "popularity": 0,
     "description": "A Canadian woman returns to Japan in order to solve the mystery of her long-lost friend.",
-    "imdb_rating": "7.5/10 from 65 users",
-    "release_date": [],
+    "imdb_rating": "7.3/10 from 78 users",
+    "release_date": [
+        {
+            "date": "2018-11-14",
+            "country": "Canada"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2018-11-14",
-    "imdb_rating_average": 7.5,
-    "update_at": "2026-04-14T15:07:21"
+    "original_title": "Finding Fukue",
+    "imdb_rating_average": 7.3,
+    "update_at": "2026-12-14T12:35:51"
 }

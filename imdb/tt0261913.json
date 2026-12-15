@@ -3,60 +3,113 @@
     "sid": "tt0261913",
     "name": "Prelude",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2000",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0150805/",
-            "name": "Bill Chan"
+            "name": "Bill Chan",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0432422/",
-            "name": "Esther Jun"
+            "name": "Esther Jun",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1129286/",
-            "name": "Robert Lee"
+            "name": "Robert Lee",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0690950/",
+            "name": "Leanne Poon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0796604/",
+            "name": "Diane Sidik",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0870917/",
+            "name": "Tuan Tran",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDZmYWVkNWMtOTQ5Yi00MjUwLWJmMjUtZWUwYTI0N2RmMjI3XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/nWd5ixDQ0cXl5e7tD61o5ajleD2.jpg",
     "details": {
+        "Stars": [
+            "Bill Chan",
+            "Esther Jun",
+            "Robert Lee"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Michael Snow"
+        ],
+        "Runtime": [
+            "6 min"
+        ],
+        "Director": [
+            "Michael Snow"
+        ],
+        "Language": [
+            "English"
+        ],
         "Release date": [
-            "August 2000 (United States)"
+            "2000-11-03"
         ],
         "Country of origin": [
             "Canada"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0811296/",
-            "name": "Michael Snow"
+            "name": "Michael Snow",
+            "@type": "Person"
         }
     ],
     "duration": "PT6M",
     "keywords": [
-        ""
+        "filmmaking",
+        "short film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0811296/",
-            "name": "Michael Snow"
+            "name": "Michael Snow",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0261913/",
     "metascore": null,
-    "imdb_votes": 75,
+    "imdb_votes": 81,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "6.2/10 from 75 users",
-    "release_date": [],
+    "description": "Panning shot of a room while a group of people discusses film while eating at a table.",
+    "imdb_rating": "6.1/10 from 81 users",
+    "release_date": [
+        {
+            "date": "2000-11-03",
+            "country": "Canada"
+        },
+        {
+            "date": "2000-08-01",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 6.2,
-    "update_at": "2025-07-30T22:21:09"
+    "datePublished": "2000-11-03",
+    "original_title": "Prelude",
+    "imdb_rating_average": 6.1,
+    "update_at": "2026-12-14T12:00:28"
 }

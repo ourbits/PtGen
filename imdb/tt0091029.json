@@ -3,67 +3,105 @@
     "sid": "tt0091029",
     "name": "Der Fall Franza",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1986",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0059509/",
-            "name": "Gabriel Barylli"
+            "name": "Gabriel Barylli",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0241694/",
-            "name": "Sky du Mont"
+            "name": "Sky du Mont",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3439533/",
-            "name": "Elisabeth Gana"
+            "name": "Elisabeth Gana",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3438920/",
+            "name": "Alexander Gruber",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0424167/",
+            "name": "Gottfried John",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000090/",
+            "name": "Armin Mueller-Stahl",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0762405/",
+            "name": "Nina Sandt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0873142/",
+            "name": "Elisabeth Trissenaar",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOTlmY2U4M2QtZDU3MC00ZWJkLWE2ZGEtMmFmY2YxYTZjMDhkXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Gabriel Barylli",
+            "Sky du Mont",
+            "Elisabeth Gana"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Ingeborg Bachmann",
+            "Rolf Basedow",
+            "Consuelo Garcia"
+        ],
+        "Runtime": [
+            "96 min"
+        ],
+        "Director": [
+            "Xaver Schwarzenberger"
         ],
         "Release date": [
-            "September 1986 (Italy)"
-        ],
-        "Also known as": [
-            "Franza"
-        ],
-        "Country of origin": [
-            "Austria"
-        ],
-        "Production companies": [
-            "Fernsehfilmproduktion Dr. Heinz Schneiderbauer",
-            "Österreichischer Rundfunk (ORF)"
+            "1986"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0045479/",
-            "name": "Ingeborg Bachmann"
+            "name": "Ingeborg Bachmann",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0059705/",
-            "name": "Rolf Basedow"
+            "name": "Rolf Basedow",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0305157/",
-            "name": "Consuelo Garcia"
+            "name": "Consuelo Garcia",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H36M",
-    "keywords": [
-        "based on novel"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0005866/",
-            "name": "Xaver Schwarzenberger"
+            "name": "Xaver Schwarzenberger",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0091029/",
@@ -74,7 +112,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1986",
+    "original_title": "Der Fall Franza",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-30T09:28:16"
+    "update_at": "2026-12-14T12:56:06"
 }

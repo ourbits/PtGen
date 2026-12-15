@@ -6,74 +6,142 @@
     "year": "1932",
     "@type": "Movie",
     "genre": [
+        "Drama",
         "Western"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0444740/",
-            "name": "Tom Keene"
+            "name": "Tom Keene",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0040374/",
-            "name": "Roscoe Ates"
+            "name": "Roscoe Ates",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0299026/",
-            "name": "Betty Furness"
+            "name": "Betty Furness",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0556769/",
+            "name": "Jim Mason",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0588033/",
+            "name": "Carl Miller",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0906022/",
+            "name": "Max Wagner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0271503/",
+            "name": "Rockliffe Fellowes",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0184801/",
+            "name": "Jules Cowles",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0320681/",
+            "name": "Joseph W. Girard",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0672136/",
+            "name": "Jack Pennick",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZjRmOWFlNDYtYTdkOS00MDc1LTlhYTQtYzI0NjdjYTlmYmUwXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/7dMI2DZ2VBrPTfD7JYw9PQkYl4N.jpg",
     "details": {
+        "Stars": [
+            "Tom Keene",
+            "Roscoe Ates",
+            "Betty Furness"
+        ],
+        "Genres": [
+            "Drama",
+            "Western"
+        ],
+        "Writer": [
+            "Albert S. Le Vino",
+            "Frank Richardson Pierce"
+        ],
+        "Runtime": [
+            "55 min"
+        ],
+        "Director": [
+            "Casey Robinson"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "November 25, 1932 (United States)"
-        ],
-        "Also known as": [
-            "Renegados del Oeste"
+            "1932-11-25"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
             "RKO Radio Pictures"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": "The King of Western Stars!",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0494673/",
-            "name": "Albert S. Le Vino"
+            "name": "Albert S. Le Vino",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0682352/",
-            "name": "Frank Richardson Pierce"
+            "name": "Frank Richardson Pierce",
+            "@type": "Person"
         }
     ],
     "duration": "PT55M",
     "keywords": [
-        "lullaby",
-        "cowboy",
         "prison",
-        "ranch life"
+        "falsely accused",
+        "ranch",
+        "murder",
+        "shootout",
+        "cowboy",
+        "ex-con"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0732452/",
-            "name": "Casey Robinson"
+            "name": "Casey Robinson",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0023388/",
     "metascore": null,
-    "imdb_votes": 101,
+    "imdb_votes": 99,
     "popularity": 0,
-    "description": "Tom Bagby has gone to prison to learn of his father&apos;s killer. Returning, he looks for Curly Bogard who he thinks did it. Keeping his identity a secret, he gets a job on Curly&apos;s ranch. Just as he gets evidence out of Curly&apos;s safe, ...",
-    "imdb_rating": "5.5/10 from 101 users",
-    "release_date": [],
-    "contentRating": "Passed",
+    "description": "A cowboy goes undercover to catch the cattle thieves who killed his father.",
+    "imdb_rating": "5.4/10 from 99 users",
+    "release_date": [
+        {
+            "date": "1932-11-25",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1932-11-25",
-    "imdb_rating_average": 5.5,
-    "update_at": "2025-04-15T04:00:44"
+    "original_title": "Renegades of the West",
+    "imdb_rating_average": 5.4,
+    "update_at": "2026-12-14T08:28:08"
 }

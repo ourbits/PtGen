@@ -5,72 +5,131 @@
     "site": "imdb",
     "year": "2001",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Drama",
+        "Comedy"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0541804/",
-            "name": "Marko Mandic"
+            "name": "Marko Mandić",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1008202/",
-            "name": "Katarina Stegnar"
+            "name": "Katarina Stegnar",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0061339/",
-            "name": "Milos Battelino"
+            "name": "Milos Battelino",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0067518/",
+            "name": "Ljerka Belak",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1006569/",
+            "name": "Primoz Bezjak",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1006620/",
+            "name": "Silvester Bozic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1008996/",
+            "name": "David Ceh",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5395227/",
+            "name": "Simon Dobravets",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0256177/",
+            "name": "Bojan Emersic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0387177/",
+            "name": "Marjan Hlastec",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BN2ZiMDQzYjQtOTcxMS00Y2VhLWJkNWEtODFiMzk0MmZhODVhXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/jsY3gi02fQflfR0LDJG5q8czflj.jpg",
     "details": {
+        "Stars": [
+            "Marko Mandić",
+            "Katarina Stegnar",
+            "Milos Battelino"
+        ],
+        "Genres": [
+            "Drama",
+            "Comedy"
+        ],
+        "Writer": [
+            "Miran Zupanic"
+        ],
+        "Runtime": [
+            "104 min"
+        ],
+        "Director": [
+            "Miran Zupanic"
+        ],
         "Language": [
             "Slovenian"
         ],
         "Release date": [
-            "March 30, 2001 (Slovenia)"
-        ],
-        "Also known as": [
-            "Lotry!"
+            "2001-03-30"
         ],
         "Country of origin": [
             "Slovenia"
         ],
-        "Filming locations": [
-            "Maribor, Slovenia"
-        ],
-        "Production company": [
-            "Ars Media"
+        "Production companies": [
+            "Arsmedia"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0958721/",
-            "name": "Miran Zupanic"
+            "name": "Miran Zupanic",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H44M",
     "keywords": [
-        "shower",
-        "taking a shower",
-        "male nudity",
-        "male rear nudity"
+        "gang leader"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0958721/",
-            "name": "Miran Zupanic"
+            "name": "Miran Zupanic",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0288440/",
     "metascore": null,
-    "imdb_votes": 120,
+    "imdb_votes": 123,
     "popularity": 0,
-    "description": "Kovac and Dara, whose childhoods start badly, meet in an orphanage and get attached to each other. After 10 years, when they are in their teens and share an immature view of the world, they accidentally meet again. Kovac is a gang...",
-    "imdb_rating": "6.3/10 from 120 users",
-    "release_date": [],
+    "description": "Kovač and Dara, whose childhoods start badly, meet in an orphanage and get attached to each other. After ten years, when they are in their teens, and both share an immature view of the world, they accidentally meet again. Kovač is a gang leader, Dara lives a lonely life in her own enchanted world. Kovač's gang starts getting involved in more and more serious deals. When the rascals find themselves caught between loyalty to different mob bosses and running from corrupted policeman, their juvenile illusions disappear. The way back is hardly possible. Will the rascals manage to run beyond, will Kovac and Dara be able to save their wasted youths and begin new lives?",
+    "imdb_rating": "6.4/10 from 123 users",
+    "release_date": [
+        {
+            "date": "2001-03-30",
+            "country": "Slovenia"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2001-03-30",
-    "imdb_rating_average": 6.3,
-    "update_at": "2026-02-09T22:00:43"
+    "original_title": "Barabe!",
+    "imdb_rating_average": 6.4,
+    "update_at": "2026-12-14T23:35:07"
 }

@@ -4,7 +4,7 @@
     "name": "Shadows Light",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Fantasy",
         "Horror",
@@ -13,59 +13,97 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2581401/",
-            "name": "Thomas J. Phillips"
+            "name": "Thomas J. Phillips",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2717314/",
-            "name": "Tucky Williams"
+            "name": "Tucky Williams",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1003030/",
-            "name": "Jessica Kline"
+            "name": "Jessica Kline",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3113246/",
+            "name": "John Schroering",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1555295/",
+            "name": "Cyndy Allen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3111058/",
+            "name": "Vince Bingham",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1766895/",
+            "name": "Billy W. Blackwell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3009889/",
+            "name": "Gregory W. Brock",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3111012/",
+            "name": "Mona Brown",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1769988/",
+            "name": "Nathan Day",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTQ0NjQzNzA0MF5BMl5BanBnXkFtZTgwMTg3MjA2MDE@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/fY4u8btw5x5fZLYb2DV40hiaVMF.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Thomas J. Phillips",
+            "Tucky Williams",
+            "Jessica Kline"
+        ],
+        "Genres": [
+            "Fantasy",
+            "Horror",
+            "Thriller"
+        ],
+        "Writer": [
+            "Stephen Zimmer"
+        ],
+        "Runtime": [
+            "96 min"
+        ],
+        "Director": [
+            "Stephen Zimmer"
         ],
         "Release date": [
-            "August 5, 2008 (United States)"
-        ],
-        "Official site": [
-            "Official MySpace - http://www.myspace.com/shadowslightmovie"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Lexington, Kentucky, USA"
-        ],
-        "Production companies": [
-            "Cineline Productions",
-            "Ever After Media"
+            "2008-08-05"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3114729/",
-            "name": "Stephen Zimmer"
+            "name": "Stephen Zimmer",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H36M",
-    "keywords": [
-        "genie",
-        "exorcism",
-        "spirituality",
-        "demon",
-        "succubus"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3114729/",
-            "name": "Stephen Zimmer"
+            "name": "Stephen Zimmer",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1281967/",
@@ -74,9 +112,15 @@
     "popularity": 0,
     "description": "After performing an intense exorcism, Father Abelard discovers a powerful demonic presence is taking over his peaceful hometown. With the help of unexpected allies, he risks everything to restore order.",
     "imdb_rating": "5.9/10 from 21 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "release_date": [
+        {
+            "date": "2008-08-05",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2008-08-05",
+    "original_title": "Shadows Light",
     "imdb_rating_average": 5.9,
-    "update_at": "2025-04-18T01:07:39"
+    "update_at": "2026-12-14T22:49:25"
 }

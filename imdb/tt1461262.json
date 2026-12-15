@@ -4,71 +4,81 @@
     "name": "Pitch This",
     "site": "imdb",
     "year": "2009",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
-        "Short",
-        "Comedy"
+        "Comedy",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1785350/",
-            "name": "Sherry Mattson"
+            "name": "Sherry Mattson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0810615/",
-            "name": "Jake Smollett"
+            "name": "Jake Smollett",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0810620/",
-            "name": "Jussie Smollett"
+            "name": "Jussie Smollett",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Sherry Mattson",
+            "Jake Smollett",
+            "Jussie Smollett"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Jake Smollett"
+        ],
+        "Runtime": [
+            "12 min"
+        ],
+        "Director": [
+            "Troy Warwell"
         ],
         "Release date": [
-            "April 25, 2009 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Los Angeles, California, USA"
-        ],
-        "Production companies": [
-            "Crystal Lyons",
-            "Wepoch Media"
+            "2009"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0810615/",
-            "name": "Jake Smollett"
+            "name": "Jake Smollett",
+            "@type": "Person"
         }
     ],
     "duration": "PT12M",
-    "keywords": [
-        "office"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2441464/",
-            "name": "Troy Warwell"
+            "name": "Troy Warwell",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1461262/",
     "metascore": null,
-    "imdb_votes": 32,
+    "imdb_votes": 31,
     "popularity": 0,
-    "description": "A zany wannabe filmmaker pitches his ridiculous movie idea to big time movie executives.",
-    "imdb_rating": "1.6/10 from 32 users",
+    "description": null,
+    "imdb_rating": "1.6/10 from 31 users",
     "release_date": [],
-    "contentRating": "Unrated",
-    "datePublished": "2009-04-25",
+    "contentRating": null,
+    "datePublished": "2009",
+    "original_title": "Pitch This",
     "imdb_rating_average": 1.6,
-    "update_at": "2025-08-09T00:39:14"
+    "update_at": "2026-12-15T00:56:06"
 }

@@ -3,7 +3,8 @@
     "sid": "tt0422174",
     "name": "Ensayos",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1978",
+    "@type": "Short",
     "genre": [
         "Drama",
         "Short"
@@ -11,57 +12,82 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0017822/",
-            "name": "Arturo Alegro"
+            "name": "Arturo Alegro",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0018415/",
-            "name": "Fiona Alexander"
+            "name": "Fiona Alexander",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0305493/",
-            "name": "Salvador Garcini"
+            "name": "Salvador Garcini",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0348739/",
+            "name": "Juan José Gurrola",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0406402/",
+            "name": "Jorge Ibargüengoitia",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
+        "Stars": [
+            "Arturo Alegro",
+            "Fiona Alexander",
+            "Salvador Garcini"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Runtime": [
+            "13 min"
+        ],
+        "Director": [
+            "María Antonieta Álvarez"
+        ],
         "Language": [
             "Spanish"
         ],
         "Release date": [
-            "1978 (Mexico)"
+            "1978"
         ],
         "Country of origin": [
             "Mexico"
-        ],
-        "Filming locations": [
-            "Mexico"
-        ],
-        "Production company": [
-            "Universidad Nacional Autónoma de México (UNAM)"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT13M",
     "keywords": [
-        ""
+        "woman director"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1071061/",
-            "name": "María Antonieta Álvarez"
+            "name": "María Antonieta Álvarez",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0422174/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": null,
+    "description": "A 1978 short film directed by María Antonieta Álvarez.",
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1978",
+    "original_title": "Ensayos",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-14T20:00:37"
+    "update_at": "2026-12-14T22:14:27"
 }
