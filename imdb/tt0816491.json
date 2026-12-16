@@ -4,72 +4,129 @@
     "name": "Ex Memoria",
     "site": "imdb",
     "year": "2006",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0450414/",
-            "name": "Sara Kestelman"
+            "name": "Sara Kestelman",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1461267/",
-            "name": "Natalie Press"
+            "name": "Natalie Press",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0083605/",
-            "name": "David Birkin"
+            "name": "David Birkin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0499456/",
+            "name": "Julie Legrand",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1019391/",
+            "name": "Greg Sheffield",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0925958/",
+            "name": "Sheila Whitfield",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0233215/",
+            "name": "Shaun Dooley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0256464/",
+            "name": "Heather Emmanuel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0681138/",
+            "name": "Kim Phuong",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0439507/",
+            "name": "Miriam Karlin",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNGEyNzUzZWQtN2VhZC00ZWFhLTk3Y2YtYTI3OWQwMTljNmU4XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/teOOnsaKPZ4gmRmrw04N8onHOc1.jpg",
     "details": {
-        "Languages": [
+        "Stars": [
+            "Sara Kestelman",
+            "Natalie Press",
+            "David Birkin"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Josh Appignanesi"
+        ],
+        "Runtime": [
+            "15 min"
+        ],
+        "Director": [
+            "Josh Appignanesi"
+        ],
+        "Language": [
             "English",
-            "Polish",
-            "German"
+            "German",
+            "Polish"
         ],
         "Release date": [
-            "August 26, 2006 (United States)"
-        ],
-        "Official site": [
-            "Official site - http://www.exmemoriafilm.co.uk/"
+            "2006-08-26"
         ],
         "Country of origin": [
             "United Kingdom"
-        ],
-        "Production company": [
-            "Missing in Action Films"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1893855/",
-            "name": "Josh Appignanesi"
+            "name": "Josh Appignanesi",
+            "@type": "Person"
         }
     ],
     "duration": "PT15M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1893855/",
-            "name": "Josh Appignanesi"
+            "name": "Josh Appignanesi",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0816491/",
     "metascore": null,
-    "imdb_votes": 28,
+    "imdb_votes": 29,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "7.5/10 from 28 users",
-    "release_date": [],
+    "description": "A film about memory, loss and survival; Eva Lipszyc is a survivor, but she is now locked away in the twilight world of Alzheimer's disease. We see the world from her point of view, at her eye level, and we see how a chance encounter with a caring young nurse breaks through the barrier",
+    "imdb_rating": "7.5/10 from 29 users",
+    "release_date": [
+        {
+            "date": "2006-08-26",
+            "country": "United Kingdom"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2006-08-26",
+    "original_title": "Ex Memoria",
     "imdb_rating_average": 7.5,
-    "update_at": "2025-08-25T15:26:27"
+    "update_at": "2026-12-15T15:00:15"
 }

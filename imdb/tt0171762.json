@@ -4,7 +4,7 @@
     "name": "Society Mugs",
     "site": "imdb",
     "year": "1946",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Comedy",
         "Short"
@@ -12,66 +12,128 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0397602/",
-            "name": "Shemp Howard"
+            "name": "Shemp Howard",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0448366/",
-            "name": "Tom Kennedy"
+            "name": "Tom Kennedy",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0570731/",
-            "name": "Christine McIntyre"
+            "name": "Christine McIntyre",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0104609/",
+            "name": "Rebel Randall",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0219783/",
+            "name": "Vernon Dent",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0070397/",
+            "name": "Helena Benda",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0205033/",
+            "name": "Lew Davis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0283170/",
+            "name": "Bess Flowers",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0689444/",
+            "name": "'Snub' Pollard",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0744841/",
+            "name": "Gene Roth",
+            "@type": "Person"
         }
     ],
-    "critic": 3,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzNjNzlkYjUtMjYyYS00ZjJhLWEyNDAtMDYxZjYyZTVlMWZhXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/scypfpfhVS7KyNZV0BcfPhAiqDW.jpg",
     "details": {
+        "Stars": [
+            "Shemp Howard",
+            "Tom Kennedy",
+            "Christine McIntyre"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Al Giebler",
+            "Elwood Ullman"
+        ],
+        "Runtime": [
+            "19 min"
+        ],
+        "Director": [
+            "Edward Bernds"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "September 19, 1946 (United States)"
-        ],
-        "Also known as": [
-            "Love at First Pests"
+            "1946-09-19"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
             "Columbia Pictures"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0317319/",
-            "name": "Al Giebler"
+            "name": "Al Giebler",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0880493/",
-            "name": "Elwood Ullman"
+            "name": "Elwood Ullman",
+            "@type": "Person"
         }
     ],
     "duration": "PT19M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0076618/",
-            "name": "Edward Bernds"
+            "name": "Edward Bernds",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0171762/",
     "metascore": null,
-    "imdb_votes": 59,
+    "imdb_votes": 64,
     "popularity": 0,
-    "description": "A Columbia All Star Comedy (production number 8431) in which Mrs. Allen&apos;s husband has left her in a lurch for a society party and she decides a call a date bureau for an escort. She calls the wrong number and gets Shemp Howard, th...",
-    "imdb_rating": "6.7/10 from 59 users",
-    "release_date": [],
-    "contentRating": "Approved",
+    "description": "Muriel Allen needs an escort to Alice Preston's dinner party, and her maid Petunia mistakenly places a telephone call to Acme Exterminators instead of Acme Escorts. It's Shemp and Tom to the rescue, and they're assumed to be cultured college seniors. Guest of honor Lord Wafflebottom follows the pest exterminators' lead in proper American party manners, turning the dinner party into an uncouth display. When mice are conveniently spotted, the boys go to work, disrupting the party and the entire mansion.",
+    "imdb_rating": "6.6/10 from 64 users",
+    "release_date": [
+        {
+            "date": "1946-09-19",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1946-09-19",
-    "imdb_rating_average": 6.7,
-    "update_at": "2025-05-09T19:01:26"
+    "original_title": "Society Mugs",
+    "imdb_rating_average": 6.6,
+    "update_at": "2026-12-15T03:42:24"
 }

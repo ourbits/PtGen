@@ -4,55 +4,99 @@
     "name": "Hot Mess",
     "site": "imdb",
     "year": "2013",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2391440/",
-            "name": "Annabelle Stephenson"
+            "name": "Annabelle Stephenson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4406733/",
-            "name": "Sabrina Aman"
+            "name": "Sabrina Aman",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3339705/",
-            "name": "Matthew Atkinson"
+            "name": "Matthew Atkinson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0098758/",
+            "name": "Mathew Botuchis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2104193/",
+            "name": "Shoshana Bush",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0255175/",
+            "name": "Chase Ellison",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3461801/",
+            "name": "Peter Gadiot",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1770452/",
+            "name": "Emily Happe",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3471005/",
+            "name": "Jeanine Mason",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1067251/",
+            "name": "Johnny Pacar",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Annabelle Stephenson",
+            "Sabrina Aman",
+            "Matthew Atkinson"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Lauren Iungerich"
+        ],
+        "Director": [
+            "Lauren Iungerich"
         ],
         "Release date": [
-            "July 1, 2013 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "MTV Networks"
+            "2013"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0411897/",
-            "name": "Lauren Iungerich"
+            "name": "Lauren Iungerich",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0411897/",
-            "name": "Lauren Iungerich"
+            "name": "Lauren Iungerich",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt2539760/",
@@ -63,7 +107,8 @@
     "imdb_rating": "6.6/10 from 16 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2013-07-01",
+    "datePublished": "2013",
+    "original_title": "Hot Mess",
     "imdb_rating_average": 6.6,
-    "update_at": "2025-08-29T23:28:07"
+    "update_at": "2026-12-15T06:00:36"
 }

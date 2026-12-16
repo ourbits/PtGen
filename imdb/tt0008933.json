@@ -3,7 +3,7 @@
     "sid": "tt0008933",
     "name": "Die Brüder Karamasoff",
     "site": "imdb",
-    "year": "1921",
+    "year": "1920",
     "@type": "Movie",
     "genre": [
         "Drama"
@@ -11,29 +11,78 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0466776/",
-            "name": "Fritz Kortner"
+            "name": "Fritz Kortner",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0324553/",
-            "name": "Bernhard Goetzke"
+            "name": "Bernhard Goetzke",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0417837/",
-            "name": "Emil Jannings"
+            "name": "Emil Jannings",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0858164/",
+            "name": "Hermann Thimig",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0470328/",
+            "name": "Werner Krauss",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0296194/",
+            "name": "Hugo Froelich",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0341784/",
+            "name": "Alina Gryficz-Mielewska",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0707765/",
+            "name": "Hanna Ralph",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0504811/",
+            "name": "Rudolf Lettinger",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1073943/",
+            "name": "Paul Kaufmann",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOGRkMmQzMGEtZDY1ZS00ZGQ5LWE4ZmUtNDc0NjY0MThjYmI2XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/pBolNFEX0ee1oiTlAujmfTAF4IN.jpg",
     "details": {
-        "Languages": [
-            "None",
-            "German"
+        "Stars": [
+            "Fritz Kortner",
+            "Bernhard Goetzke",
+            "Emil Jannings"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Fyodor Dostoevsky"
+        ],
+        "Runtime": [
+            "70 min"
+        ],
+        "Director": [
+            "Carl Froelich",
+            "Dmitriy Bukhovetskiy"
         ],
         "Release date": [
-            "July 20, 1921 (Germany)"
-        ],
-        "Also known as": [
-            "Braća Karamazovi"
+            "1920-09-20"
         ],
         "Country of origin": [
             "Germany"
@@ -44,36 +93,47 @@
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0234502/",
-            "name": "Fyodor Dostoevsky"
+            "name": "Fyodor Dostoevsky",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H10M",
-    "keywords": [
-        "based on novel",
-        "character name in title"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0296193/",
-            "name": "Carl Froelich"
+            "name": "Carl Froelich",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0118266/",
-            "name": "Dmitriy Bukhovetskiy"
+            "name": "Dmitriy Bukhovetskiy",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0008933/",
     "metascore": null,
-    "imdb_votes": 27,
+    "imdb_votes": 36,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "6.2/10 from 27 users",
-    "release_date": [],
+    "description": "An adaptation of Dostoevsky's novel.",
+    "imdb_rating": "6.1/10 from 36 users",
+    "release_date": [
+        {
+            "date": "1921-07-20",
+            "country": "Germany"
+        },
+        {
+            "date": "1920-09-20",
+            "country": "Sweden"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1921-07-20",
-    "imdb_rating_average": 6.2,
-    "update_at": "2025-09-10T01:14:12"
+    "datePublished": "1920-09-20",
+    "original_title": "Die Brüder Karamasoff",
+    "imdb_rating_average": 6.1,
+    "update_at": "2026-12-15T14:56:17"
 }

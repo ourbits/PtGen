@@ -5,45 +5,161 @@
     "site": "imdb",
     "year": "1955",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Crime"
+    ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0493508/",
+            "name": "Claude Laydu",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0076288/",
+            "name": "Joëlle Bernard",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0221787/",
+            "name": "Pierre Destailles",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0555718/",
+            "name": "Renaud Mary",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0146446/",
+            "name": "Daniel Cauchy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0077796/",
+            "name": "Liliane Bert",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0190595/",
+            "name": "Henri Crémieux",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0197592/",
+            "name": "Robert Dalban",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0581459/",
+            "name": "Arlette Merry",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0681566/",
+            "name": "Michel Piccoli",
+            "@type": "Person"
+        }
+    ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDNiNDhkMzgtNWQ2YS00OGQ5LThiZDMtYjc5ODg2Mjc4Y2NiXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/2vKRezruafZaxG6KQ8VZrCZkTXt.jpg",
     "details": {
+        "Stars": [
+            "Claude Laydu",
+            "Joëlle Bernard",
+            "Pierre Destailles"
+        ],
+        "Genres": [
+            "Crime"
+        ],
+        "Writer": [
+            "André Héléna",
+            "Jean Rossignol",
+            "Simone Sauvage"
+        ],
+        "Runtime": [
+            "83 min"
+        ],
+        "Director": [
+            "Maurice de Canonge"
+        ],
         "Language": [
             "French"
         ],
         "Release date": [
-            "January 4, 1955 (France)"
-        ],
-        "Also known as": [
-            "Ich wurde zum Verräter"
+            "1955-01-05"
         ],
         "Country of origin": [
             "France"
         ],
-        "Production company": [
+        "Production companies": [
             "Les Films Marceau"
         ]
     },
-    "reviews": 3,
-    "creators": [],
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0405723/",
+            "name": "André Héléna",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0744377/",
+            "name": "Jean Rossignol",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0767144/",
+            "name": "Simone Sauvage",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT1H23M",
     "keywords": [
-        "outcast",
-        "garage",
-        "police informer",
-        "young",
-        "world"
+        "femme fatale"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0134383/",
+            "name": "Maurice de Canonge",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0045914/",
     "metascore": null,
-    "imdb_votes": 39,
+    "imdb_votes": 45,
     "popularity": 0,
-    "description": "An outcast everywhere ,particularly in the normal world in which he used to live in , a naive young man tries to find some help in the underworld .",
-    "imdb_rating": "5.9/10 from 39 users",
-    "release_date": [],
+    "description": "Because he loved a trainer named Suzy too much, honest Pierre Menard wasted his life and died. Innocent, but implicated in the ransacking of a jewelry store, he receives a five-year residence ban, which he ignores, only to find himself reduced to joining Paulo's sinister gang. The police finally arrest him and force him to become an informer if he doesn't want to leave Paris. He accepts and signs his death warrant.",
+    "imdb_rating": "6.0/10 from 45 users",
+    "release_date": [
+        {
+            "date": "1955-01-21",
+            "country": "Belgium"
+        },
+        {
+            "date": "1956-09-07",
+            "country": "Germany"
+        },
+        {
+            "date": "1955-11-07",
+            "country": "Denmark"
+        },
+        {
+            "date": "1955-01-05",
+            "country": "France"
+        },
+        {
+            "date": "1956-07-06",
+            "country": "Netherlands"
+        },
+        {
+            "date": "1957-05-13",
+            "country": "Sweden"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1955-01-04",
-    "imdb_rating_average": 5.9,
-    "update_at": "2025-10-13T17:28:19"
+    "datePublished": "1955-01-05",
+    "original_title": "Interdit de séjour",
+    "imdb_rating_average": 6.0,
+    "update_at": "2026-12-15T18:28:26"
 }

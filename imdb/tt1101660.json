@@ -3,52 +3,103 @@
     "sid": "tt1101660",
     "name": "Postar",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1991",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0678415/",
-            "name": "Vanco Petrusevski"
+            "name": "Vanco Petrusevski",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1728609/",
-            "name": "Katerina Krsteva"
+            "name": "Katerina Krsteva",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0831238/",
-            "name": "Silvija Stojanovska"
+            "name": "Silvija Stojanovska",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1714612/",
+            "name": "Kiril Andonovski",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1300377/",
+            "name": "Gjorgji Kolozov",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1928389/",
+            "name": "Laze Manaskov",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0819068/",
+            "name": "Blagoja Spirkovski-Dzumerko",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1229797/",
+            "name": "Goce Todorovski",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1394985/",
+            "name": "Dimitar Spaseski",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1822600/",
+            "name": "Anastas Tanovski",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Macedonian"
+        "Stars": [
+            "Vanco Petrusevski",
+            "Katerina Krsteva",
+            "Silvija Stojanovska"
         ],
-        "Country of origin": [
-            "Yugoslavia"
+        "Genres": [
+            "Drama"
         ],
-        "Production company": [
-            "Televizija Skopje"
+        "Writer": [
+            "Bogdan Pop Djorcev"
+        ],
+        "Runtime": [
+            "56 min"
+        ],
+        "Director": [
+            "Bogdan Pop Djorcev"
+        ],
+        "Release date": [
+            "1991"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1847722/",
-            "name": "Bogdan Pop Djorcev"
+            "name": "Bogdan Pop Djorcev",
+            "@type": "Person"
         }
     ],
     "duration": "PT56M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1847722/",
-            "name": "Bogdan Pop Djorcev"
+            "name": "Bogdan Pop Djorcev",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1101660/",
@@ -59,7 +110,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1991",
+    "original_title": "Postar",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-11T09:39:15"
+    "update_at": "2026-12-15T20:42:09"
 }

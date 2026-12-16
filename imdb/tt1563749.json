@@ -4,55 +4,63 @@
     "name": "Prelude",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3401140/",
-            "name": "Danielle Renee Vivarttas"
+            "name": "Danielle Renee Vivarttas",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2604966/",
-            "name": "Brendyn Bell"
+            "name": "Brendyn Bell",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Danielle Renee Vivarttas",
+            "Brendyn Bell"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Cameron White"
+        ],
+        "Runtime": [
+            "9 min"
+        ],
+        "Director": [
+            "Cameron White"
         ],
         "Release date": [
-            "May 30, 2007 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Las Vegas, Nevada, USA"
-        ],
-        "Production company": [
-            "Stray Dog Productions"
+            "2007"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2756900/",
-            "name": "Cameron White"
+            "name": "Cameron White",
+            "@type": "Person"
         }
     ],
     "duration": "PT9M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2756900/",
-            "name": "Cameron White"
+            "name": "Cameron White",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1563749/",
@@ -63,7 +71,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2007-05-30",
+    "datePublished": "2007",
+    "original_title": "Prelude",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-01T22:13:17"
+    "update_at": "2026-12-16T01:42:19"
 }

@@ -4,59 +4,64 @@
     "name": "Roger Whittaker - et portræt",
     "site": "imdb",
     "year": "1989",
-    "@type": "Movie",
+    "@type": "TVSpecial",
     "genre": [
         "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0926455/",
-            "name": "Roger Whittaker"
+            "name": "Roger Whittaker",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1186706/",
-            "name": "Jørgen de Mylius"
+            "name": "Jørgen de Mylius",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Languages": [
-            "Danish",
-            "English"
+        "Stars": [
+            "Roger Whittaker",
+            "Jørgen de Mylius"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Writer": [
+            "Jørgen de Mylius"
+        ],
+        "Runtime": [
+            "45 min"
         ],
         "Release date": [
-            "December 19, 1989 (Denmark)"
-        ],
-        "Country of origin": [
-            "Denmark"
-        ],
-        "Production company": [
-            "Danmarks Radio (DR)"
+            "1989"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1186706/",
-            "name": "Jørgen de Mylius"
+            "name": "Jørgen de Mylius",
+            "@type": "Person"
         }
     ],
     "duration": "PT45M",
-    "keywords": [
-        "tv special",
-        "interview",
-        "portrait"
-    ],
+    "keywords": [],
+    "directors": [],
     "imdb_link": "https://www.imdb.com/title/tt0347890/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Jørgen de Mylius interviews &apos;Roger Whittaker&apos;.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1989-12-19",
+    "datePublished": "1989",
+    "original_title": "Roger Whittaker - et portræt",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-07T16:00:38"
+    "update_at": "2026-12-15T12:56:07"
 }

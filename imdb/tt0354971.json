@@ -4,7 +4,7 @@
     "name": "Traveler",
     "site": "imdb",
     "year": "2001",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Drama",
         "Short"
@@ -12,54 +12,96 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1327248/",
-            "name": "Marie Kalish"
+            "name": "Marie Kalish",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0759155/",
-            "name": "Daniel Saltzman"
+            "name": "Daniel Saltzman",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1205143/",
-            "name": "Jerry Shulman"
+            "name": "Jerry Shulman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1328590/",
+            "name": "Jerome Boddy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1328666/",
+            "name": "Stephen Gallo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1626038/",
+            "name": "Justine Haemmerlin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1640233/",
+            "name": "Andrew Kau",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1640258/",
+            "name": "Alex Mendell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1626157/",
+            "name": "Tess Monaghan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2114217/",
+            "name": "Rachel Star",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Marie Kalish",
+            "Daniel Saltzman",
+            "Jerry Shulman"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Marie Regan"
+        ],
+        "Runtime": [
+            "13 min"
+        ],
+        "Director": [
+            "Marie Regan"
         ],
         "Release date": [
-            "October 6, 2001 (United States)"
-        ],
-        "Official site": [
-            "Film information - http://www.nidnoyproductions.com/"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Mahwah, New Jersey, USA"
+            "2001"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0963088/",
-            "name": "Marie Regan"
+            "name": "Marie Regan",
+            "@type": "Person"
         }
     ],
     "duration": "PT13M",
-    "keywords": [
-        "aging",
-        "intergenerational friendship",
-        "student film",
-        "road movie"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0963088/",
-            "name": "Marie Regan"
+            "name": "Marie Regan",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0354971/",
@@ -67,10 +109,11 @@
     "imdb_votes": 17,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "5/10 from 17 users",
+    "imdb_rating": "5.0/10 from 17 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2001-10-06",
-    "imdb_rating_average": 5,
-    "update_at": "2025-07-28T21:56:53"
+    "datePublished": "2001",
+    "original_title": "Traveler",
+    "imdb_rating_average": 5.0,
+    "update_at": "2026-12-15T11:49:32"
 }
