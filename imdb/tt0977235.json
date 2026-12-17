@@ -4,63 +4,79 @@
     "name": "Sherlock Holmes spricht deutsch. Ein Interview mit Walter Niklaus",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0631769/",
-            "name": "Walter Niklaus"
+            "name": "Walter Niklaus",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Walter Niklaus"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Writer": [
+            "Markus Jüngling",
+            "Michael Ross",
+            "Uwe Sommerlad"
+        ],
+        "Runtime": [
+            "50 min"
+        ],
+        "Director": [
+            "Markus Jüngling",
+            "Michael Ross",
+            "Uwe Sommerlad"
         ],
         "Release date": [
-            "April 27, 2007 (Germany)"
-        ],
-        "Country of origin": [
-            "Germany"
-        ],
-        "Production company": [
-            "Koch Media"
+            "2007"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2567709/",
-            "name": "Markus Jüngling"
+            "name": "Markus Jüngling",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2574011/",
-            "name": "Michael Ross"
+            "name": "Michael Ross",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0814039/",
-            "name": "Uwe Sommerlad"
+            "name": "Uwe Sommerlad",
+            "@type": "Person"
         }
     ],
     "duration": "PT50M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2567709/",
-            "name": "Markus Jüngling"
+            "name": "Markus Jüngling",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2574011/",
-            "name": "Michael Ross"
+            "name": "Michael Ross",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0814039/",
-            "name": "Uwe Sommerlad"
+            "name": "Uwe Sommerlad",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0977235/",
@@ -71,7 +87,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2007-04-27",
+    "datePublished": "2007",
+    "original_title": "Sherlock Holmes spricht deutsch. Ein Interview mit Walter Niklaus",
     "imdb_rating_average": 0,
-    "update_at": "2026-06-07T14:42:36"
+    "update_at": "2026-12-16T14:07:30"
 }

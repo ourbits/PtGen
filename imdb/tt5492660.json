@@ -4,73 +4,130 @@
     "name": "1992",
     "site": "imdb",
     "year": "2016",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Drama",
-        "Romance"
+        "Romance",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm5545341/",
-            "name": "Louis Duneton"
+            "name": "Louis Duneton",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2540153/",
-            "name": "Matthieu Dessertine"
+            "name": "Matthieu Dessertine",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0067169/",
-            "name": "Alain Beigel"
+            "name": "Alain Beigel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4500558/",
+            "name": "Thibault Le Guellec",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5847990/",
+            "name": "Michelangelo Passaniti",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3688361/",
+            "name": "Cécile de Moor",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0903735/",
+            "name": "Isabelle Vossart",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOTQ1OTgwZDEtNDhiZS00ZDNmLWI4YzUtMGE1NzM0M2IxZDdmXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/ywvnzsTMSygo1l90y86XJydUVKo.jpg",
     "details": {
+        "Stars": [
+            "Louis Duneton",
+            "Matthieu Dessertine",
+            "Alain Beigel"
+        ],
+        "Genres": [
+            "Drama",
+            "Romance",
+            "Short"
+        ],
+        "Writer": [
+            "Anthony Doncque"
+        ],
+        "Runtime": [
+            "25 min"
+        ],
+        "Director": [
+            "Anthony Doncque"
+        ],
         "Language": [
             "French"
         ],
         "Release date": [
-            "January 24, 2016 (France)"
+            "2016-01-24"
         ],
         "Country of origin": [
             "France"
         ],
         "Production companies": [
-            "10:15! Productions",
-            "Canal+"
+            "10:15! Productions"
         ]
     },
-    "reviews": 5,
+    "reviews": 0,
+    "tagline": "The secrets of photography.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1773719/",
-            "name": "Anthony Doncque"
+            "name": "Anthony Doncque",
+            "@type": "Person"
         }
     ],
     "duration": "PT25M",
     "keywords": [
-        "gay teenager",
-        "first time gay sex",
-        "father son relationship",
-        "coming of age",
-        "teenage boy"
+        "high school",
+        "france",
+        "assault",
+        "teacher",
+        "male homosexuality",
+        "in the closet",
+        "lgbt",
+        "lgbt teen",
+        "nostalgic",
+        "taboo sex",
+        "gay theme",
+        "short film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1773719/",
-            "name": "Anthony Doncque"
+            "name": "Anthony Doncque",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt5492660/",
     "metascore": null,
-    "imdb_votes": 686,
+    "imdb_votes": 743,
     "popularity": 0,
-    "description": "Martin is seventeen and spends all day recording everything with his Hi8 camera. One day Martin meets Dominique, who works as a watchman at his school.",
-    "imdb_rating": "6.9/10 from 686 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "description": "It's 1992. Martin is 17 and he films his daily life with his Hi8 camera. He films anything and everything—his room, the world around him... But never his father, the thought doesn't occur to him. One day he meets Dominique. He's 23 and works as a student monitor at Martin's high school.",
+    "imdb_rating": "6.9/10 from 743 users",
+    "release_date": [
+        {
+            "date": "2016-01-24",
+            "country": "France"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2016-01-24",
+    "original_title": "1992",
     "imdb_rating_average": 6.9,
-    "update_at": "2025-06-13T16:57:43"
+    "update_at": "2026-12-16T02:14:14"
 }

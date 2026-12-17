@@ -4,67 +4,100 @@
     "name": "Raffi in Concert with the Rise and Shine Band",
     "site": "imdb",
     "year": "1988",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
-        "Documentary",
         "Comedy",
+        "Documentary",
         "Family"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1070116/",
-            "name": "Raffi Cavoukian"
+            "name": "Raffi Cavoukian",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0671758/",
-            "name": "Dennis Pendrith"
+            "name": "Dennis Pendrith",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3352367/",
-            "name": "Nancy Walker"
+            "name": "Nancy Walker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1332458/",
+            "name": "Mitch Lewis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1333211/",
+            "name": "Bucky Berger",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTU3NzMxNDY1NF5BMl5BanBnXkFtZTcwMTQwODEyMQ@@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/c5VeEyZi4HuiCPIWnlmQ0KXTAWQ.jpg",
     "details": {
+        "Stars": [
+            "Raffi Cavoukian",
+            "Dennis Pendrith",
+            "Nancy Walker"
+        ],
+        "Genres": [
+            "Comedy",
+            "Documentary",
+            "Family"
+        ],
+        "Runtime": [
+            "52 min"
+        ],
+        "Director": [
+            "David Devine"
+        ],
+        "Language": [
+            "English"
+        ],
         "Release date": [
-            "January 1, 1988 (United States)"
-        ],
-        "Official site": [
-            "Raffi's Official Web Site - http://www.raffinews.com/"
-        ],
-        "Country of origin": [
-            "Canada"
-        ],
-        "Filming locations": [
-            "Markham Theatre for the Performing Arts, 171 Town Centre Boulevard, Markham, Ontario, Canada"
+            "1988-01-01"
         ],
         "Production companies": [
-            "Devine Videoworks Production",
-            "Troubadour Records"
+            "Troubadour Records, Ltd.",
+            "Devine Videoworks Corp.",
+            "MCA Music Video"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT52M",
     "keywords": [
-        "character name in title"
+        "concert film",
+        "kids music"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0007204/",
-            "name": "David Devine"
+            "name": "David Devine",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0355932/",
     "metascore": null,
-    "imdb_votes": 35,
+    "imdb_votes": 40,
     "popularity": 0,
-    "description": "A rousing, hand-clapping concert featuring Raffi at his warm-hearted best. Backed by four talented and high-spirited musicians, Raffi has laughs, quacks and quiet moments for every member of the family. Perfect for children ages 4...",
-    "imdb_rating": "9.1/10 from 35 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "description": "This first filmed concert by Raffi illustrates his immense charm. The soft-spoken singer leads his turquoise-clad, four-member band through 20 songs with a rapt audience of kids and parents singing along. Raffi's easy manner and fluid vocals create an atmosphere that is very welcoming to youngsters, easily going from cute songs (\"Apples and Bananas\") to popular songs (\"Day O\") to a Spanish number (\"De Colores\") without ever losing them. The video also captures another key element of Raffi's success--his gaze is always inviting. The songs (also available on CD) include Raffi favorites \"Everything Grows\" and \"Baby Beluga\" and lots of standards. A wonderful time for ages 2-10 and adults",
+    "imdb_rating": "9.3/10 from 40 users",
+    "release_date": [
+        {
+            "date": "1988-01-01",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "G",
     "datePublished": "1988-01-01",
-    "imdb_rating_average": 9.1,
-    "update_at": "2025-03-05T18:22:55"
+    "original_title": "Raffi in Concert with the Rise and Shine Band",
+    "imdb_rating_average": 9.3,
+    "update_at": "2026-12-16T02:28:38"
 }

@@ -8,14 +8,14 @@ If you want to use all archive for other purposes, We recommend you use `Downloa
 
 ## Update Status
 
-- Last update at: `2026-12-16 02:05:02` (CET, UTC+01:00)
+- Last update at: `2026-12-17 02:05:03` (CET, UTC+01:00)
 - Last data summary:
 
 | Source Site | Count |
 |:----:|----:|
-| douban | 520787 |
-| douban_celebrity | 492112 |
-| imdb | 417231 |
+| douban | 520985 |
+| douban_celebrity | 492201 |
+| imdb | 417388 |
 | bangumi | 8808 |
 | steam | 1419 |
 | indienova | 150 |

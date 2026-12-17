@@ -3,55 +3,70 @@
     "sid": "tt0934969",
     "name": "Tom Palecek",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1994",
+    "@type": "TVMovie",
     "genre": [
-        "Animation"
+        "Animation",
+        "Fantasy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0438038/",
-            "name": "Jan Kanyza"
+            "name": "Jan Kanyza",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Czech"
+        "Stars": [
+            "Jan Kanyza"
+        ],
+        "Genres": [
+            "Animation",
+            "Fantasy"
+        ],
+        "Writer": [
+            "Jan Balej",
+            "Matěj Forman",
+            "Ivan Kopecký"
+        ],
+        "Runtime": [
+            "56 min"
+        ],
+        "Director": [
+            "Jan Balej"
         ],
         "Release date": [
-            "1994 (Czech Republic)"
-        ],
-        "Country of origin": [
-            "Czech Republic"
-        ],
-        "Production company": [
-            "Hafan Film"
+            "1994"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1509886/",
-            "name": "Jan Balej"
+            "name": "Jan Balej",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0286361/",
-            "name": "Matej Forman"
+            "name": "Matěj Forman",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2504529/",
-            "name": "Ivan Kopecký"
+            "name": "Ivan Kopecký",
+            "@type": "Person"
         }
     ],
     "duration": "PT56M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1509886/",
-            "name": "Jan Balej"
+            "name": "Jan Balej",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0934969/",
@@ -62,7 +77,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1994",
+    "original_title": "Tom Palecek",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-21T02:49:36"
+    "update_at": "2026-12-16T23:42:29"
 }

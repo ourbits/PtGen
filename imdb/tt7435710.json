@@ -4,60 +4,78 @@
     "name": "Omelette",
     "site": "imdb",
     "year": "2013",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Animation",
-        "Short",
-        "Family"
+        "Family",
+        "Short"
     ],
+    "actors": [],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMDEyNDhhN2EtYTRmMS00ZWIwLTlkNDUtMGE1NzkwMjY1ZGVhXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/q67XiflOjb6rz5RKDhhF25NBKew.jpg",
     "details": {
+        "Genres": [
+            "Animation",
+            "Family",
+            "Short"
+        ],
+        "Writer": [
+            "Madeline Sharafian"
+        ],
+        "Runtime": [
+            "2 min"
+        ],
+        "Director": [
+            "Madeline Sharafian"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "May 1, 2013 (United States)"
-        ],
-        "Also known as": [
-            "Omelete"
-        ],
-        "Official site": [
-            "Official site - https://vimeo.com/maddiesharafian"
+            "2013-04-29"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
             "CalArts"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm6461347/",
-            "name": "Madeline Sharafian"
+            "name": "Madeline Sharafian",
+            "@type": "Person"
         }
     ],
     "duration": "PT2M",
     "keywords": [
-        "dog"
+        "short film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm6461347/",
-            "name": "Madeline Sharafian"
+            "name": "Madeline Sharafian",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt7435710/",
     "metascore": null,
-    "imdb_votes": 214,
+    "imdb_votes": 236,
     "popularity": 0,
-    "description": "The short features a little dog and an overworked owner who can barely cook himself an omelette.",
-    "imdb_rating": "7.4/10 from 214 users",
-    "release_date": [],
+    "description": "California Institute of the Arts student Madeline Sharafian created 'Omelette', an animated short film that centers on making food for someone you love. The short features a little dog and an overworked owner who can barely cook himself an omelette.",
+    "imdb_rating": "7.5/10 from 236 users",
+    "release_date": [
+        {
+            "date": "2013-04-29",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2013-05-01",
-    "imdb_rating_average": 7.4,
-    "update_at": "2025-10-08T07:26:06"
+    "datePublished": "2013-04-29",
+    "original_title": "Omelette",
+    "imdb_rating_average": 7.5,
+    "update_at": "2026-12-16T07:07:25"
 }

@@ -3,7 +3,8 @@
     "sid": "tt0075465",
     "name": "Échos de plateau",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1952",
+    "@type": "Short",
     "genre": [
         "Documentary",
         "Short"
@@ -11,50 +12,61 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0300064/",
-            "name": "Jean Gabin"
+            "name": "Jean Gabin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0004625/",
-            "name": "Daniel Gélin"
+            "name": "Daniel Gélin",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "French"
+        "Stars": [
+            "Jean Gabin",
+            "Daniel Gélin"
+        ],
+        "Genres": [
+            "Documentary",
+            "Short"
+        ],
+        "Director": [
+            "Igor Barrère",
+            "Hubert Knapp"
         ],
         "Release date": [
-            "1952 (France)"
-        ],
-        "Country of origin": [
-            "France"
+            "1952"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1278482/",
-            "name": "Igor Barrère"
+            "name": "Igor Barrère",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1159452/",
-            "name": "Hubert Knapp"
+            "name": "Hubert Knapp",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0075465/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Documentary on the set of _Minute de vérité, La (1952)_.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1952",
+    "original_title": "Échos de plateau",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-24T22:49:06"
+    "update_at": "2026-12-16T18:21:19"
 }

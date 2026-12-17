@@ -4,7 +4,7 @@
     "name": "Moby Dick",
     "site": "imdb",
     "year": "2011",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Adventure",
         "Drama"
@@ -12,63 +12,138 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000458/",
-            "name": "William Hurt"
+            "name": "William Hurt",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000160/",
-            "name": "Ethan Hawke"
+            "name": "Ethan Hawke",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1214435/",
-            "name": "Charlie Cox"
+            "name": "Charlie Cox",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0550371/",
+            "name": "Eddie Marsan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000096/",
+            "name": "Gillian Anderson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0101710/",
+            "name": "Billy Boyd",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0874232/",
+            "name": "Raoul Max Trujillo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2972550/",
+            "name": "Daniyah Ysrayl",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2766221/",
+            "name": "James Gilbert",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0501211/",
+            "name": "Matthew Lemche",
+            "@type": "Person"
         }
     ],
-    "critic": 8,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZWUyOTgyMzktMjhmNi00NThkLTkxMGEtMGU0ZDEzZWQxNjNlXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/wGnBI8o5Wbd7ZsXJb1emZtqeNtW.jpg",
     "details": {
+        "Stars": [
+            "William Hurt",
+            "Ethan Hawke",
+            "Charlie Cox"
+        ],
+        "Genres": [
+            "Adventure",
+            "Drama"
+        ],
+        "Writer": [
+            "Herman Melville",
+            "Nigel Williams"
+        ],
+        "Runtime": [
+            "92 min"
+        ],
+        "Director": [
+            "Mike Barker"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "August 1, 2011 (United States)"
-        ],
-        "Also known as": [
-            "Mobi Dik"
-        ],
-        "Official sites": [
-            "arabuloku.com - https://www.arabuloku.com/moby-dick-ozet-ve-karakterler.html",
-            "Official site (Germany) - http://www.tmg.de/tmg/index.php?StoryID=273&websiteLang=en"
+            "2011-05-08"
         ],
         "Country of origin": [
             "Germany"
         ],
-        "Filming locations": [
-            "Malta Film Studios, St. Rocco Street, Kalkara, Malta"
-        ],
         "Production companies": [
             "Gate Filmproduktion",
-            "Tele München Fernseh Produktionsgesellschaft (TMG)"
+            "Tele München"
         ]
     },
-    "reviews": 31,
-    "creators": [],
-    "duration": null,
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0578479/",
+            "name": "Herman Melville",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0931388/",
+            "name": "Nigel Williams",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT1H32M",
     "keywords": [
-        "sailing ship",
-        "aboriginal man",
-        "body covered in tattoos",
-        "man with a pierced earring",
-        "male nudity"
+        "sea",
+        "based on novel or book",
+        "obsession",
+        "mutiny",
+        "ship",
+        "whale",
+        "miniseries",
+        "tale",
+        "pirate",
+        "whaling ship",
+        "19th century",
+        "nautical",
+        "sperm whale"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0054954/",
+            "name": "Mike Barker",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1334573/",
     "metascore": null,
-    "imdb_votes": 2381,
-    "popularity": 4579,
-    "description": "The sole survivor of a lost whaling ship relates the tale of his captain&apos;s self-destructive obsession to hunt the white whale, Moby Dick.",
-    "imdb_rating": "6.2/10 from 2381 users",
+    "imdb_votes": 2602,
+    "popularity": 0,
+    "description": "The sole survivor of a lost whaling ship relates the tale of his captain's self-destructive obsession to hunt the white whale, Moby Dick.",
+    "imdb_rating": "6.2/10 from 2602 users",
     "release_date": [],
-    "contentRating": "PG",
-    "datePublished": "2011-08-01",
+    "contentRating": "TV-PG",
+    "datePublished": "2011-05-08",
+    "original_title": "Moby Dick",
     "imdb_rating_average": 6.2,
-    "update_at": "2025-04-19T05:30:13"
+    "update_at": "2026-12-16T18:35:16"
 }

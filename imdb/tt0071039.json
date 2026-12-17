@@ -4,7 +4,7 @@
     "name": "QB VII",
     "site": "imdb",
     "year": "1974",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Drama",
         "Mystery"
@@ -12,59 +12,134 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0001262/",
-            "name": "Ben Gazzara"
+            "name": "Ben Gazzara",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000164/",
-            "name": "Anthony Hopkins"
+            "name": "Anthony Hopkins",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001989/",
-            "name": "Leslie Caron"
+            "name": "Leslie Caron",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0641397/",
+            "name": "Dan O'Herlihy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0827137/",
+            "name": "Robert Stephens",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0703033/",
+            "name": "Anthony Quayle",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0642675/",
+            "name": "Milo O'Shea",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0846070/",
+            "name": "Kristoffer Tabori",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001665/",
+            "name": "Lee Remick",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0002103/",
+            "name": "Julian Glover",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTg3ODE3ODQ0NF5BMl5BanBnXkFtZTcwNDE3NzAzMQ@@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/Ar8eVMJ5arRf48wRCnAjJRm1PVS.jpg",
     "details": {
+        "Stars": [
+            "Ben Gazzara",
+            "Anthony Hopkins",
+            "Leslie Caron"
+        ],
+        "Genres": [
+            "Drama",
+            "Mystery"
+        ],
+        "Writer": [
+            "Edward Anhalt",
+            "Wilford Lloyd Baumes",
+            "Leon Uris"
+        ],
+        "Runtime": [
+            "390 min"
+        ],
+        "Director": [
+            "Tom Gries"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "April 29, 1974 (United States)"
-        ],
-        "Also known as": [
-            "Королевская скамья VII"
+            "1974-04-29"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Filming locations": [
-            "London, England, UK"
         ],
         "Production companies": [
             "Douglas S. Cramer Company",
             "Screen Gems"
         ]
     },
-    "reviews": 17,
-    "creators": [],
-    "duration": null,
+    "reviews": 0,
+    "tagline": "It's Never Too Late To Find Justice.",
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0030019/",
+            "name": "Edward Anhalt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0062308/",
+            "name": "Wilford Lloyd Baumes",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0881979/",
+            "name": "Leon Uris",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT6H30M",
     "keywords": [
-        "literature on screen",
-        "american literature on screen",
-        "20th century literature on screen",
+        "war crimes",
         "nazi",
-        "war crime"
+        "lawyer"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0340981/",
+            "name": "Tom Gries",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0071039/",
     "metascore": null,
-    "imdb_votes": 901,
+    "imdb_votes": 961,
     "popularity": 0,
-    "description": "A physician (Sir Anthony Hopkins) sues a novelist (Ben Gazzara) for publishing statements implicating the doctor in Nazi war crimes.",
-    "imdb_rating": "7.7/10 from 901 users",
+    "description": "A physician sues a novelist for publishing statements implicating the doctor in Nazi war crimes.",
+    "imdb_rating": "7.7/10 from 961 users",
     "release_date": [],
-    "contentRating": "TV-MA",
+    "contentRating": null,
     "datePublished": "1974-04-29",
+    "original_title": "QB VII",
     "imdb_rating_average": 7.7,
-    "update_at": "2026-06-04T09:00:32"
+    "update_at": "2026-12-16T15:28:07"
 }

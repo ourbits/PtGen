@@ -1,10 +1,15 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Lisa and Tshepo - A Love Story",
+            "country": "Germany"
+        }
+    ],
     "sid": "tt0082665",
     "name": "Lisa und Tshepo",
     "site": "imdb",
     "year": "1981",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Romance"
@@ -12,59 +17,107 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0071634/",
-            "name": "Brigitte Bennett"
+            "name": "Brigitte Bennett",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0323892/",
-            "name": "Mona Godeffroy"
+            "name": "Mona Godeffroy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm17944634/",
+            "name": "Andreas Guibeb",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0405556/",
-            "name": "Pia Hänggi"
+            "name": "Pia Hänggi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm17944633/",
+            "name": "William Leslie",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0531051/",
+            "name": "Dumisani Mabaso",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
+        "Stars": [
+            "Brigitte Bennett",
+            "Mona Godeffroy",
+            "Andreas Guibeb"
+        ],
+        "Genres": [
+            "Drama",
+            "Romance"
+        ],
+        "Writer": [
+            "Erika Runge"
+        ],
+        "Runtime": [
+            "88 min"
+        ],
+        "Director": [
+            "Erika Runge"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "July 1, 1981 (West Germany)"
+            "1981-07-01"
         ],
         "Country of origin": [
-            "West Germany"
+            "Germany"
         ],
-        "Production company": [
-            "Westdeutscher Rundfunk (WDR)"
+        "Production companies": [
+            "Channel 4 Television",
+            "WDR"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0750277/",
-            "name": "Erika Runge"
+            "name": "Erika Runge",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H28M",
-    "keywords": [
-        "f rated"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0750277/",
-            "name": "Erika Runge"
+            "name": "Erika Runge",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0082665/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": null,
+    "description": "A German secretary and a South African-born political campaigner form a relationship.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1981-07-01",
+            "country": "Germany"
+        },
+        {
+            "date": "1987-06-25",
+            "country": "United Kingdom"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1981-07-01",
+    "original_title": "Lisa und Tshepo",
     "imdb_rating_average": 0,
-    "update_at": "2026-05-14T00:35:16"
+    "update_at": "2026-12-16T21:56:19"
 }

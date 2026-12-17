@@ -5,55 +5,93 @@
     "site": "imdb",
     "year": "1940",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0628736/",
-            "name": "Cho-Fan Ng"
+            "name": "Cho-Fan Ng",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm6221834/",
-            "name": "Lam Cho-Cho"
+            "name": "Lam Cho-Cho",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0271792/",
-            "name": "Fung Fung"
+            "name": "Fung Fung",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1138888/",
+            "name": "Ying Cheung",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2358282/",
+            "name": "Leung Yu",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6211788/",
+            "name": "Wong Yan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2955766/",
+            "name": "Kwai-Hong Lau",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2100323/",
+            "name": "Yan-Fu Yip",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6125847/",
+            "name": "Pak Lei",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2103554/",
+            "name": "Sau-Nin Wong",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Cantonese"
+        "Stars": [
+            "Cho-Fan Ng",
+            "Lam Cho-Cho",
+            "Fung Fung"
+        ],
+        "Writer": [
+            "Mung Yim"
+        ],
+        "Director": [
+            "Mung Yim"
         ],
         "Release date": [
-            "May 10, 1940 (Hong Kong)"
-        ],
-        "Also known as": [
-            "The General"
-        ],
-        "Country of origin": [
-            "Hong Kong"
-        ],
-        "Production company": [
-            "Xinzhongguo Film Company"
+            "1940"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm6141003/",
-            "name": "Mung Yim"
+            "name": "Mung Yim",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        "historical"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm6141003/",
-            "name": "Mung Yim"
+            "name": "Mung Yim",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt3510362/",
@@ -64,7 +102,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1940-05-10",
+    "datePublished": "1940",
+    "original_title": "Yue Fei",
     "imdb_rating_average": 0,
-    "update_at": "2026-04-23T16:56:24"
+    "update_at": "2026-12-16T05:07:07"
 }

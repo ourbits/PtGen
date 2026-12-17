@@ -3,7 +3,8 @@
     "sid": "tt0275009",
     "name": "U2: LoveTown",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1989",
+    "@type": "TVMovie",
     "genre": [
         "Documentary",
         "Music"
@@ -11,60 +12,102 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0095104/",
-            "name": "Bono"
+            "name": "Bono",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0857253/",
-            "name": "The Edge"
+            "name": "The Edge",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0165651/",
-            "name": "Adam Clayton"
+            "name": "Adam Clayton",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0611979/",
+            "name": "Larry Mullen Jr.",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0454475/",
+            "name": "B.B. King",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0384030/",
+            "name": "Alannah Hill",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0786631/",
+            "name": "Charlie Sexton",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1277752/",
+            "name": "U2",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMmRiYjg5YzYtOWQ3Ni00OGM5LThmZDgtZGY3NGUxZDhhZTVmXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/hCdHD3eJHndCSNjgvUasOSv0iMF.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Bono",
+            "The Edge",
+            "Adam Clayton"
         ],
-        "Official site": [
-            "Official site - http://www.u2.com/"
+        "Genres": [
+            "Documentary",
+            "Music"
+        ],
+        "Runtime": [
+            "30 min"
+        ],
+        "Director": [
+            "Richard Lowenstein"
+        ],
+        "Release date": [
+            "1989-12-31"
         ],
         "Country of origin": [
             "Australia"
         ],
         "Production companies": [
-            "Ideal Communications Presentation",
+            "Ideal Communications Films",
             "Not Us Ltd.",
             "RML Production"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT30M",
-    "keywords": [
-        "u2",
-        "rockumentary",
-        "concert film",
-        "pop music",
-        "live"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0523154/",
-            "name": "Richard Lowenstein"
+            "name": "Richard Lowenstein",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0275009/",
     "metascore": null,
-    "imdb_votes": 66,
+    "imdb_votes": 68,
     "popularity": 0,
-    "description": "Documentary of U2&apos;s 1989 tour of Australia.",
-    "imdb_rating": "8/10 from 66 users",
-    "release_date": [],
-    "contentRating": "Unrated",
-    "datePublished": null,
-    "imdb_rating_average": 8,
-    "update_at": "2025-06-02T09:35:17"
+    "description": "Documentary of U2's 1989 tour of Australia.",
+    "imdb_rating": "8.1/10 from 68 users",
+    "release_date": [
+        {
+            "date": "1989-12-31",
+            "country": "United Kingdom"
+        }
+    ],
+    "contentRating": null,
+    "datePublished": "1989-12-31",
+    "original_title": "U2: LoveTown",
+    "imdb_rating_average": 8.1,
+    "update_at": "2026-12-16T16:07:45"
 }

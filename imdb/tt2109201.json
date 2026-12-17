@@ -5,55 +5,85 @@
     "site": "imdb",
     "year": "1989",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Comedy"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1329694/",
-            "name": "Ako"
+            "name": "Ako",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0361757/",
-            "name": "Yoshio Harada"
+            "name": "Yoshio Harada",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0410902/",
-            "name": "Renji Ishibashi"
+            "name": "Renji Ishibashi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1102749/",
+            "name": "Chika Matsui",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0559607/",
+            "name": "Kayo Matsuo",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/om51TcjoChQ47TD36JdtL1ITurQ.jpg",
     "details": {
+        "Stars": [
+            "Ako",
+            "Yoshio Harada",
+            "Renji Ishibashi"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Isao Okishima"
+        ],
+        "Runtime": [
+            "91 min"
+        ],
+        "Director": [
+            "Isao Okishima"
+        ],
         "Language": [
             "Japanese"
         ],
         "Release date": [
-            "September 30, 1989 (Japan)"
-        ],
-        "Also known as": [
-            "出張"
+            "1989-09-30"
         ],
         "Country of origin": [
             "Japan"
         ],
-        "Production company": [
+        "Production companies": [
             "Urban 21"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0645654/",
-            "name": "Isao Okishima"
+            "name": "Isao Okishima",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H31M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0645654/",
-            "name": "Isao Okishima"
+            "name": "Isao Okishima",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt2109201/",
@@ -62,9 +92,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1989-09-30",
+            "country": "Japan"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1989-09-30",
+    "original_title": "Shucchou",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-11T11:22:44"
+    "update_at": "2026-12-16T22:21:10"
 }
