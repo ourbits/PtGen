@@ -4,66 +4,92 @@
     "name": "Neon Skin",
     "site": "imdb",
     "year": "2009",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2676304/",
-            "name": "Luke Mullins"
+            "name": "Luke Mullins",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2089454/",
-            "name": "Martin Sharpe"
+            "name": "Martin Sharpe",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZGE1ODVmZTMtMjQxYS00ODg4LWEzNjEtNzYzNDFlZjFhYjY2XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/1gMMFncfGhh1RAN2AyC7MDmNFTs.jpg",
     "details": {
+        "Stars": [
+            "Luke Mullins",
+            "Martin Sharpe"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Grant Scicluna"
+        ],
+        "Runtime": [
+            "5 min"
+        ],
+        "Director": [
+            "Grant Scicluna"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "May 26, 2009 (Australia)"
+            "2009-05-26"
         ],
         "Country of origin": [
             "Australia"
         ],
-        "Filming locations": [
-            "Melbourne, Victoria, Australia"
-        ],
-        "Production company": [
+        "Production companies": [
             "Happening Films"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1583261/",
-            "name": "Grant Scicluna"
+            "name": "Grant Scicluna",
+            "@type": "Person"
         }
     ],
     "duration": "PT5M",
     "keywords": [
-        ""
+        "blind man",
+        "gay theme"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1583261/",
-            "name": "Grant Scicluna"
+            "name": "Grant Scicluna",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1419943/",
     "metascore": null,
-    "imdb_votes": 36,
+    "imdb_votes": 39,
     "popularity": 0,
-    "description": "Two young men - one sighted, one blind - see the world and their bodies in different ways. Unexpectedly, they find a connection beyond the visual in the collision of taste, touch and sound. The connection is sensual, and within it...",
-    "imdb_rating": "6.2/10 from 36 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "description": "Two young men - one sighted, one blind - see the world and their bodies in different ways. Unexpectedly, they find a connection beyond the visual in the collision of taste, touch and sound. The connection is sensual, and within it they each find something new.",
+    "imdb_rating": "6.2/10 from 39 users",
+    "release_date": [
+        {
+            "date": "2009-05-26",
+            "country": "Australia"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2009-05-26",
+    "original_title": "Neon Skin",
     "imdb_rating_average": 6.2,
-    "update_at": "2025-05-17T14:44:53"
+    "update_at": "2026-12-17T08:49:20"
 }

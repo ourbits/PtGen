@@ -5,52 +5,96 @@
     "site": "imdb",
     "year": "2001",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0477093/",
-            "name": "Chun Yang"
+            "name": "Chun Yang",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1213430/",
-            "name": "Mackey"
+            "name": "Mackey",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1214429/",
-            "name": "Leo Chow"
+            "name": "Leo Chow",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1152634/",
+            "name": "Cameron Foss",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1214181/",
+            "name": "Terry Trowser",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1213885/",
+            "name": "Robin Ruel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1213827/",
+            "name": "Cindy Rettener",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1039316/",
+            "name": "Natalie Au",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0151048/",
+            "name": "Adia Chan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5927641/",
+            "name": "Jin-Chi Hsiao",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTY5Njg3OTctOTA2NC00ZjJjLTg1MjYtYTRlODU0ODlmMzI4XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Cantonese"
+        "Stars": [
+            "Chun Yang",
+            "Mackey",
+            "Leo Chow"
+        ],
+        "Writer": [
+            "Adrian Kwan"
+        ],
+        "Runtime": [
+            "97 min"
+        ],
+        "Director": [
+            "Adrian Kwan"
         ],
         "Release date": [
-            "April 3, 2001 (Canada)"
-        ],
-        "Also known as": [
-            "Life Is a Miracle"
-        ],
-        "Country of origin": [
-            "Hong Kong"
+            "2001"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0265303/",
-            "name": "Adrian Kwan"
+            "name": "Adrian Kwan",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H37M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0265303/",
-            "name": "Adrian Kwan"
+            "name": "Adrian Kwan",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0324113/",
@@ -58,10 +102,11 @@
     "imdb_votes": 28,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "7/10 from 28 users",
+    "imdb_rating": "7.0/10 from 28 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2001-04-03",
-    "imdb_rating_average": 7,
-    "update_at": "2026-02-28T19:07:37"
+    "datePublished": "2001",
+    "original_title": "Sung ming yun oi dung ting",
+    "imdb_rating_average": 7.0,
+    "update_at": "2026-12-17T19:49:06"
 }

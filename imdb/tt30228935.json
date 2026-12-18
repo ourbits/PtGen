@@ -4,7 +4,7 @@
     "name": "Winter",
     "site": "imdb",
     "year": "2023",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Animation",
         "Short"
@@ -12,64 +12,108 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm6232928/",
-            "name": "Nina Michnik"
+            "name": "Nina Michnik",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm16614834/",
-            "name": "Anna Pyrka"
+            "name": "Anna Pyrka",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5849568/",
-            "name": "Bartosz Bielenia"
+            "name": "Bartosz Bielenia",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0419206/",
+            "name": "Stanislaw Jaskulka",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0953843/",
+            "name": "Magdalena Zawadzka",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0944134/",
+            "name": "Wojciech Wysocki",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7817034/",
+            "name": "Mateusz Kmiecik",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm10128235/",
+            "name": "Marek Beylin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm16614831/",
+            "name": "Grzegorz Ryzynski",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm16614832/",
+            "name": "Tymon Jankowski",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZGVkNDE0MDMtYzJlMC00NmU5LWI3MDQtNGVjZWFlNTdmNWJhXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Polish"
+        "Stars": [
+            "Nina Michnik",
+            "Anna Pyrka",
+            "Bartosz Bielenia"
+        ],
+        "Genres": [
+            "Animation",
+            "Short"
+        ],
+        "Writer": [
+            "Tomek Popakul"
+        ],
+        "Runtime": [
+            "26 min"
+        ],
+        "Director": [
+            "Tomek Popakul"
         ],
         "Release date": [
-            "November 8, 2023 (Estonia)"
-        ],
-        "Also known as": [
-            "Zima"
-        ],
-        "Country of origin": [
-            "Poland"
-        ],
-        "Production companies": [
-            "Yellow Tapir Films",
-            "EC1 Lódz - Miasto Kultury",
-            "Polski Instytut Sztuki Filmowej"
+            "2023"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm4588730/",
-            "name": "Tomek Popakul"
+            "name": "Tomek Popakul",
+            "@type": "Person"
         }
     ],
     "duration": "PT26M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm4588730/",
-            "name": "Tomek Popakul"
+            "name": "Tomek Popakul",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt30228935/",
     "metascore": null,
-    "imdb_votes": 12,
+    "imdb_votes": 28,
     "popularity": 0,
-    "description": "A cat lover, Jesus coming down from the cross and carolers with pitchforks in their hands, all set in a snow-covered and ice-covered scenery. &quot;Winter&quot; is a psychedelic journey to a small fishing village where the behaviors, custom...",
-    "imdb_rating": "7/10 from 12 users",
+    "description": null,
+    "imdb_rating": "6.8/10 from 28 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2023-11-08",
-    "imdb_rating_average": 7,
-    "update_at": "2025-03-10T11:22:42"
+    "datePublished": "2023",
+    "original_title": "Winter",
+    "imdb_rating_average": 6.8,
+    "update_at": "2026-12-17T08:56:25"
 }

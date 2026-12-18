@@ -4,59 +4,108 @@
     "name": "Königin Christine",
     "site": "imdb",
     "year": "1970",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0577022/",
-            "name": "Kurt Meisel"
+            "name": "Kurt Meisel",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0251310/",
-            "name": "Kurt Ehrhardt"
+            "name": "Kurt Ehrhardt",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0469131/",
-            "name": "Volkert Kraeft"
+            "name": "Volkert Kraeft",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0279116/",
+            "name": "Sebastian Fischer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0834456/",
+            "name": "Karl Striebeck",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0476770/",
+            "name": "Elfriede Kuzmany",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0833080/",
+            "name": "Günter Strack",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0957157/",
+            "name": "Kurt Zips",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0783848/",
+            "name": "Willy Semmelrogge",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0705216/",
+            "name": "Kurt Rackelmann",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Kurt Meisel",
+            "Kurt Ehrhardt",
+            "Volkert Kraeft"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Ludwig Cremer",
+            "August Strindberg"
+        ],
+        "Runtime": [
+            "80 min"
+        ],
+        "Director": [
+            "Ludwig Cremer"
         ],
         "Release date": [
-            "May 10, 1970 (West Germany)"
-        ],
-        "Country of origin": [
-            "West Germany"
-        ],
-        "Production company": [
-            "Bayerischer Rundfunk (BR)"
+            "1970"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0187345/",
-            "name": "Ludwig Cremer"
+            "name": "Ludwig Cremer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0834529/",
-            "name": "August Strindberg"
+            "name": "August Strindberg",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H20M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0187345/",
-            "name": "Ludwig Cremer"
+            "name": "Ludwig Cremer",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1653890/",
@@ -67,7 +116,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1970-05-10",
+    "datePublished": "1970",
+    "original_title": "Königin Christine",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-19T04:15:45"
+    "update_at": "2026-12-17T10:00:42"
 }

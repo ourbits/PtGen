@@ -5,67 +5,132 @@
     "site": "imdb",
     "year": "2000",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Horror"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0156872/",
-            "name": "Edmond So"
+            "name": "Edmond So",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0950757/",
-            "name": "Wah Yuen"
+            "name": "Wah Yuen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4906685/",
-            "name": "Wai-San Ng"
+            "name": "Wai-San Ng",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1212669/",
+            "name": "Kit Yee Chung",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0793008/",
+            "name": "Shing Fui-On",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0492297/",
+            "name": "Bonnie Law",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0496997/",
+            "name": "Chih-Chung Li",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm9881948/",
+            "name": "Wai-Kuen Lok",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1214116/",
+            "name": "Helen Tam",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1214151/",
+            "name": "Kai-Man Tin",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BODRhZGI3NzktMmVlOS00YjQ4LWI0ZjQtNmU0MmUxMGIxOTA1XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
+        "Stars": [
+            "Edmond So",
+            "Wah Yuen",
+            "Wai-San Ng"
+        ],
+        "Genres": [
+            "Horror"
+        ],
+        "Writer": [
+            "Wing-Hung Tang",
+            "Edmond Yuen"
+        ],
+        "Runtime": [
+            "87 min"
+        ],
+        "Director": [
+            "Wing-Hung Tang"
+        ],
         "Language": [
             "Cantonese"
         ],
         "Release date": [
-            "November 30, 2000 (Hong Kong)"
-        ],
-        "Also known as": [
-            "Devil Shadow"
+            "2000-11-30"
         ],
         "Country of origin": [
-            "Hong Kong"
+            "Hong Kong SAR China"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0849347/",
-            "name": "Wing-Hung Tang"
+            "name": "Wing-Hung Tang",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0950714/",
-            "name": "Edmond Yuen"
+            "name": "Edmond Yuen",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H27M",
     "keywords": [
-        ""
+        "ghost"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0849347/",
-            "name": "Wing-Hung Tang"
+            "name": "Wing-Hung Tang",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0261648/",
     "metascore": null,
     "imdb_votes": 18,
     "popularity": 0,
-    "description": null,
+    "description": "A comic book artist uses supernatural means to avenge his mother's death.",
     "imdb_rating": "4.1/10 from 18 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2000-11-30",
+            "country": "Hong Kong SAR China"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2000-11-30",
+    "original_title": "Moh ying",
     "imdb_rating_average": 4.1,
-    "update_at": "2025-05-15T22:33:50"
+    "update_at": "2026-12-18T00:14:13"
 }

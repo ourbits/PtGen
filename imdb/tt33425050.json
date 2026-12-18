@@ -1,10 +1,10 @@
 {
     "aka": [],
     "sid": "tt33425050",
-    "name": "Trivia at St. Nick&apos;s",
+    "name": "Trivia at St. Nick's",
     "site": "imdb",
     "year": "2024",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Romance"
@@ -12,75 +12,143 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0839730/",
-            "name": "Tammin Sursok"
+            "name": "Tammin Sursok",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2301213/",
-            "name": "Brant Daugherty"
+            "name": "Brant Daugherty",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2620964/",
-            "name": "Kathleen Elizabeth Monteleone"
+            "name": "Kathleen Elizabeth Monteleone",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2646450/",
+            "name": "Ari Brand",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0445017/",
+            "name": "Elizabeth Keifer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0139486/",
+            "name": "Willie C. Carpenter",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5359238/",
+            "name": "Brian McCarthy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8062778/",
+            "name": "Denis Ooi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8184811/",
+            "name": "Ricardo Alzate",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm11242905/",
+            "name": "Bekah Zornosa",
+            "@type": "Person"
         }
     ],
-    "critic": 6,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzIzY2ZiNGEtMGE2OC00YjkzLThkZjctMWQxYWE4MWVjN2E3XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/sjqt5494TyxFOlF2ImdSY4KjXvs.jpg",
     "details": {
-        "Languages": [
-            "English",
-            "Hungarian"
+        "Stars": [
+            "Tammin Sursok",
+            "Brant Daugherty",
+            "Kathleen Elizabeth Monteleone"
+        ],
+        "Genres": [
+            "Comedy",
+            "Romance"
+        ],
+        "Writer": [
+            "Christine Garver",
+            "Stephanie Jackson"
+        ],
+        "Runtime": [
+            "84 min"
+        ],
+        "Director": [
+            "Marlo Hunter"
+        ],
+        "Language": [
+            "English"
         ],
         "Release date": [
-            "November 8, 2024 (United States)"
-        ],
-        "Official site": [
-            "Hallmark Channel - https://www.hallmarkchannel.com/trivia-at-st-nicks"
+            "2024-11-08"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Mystic, Connecticut, USA"
-        ],
         "Production companies": [
-            "Hallmark Media",
-            "Synthetic Cinema International"
+            "Synthetic Cinema International",
+            "Hallmark Media"
         ]
     },
-    "reviews": 16,
+    "reviews": 0,
+    "tagline": "Have yourself a Merry Quizmas",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3491395/",
-            "name": "Christine Garver"
+            "name": "Christine Garver",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3420487/",
-            "name": "Stephanie Jackson"
+            "name": "Stephanie Jackson",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H24M",
     "keywords": [
-        "holiday romance",
-        "college football coach",
-        "trivia contest",
-        "astronomy professor",
-        "pub trivia"
+        "christmas"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm9989844/",
-            "name": "Marlo Hunter"
+            "name": "Marlo Hunter",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt33425050/",
     "metascore": null,
-    "imdb_votes": 876,
+    "imdb_votes": 1190,
     "popularity": 0,
-    "description": "When students all flee an elite university in Vermont for winter break, the locals and faculty hunker down for their favorite time of year - the annual Christmas Bar Trivia Tournament. For Celeste (Sursok), a Type-A astronomy prof...",
-    "imdb_rating": "6/10 from 876 users",
-    "release_date": [],
+    "description": "When students leave an elite university for winter break, a tightly wound astronomy professor and a laid-back football coach are forced to team up for the local Christmas Bar Trivia Tournament. Initial clashes turn into mutual appreciation as the two discover that life's surprises might be more important than always knowing the right answer. As the competition heats up, friendships are tested and secrets surface, revealing how much more is at stake than just bragging rights.",
+    "imdb_rating": "6.0/10 from 1190 users",
+    "release_date": [
+        {
+            "date": "2026-10-16",
+            "country": "Belgium"
+        },
+        {
+            "date": "2024-11-08",
+            "country": "Canada"
+        },
+        {
+            "date": "2025-11-10",
+            "country": "France"
+        },
+        {
+            "date": "2024-11-08",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2024-11-08",
-    "imdb_rating_average": 6,
-    "update_at": "2025-02-11T11:44:22"
+    "original_title": "Trivia at St. Nick's",
+    "imdb_rating_average": 6.0,
+    "update_at": "2026-12-17T06:21:09"
 }

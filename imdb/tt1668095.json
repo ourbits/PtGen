@@ -3,53 +3,73 @@
     "sid": "tt1668095",
     "name": "Génération start-up",
     "site": "imdb",
-    "@type": "Movie",
-    "genre": null,
+    "year": "2002",
+    "@type": "TVMovie",
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0112811/",
-            "name": "Jean-Noël Brouté"
+            "name": "Jean-Noël Brouté",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0320481/",
-            "name": "Arnaud Giovaninetti"
+            "name": "Arnaud Giovaninetti",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0627245/",
-            "name": "Thierry Neuvic"
+            "name": "Thierry Neuvic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0803263/",
+            "name": "Olivier Sitruk",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0869850/",
+            "name": "Elisa Tovati",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjhjYzg3YjktZGJhZi00ZWNmLWJkMDktMjgzZDljMDAzZDMxXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "French"
+        "Stars": [
+            "Jean-Noël Brouté",
+            "Arnaud Giovaninetti",
+            "Thierry Neuvic"
+        ],
+        "Writer": [
+            "Franck Ollivier"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Arnaud Sélignac"
         ],
         "Release date": [
-            "2002 (France)"
-        ],
-        "Country of origin": [
-            "France"
-        ],
-        "Production company": [
-            "Elzévir Films"
+            "2002"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0647374/",
-            "name": "Franck Ollivier"
+            "name": "Franck Ollivier",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0845353/",
-            "name": "Arnaud Sélignac"
+            "name": "Arnaud Sélignac",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1668095/",
@@ -60,7 +80,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2002",
+    "original_title": "Génération start-up",
     "imdb_rating_average": 0,
-    "update_at": "2026-02-22T14:49:24"
+    "update_at": "2026-12-17T04:07:22"
 }

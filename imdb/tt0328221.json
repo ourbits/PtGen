@@ -5,59 +5,115 @@
     "site": "imdb",
     "year": "1960",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Drama",
+        "Romance"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0906723/",
-            "name": "Ayako Wakao"
+            "name": "Ayako Wakao",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0442733/",
-            "name": "Hiroshi Kawaguchi"
+            "name": "Hiroshi Kawaguchi",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0847291/",
-            "name": "Hideo Takamatsu"
+            "name": "Hideo Takamatsu",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm16393640/",
+            "name": "Kazuko Miyagawa",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0457526/",
+            "name": "Yoshirô Kitahara",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0441173/",
+            "name": "Akihiko Katayama",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0847691/",
+            "name": "Yūsuke Takita",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3663869/",
+            "name": "Keijirô Yamashita",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0875369/",
+            "name": "Masaya Tsukida",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0409963/",
+            "name": "Yosuke Irie",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/j3zWU1V8QJav9MmJNgHawlU6C5.jpg",
     "details": {
+        "Stars": [
+            "Ayako Wakao",
+            "Hiroshi Kawaguchi",
+            "Hideo Takamatsu"
+        ],
+        "Genres": [
+            "Drama",
+            "Romance"
+        ],
+        "Writer": [
+            "Kimiyuki Hasegawa",
+            "Yoshihiro Ishimatsu"
+        ],
+        "Director": [
+            "Tarō Yuge"
+        ],
         "Language": [
             "Japanese"
         ],
         "Release date": [
-            "March 8, 1960 (Japan)"
-        ],
-        "Also known as": [
-            "女は抵抗する"
+            "1960-03-08"
         ],
         "Country of origin": [
             "Japan"
         ],
-        "Production company": [
-            "Daiei Studios"
+        "Production companies": [
+            "Daiei Film"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0367932/",
-            "name": "Kimiyuki Hasegawa"
+            "name": "Kimiyuki Hasegawa",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0411107/",
-            "name": "Yoshihiro Ishimatsu"
+            "name": "Yoshihiro Ishimatsu",
+            "@type": "Person"
         }
     ],
-    "duration": null,
-    "keywords": [
-        ""
-    ],
+    "duration": "PT1H24M",
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0950771/",
-            "name": "Tarô Yuge"
+            "name": "Tarō Yuge",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0328221/",
@@ -66,9 +122,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1960-03-08",
+            "country": "Japan"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1960-03-08",
+    "original_title": "Onna wa teikô suru",
     "imdb_rating_average": 0,
-    "update_at": "2025-04-24T01:13:04"
+    "update_at": "2026-12-17T03:35:34"
 }

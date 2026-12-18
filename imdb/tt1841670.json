@@ -4,71 +4,129 @@
     "name": "Je suis un château de sable qui attend la mer",
     "site": "imdb",
     "year": "2012",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Drama",
-        "Family"
+        "Family",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3549945/",
-            "name": "Sylvie De Morais-Nogueira"
+            "name": "Sylvie De Morais-Nogueira",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3900449/",
-            "name": "Nico Racicot"
+            "name": "Nico Racicot",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0487424/",
-            "name": "Louise Laparé"
+            "name": "Louise Laparé",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0350202/",
+            "name": "Benoit Guerin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2674934/",
+            "name": "Chloé Bourgeois",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0332259/",
+            "name": "Benoît Gouin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4317824/",
+            "name": "Pascal Plante",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm17077110/",
+            "name": "Bertrand Paquette",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm17077112/",
+            "name": "Jean Lessard",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4437385/",
+            "name": "Laurence Turcotte-Fraser",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOTI2MThiMGItYTZlYS00YTQwLTk2YzQtNTU1ZGYxODMzNjdkXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/1G6wiN38sIAGhwwYiDpbw7Omssy.jpg",
     "details": {
+        "Stars": [
+            "Sylvie De Morais-Nogueira",
+            "Nico Racicot",
+            "Louise Laparé"
+        ],
+        "Genres": [
+            "Drama",
+            "Family",
+            "Short"
+        ],
+        "Writer": [
+            "Pascal Plante"
+        ],
+        "Runtime": [
+            "27 min"
+        ],
+        "Director": [
+            "Pascal Plante"
+        ],
         "Language": [
             "French"
         ],
         "Release date": [
-            "February 19, 2012 (Canada)"
-        ],
-        "Official site": [
-            "The link of the original movie - https://vimeo.com/37810568"
+            "2012-02-19"
         ],
         "Country of origin": [
             "Canada"
-        ],
-        "Filming locations": [
-            "Saint-Antoine-sur-Richelieu, Québec, Canada"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm4317824/",
-            "name": "Pascal Plante"
+            "name": "Pascal Plante",
+            "@type": "Person"
         }
     ],
     "duration": "PT27M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm4317824/",
-            "name": "Pascal Plante"
+            "name": "Pascal Plante",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1841670/",
     "metascore": null,
-    "imdb_votes": 0,
+    "imdb_votes": 5,
     "popularity": 0,
-    "description": "Julie, a woman in her mid-twenties, comes back to her village after completing her upper studies in the big city. The occupation of a prestigious new job is the reason behind her comeback. At first, Julie is pleased to see her fam...",
-    "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "description": "Julie, a woman in her mid-twenties, comes back to her village after completing her upper studies in the big city. The occupation of a prestigious new job is the reason behind her comeback. At first, Julie is pleased to see her family and her former friends, but a sense of contempt slowly emerges. She has now come to despise everything that she once loved, thus erasing her former self completely. Those hidden feelings will erupt the night of her twenty-fourth birthday...",
+    "imdb_rating": "5.0/10 from 5 users",
+    "release_date": [
+        {
+            "date": "2011-09-03",
+            "country": "Canada"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2012-02-19",
-    "imdb_rating_average": 0,
-    "update_at": "2025-07-05T21:36:44"
+    "original_title": "Je suis un château de sable qui attend la mer",
+    "imdb_rating_average": 5.0,
+    "update_at": "2026-12-17T09:35:24"
 }

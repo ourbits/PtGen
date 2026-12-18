@@ -1,7 +1,24 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Return of Django",
+            "country": "United States"
+        },
+        {
+            "title": "Il figlio di Django",
+            "country": "Italy"
+        },
+        {
+            "title": "Fahr zur Hölle, Django",
+            "country": "Germany"
+        },
+        {
+            "title": "Na Trilha da Vingança",
+            "country": "Brazil"
+        }
+    ],
     "sid": "tt0061664",
-    "name": "Il figlio di Django",
+    "name": "Return of Django",
     "site": "imdb",
     "year": "1967",
     "@type": "Movie",
@@ -12,78 +29,140 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0534972/",
-            "name": "Guy Madison"
+            "name": "Guy Madison",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0864081/",
-            "name": "Gabriele Tinti"
+            "name": "Gabriele Tinti",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0774343/",
-            "name": "Ingrid Schoeller"
+            "name": "Ingrid Schoeller",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0889708/",
+            "name": "Daniele Vargas",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0761033/",
+            "name": "Ignazio Spalla",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0779981/",
+            "name": "Andrea Scotti",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0582189/",
+            "name": "Roberto Messina",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0780091/",
+            "name": "Giovanni Ivan Scratuglia",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0672431/",
+            "name": "Cristina Penz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0161918/",
+            "name": "Luigi Ciavarro",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZjc5MzU3MTctNTQwYy00ZDUwLTgyMjctOTIyYzZlZTM0YTA4XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/nsITtT9z8LfndwhKdfAvFrT7ann.jpg",
     "details": {
-        "Languages": [
-            "English",
+        "Stars": [
+            "Guy Madison",
+            "Gabriele Tinti",
+            "Ingrid Schoeller"
+        ],
+        "Genres": [
+            "Drama",
+            "Western"
+        ],
+        "Writer": [
+            "Alessandro Ferraù",
+            "Tito Carpi",
+            "Osvaldo Civirani"
+        ],
+        "Runtime": [
+            "95 min"
+        ],
+        "Director": [
+            "Osvaldo Civirani"
+        ],
+        "Language": [
             "Italian"
         ],
         "Release date": [
-            "May 26, 1967 (Italy)"
-        ],
-        "Also known as": [
-            "Son of Django"
+            "1967-05-26"
         ],
         "Country of origin": [
             "Italy"
         ],
-        "Filming locations": [
-            "Cinecittà Studios, Cinecittà, Rome, Lazio, Italy"
-        ],
-        "Production company": [
+        "Production companies": [
             "Denwer Film"
         ]
     },
-    "reviews": 12,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0274245/",
-            "name": "Alessandro Ferraù"
+            "name": "Alessandro Ferraù",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0139536/",
-            "name": "Tito Carpi"
+            "name": "Tito Carpi",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0163034/",
-            "name": "Osvaldo Civirani"
+            "name": "Osvaldo Civirani",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H35M",
     "keywords": [
-        "italo western",
-        "euro western",
-        "django character",
-        "father",
-        "street shootout"
+        "spaghetti western"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0163034/",
-            "name": "Osvaldo Civirani"
+            "name": "Osvaldo Civirani",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0061664/",
     "metascore": null,
-    "imdb_votes": 202,
+    "imdb_votes": 214,
     "popularity": 0,
     "description": "The son of Django searches for the murderer of his father and is thereby involved in a war between two factions headed by former acquaintances of his famous parent.",
-    "imdb_rating": "4.9/10 from 202 users",
-    "release_date": [],
-    "contentRating": null,
+    "imdb_rating": "4.9/10 from 214 users",
+    "release_date": [
+        {
+            "date": "1967-05-26",
+            "country": "Italy"
+        },
+        {
+            "date": "1968-03-28",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
     "datePublished": "1967-05-26",
+    "original_title": "Il figlio di Django",
     "imdb_rating_average": 4.9,
-    "update_at": "2026-01-27T22:42:52"
+    "update_at": "2026-12-17T04:21:29"
 }

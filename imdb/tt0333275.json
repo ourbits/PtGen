@@ -4,7 +4,7 @@
     "name": "Cowboy Pluck",
     "site": "imdb",
     "year": "1929",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short",
         "Western"
@@ -12,48 +12,68 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0193618/",
-            "name": "Bob Curwood"
+            "name": "Bob Curwood",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0860430/",
-            "name": "Lotus Thompson"
+            "name": "Lotus Thompson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0163933/",
-            "name": "Frank Clark"
+            "name": "Frank Clark",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1254581/",
+            "name": "Ray Johnstone",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0647013/",
+            "name": "Ted Oliver",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "None"
+        "Stars": [
+            "Bob Curwood",
+            "Lotus Thompson",
+            "Frank Clark"
+        ],
+        "Genres": [
+            "Short",
+            "Western"
+        ],
+        "Writer": [
+            "Walter Fabian"
+        ],
+        "Director": [
+            "Walter Fabian"
         ],
         "Release date": [
-            "May 18, 1929 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Universal Pictures"
+            "1929"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0264591/",
-            "name": "Walter Fabian"
+            "name": "Walter Fabian",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0264591/",
-            "name": "Walter Fabian"
+            "name": "Walter Fabian",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0333275/",
@@ -64,7 +84,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1929-05-18",
+    "datePublished": "1929",
+    "original_title": "Cowboy Pluck",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-08T18:07:05"
+    "update_at": "2026-12-17T07:07:53"
 }

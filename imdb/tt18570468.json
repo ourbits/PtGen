@@ -6,65 +6,115 @@
     "year": "2022",
     "@type": "Movie",
     "genre": [
-        "Documentary",
-        "Comedy"
+        "Comedy",
+        "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm5064138/",
-            "name": "Shin Bong-sun"
+            "name": "Shin Bong-sun",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm10326632/",
-            "name": "Celeb Five"
+            "name": "Celeb Five",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5063969/",
-            "name": "Kim Shin-young"
+            "name": "Kim Shin-young",
+            "@type": "Person"
         }
     ],
-    "critic": 6,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNWY4MDM4ZTYtNDdhZC00YzA0LTlmMWYtNzc1Mzk1OGZlNzU2XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/rniaU8PpWnIzP1LpxUx5S5qphwS.jpg",
     "details": {
+        "Stars": [
+            "Shin Bong-sun",
+            "Celeb Five",
+            "Kim Shin-young"
+        ],
+        "Genres": [
+            "Comedy",
+            "Documentary"
+        ],
+        "Runtime": [
+            "55 min"
+        ],
+        "Director": [
+            "Min-Seok Go",
+            "Kim Joo-Hyung"
+        ],
         "Language": [
             "Korean"
         ],
         "Release date": [
-            "April 1, 2022 (United States)"
-        ],
-        "Also known as": [
-            "سيليب فايف: خلف الستارة"
+            "2022-04-01"
         ],
         "Country of origin": [
             "South Korea"
+        ],
+        "Production companies": [
+            "VIVO",
+            "Company Sang Sang"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT55M",
     "keywords": [
-        "mockumentary comedy",
+        "comedian",
         "mockumentary",
-        "group"
+        "girl group"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm12970375/",
-            "name": "Min-Seok Go"
+            "name": "Min-Seok Go",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm10991290/",
-            "name": "Kim Joo-Hyung"
+            "name": "Kim Joo-Hyung",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt18570468/",
     "metascore": null,
-    "imdb_votes": 42,
+    "imdb_votes": 44,
     "popularity": 0,
     "description": "Jokes and improv take center stage as comedian girl group Celeb Five brainstorms material for a comedy special in this behind-the-scenes mockumentary.",
-    "imdb_rating": "5.1/10 from 42 users",
-    "release_date": [],
+    "imdb_rating": "5.2/10 from 44 users",
+    "release_date": [
+        {
+            "date": "2022-04-01",
+            "country": "Brazil"
+        },
+        {
+            "date": "2022-04-01",
+            "country": "France"
+        },
+        {
+            "date": "2022-04-01",
+            "country": "United Kingdom"
+        },
+        {
+            "date": "2022-04-01",
+            "country": "South Korea"
+        },
+        {
+            "date": "2022-04-01",
+            "country": "Singapore"
+        },
+        {
+            "date": "2022-04-01",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2022-04-01",
-    "imdb_rating_average": 5.1,
-    "update_at": "2025-08-11T05:49:25"
+    "original_title": "Celeb Five: Behind the Curtain",
+    "imdb_rating_average": 5.2,
+    "update_at": "2026-12-17T22:35:18"
 }

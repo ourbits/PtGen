@@ -4,7 +4,7 @@
     "name": "The Rebels",
     "site": "imdb",
     "year": "1979",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Drama",
         "History",
@@ -13,59 +13,135 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0002989/",
-            "name": "Andrew Stevens"
+            "name": "Andrew Stevens",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0002989/",
+            "name": "Andrew Stevens",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000467/",
-            "name": "Don Johnson"
+            "name": "Don Johnson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0565982/",
-            "name": "Doug McClure"
+            "name": "Doug McClure",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0098014/",
+            "name": "Tom Bosley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0200122/",
+            "name": "William Daniels",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0336335/",
+            "name": "Peter Graves",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0810342/",
+            "name": "William Smith",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0002016/",
+            "name": "William Conrad",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0828838/",
+            "name": "Warren Stevens",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjA1OTcxMjE2N15BMl5BanBnXkFtZTcwMzQ2NjAzMQ@@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/2F1XD6nhlYUiwAs8h1PKb2w5oFs.jpg",
     "details": {
+        "Stars": [
+            "Andrew Stevens",
+            "Andrew Stevens",
+            "Don Johnson"
+        ],
+        "Genres": [
+            "Drama",
+            "History",
+            "War"
+        ],
+        "Writer": [
+            "Robert A. Cinader",
+            "Stephen Downing",
+            "John Jakes"
+        ],
+        "Runtime": [
+            "240 min"
+        ],
+        "Director": [
+            "Russ Mayberry"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "May 13, 1979 (United States)"
-        ],
-        "Also known as": [
-            "The Kent Chronicles Part 2: The Rebels"
+            "1979-05-13"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Hope Valley, California, USA"
-        ],
         "Production companies": [
-            "Operation Prime Time (OPT)",
-            "Universal Television"
+            "Universal Television",
+            "Operation Prime Time (OPT)"
         ]
     },
-    "reviews": 5,
-    "creators": [],
-    "duration": null,
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0162395/",
+            "name": "Robert A. Cinader",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0047732/",
+            "name": "Stephen Downing",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0415887/",
+            "name": "John Jakes",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT4H",
     "keywords": [
-        "george washington character",
-        "john adams character",
-        "thomas jefferson character",
-        "tv mini series",
-        "18th century"
+        "miniseries",
+        "period drama",
+        "revolutionary war"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0562251/",
+            "name": "Russ Mayberry",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0079783/",
     "metascore": null,
-    "imdb_votes": 260,
+    "imdb_votes": 279,
     "popularity": 0,
-    "description": "Philip Kent takes part in the American Revolution and the newly formed Congress.",
-    "imdb_rating": "6.4/10 from 260 users",
+    "description": "After the Battle of Lexington kicks off the Revolutionary War, the Americans are rallying to fight the British. American soldier Philip Kent is set to fight in the Battle of Bunker Hill while his wife, Anne, is at home looking after their child. While Kent is engaged in combat alongside General George Washington, his friend Judson Fletcher becomes a member of the newly formed Second Continental Congress.",
+    "imdb_rating": "6.5/10 from 279 users",
     "release_date": [],
     "contentRating": null,
     "datePublished": "1979-05-13",
-    "imdb_rating_average": 6.4,
-    "update_at": "2025-08-30T06:39:14"
+    "original_title": "The Rebels",
+    "imdb_rating_average": 6.5,
+    "update_at": "2026-12-17T02:35:24"
 }

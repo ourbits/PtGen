@@ -4,7 +4,7 @@
     "name": "Eine mörderische Entscheidung",
     "site": "imdb",
     "year": "2013",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary",
         "Drama"
@@ -12,76 +12,128 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0104966/",
-            "name": "Matthias Brandt"
+            "name": "Matthias Brandt",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0586923/",
-            "name": "Axel Milberg"
+            "name": "Axel Milberg",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0122095/",
-            "name": "Vladimir Burlakov"
+            "name": "Vladimir Burlakov",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0872225/",
+            "name": "Ludwig Trepte",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3663396/",
+            "name": "Yung Ngo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0462706/",
+            "name": "Matthias Koeberlin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5865344/",
+            "name": "Rainer Arnold",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5500035/",
+            "name": "Hami Belal",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5865339/",
+            "name": "Yassine Benhamida",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5865335/",
+            "name": "Abdeslam Bouheimi",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNjdlNDkwZjMtNzBjZS00YmRhLTljZDItMTUyYjNmM2Q0NTAxXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/oDMRxmXVQch1ZmjMh2UWMVG5kPR.jpg",
     "details": {
-        "Languages": [
-            "Dari",
+        "Stars": [
+            "Matthias Brandt",
+            "Axel Milberg",
+            "Vladimir Burlakov"
+        ],
+        "Genres": [
+            "Documentary",
+            "Drama"
+        ],
+        "Writer": [
+            "Raymond Ley",
+            "Hannah Schröder"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Raymond Ley"
+        ],
+        "Language": [
             "German"
         ],
         "Release date": [
-            "August 30, 2013 (Germany)"
-        ],
-        "Also known as": [
-            "Egy gyilkos döntés"
+            "2013-08-28"
         ],
         "Country of origin": [
             "Germany"
         ],
-        "Filming locations": [
-            "Kunduz, Afghanistan"
-        ],
         "Production companies": [
-            "ARTE",
-            "CineCentrum Deutsche Gesellschaft für Film- und Fernsehproduktion mbH",
-            "Kasbah Films"
+            "ARD"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1642225/",
-            "name": "Raymond Ley"
+            "name": "Raymond Ley",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1773475/",
-            "name": "Hannah Schröder"
+            "name": "Hannah Schröder",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        "killed in an air raid",
-        "tanker",
-        "bombing",
-        "air attack",
-        "military officer"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1642225/",
-            "name": "Raymond Ley"
+            "name": "Raymond Ley",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt3110522/",
     "metascore": null,
     "imdb_votes": 109,
     "popularity": 0,
-    "description": "A dramatized reconstruction of events in restless Afgna province Kunduz, in 2009, and the ensuing trial of the German NATO contingent commander, colonel Klein. After the tragic loss of private Sergej Motz, son of a Russian Afganis...",
+    "description": "In April 2009, Colonel Klein takes up his post as commander in Kunduz. The first soldiers move into the camp quarters. Among them are five young men who have so far been denied any field experience. So far, they have only known the mission in Afghanistan as an exercise. Colonel Klein is therefore faced with a difficult task, which turns the management of the camp into a crucial test. At that very moment, the Taliban's spring offensive breaks out against the Germans. The first casualties and deaths cannot be avoided and two tanker trucks are hijacked by the attackers. The war has begun. Months later, the stolen trucks are recovered. Both vehicles are stuck on a sandbank in the river. Klein has to decide whether the discovery poses a danger to his camp.",
     "imdb_rating": "6.7/10 from 109 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2013-08-28",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2013-08-30",
+    "datePublished": "2013-08-28",
+    "original_title": "Eine mörderische Entscheidung",
     "imdb_rating_average": 6.7,
-    "update_at": "2025-02-24T09:56:20"
+    "update_at": "2026-12-17T12:07:13"
 }

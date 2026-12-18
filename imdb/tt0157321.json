@@ -4,7 +4,7 @@
     "name": "Applause",
     "site": "imdb",
     "year": "1973",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Musical"
@@ -12,83 +12,151 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000002/",
-            "name": "Lauren Bacall"
+            "name": "Lauren Bacall",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001306/",
-            "name": "Larry Hagman"
+            "name": "Larry Hagman",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0298323/",
-            "name": "Penny Fuller"
+            "name": "Penny Fuller",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0551163/",
+            "name": "Sarah Marshall",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0541610/",
+            "name": "Robert Mandan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0262823/",
+            "name": "Harvey Evans",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1696995/",
+            "name": "Rod McLennan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0100830/",
+            "name": "Debbie Bowen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0792384/",
+            "name": "Bob Sherman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0460864/",
+            "name": "David Knight",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTBlOTllYTItMDc2MS00MGNiLWFjZWItNjZkNDI4ZjhlY2Y1XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/pqiTczJPRRvom9aEp1XHvuH92H9.jpg",
     "details": {
+        "Stars": [
+            "Lauren Bacall",
+            "Larry Hagman",
+            "Penny Fuller"
+        ],
+        "Genres": [
+            "Comedy",
+            "Musical"
+        ],
+        "Writer": [
+            "Betty Comden",
+            "Adolph Green",
+            "Mary Orr"
+        ],
+        "Runtime": [
+            "100 min"
+        ],
+        "Director": [
+            "Ron Field",
+            "Bill Foster"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "March 15, 1973 (United States)"
+            "1973-03-15"
         ],
-        "Also known as": [
-            "Аплодисменты"
-        ],
-        "Filming locations": [
-            "Pinewood Studios, Iver Heath, Buckinghamshire, England, UK"
-        ],
-        "Countries of origin": [
-            "United States",
+        "Country of origin": [
             "United Kingdom"
         ],
         "Production companies": [
-            "Nederlander Television & Film Productions",
-            "Universal Television"
+            "Universal Pictures"
         ]
     },
-    "reviews": 10,
+    "reviews": 0,
+    "tagline": "In the spotlight, glory glitters, but the shadow of sacrifice remains.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0173679/",
-            "name": "Betty Comden"
+            "name": "Betty Comden",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0337582/",
-            "name": "Adolph Green"
+            "name": "Adolph Green",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0650581/",
-            "name": "Mary Orr"
+            "name": "Mary Orr",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H40M",
     "keywords": [
-        "aspiring actress",
-        "based on film",
-        "one word title",
-        "nipples visible through clothing",
-        "based on stage musical"
+        "diva",
+        "ambition",
+        "based on play or musical",
+        "broadway musical",
+        "ruthlessness",
+        "broadway star",
+        "back stabbing",
+        "acting",
+        "fading",
+        "driven"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0276033/",
-            "name": "Ron Field"
+            "name": "Ron Field",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0287695/",
-            "name": "Bill Foster"
+            "name": "Bill Foster",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0157321/",
     "metascore": null,
-    "imdb_votes": 205,
+    "imdb_votes": 211,
     "popularity": 0,
     "description": "An aspiring actress, whose sugar-coated appearance belies her ruthless drive, worms herself into the life of an aging star and schemes to replace her on the stage as the star of a new play.",
-    "imdb_rating": "6.7/10 from 205 users",
-    "release_date": [],
-    "contentRating": null,
+    "imdb_rating": "6.7/10 from 211 users",
+    "release_date": [
+        {
+            "date": "1973-03-15",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
     "datePublished": "1973-03-15",
+    "original_title": "Applause",
     "imdb_rating_average": 6.7,
-    "update_at": "2025-09-22T00:13:28"
+    "update_at": "2026-12-17T20:35:24"
 }

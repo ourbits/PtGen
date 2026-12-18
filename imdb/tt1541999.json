@@ -4,56 +4,69 @@
     "name": "Twenty Five Cents",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0050555/",
-            "name": "Elspeth Ballantyne"
+            "name": "Elspeth Ballantyne",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjlhZjViZTUtMzM0OS00N2Y3LTllOTctY2I1MjJmZjNlMTMzXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Elspeth Ballantyne"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Anthony Noack"
+        ],
+        "Runtime": [
+            "6 min"
+        ],
+        "Director": [
+            "Anthony Noack"
         ],
         "Release date": [
-            "June 8, 2007 (Australia)"
-        ],
-        "Country of origin": [
-            "Australia"
+            "2007"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2511352/",
-            "name": "Anthony Noack"
+            "name": "Anthony Noack",
+            "@type": "Person"
         }
     ],
     "duration": "PT6M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2511352/",
-            "name": "Anthony Noack"
+            "name": "Anthony Noack",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1541999/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "A woman attempts to tell her story to those she meets through her day, but in this busy world, she finds only deaf ears.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2007-06-08",
+    "datePublished": "2007",
+    "original_title": "Twenty Five Cents",
     "imdb_rating_average": 0,
-    "update_at": "2026-01-22T15:21:33"
+    "update_at": "2026-12-17T21:42:21"
 }

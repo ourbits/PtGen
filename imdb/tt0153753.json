@@ -4,34 +4,64 @@
     "name": "When Knights Were Bold",
     "site": "imdb",
     "year": "1941",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Animation",
         "Short"
     ],
+    "actors": [],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Genres": [
+            "Animation",
+            "Short"
+        ],
+        "Writer": [
+            "John Foster",
+            "Isadore Klein",
+            "Tom Morrison"
+        ],
+        "Runtime": [
+            "6 min"
+        ],
+        "Director": [
+            "Volney White"
         ],
         "Release date": [
-            "March 21, 1941 (United States)"
+            "1941-03-21"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Production company": [
-            "Terrytoons"
         ]
     },
-    "reviews": 3,
-    "creators": [],
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0287888/",
+            "name": "John Foster",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0458783/",
+            "name": "Isadore Klein",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0607334/",
+            "name": "Tom Morrison",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT6M",
-    "keywords": [
-        "robin hood",
-        "giant",
-        "suit of armor"
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0925564/",
+            "name": "Volney White",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0153753/",
     "metascore": null,
@@ -39,9 +69,15 @@
     "popularity": 0,
     "description": "A king locks up his daughter in a castle, forbidding her to see Robin Hood again, though he deftly defies the King and his men, and giant along the way.",
     "imdb_rating": "5.2/10 from 21 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1941-03-21",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1941-03-21",
+    "original_title": "When Knights Were Bold",
     "imdb_rating_average": 5.2,
-    "update_at": "2025-11-23T07:25:27"
+    "update_at": "2026-12-17T23:07:17"
 }

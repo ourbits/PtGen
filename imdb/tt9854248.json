@@ -4,32 +4,81 @@
     "name": "Stalker",
     "site": "imdb",
     "year": "2019",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
+    ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0569336/",
+            "name": "Sean McGinley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0564901/",
+            "name": "Martin McCann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0107261/",
+            "name": "Brid Brennan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7359071/",
+            "name": "Ewan Mitchell",
+            "@type": "Person"
+        }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOGJkOWJiMjgtOWRlNy00N2IxLTg5MzgtNzZlNTFjNDYxMjBhXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/4SLLpCynqdT1qq5YUiqNXnzRACl.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Sean McGinley",
+            "Martin McCann",
+            "Brid Brennan"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Chris Andrews"
+        ],
+        "Runtime": [
+            "20 min"
+        ],
+        "Director": [
+            "Chris Andrews"
         ],
         "Release date": [
-            "June 30, 2019 (United Kingdom)"
+            "2019-06-30"
         ],
         "Country of origin": [
             "United Kingdom"
         ],
-        "Production company": [
+        "Production companies": [
             "Parkville Pictures"
         ]
     },
     "reviews": 0,
-    "creators": [],
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm2660155/",
+            "name": "Chris Andrews",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT20M",
-    "keywords": [
-        ""
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm1643216/",
+            "name": "Chris Andrews",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt9854248/",
     "metascore": null,
@@ -37,9 +86,15 @@
     "popularity": 0,
     "description": "In the remote Scottish Highlands an aging stalker sets his wits and grit against a poacher who is taking the heads of his best stags.",
     "imdb_rating": "4.4/10 from 29 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2019-06-30",
+            "country": "United Kingdom"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2019-06-30",
+    "original_title": "Stalker",
     "imdb_rating_average": 4.4,
-    "update_at": "2025-12-14T13:56:29"
+    "update_at": "2026-12-17T16:35:09"
 }

@@ -4,7 +4,7 @@
     "name": "A Man for All Seasons",
     "site": "imdb",
     "year": "1988",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Biography",
         "Drama"
@@ -12,71 +12,136 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000032/",
-            "name": "Charlton Heston"
+            "name": "Charlton Heston",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000603/",
-            "name": "Vanessa Redgrave"
+            "name": "Vanessa Redgrave",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000024/",
-            "name": "John Gielgud"
+            "name": "John Gielgud",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0426062/",
+            "name": "Richard Johnson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0455702/",
+            "name": "Roy Kinnear",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0926368/",
+            "name": "Benjamin Whitrow",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0858444/",
+            "name": "Adrienne Thomas",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0150192/",
+            "name": "Martin Chamberlain",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0399871/",
+            "name": "John Hudson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0352470/",
+            "name": "Jonathan Hackett",
+            "@type": "Person"
         }
     ],
-    "critic": 12,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTI0MTI3NTk1NV5BMl5BanBnXkFtZTcwNTcwNTMyMQ@@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/6TlEBiAA61YX4JuG6k3dOqEWbVP.jpg",
     "details": {
+        "Stars": [
+            "Charlton Heston",
+            "Vanessa Redgrave",
+            "John Gielgud"
+        ],
+        "Genres": [
+            "Biography",
+            "Drama"
+        ],
+        "Writer": [
+            "Robert Bolt"
+        ],
+        "Runtime": [
+            "150 min"
+        ],
+        "Director": [
+            "Charlton Heston"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "December 7, 1988 (United States)"
+            "1988-12-21"
         ],
-        "Also known as": [
-            "Un hombre de dos reinos"
-        ],
-        "Filming locations": [
-            "Dorney Court, Dorney, Buckinghamshire, England, UK"
-        ],
-        "Countries of origin": [
-            "United Kingdom",
-            "United States"
+        "Country of origin": [
+            "United States",
+            "United Kingdom"
         ],
         "Production companies": [
             "Agamemnon Films",
-            "British Lion Film Corporation"
+            "British Lion Films"
         ]
     },
-    "reviews": 18,
+    "reviews": 0,
+    "tagline": "integrity til death do us part",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0004122/",
-            "name": "Robert Bolt"
+            "name": "Robert Bolt",
+            "@type": "Person"
         }
     ],
     "duration": "PT2H30M",
     "keywords": [
-        "teleplay adapted by author",
-        "gielgud and v. redgrave",
-        "london england",
-        "england",
-        "male protagonist"
+        "based on play or musical",
+        "tudor",
+        "betrayal",
+        "faith tested",
+        "henry viii",
+        "integrity",
+        "16th century"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0000032/",
-            "name": "Charlton Heston"
+            "name": "Charlton Heston",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0095578/",
     "metascore": null,
-    "imdb_votes": 778,
+    "imdb_votes": 807,
     "popularity": 0,
-    "description": "King Henry VIII wants to divorce his wife, and seeks the approval of the aristocracy. Sir Thomas More is a man of principle and reason, and is thus placed in a difficult position: should he stand up for his principles, risking the...",
-    "imdb_rating": "7/10 from 778 users",
-    "release_date": [],
+    "description": "Story of Sir Thomas More, who refused to accept the spiritual leadership of Henry VIII, and faces death as he struggles to remain loyal to his integrity.",
+    "imdb_rating": "7.0/10 from 807 users",
+    "release_date": [
+        {
+            "date": "1993-03-01",
+            "country": "Czech Republic"
+        },
+        {
+            "date": "1988-12-21",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1988-12-07",
-    "imdb_rating_average": 7,
-    "update_at": "2025-07-19T01:15:02"
+    "datePublished": "1988-12-21",
+    "original_title": "A Man for All Seasons",
+    "imdb_rating_average": 7.0,
+    "update_at": "2026-12-17T15:42:33"
 }

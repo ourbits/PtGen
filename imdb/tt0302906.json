@@ -4,55 +4,115 @@
     "name": "Pauvre Eros",
     "site": "imdb",
     "year": "1983",
-    "@type": "Movie",
-    "genre": null,
+    "@type": "TVMovie",
+    "genre": [
+        "Comedy",
+        "Romance"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0081175/",
-            "name": "Jean-Luc Bideau"
+            "name": "Jean-Luc Bideau",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0850342/",
-            "name": "Monique Tarbès"
+            "name": "Monique Tarbès",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0767414/",
-            "name": "Dany Saval"
+            "name": "Dany Saval",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0892615/",
+            "name": "Louis Velle",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1090306/",
+            "name": "Natacha Krastena",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0524394/",
+            "name": "Micheline Luccioni",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0590071/",
+            "name": "Juliette Mills",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0529747/",
+            "name": "Josiane Lévêque",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0069705/",
+            "name": "Catherine Rich",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0539959/",
+            "name": "Odile Mallet",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/kA65tsHcHgNhkTwWKv6ASIS409g.jpg",
     "details": {
+        "Stars": [
+            "Jean-Luc Bideau",
+            "Monique Tarbès",
+            "Dany Saval"
+        ],
+        "Genres": [
+            "Comedy",
+            "Romance"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Georges Régnier"
+        ],
         "Language": [
             "French"
         ],
         "Release date": [
-            "November 10, 1983 (France)"
-        ],
-        "Country of origin": [
-            "France"
+            "1983-11-10"
         ]
     },
     "reviews": 0,
-    "duration": null,
-    "keywords": [
-        ""
-    ],
+    "tagline": "A man decides to use the classifieds to replace his mistress who left him.",
+    "creators": [],
+    "duration": "PT1H30M",
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0716689/",
-            "name": "Georges Régnier"
+            "name": "Georges Régnier",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0302906/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": null,
+    "description": "A man decides to use the classifieds to replace his mistress who left him.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1983-11-10",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1983-11-10",
+    "original_title": "Pauvre Eros",
     "imdb_rating_average": 0,
-    "update_at": "2025-04-02T10:26:19"
+    "update_at": "2026-12-17T09:35:24"
 }

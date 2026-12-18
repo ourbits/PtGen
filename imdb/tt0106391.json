@@ -11,66 +11,89 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0022784/",
-            "name": "Ewald Althans"
+            "name": "Ewald Althans",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm15336173/",
+            "name": "Michel Faci",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0959265/",
-            "name": "Ernst Zündel"
+            "name": "Ernst Zündel",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZmFlNzczNGMtMzNjOC00NGVhLWI4NzktZGI3YzM2MjY2YzVjXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/tsfghtTr9vpeLmPMyoniqblO7JO.jpg",
     "details": {
+        "Stars": [
+            "Ewald Althans",
+            "Michel Faci",
+            "Ernst Zündel"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Writer": [
+            "Winfried Bonengel"
+        ],
+        "Runtime": [
+            "83 min"
+        ],
+        "Director": [
+            "Winfried Bonengel"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "November 18, 1993 (Germany)"
-        ],
-        "Also known as": [
-            "Foglalkozása: neonáci"
+            "1993-09-18"
         ],
         "Country of origin": [
             "Germany"
         ],
-        "Filming locations": [
-            "Cottbus, Brandenburg, Germany"
-        ],
         "Production companies": [
-            "Hoffmann & Loeser Produktion",
-            "OSTFILM"
+            "Ostfilm",
+            "Hoffmann & Loeser Produktion"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0094280/",
-            "name": "Winfried Bonengel"
+            "name": "Winfried Bonengel",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H23M",
     "keywords": [
-        "holocaust denial",
-        "neo nazism",
-        "german neo nazi",
-        "german culture",
-        "right winger"
+        "neo-nazism"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0094280/",
-            "name": "Winfried Bonengel"
+            "name": "Winfried Bonengel",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0106391/",
     "metascore": null,
-    "imdb_votes": 55,
+    "imdb_votes": 61,
     "popularity": 0,
-    "description": "A highly controversial documentary portrays the young neo-Nazi Bela Ewald Althans, who uses the opportunity to preach his inhumane attitude in front of the camera.",
-    "imdb_rating": "7.1/10 from 55 users",
-    "release_date": [],
+    "description": "Seldom does a documentary film accomplish so much as Beruf Neonazi. Aside from the rather frightening look into the current world of holocaust denial and pro Hitler ideology, the contents of the film were used as evidence to secure a court conviction.",
+    "imdb_rating": "7.0/10 from 61 users",
+    "release_date": [
+        {
+            "date": "1993-09-18",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1993-11-18",
-    "imdb_rating_average": 7.1,
-    "update_at": "2026-04-14T16:42:28"
+    "datePublished": "1993-09-18",
+    "original_title": "Beruf Neonazi",
+    "imdb_rating_average": 7.0,
+    "update_at": "2026-12-18T00:21:25"
 }

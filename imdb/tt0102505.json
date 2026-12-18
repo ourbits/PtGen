@@ -4,51 +4,145 @@
     "name": "N.Y.P.D. Mounted",
     "site": "imdb",
     "year": "1991",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Action",
         "Comedy",
         "Crime"
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjA1MTgwOTk3NF5BMl5BanBnXkFtZTgwNTk2ODk1MDE@._V1_.jpg",
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0001240/",
+            "name": "Dennis Franz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0310248/",
+            "name": "Dan Gauthier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0002037/",
+            "name": "Cliff De Young",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0206259/",
+            "name": "Roxann Dawson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0592030/",
+            "name": "Evan Mirand",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0018752/",
+            "name": "Spike Alexander",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0684488/",
+            "name": "Mariangela Pino",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0598925/",
+            "name": "Karla Montana",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0923984/",
+            "name": "Dana Wheeler-Nicholson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0684667/",
+            "name": "Johnny Pinto",
+            "@type": "Person"
+        }
+    ],
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/3qrRmazpYYM6GNV5lPHaCTDz35H.jpg",
     "details": {
+        "Stars": [
+            "Dennis Franz",
+            "Dan Gauthier",
+            "Cliff De Young"
+        ],
+        "Genres": [
+            "Action",
+            "Comedy",
+            "Crime"
+        ],
+        "Writer": [
+            "Patrick Hasburgh",
+            "Alfonse Ruggiero Jr.",
+            "Roderick Taylor"
+        ],
+        "Runtime": [
+            "88 min"
+        ],
+        "Director": [
+            "Mark Tinker"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "August 3, 1991 (United States)"
-        ],
-        "Also known as": [
-            "N.Y. Mounted"
+            "1991-08-03"
         ],
         "Country of origin": [
             "United States"
         ],
         "Production companies": [
-            "Patrick Hasburgh Productions",
-            "Orion Television"
+            "Orion Television",
+            "Patrick Hasburgh Productions"
         ]
     },
-    "reviews": 1,
-    "creators": [],
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0367895/",
+            "name": "Patrick Hasburgh",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0749455/",
+            "name": "Alfonse Ruggiero Jr.",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0266023/",
+            "name": "Roderick Taylor",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT1H28M",
-    "keywords": [
-        "boots",
-        "police officer",
-        "police",
-        "montana",
-        "tiger"
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0863990/",
+            "name": "Mark Tinker",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0102505/",
     "metascore": null,
-    "imdb_votes": 143,
+    "imdb_votes": 147,
     "popularity": 0,
-    "description": "A New York City cop becomes partners with a rodeo cowboy from Montana on the city&apos;s Mounted Division.",
-    "imdb_rating": "5.1/10 from 143 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "description": "New York City cop becomes partners with a rodeo cowboy from Montana on the City's Mounted Police Department.",
+    "imdb_rating": "5.2/10 from 147 users",
+    "release_date": [
+        {
+            "date": "1991-08-03",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1991-08-03",
-    "imdb_rating_average": 5.1,
-    "update_at": "2026-05-27T18:42:45"
+    "original_title": "N.Y.P.D. Mounted",
+    "imdb_rating_average": 5.2,
+    "update_at": "2026-12-17T23:56:17"
 }
