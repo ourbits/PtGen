@@ -4,49 +4,86 @@
     "name": "Humoresk",
     "site": "imdb",
     "year": "1961",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Family"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0077819/",
-            "name": "René Bertal"
+            "name": "René Bertal",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1044859/",
-            "name": "Oscar Bonnevalle"
+            "name": "Oscar Bonnevalle",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0099639/",
-            "name": "Rudolf Boumans"
+            "name": "Rudolf Boumans",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2510243/",
+            "name": "Dina Chenot",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0171763/",
+            "name": "Joris Collet",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2510731/",
+            "name": "Hugo De Kempeneer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0210425/",
+            "name": "Bob De Moor",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0212066/",
+            "name": "Irma De Veirman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0219277/",
+            "name": "Herman Denkens",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2505213/",
+            "name": "Jo Lagrillière",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Dutch"
+        "Stars": [
+            "René Bertal",
+            "Oscar Bonnevalle",
+            "Rudolf Boumans"
+        ],
+        "Genres": [
+            "Family"
+        ],
+        "Runtime": [
+            "60 min"
         ],
         "Release date": [
-            "September 16, 1961 (Belgium)"
-        ],
-        "Country of origin": [
-            "Belgium"
-        ],
-        "Filming locations": [
-            "Uccle, Belgium"
-        ],
-        "Production company": [
-            "Belgische Radio en Televisie (BRT)"
+            "1961"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT1H",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
+    "directors": [],
     "imdb_link": "https://www.imdb.com/title/tt0300009/",
     "metascore": null,
     "imdb_votes": 0,
@@ -55,7 +92,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1961-09-16",
+    "datePublished": "1961",
+    "original_title": "Humoresk",
     "imdb_rating_average": 0,
-    "update_at": "2025-03-19T08:01:00"
+    "update_at": "2026-12-18T13:56:29"
 }

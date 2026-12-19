@@ -3,39 +3,62 @@
     "sid": "tt10776034",
     "name": "Marichjhapi",
     "site": "imdb",
+    "year": "2020",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Documentary"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1300009/",
-            "name": "Adil Hussain"
+            "name": "Adil Hussain",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/4L1jL9K3Kw0s8FjSkjekaRRpFTl.jpg",
     "details": {
+        "Stars": [
+            "Adil Hussain"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Writer": [
+            "Abhinandan Banerjee"
+        ],
+        "Director": [
+            "Bauddhayan Mukherji"
+        ],
+        "Language": [
+            "Bengali"
+        ],
+        "Release date": [
+            "2020-12-31"
+        ],
         "Country of origin": [
             "India"
         ],
-        "Production company": [
-            "Little Lamb Films"
+        "Production companies": [
+            "Little Lamb Films Pvt. Ltd."
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm6232355/",
-            "name": "Abhinandan Banerjee"
+            "name": "Abhinandan Banerjee",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        "police"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm5695557/",
-            "name": "Bauddhayan Mukherji"
+            "name": "Bauddhayan Mukherji",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt10776034/",
@@ -44,9 +67,15 @@
     "popularity": 0,
     "description": "In January 1979, refugees in the Sundarbans region of Bangladesh encounter police surrounding their island.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2020-12-31",
+            "country": "India"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2020-12-31",
+    "original_title": "Marichjhapi",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-26T11:07:30"
+    "update_at": "2026-12-18T21:56:18"
 }

@@ -5,51 +5,98 @@
     "site": "imdb",
     "year": "2004",
     "@type": "TVSeries",
-    "genre": null,
+    "genre": [
+        "Reality"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1235577/",
-            "name": "Jaime Andrews"
+            "name": "Jaime Andrews",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1493814/",
-            "name": "Katy Ostrander"
+            "name": "Katy Ostrander",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1524950/",
-            "name": "Dan Schachner"
+            "name": "Dan Schachner",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzYwNWMzNWItZTJiMS00NDNkLWJiMzAtMGM2Mjk4YTVhNDc3XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
+        "Stars": [
+            "Jaime Andrews",
+            "Katy Ostrander",
+            "Dan Schachner"
+        ],
+        "Genres": [
+            "Reality"
+        ],
+        "Writer": [
+            "Dave Hill",
+            "Matt Stein"
+        ],
+        "Director": [
+            "Miles Kahn",
+            "Jennifer Langheld"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "February 23, 2004 (United States)"
-        ],
-        "Official site": [
-            "Spike TV - http://www.spiketv.com/shows/dyn/index.jhtml?id=1"
+            "2004-02-24"
         ],
         "Country of origin": [
             "United States"
+        ],
+        "Production companies": [
+            "Reveille Productions"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm1661894/",
+            "name": "Dave Hill",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2429477/",
+            "name": "Matt Stein",
+            "@type": "Person"
+        }
+    ],
     "duration": null,
     "keywords": [
-        ""
+        "gate crashing"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0994332/",
+            "name": "Miles Kahn",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1664386/",
+            "name": "Jennifer Langheld",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0400994/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": null,
+    "description": "Six extroverts enter various private functions uninvited and perform outrageous stunts over a season to win the title of `Ultimate Party Crasher.'",
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
-    "contentRating": null,
-    "datePublished": "2004-02-23",
+    "contentRating": "NR",
+    "datePublished": "2004-02-24",
+    "original_title": "Crash Test",
     "imdb_rating_average": 0,
-    "update_at": "2026-05-25T12:07:36"
+    "update_at": "2026-12-18T12:28:31"
 }

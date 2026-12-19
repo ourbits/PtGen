@@ -4,7 +4,7 @@
     "name": "Voodoo Moon",
     "site": "imdb",
     "year": "2006",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Adventure",
         "Drama",
@@ -13,73 +13,124 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0531095/",
-            "name": "Eric Mabius"
+            "name": "Eric Mabius",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0004806/",
-            "name": "Charisma Carpenter"
+            "name": "Charisma Carpenter",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0949996/",
-            "name": "Rik Young"
+            "name": "Rik Young",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001062/",
+            "name": "Jeffrey Combs",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0374757/",
+            "name": "Jayne Heitmeyer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0908914/",
+            "name": "Dee Wallace",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0025309/",
+            "name": "John Amos",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1274545/",
+            "name": "Reynaldo Gallegos",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0370422/",
+            "name": "Kim Hawthorne",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0858710/",
+            "name": "David Jean Thomas",
+            "@type": "Person"
         }
     ],
-    "critic": 8,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTUwOTM0NTcyMV5BMl5BanBnXkFtZTgwNTI2MDAxMzE@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/nSuENl4W6IPBFM7BFqBS0QdHxLo.jpg",
     "details": {
+        "Stars": [
+            "Eric Mabius",
+            "Charisma Carpenter",
+            "Rik Young"
+        ],
+        "Genres": [
+            "Adventure",
+            "Drama",
+            "Family"
+        ],
+        "Writer": [
+            "Kevin VanHook"
+        ],
+        "Runtime": [
+            "89 min"
+        ],
+        "Director": [
+            "Kevin VanHook"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "June 4, 2006 (United States)"
-        ],
-        "Also known as": [
-            "Children of the Cornpone"
-        ],
-        "Official site": [
-            "Official site - http://www.voodoomoonthemovie.com/"
+            "2006-06-04"
         ],
         "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Castaic Lake, Castaic Lake State Recreation Area, California, USA"
+            "United States",
+            "Canada"
         ],
         "Production companies": [
-            "IDT Entertainment",
-            "Troublemaker Studios"
+            "IDT Entertainment"
         ]
     },
-    "reviews": 16,
+    "reviews": 0,
+    "tagline": "Evil is reborn by the light of the moon.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0889099/",
-            "name": "Kevin VanHook"
+            "name": "Kevin VanHook",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H29M",
-    "keywords": [
-        "supernatural power",
-        "psychotronic film",
-        "full female nudity",
-        "female nudity",
-        "female frontal nudity"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0889099/",
-            "name": "Kevin VanHook"
+            "name": "Kevin VanHook",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0462598/",
     "metascore": null,
-    "imdb_votes": 859,
+    "imdb_votes": 893,
     "popularity": 0,
-    "description": "A demonic being destroys an entire town, save a young boy and his sister. Twenty years later, the sister is an artist with psychic abilities and her brother has grown obsessed with tracking down the demon who took out his town. To...",
-    "imdb_rating": "4/10 from 859 users",
-    "release_date": [],
-    "contentRating": "TV-14",
+    "description": "Voodoo Moon takes place in the mid-west United States, where a demonic figure murders the entire population of a small town, save for one young boy and his sister. Twenty years later, the boy has been consumed with trying to track the devil down and now he thinks he's found him. His sister is now an artist who has developed psychic abilities which enable her to sense disaster, visions she expresses in her art. The two siblings work together in fighting the devil, and also get the assistance of several people they have helped over the years",
+    "imdb_rating": "4.0/10 from 893 users",
+    "release_date": [
+        {
+            "date": "2006-06-04",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2006-06-04",
-    "imdb_rating_average": 4,
-    "update_at": "2025-08-07T22:52:19"
+    "original_title": "Voodoo Moon",
+    "imdb_rating_average": 4.0,
+    "update_at": "2026-12-18T10:35:16"
 }

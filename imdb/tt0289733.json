@@ -4,63 +4,114 @@
     "name": "Lurch",
     "site": "imdb",
     "year": "2001",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2857597/",
-            "name": "Enzo di Calopero"
+            "name": "Enzo di Calopero",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2857169/",
-            "name": "Olaf Follster"
+            "name": "Olaf Follster",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2857572/",
-            "name": "Nicolai Klemm"
+            "name": "Nicolai Klemm",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0462871/",
+            "name": "Chajim Koenigshofen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1071318/",
+            "name": "Andreas Köss",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2854924/",
+            "name": "Detlev Langer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2856750/",
+            "name": "Norman Oelker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0716795/",
+            "name": "Hans-Michael Rehberg",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2856617/",
+            "name": "Frank Stender",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZTUyYjA2Y2UtODY1ZS00NTQ5LWFjMWItY2IyNmE2M2RiMmQ4XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/hCg4bdUjUrFJKI3LiDGH7rNW04j.jpg",
     "details": {
+        "Stars": [
+            "Enzo di Calopero",
+            "Olaf Follster",
+            "Nicolai Klemm"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Boris Hars-Tschachotin"
+        ],
+        "Runtime": [
+            "20 min"
+        ],
+        "Director": [
+            "Boris Hars-Tschachotin"
+        ],
         "Release date": [
-            "August 5, 2001 (United States)"
-        ],
-        "Country of origin": [
-            "Germany"
-        ],
-        "Production company": [
-            "Liquid Blues Production"
+            "2001-08-05"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1014955/",
-            "name": "Boris Hars-Tschachotin"
+            "name": "Boris Hars-Tschachotin",
+            "@type": "Person"
         }
     ],
     "duration": "PT20M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1014955/",
-            "name": "Boris Hars-Tschachotin"
+            "name": "Boris Hars-Tschachotin",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0289733/",
     "metascore": null,
     "imdb_votes": 35,
     "popularity": 0,
-    "description": "A man starts a job in a Natural History Museum. His function is to refresh the alcohol in jars containing preserved species which disgusts him. The Museum&apos;s goal is to have every species of animal preserved. The ending is great.",
+    "description": "The tale of Kuno Nieff (Chajim Koeningshofen), who is responsible for making sure each of the animal specimen jars in the Berlin Natural History Museum is properly filled with alcoholic preservative.",
     "imdb_rating": "7.7/10 from 35 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2001-08-05",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2001-08-05",
+    "original_title": "Lurch",
     "imdb_rating_average": 7.7,
-    "update_at": "2026-01-30T03:28:34"
+    "update_at": "2026-12-18T05:28:13"
 }

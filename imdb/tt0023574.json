@@ -4,7 +4,7 @@
     "name": "That Rascal",
     "site": "imdb",
     "year": "1932",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Musical",
         "Short"
@@ -12,63 +12,110 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0057574/",
-            "name": "Harry Barris"
+            "name": "Harry Barris",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0274864/",
-            "name": "Audrey Ferris"
+            "name": "Audrey Ferris",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0391612/",
-            "name": "Harry Holman"
+            "name": "Harry Holman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0200099/",
+            "name": "Thelma Daniels",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0048417/",
+            "name": "Eddie Baker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0166624/",
+            "name": "Gordon Clifford",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0740011/",
+            "name": "Ronald R. Rondell",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNmZlMjA2NzEtMmY4Yi00YTdiLWE5ODQtOTAwM2M5OGRmMDQ5XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Harry Barris",
+            "Audrey Ferris",
+            "Harry Holman"
+        ],
+        "Genres": [
+            "Musical",
+            "Short"
+        ],
+        "Writer": [
+            "Frank Roland Conklin",
+            "Bobby Vernon"
+        ],
+        "Runtime": [
+            "21 min"
+        ],
+        "Director": [
+            "Al Christie"
         ],
         "Release date": [
-            "February 21, 1932 (United States)"
+            "1932-02-21"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
             "Christie Film Company"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0174688/",
-            "name": "Frank Roland Conklin"
+            "name": "Frank Roland Conklin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0894643/",
-            "name": "Bobby Vernon"
+            "name": "Bobby Vernon",
+            "@type": "Person"
         }
     ],
     "duration": "PT21M",
-    "keywords": [
-        "pretending to be a mannequin"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0160280/",
-            "name": "Al Christie"
+            "name": "Al Christie",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0023574/",
     "metascore": null,
     "imdb_votes": 13,
     "popularity": 0,
-    "description": "A crooner is engaged to a woman who believes her father enjoys listening to her sweetheart on the radio. She is mistaken.",
-    "imdb_rating": "5.7/10 from 13 users",
-    "release_date": [],
+    "description": "Harry Barris and Audrey Ferris want to get married, and her father, Harry Holman, likes Barris' piano playing. However, he hates it when Barris sings songs like \"I'll Be Glad When You're Dead, You Rascal, You\".",
+    "imdb_rating": "5.6/10 from 13 users",
+    "release_date": [
+        {
+            "date": "1932-02-21",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1932-02-21",
-    "imdb_rating_average": 5.7,
-    "update_at": "2025-06-01T18:07:05"
+    "original_title": "That Rascal",
+    "imdb_rating_average": 5.6,
+    "update_at": "2026-12-18T06:49:33"
 }

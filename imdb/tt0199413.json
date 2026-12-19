@@ -5,58 +5,93 @@
     "site": "imdb",
     "year": "1926",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0061682/",
-            "name": "Henri Baudin"
+            "name": "Henri Baudin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0099244/",
-            "name": "Régine Bouet"
+            "name": "Régine Bouet",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0521223/",
-            "name": "Denise Lorys"
+            "name": "Denise Lorys",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0617787/",
+            "name": "Mévisto",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0187579/",
+            "name": "Ady Cresso",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4135870/",
+            "name": "Suzanne Vidal",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4136127/",
+            "name": "Yvonne Lidgy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0816289/",
+            "name": "Charley Sov",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0551792/",
+            "name": "Jean-François Martial",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0729463/",
+            "name": "Enrique Rivero",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/xjvl6rie19jqvQJsdEYSg4Q3ypV.jpg",
     "details": {
-        "Languages": [
-            "None",
-            "French"
+        "Stars": [
+            "Henri Baudin",
+            "Régine Bouet",
+            "Denise Lorys"
+        ],
+        "Director": [
+            "Maurice Kéroul",
+            "Georges Monca"
+        ],
+        "Language": [
+            "No Language"
         ],
         "Release date": [
-            "December 17, 1926 (France)"
-        ],
-        "Also known as": [
-            "Vandraren"
-        ],
-        "Country of origin": [
-            "France"
-        ],
-        "Filming locations": [
-            "Hameau des Millonets, Vienne-en-Arthies, Val-d'Oise, France"
-        ],
-        "Production company": [
-            "Grandes Productions Cinématographiques"
+            "1926-12-17"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0477743/",
-            "name": "Maurice Kéroul"
+            "name": "Maurice Kéroul",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0597597/",
-            "name": "Georges Monca"
+            "name": "Georges Monca",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0199413/",
@@ -65,9 +100,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1926-12-17",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1926-12-17",
+    "original_title": "Le chemineau",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-03T04:00:31"
+    "update_at": "2026-12-18T23:07:21"
 }

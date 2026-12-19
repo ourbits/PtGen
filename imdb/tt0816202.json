@@ -4,74 +4,77 @@
     "name": "Interior Design",
     "site": "imdb",
     "year": "2005",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Comedy",
-        "Mystery"
+        "Mystery",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2300247/",
-            "name": "Tammy Brice"
+            "name": "Tammy Brice",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2296336/",
-            "name": "John Earl Robinson"
+            "name": "John Earl Robinson",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Tammy Brice",
+            "John Earl Robinson"
+        ],
+        "Genres": [
+            "Comedy",
+            "Mystery",
+            "Short"
+        ],
+        "Writer": [
+            "Pat Boddy"
+        ],
+        "Runtime": [
+            "5 min"
+        ],
+        "Director": [
+            "Nicolaas Bertelsen"
         ],
         "Release date": [
-            "October 21, 2005 (United States)"
-        ],
-        "Official site": [
-            "Official site - http://www.interiordesignmovie.com/"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Des Moines, Iowa, USA"
-        ],
-        "Production company": [
-            "CinemaWerks"
+            "2005"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2297160/",
-            "name": "Pat Boddy"
+            "name": "Pat Boddy",
+            "@type": "Person"
         }
     ],
     "duration": "PT5M",
-    "keywords": [
-        "rearrange",
-        "interior design",
-        "husband wife relationship",
-        "argument",
-        "murder"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1761193/",
-            "name": "Nicolaas Bertelsen"
+            "name": "Nicolaas Bertelsen",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0816202/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Lora, at odds with herself, rearranges her living room and her life.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
-    "contentRating": "Not Rated",
-    "datePublished": "2005-10-21",
+    "contentRating": null,
+    "datePublished": "2005",
+    "original_title": "Interior Design",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-13T19:28:30"
+    "update_at": "2026-12-18T14:35:39"
 }

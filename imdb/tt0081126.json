@@ -4,7 +4,7 @@
     "name": "Marilyn: The Untold Story",
     "site": "imdb",
     "year": "1980",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Biography",
         "Drama"
@@ -12,78 +12,146 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0382819/",
-            "name": "Catherine Hicks"
+            "name": "Catherine Hicks",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000865/",
-            "name": "Richard Basehart"
+            "name": "Richard Basehart",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0176586/",
-            "name": "Frank Converse"
+            "name": "Frank Converse",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0409869/",
+            "name": "John Ireland",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0511798/",
+            "name": "Viveca Lindfors",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0588553/",
+            "name": "Jason Miller",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0636065/",
+            "name": "Sheree North",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0311623/",
+            "name": "Kevin Geer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0325097/",
+            "name": "Tracey Gold",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0606317/",
+            "name": "Priscilla Morrill",
+            "@type": "Person"
         }
     ],
-    "critic": 4,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNGY0ZjhkYzMtNjU1MC00MTM1LTlkMDYtYjRjZjhhODg4MmNjXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/5xj02gHOTOVZ2OiqoyQVPPHTIix.jpg",
     "details": {
+        "Stars": [
+            "Catherine Hicks",
+            "Richard Basehart",
+            "Frank Converse"
+        ],
+        "Genres": [
+            "Biography",
+            "Drama"
+        ],
+        "Writer": [
+            "Norman Mailer",
+            "Dalene Young"
+        ],
+        "Runtime": [
+            "156 min"
+        ],
+        "Director": [
+            "Jack Arnold",
+            "John Flynn",
+            "Lawrence Schiller"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "September 28, 1980 (United States)"
-        ],
-        "Also known as": [
-            "Marlyn"
+            "1980-11-10"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
-            "Schiller Productions Inc."
+        "Production companies": [
+            "Lawrence Schiller Productions"
         ]
     },
-    "reviews": 6,
+    "reviews": 0,
+    "tagline": "Erotic. Sensitive. Sweet. Beautiful. Loving. Exasperating. Unfaithful. Selfish. Shameless...",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0537551/",
-            "name": "Norman Mailer"
+            "name": "Norman Mailer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0949430/",
-            "name": "Dalene Young"
+            "name": "Dalene Young",
+            "@type": "Person"
         }
     ],
     "duration": "PT2H36M",
     "keywords": [
-        "marilyn monroe character",
-        "grauman&apos;s chinese theatre los angeles",
-        "joe dimaggio character",
-        "arthur miller character",
-        "montgomery clift character"
+        "movie star"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0000791/",
-            "name": "Jack Arnold"
+            "name": "Jack Arnold",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0283500/",
-            "name": "John Flynn"
+            "name": "John Flynn",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0771659/",
-            "name": "Lawrence Schiller"
+            "name": "Lawrence Schiller",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0081126/",
     "metascore": null,
-    "imdb_votes": 285,
+    "imdb_votes": 301,
     "popularity": 0,
-    "description": "The story of the life and times of the legendary Hollywood blonde bombshell Marilyn Monroe, from her meteoric rise to stardom, to her marriages and untimely death.",
-    "imdb_rating": "6.5/10 from 285 users",
-    "release_date": [],
-    "contentRating": null,
-    "datePublished": "1980-09-28",
+    "description": "The story of the life and times of the legendary Hollywood blonde bombshell, Marilyn Monroe, from her meteoric rise to stardom to her marriages and untimely death.",
+    "imdb_rating": "6.5/10 from 301 users",
+    "release_date": [
+        {
+            "date": "1980-11-10",
+            "country": "Germany"
+        },
+        {
+            "date": "1980-09-28",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
+    "datePublished": "1980-11-10",
+    "original_title": "Marilyn: The Untold Story",
     "imdb_rating_average": 6.5,
-    "update_at": "2025-03-29T13:50:05"
+    "update_at": "2026-12-18T03:07:20"
 }

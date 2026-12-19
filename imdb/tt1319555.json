@@ -4,7 +4,7 @@
     "name": "Auto Recovery",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Action",
         "Comedy",
@@ -13,66 +13,123 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0292552/",
-            "name": "Aaron Frazier"
+            "name": "Aaron André Frazier",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0123752/",
-            "name": "Tyrone Burton"
+            "name": "Tyrone Burton",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3188597/",
-            "name": "Brian Keith Hall"
+            "name": "Brian Keith Hall",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1679591/",
+            "name": "Shelli Boone",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0425072/",
+            "name": "Ernest Johnson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0333702/",
+            "name": "David Alan Graf",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2111880/",
+            "name": "Pierre August",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1031127/",
+            "name": "Andrew William Mariano Jr.",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2207128/",
+            "name": "Jolin Miranda",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3188531/",
+            "name": "Leonard George III",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BODUxOTU2MzgtYWQxZC00ZGNiLWFhNmEtZjkyMzNjYmJhYmFkXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/r8t5SaR5N8azsrJABQj6F6vocNR.jpg",
     "details": {
+        "Stars": [
+            "Aaron André Frazier",
+            "Tyrone Burton",
+            "Brian Keith Hall"
+        ],
+        "Genres": [
+            "Action",
+            "Comedy",
+            "Drama"
+        ],
+        "Writer": [
+            "Ernest Johnson"
+        ],
+        "Runtime": [
+            "113 min"
+        ],
+        "Director": [
+            "Ernest Johnson"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "November 25, 2008 (United States)"
+            "2008-11-25"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Los Angeles, California, USA"
-        ],
-        "Production company": [
+        "Production companies": [
             "JITA Films"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0425072/",
-            "name": "Ernest Johnson"
+            "name": "Ernest Johnson",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H53M",
-    "keywords": [
-        "car",
-        "urban setting",
-        "los angeles california",
-        "church",
-        "repo man"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0425072/",
-            "name": "Ernest Johnson"
+            "name": "Ernest Johnson",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1319555/",
     "metascore": null,
     "imdb_votes": 97,
     "popularity": 0,
-    "description": "Auto Recovery is a heart warming story about three young men, Slim, Ralph and Cory who specialize in recovering high end, expensive and well protected autos that are hard to retrieve due to lack of payments.",
-    "imdb_rating": "3.3/10 from 97 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "description": "A heart warming story about three young men who specialize in recovering high end, expensive and well protected autos that are hard to retrieve due to lack of payments.",
+    "imdb_rating": "3.4/10 from 97 users",
+    "release_date": [
+        {
+            "date": "2008-11-25",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2008-11-25",
-    "imdb_rating_average": 3.3,
-    "update_at": "2025-07-06T03:21:18"
+    "original_title": "Auto Recovery",
+    "imdb_rating_average": 3.4,
+    "update_at": "2026-12-18T17:00:21"
 }

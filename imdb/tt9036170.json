@@ -4,43 +4,93 @@
     "name": "Ji",
     "site": "imdb",
     "year": "2019",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Action",
-        "Romance"
+        "Romance",
+        "Sci-Fi"
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNzAzZDc4NjYtNTgxMS00ZDhlLWE1OWItMTVjMTViMzFkZjZiXkEyXkFqcGc@._V1_.jpg",
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm2961248/",
+            "name": "Eva De Dominici",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8195956/",
+            "name": "Jayden Hedden",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4797000/",
+            "name": "Peter Adrian Sudarso",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1167985/",
+            "name": "Lewis Tan",
+            "@type": "Person"
+        }
+    ],
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/bspK2poYcXIMAVETUn9RPPTzBW6.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Eva De Dominici",
+            "Jayden Hedden",
+            "Peter Adrian Sudarso"
+        ],
+        "Genres": [
+            "Action",
+            "Romance",
+            "Sci-Fi"
+        ],
+        "Writer": [
+            "Ben Griffin"
+        ],
+        "Runtime": [
+            "16 min"
+        ],
+        "Director": [
+            "Ben Griffin"
         ],
         "Release date": [
-            "August 11, 2019 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Prime Zero Productions"
+            "2019-08-11"
         ]
     },
-    "reviews": 2,
-    "creators": [],
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm1353184/",
+            "name": "Ben Griffin",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT16M",
-    "keywords": [
-        ""
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm1353184/",
+            "name": "Ben Griffin",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt9036170/",
     "metascore": null,
-    "imdb_votes": 68,
+    "imdb_votes": 71,
     "popularity": 0,
-    "description": "A modified human from a man-made planet risks his life to travel to where humanity originated. Once he arrives there, he meets a beautiful young woman and falls in love.",
-    "imdb_rating": "6/10 from 68 users",
-    "release_date": [],
+    "description": "A modified human from a man-made planet risks his life to travel to where humanity originated. But will he choose love or his civilization?",
+    "imdb_rating": "6.0/10 from 71 users",
+    "release_date": [
+        {
+            "date": "2019-08-11",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2019-08-11",
-    "imdb_rating_average": 6,
-    "update_at": "2026-06-20T19:56:40"
+    "original_title": "Ji",
+    "imdb_rating_average": 6.0,
+    "update_at": "2026-12-19T00:42:09"
 }

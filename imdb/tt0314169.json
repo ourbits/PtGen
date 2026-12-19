@@ -4,7 +4,7 @@
     "name": "Highland Park Blues",
     "site": "imdb",
     "year": "1998",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Comedy",
         "Romance"
@@ -12,59 +12,108 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0845832/",
-            "name": "Joe Tabb"
+            "name": "Joe Tabb",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0248625/",
-            "name": "Mogens Eckert"
+            "name": "Mogens Eckert",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1157043/",
-            "name": "Michael K. Lee"
+            "name": "Michael K. Lee",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0858712/",
+            "name": "David M. Thomas",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0759613/",
+            "name": "Frankie Anne",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1156347/",
+            "name": "Crawford Schultz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1157024/",
+            "name": "Alan Klevit",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0751664/",
+            "name": "Laura Russo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0109302/",
+            "name": "Michael Briley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1156033/",
+            "name": "Emile Ohayon",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNjdiYjgyYjQtYmNmZi00NjlkLWJlMjItNjkyZGVmOGNkYTA5XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Joe Tabb",
+            "Mogens Eckert",
+            "Michael K. Lee"
+        ],
+        "Genres": [
+            "Comedy",
+            "Romance"
+        ],
+        "Writer": [
+            "Jens Pilegaard"
+        ],
+        "Runtime": [
+            "85 min"
+        ],
+        "Director": [
+            "Jens Pilegaard"
         ],
         "Release date": [
-            "May 3, 1998 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Seirios Communications"
+            "1998"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1156126/",
-            "name": "Jens Pilegaard"
+            "name": "Jens Pilegaard",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H25M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1156126/",
-            "name": "Jens Pilegaard"
+            "name": "Jens Pilegaard",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0314169/",
     "metascore": null,
-    "imdb_votes": 12,
+    "imdb_votes": 9,
     "popularity": 0,
-    "description": "Four guys who share a house in Highland Park philosophize about food love and sex.",
-    "imdb_rating": "6.1/10 from 12 users",
+    "description": null,
+    "imdb_rating": "6.1/10 from 9 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1998-05-03",
+    "datePublished": "1998",
+    "original_title": "Highland Park Blues",
     "imdb_rating_average": 6.1,
-    "update_at": "2025-04-02T07:43:17"
+    "update_at": "2026-12-18T19:49:20"
 }

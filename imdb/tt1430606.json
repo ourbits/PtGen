@@ -4,72 +4,131 @@
     "name": "9",
     "site": "imdb",
     "year": "2009",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Comedy",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0025745/",
-            "name": "Elena Anaya"
+            "name": "Elena Anaya",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0092286/",
-            "name": "Francisco Boira"
+            "name": "Francisco Boira",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0145673/",
-            "name": "Pilar Castro"
+            "name": "Pilar Castro",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3446473/",
+            "name": "Pablo Cavestany",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0161619/",
+            "name": "Santiago Chávarri 'Aco'",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0209397/",
+            "name": "Secun de la Rosa",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0555403/",
+            "name": "Laia Marull",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0580801/",
+            "name": "Aitor Merino",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0885847/",
+            "name": "Mònica Van Campen",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjI5YjkwMmUtN2QzYi00MDc1LWE5NGQtYjQ0NjljNDU3ZGNkXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/wyHQS7gYigGtIyGlq1GTx0EQ78t.jpg",
     "details": {
+        "Stars": [
+            "Elena Anaya",
+            "Francisco Boira",
+            "Pilar Castro"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Candela Peña"
+        ],
+        "Runtime": [
+            "9 min"
+        ],
+        "Director": [
+            "Candela Peña"
+        ],
         "Language": [
             "Spanish"
         ],
         "Release date": [
-            "April 27, 2009 (Spain)"
+            "2009-04-27"
         ],
         "Country of origin": [
             "Spain"
         ],
-        "Production company": [
-            "UNATC"
+        "Production companies": [
+            "Universitatea Nationala de Arta Teatrala si Cinematografica \"I.L. Caragiale\""
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0679150/",
-            "name": "Candela Peña"
+            "name": "Candela Peña",
+            "@type": "Person"
         }
     ],
     "duration": "PT9M",
     "keywords": [
-        "female full frontal nudity",
-        "male nudity",
-        "male frontal nudity",
-        "female topless nudity",
-        "open marriage"
+        "nudism",
+        "naturism",
+        "short film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0679150/",
-            "name": "Candela Peña"
+            "name": "Candela Peña",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1430606/",
     "metascore": null,
-    "imdb_votes": 109,
+    "imdb_votes": 117,
     "popularity": 0,
-    "description": "Several men and women, one of them very pregnant, are sitting fully nude on two sofas across each other talking and arguing about seemingly unrelated things, creating a visual and philosophical metaphor.",
-    "imdb_rating": "5.4/10 from 109 users",
-    "release_date": [],
+    "description": "A group of people talk about very different subjects, including a strange course that one of them has just completed. There is tension in the air, although it is not quite clear why. They give the impression that they are killing time while waiting for a job that everyone needs for different reasons. Are they actors looking for a role?",
+    "imdb_rating": "5.0/10 from 117 users",
+    "release_date": [
+        {
+            "date": "2009-04-27",
+            "country": "Spain"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2009-04-27",
-    "imdb_rating_average": 5.4,
-    "update_at": "2026-06-09T13:56:44"
+    "original_title": "9",
+    "imdb_rating_average": 5.0,
+    "update_at": "2026-12-19T00:56:07"
 }

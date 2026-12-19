@@ -1,96 +1,296 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Las aventuras del Capitán Calzoncillos: la película",
+            "country": "Mexico"
+        },
+        {
+            "title": "Kapten Kalsong",
+            "country": "Sweden"
+        },
+        {
+            "title": "Alsógatyás kapitány: A film",
+            "country": "Hungary"
+        },
+        {
+            "title": "Капітан Підштанько",
+            "country": "Ukraine"
+        },
+        {
+            "title": "Капітан Підштаники: Перший епічний фільм",
+            "country": "Ukraine"
+        },
+        {
+            "title": "Kaptein Supertruse: Den Første Episke Filmen",
+            "country": "Norway"
+        },
+        {
+            "title": "Kapitein Onderbroek: Het eerste grote avontuur",
+            "country": "Netherlands"
+        },
+        {
+            "title": "Capitan Mutanda – Il film",
+            "country": "Italy"
+        },
+        {
+            "title": "Captain Underpants: The First Epic Movie",
+            "country": "United States"
+        },
+        {
+            "title": "캡틴 언더팬츠",
+            "country": "South Korea"
+        },
+        {
+            "title": "Капітан Підштаники",
+            "country": "Ukraine"
+        },
+        {
+            "title": "Les Aventures de Capitaine Superslip",
+            "country": "France"
+        },
+        {
+            "title": "Capitán Calzoncillos - Su Primer Peliculón",
+            "country": "Spain"
+        },
+        {
+            "title": "スーパーヒーロー・パンツマン",
+            "country": "Japan"
+        },
+        {
+            "title": "Đội Trưởng Quần Lót: Bản Điện Ảnh Hoành Tráng Đầu Tiên",
+            "country": "Vietnam"
+        }
+    ],
     "sid": "tt2091256",
     "name": "Captain Underpants: The First Epic Movie",
     "site": "imdb",
     "year": "2017",
     "@type": "Movie",
     "genre": [
-        "Animation",
         "Action",
-        "Adventure"
+        "Adventure",
+        "Animation"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0366389/",
-            "name": "Kevin Hart"
+            "name": "Kevin Hart",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3042755/",
-            "name": "Thomas Middleditch"
+            "name": "Thomas Middleditch",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1159180/",
-            "name": "Ed Helms"
-        }
-    ],
-    "critic": 137,
-    "poster": "https://m.media-amazon.com/images/M/MV5BN2FlOTgyOTctMTE1Ny00MzFhLWE5NjctNTMxNzM5N2I2Yzk1XkEyXkFqcGc@._V1_.jpg",
-    "details": {
-        "Languages": [
-            "English",
-            "German"
-        ],
-        "Release date": [
-            "June 2, 2017 (United States)"
-        ],
-        "Also known as": [
-            "Las aventuras del Capitán Calzoncillos: la película"
-        ],
-        "Official sites": [
-            "Official Instagram - https://www.instagram.com/dreamworksanimation/",
-            "Official site - http://www.foxmovies.com/movies/captain-underpants-the-first-epic-movie"
-        ],
-        "Filming locations": [
-            "Montréal, Québec, Canada"
-        ],
-        "Production company": [
-            "DreamWorks Animation"
-        ],
-        "Countries of origin": [
-            "United States",
-            "Canada",
-            "France"
-        ]
-    },
-    "reviews": 166,
-    "creators": [
-        {
-            "url": "https://www.imdb.com/name/nm0831557/",
-            "name": "Nicholas Stoller"
+            "name": "Ed Helms",
+            "@type": "Person"
         },
         {
-            "url": "https://www.imdb.com/name/nm2438127/",
-            "name": "Dav Pilkey"
+            "url": "https://www.imdb.com/name/nm1159180/",
+            "name": "Ed Helms",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1802209/",
+            "name": "Nick Kroll",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1443502/",
+            "name": "Jordan Peele",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1102891/",
+            "name": "Kristen Schaal",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0720191/",
+            "name": "DeeDee Rescher",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0692634/",
+            "name": "Brian Posehn",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1659741/",
-            "name": "David Soren"
+            "name": "David Soren",
+            "@type": "Person"
+        }
+    ],
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/vKSmaPct5OEeMoD8ue30RisHlKD.jpg",
+    "details": {
+        "Stars": [
+            "Kevin Hart",
+            "Thomas Middleditch",
+            "Ed Helms"
+        ],
+        "Genres": [
+            "Action",
+            "Adventure",
+            "Animation"
+        ],
+        "Writer": [
+            "Nicholas Stoller",
+            "Dav Pilkey",
+            "David Soren"
+        ],
+        "Runtime": [
+            "89 min"
+        ],
+        "Director": [
+            "David Soren"
+        ],
+        "Language": [
+            "English"
+        ],
+        "Release date": [
+            "2017-06-01"
+        ],
+        "Country of origin": [
+            "United States"
+        ],
+        "Production companies": [
+            "DreamWorks Animation",
+            "Scholastic Entertainment"
+        ]
+    },
+    "reviews": 0,
+    "tagline": "50% hero. 100% cotton.",
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0831557/",
+            "name": "Nicholas Stoller",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2438127/",
+            "name": "Dav Pilkey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1659741/",
+            "name": "David Soren",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H29M",
     "keywords": [
-        "principal&apos;s office",
-        "principal",
+        "friendship",
+        "based on novel or book",
         "superhero",
-        "character name in title",
-        "underwear"
+        "underwear",
+        "villain",
+        "comic book",
+        "school",
+        "principal",
+        "based on children's book",
+        "grade school",
+        "sock puppet",
+        "suspenseful",
+        "excited",
+        "vibrant"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1659741/",
-            "name": "David Soren"
+            "name": "David Soren",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt2091256/",
-    "metascore": 69,
-    "imdb_votes": 34410,
-    "popularity": 3777,
-    "description": "Two overly-imaginative pranksters hypnotize their grumpy principal into thinking he&apos;s a ridiculously enthusiastic, incredibly dimwitted, underwear-themed superhero.",
-    "imdb_rating": "6.2/10 from 34410 users",
-    "release_date": [],
+    "metascore": null,
+    "imdb_votes": 37886,
+    "popularity": 4974,
+    "description": "Based on the bestselling book series, this outrageous comedy tells the story of George and Harold,  two overly imaginative pranksters who hypnotize their principal into thinking he’s an enthusiastic, yet dimwitted, superhero named Captain Underpants.",
+    "imdb_rating": "6.2/10 from 37886 users",
+    "release_date": [
+        {
+            "date": "2017-10-13",
+            "country": "Austria"
+        },
+        {
+            "date": "2017-10-06",
+            "country": "Brazil"
+        },
+        {
+            "date": "2017-06-02",
+            "country": "Canada"
+        },
+        {
+            "date": "2017-10-12",
+            "country": "Germany"
+        },
+        {
+            "date": "2017-06-01",
+            "country": "Denmark"
+        },
+        {
+            "date": "2017-06-09",
+            "country": "Spain"
+        },
+        {
+            "date": "2017-10-04",
+            "country": "France"
+        },
+        {
+            "date": "2017-09-29",
+            "country": "United Kingdom"
+        },
+        {
+            "date": "2017-07-28",
+            "country": "Ireland"
+        },
+        {
+            "date": "2017-11-01",
+            "country": "Italy"
+        },
+        {
+            "date": "2018-06-06",
+            "country": "Japan"
+        },
+        {
+            "date": "2019-05-02",
+            "country": "South Korea"
+        },
+        {
+            "date": "2017-06-02",
+            "country": "Mexico"
+        },
+        {
+            "date": "2017-10-11",
+            "country": "Netherlands"
+        },
+        {
+            "date": "2017-06-01",
+            "country": "Portugal"
+        },
+        {
+            "date": "2017-06-01",
+            "country": "Romania"
+        },
+        {
+            "date": "2017-10-23",
+            "country": "Sweden"
+        },
+        {
+            "date": "2017-06-02",
+            "country": "United States"
+        },
+        {
+            "date": "2017-07-21",
+            "country": "South Africa"
+        }
+    ],
     "contentRating": "PG",
-    "datePublished": "2017-06-02",
+    "datePublished": "2017-06-01",
+    "original_title": "Captain Underpants: The First Epic Movie",
     "imdb_rating_average": 6.2,
-    "update_at": "2025-04-10T04:00:13"
+    "update_at": "2026-12-18T03:49:07"
 }

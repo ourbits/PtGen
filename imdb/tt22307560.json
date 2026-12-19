@@ -4,86 +4,155 @@
     "name": "Long Lost Christmas",
     "site": "imdb",
     "year": "2022",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
-        "Comedy",
         "Drama",
-        "Family"
+        "Family",
+        "Romance"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1543157/",
-            "name": "Taylor Cole"
+            "name": "Taylor Cole",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1534707/",
-            "name": "Benjamin Ayres"
+            "name": "Benjamin Ayres",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4620072/",
+            "name": "Stephanie Van Dyck",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1600092/",
+            "name": "Jacqueline Ann Steuart",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm7068521/",
-            "name": "Grant Vlahovic"
+            "name": "Grant Vlahovic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1729568/",
+            "name": "Stefania Indelicato",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0400352/",
+            "name": "Liza Huget",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm18174025/",
+            "name": "Malcolm Anthony Clarke",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0593193/",
+            "name": "Camille Mitchell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1900659/",
+            "name": "Nelson Wong",
+            "@type": "Person"
         }
     ],
-    "critic": 3,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZjUxNWRhNTAtNTc2Mi00ZTJiLThkMGUtZDFiMzAyN2ZmMDI3XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/ep92klyhq5ePnHxsm7Psn6UPDF8.jpg",
     "details": {
+        "Stars": [
+            "Taylor Cole",
+            "Benjamin Ayres",
+            "Stephanie Van Dyck"
+        ],
+        "Genres": [
+            "Drama",
+            "Family",
+            "Romance"
+        ],
+        "Writer": [
+            "Nancy Ayers",
+            "Nancy Duff",
+            "Joan Kilby"
+        ],
+        "Runtime": [
+            "84 min"
+        ],
+        "Director": [
+            "Michael Robison"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "November 19, 2022 (United States)"
-        ],
-        "Also known as": [
-            "Davno izgubljeni božič"
+            "2022-11-19"
         ],
         "Country of origin": [
-            "United States"
+            "Canada"
         ],
-        "Filming locations": [
-            "Agassiz, British Columbia, Canada"
-        ],
-        "Production company": [
-            "Hallmark Entertainment"
+        "Production companies": [
+            "Two 4 The Money Media",
+            "MarVista Entertainment"
         ]
     },
-    "reviews": 12,
+    "reviews": 0,
+    "tagline": "There is hope in every homecoming.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm14278559/",
-            "name": "Nancy Ayers"
+            "name": "Nancy Ayers",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1781317/",
-            "name": "Nancy Duff"
+            "name": "Nancy Duff",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm14278560/",
-            "name": "Joan Kilby"
+            "name": "Joan Kilby",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H24M",
     "keywords": [
-        "christmas",
-        "three word title",
-        "television movie",
-        "christmas in title",
-        "christmas movie"
+        "christmas"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0733227/",
-            "name": "Michael Robison"
+            "name": "Michael Robison",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt22307560/",
     "metascore": null,
-    "imdb_votes": 1281,
+    "imdb_votes": 1561,
     "popularity": 0,
-    "description": "Interior designer Hailey sets out to surprise her mother Patricia with an unexpected gift related to the extended family for which she has long yearned.",
-    "imdb_rating": "6.8/10 from 1281 users",
-    "release_date": [],
-    "contentRating": "TV-G",
+    "description": "Hayley is an interior designer who plans to surprise her recently widowed mother Patricia with the perfect holiday present: the extended family she knows her mom yearns for.",
+    "imdb_rating": "6.8/10 from 1561 users",
+    "release_date": [
+        {
+            "date": "2023-11-30",
+            "country": "France"
+        },
+        {
+            "date": "2024-11-23",
+            "country": "Slovakia"
+        },
+        {
+            "date": "2022-11-19",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "G",
     "datePublished": "2022-11-19",
+    "original_title": "Long Lost Christmas",
     "imdb_rating_average": 6.8,
-    "update_at": "2025-01-26T06:14:04"
+    "update_at": "2026-12-19T00:35:21"
 }

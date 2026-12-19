@@ -4,59 +4,71 @@
     "name": "001-ing",
     "site": "imdb",
     "year": "2006",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Biography"
+        "Biography",
+        "Short"
     ],
+    "actors": [],
     "critic": 0,
     "poster": null,
     "details": {
+        "Genres": [
+            "Biography",
+            "Short"
+        ],
+        "Writer": [
+            "Ming-Yu Lee"
+        ],
+        "Runtime": [
+            "2 min"
+        ],
+        "Director": [
+            "Ming-Yu Lee"
+        ],
         "Language": [
-            "Min Nan"
+            "No Language"
         ],
         "Release date": [
-            "April 18, 2006 (Taiwan)"
-        ],
-        "Official site": [
-            "Official site (Taiwan) - http://leemingyu.myweb.hinet.net/"
+            "2006-04-18"
         ],
         "Country of origin": [
-            "Taiwan"
-        ],
-        "Filming locations": [
             "Taiwan"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3415766/",
-            "name": "Ming-Yu Lee"
+            "name": "Ming-Yu Lee",
+            "@type": "Person"
         }
     ],
     "duration": "PT2M",
-    "keywords": [
-        "super 8mm",
-        "silent film",
-        "hand processed",
-        "experimental short"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3415766/",
-            "name": "Ming-Yu Lee"
+            "name": "Ming-Yu Lee",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1419428/",
     "metascore": null,
-    "imdb_votes": 6,
+    "imdb_votes": 7,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "5.8/10 from 6 users",
-    "release_date": [],
+    "description": "Using hand-processing techniques and super 8mm film material, the film produces unexpected effects on texture. Furthermore, with different speeds of controlling the super 8mm projector, it creates a special rhythm in back-and-forth movements.",
+    "imdb_rating": "5.8/10 from 7 users",
+    "release_date": [
+        {
+            "date": "2006-04-18",
+            "country": "Taiwan"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2006-04-18",
+    "original_title": "001-ing",
     "imdb_rating_average": 5.8,
-    "update_at": "2025-09-11T11:42:10"
+    "update_at": "2026-12-18T18:00:41"
 }
