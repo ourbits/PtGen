@@ -4,17 +4,35 @@
     "name": "Sunbelly",
     "site": "imdb",
     "year": "2021",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Animation",
-        "Short",
-        "Sci-Fi"
+        "Sci-Fi",
+        "Short"
     ],
+    "actors": [],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDJkOTg3ODAtNmJlOC00MDY0LTk5ZGItYzhhODkzNTgyMjI2XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/sBCsEemLcOWlAzbBUiD9KFyuKML.jpg",
     "details": {
+        "Genres": [
+            "Animation",
+            "Sci-Fi",
+            "Short"
+        ],
+        "Writer": [
+            "Jordan Speer"
+        ],
+        "Runtime": [
+            "16 min"
+        ],
+        "Director": [
+            "Jordan Speer"
+        ],
+        "Language": [
+            "English"
+        ],
         "Release date": [
-            "August 5, 2021 (Canada)"
+            "2021-08-05"
         ],
         "Country of origin": [
             "United States"
@@ -22,35 +40,42 @@
         "Production companies": [
             "Encyclopedia Pictura",
             "End Cue",
-            "Nice Try."
+            "Nice Try Productions"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm12804527/",
-            "name": "Jordan Speer"
+            "name": "Jordan Speer",
+            "@type": "Person"
         }
     ],
-    "duration": null,
-    "keywords": [
-        ""
-    ],
+    "duration": "PT16M",
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm12804527/",
-            "name": "Jordan Speer"
+            "name": "Jordan Speer",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt15145302/",
     "metascore": null,
-    "imdb_votes": 30,
+    "imdb_votes": 33,
     "popularity": 0,
-    "description": "&quot;Sunbelly&quot; is an animated sci-fi short-film about a group of interplanetary explorers searching for home. When a scout of a distant planet uncovers a lost civilization, the explorers discover the long forgotten origins of their mi...",
-    "imdb_rating": "6.5/10 from 30 users",
-    "release_date": [],
+    "description": "Who’s a good dog! A canine cosmonaut’s courageous efforts have kaleidoscopically colourful consequences on a planetary scale. A visually delicious eruption of eye-candy carries this sci-fi epic-in-miniature, all to mesmerizing music by Kaitlyn Aurelia Smith.",
+    "imdb_rating": "6.6/10 from 33 users",
+    "release_date": [
+        {
+            "date": "2021-08-05",
+            "country": "Canada"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2021-08-05",
-    "imdb_rating_average": 6.5,
-    "update_at": "2025-08-11T02:13:16"
+    "original_title": "Sunbelly",
+    "imdb_rating_average": 6.6,
+    "update_at": "2026-12-19T21:56:17"
 }

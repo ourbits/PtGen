@@ -4,7 +4,7 @@
     "name": "A gyertyák csonkig égnek",
     "site": "imdb",
     "year": "2006",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Drama",
         "Romance"
@@ -12,73 +12,113 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0013818/",
-            "name": "Gábor Agárdi"
+            "name": "Gábor Agárdi",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0042800/",
-            "name": "István Avar"
+            "name": "István Avar",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0190702/",
-            "name": "Mariann Csernus"
+            "name": "Mariann Csernus",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0586268/",
+            "name": "Pál Mihály",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1368186/",
+            "name": "Kátya Tompos",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2441957/",
+            "name": "Sándor Csepeli",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1337378/",
+            "name": "Eszter Gordon",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNzBlNDdmOWUtOWEyZS00MWNkLThiNmEtYTEwN2MzNjFlMzQ1XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/qusoB6K1S6Jja8IOBtNEZVyE4nU.jpg",
     "details": {
+        "Stars": [
+            "Gábor Agárdi",
+            "István Avar",
+            "Mariann Csernus"
+        ],
+        "Genres": [
+            "Drama",
+            "Romance"
+        ],
+        "Writer": [
+            "Sándor Márai",
+            "Zsolt Pozsgai"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "István Iglódi"
+        ],
         "Language": [
             "Hungarian"
         ],
         "Release date": [
-            "February 3, 2006 (Hungary)"
-        ],
-        "Official site": [
-            "Official site (Hungary) - http://www.agyertyakcsonkigegnek.com/"
+            "2006-02-03"
         ],
         "Country of origin": [
             "Hungary"
         ],
-        "Filming locations": [
-            "Nádasladány, Hungary"
-        ],
         "Production companies": [
-            "O.K. Line",
-            "PCN Film Produkció"
+            "Magyar Televízió"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0617252/",
-            "name": "Sándor Márai"
+            "name": "Sándor Márai",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1160072/",
-            "name": "Zsolt Pozsgai"
+            "name": "Zsolt Pozsgai",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        "old man",
-        "love",
-        "friendship",
-        "based on novel"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0407169/",
-            "name": "István Iglódi"
+            "name": "István Iglódi",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0891497/",
     "metascore": null,
-    "imdb_votes": 48,
+    "imdb_votes": 49,
     "popularity": 0,
-    "description": "Based on Sándor Márai&apos;s novel, the films tells the story of two young cadets, closest friends once - two old men full of suspicion, bitterness and with a guilty conscience now, forty years later. They have not met since they were ...",
-    "imdb_rating": "7.2/10 from 48 users",
-    "release_date": [],
+    "description": "Based on Sándor Márai's novel, the films tells the story of two young cadets, closest friends once - two old men full of suspicion, bitterness and with a guilty conscience now, forty years later. They have not met since they were young - one of them was serving in the army in the tropics, the other was just sitting in the library watching the shutters in his castle after the army days. But now they meet again, it is time to showdown.",
+    "imdb_rating": "7.2/10 from 49 users",
+    "release_date": [
+        {
+            "date": "2006-02-03",
+            "country": "Hungary"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2006-02-03",
+    "original_title": "A gyertyák csonkig égnek",
     "imdb_rating_average": 7.2,
-    "update_at": "2025-07-25T18:57:07"
+    "update_at": "2026-12-19T21:14:18"
 }

@@ -4,7 +4,7 @@
     "name": "Rooms for Rent",
     "site": "imdb",
     "year": "1927",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Comedy",
         "Short"
@@ -12,49 +12,61 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0614367/",
-            "name": "Joe Murphy"
+            "name": "Joe Murphy",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0863863/",
-            "name": "Fay Tincher"
+            "name": "Fay Tincher",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0125432/",
-            "name": "Billy Butts"
+            "name": "Billy Butts",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Languages": [
-            "None",
-            "English"
+        "Stars": [
+            "Joe Murphy",
+            "Fay Tincher",
+            "Billy Butts"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Sidney Smith"
+        ],
+        "Runtime": [
+            "20 min"
+        ],
+        "Director": [
+            "Erle C. Kenton"
         ],
         "Release date": [
-            "January 10, 1927 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Samuel Van Ronkel Productions"
+            "1927"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0809969/",
-            "name": "Sidney Smith"
+            "name": "Sidney Smith",
+            "@type": "Person"
         }
     ],
     "duration": "PT20M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0448915/",
-            "name": "Erle C. Kenton"
+            "name": "Erle C. Kenton",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0323831/",
@@ -65,7 +77,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1927-01-10",
+    "datePublished": "1927",
+    "original_title": "Rooms for Rent",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-14T05:26:17"
+    "update_at": "2026-12-19T11:28:28"
 }

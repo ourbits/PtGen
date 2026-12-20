@@ -4,7 +4,7 @@
     "name": "Precious Victims",
     "site": "imdb",
     "year": "1993",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Crime",
         "Drama",
@@ -13,76 +13,135 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0653802/",
-            "name": "Park Overall"
+            "name": "Park Overall",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000913/",
-            "name": "Robby Benson"
+            "name": "Robby Benson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0002078/",
-            "name": "Frederic Forrest"
+            "name": "Frederic Forrest",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001397/",
+            "name": "Brion James",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0342302/",
+            "name": "Tim Grimm",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0002037/",
+            "name": "Cliff De Young",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001477/",
+            "name": "Robyn Lively",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0004813/",
+            "name": "Nancy Cartwright",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0107281/",
+            "name": "Eileen Brennan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001796/",
+            "name": "Richard Thomas",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMGRlYTc1YzQtYTg0ZS00MTEyLTg2ZmItODdjMGI3MzJkZDQ3XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/1HuZJNlBc8fJGhGHTh69wt4UaUt.jpg",
     "details": {
+        "Stars": [
+            "Park Overall",
+            "Robby Benson",
+            "Frederic Forrest"
+        ],
+        "Genres": [
+            "Crime",
+            "Drama",
+            "Mystery"
+        ],
+        "Writer": [
+            "Don W. Weber",
+            "Charles Bosworth Jr.",
+            "Deborah Dalton"
+        ],
+        "Runtime": [
+            "93 min"
+        ],
+        "Director": [
+            "Peter Levin"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "September 28, 1993 (United States)"
-        ],
-        "Also known as": [
-            "Víctima indefensa"
+            "1993-09-27"
         ],
         "Country of origin": [
             "United States"
         ],
         "Production companies": [
-            "Big Apple Films",
-            "Laurel Productions",
-            "Spelling Entertainment"
+            "CBS"
         ]
     },
-    "reviews": 3,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0916539/",
-            "name": "Don W. Weber"
+            "name": "Don W. Weber",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0098369/",
-            "name": "Charles Bosworth Jr."
+            "name": "Charles Bosworth Jr.",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0198264/",
-            "name": "Deborah Dalton"
+            "name": "Deborah Dalton",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H33M",
-    "keywords": [
-        "true crime",
-        "kidnapping",
-        "murder",
-        "infanticide",
-        "based on true story"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0505697/",
-            "name": "Peter Levin"
+            "name": "Peter Levin",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0107869/",
     "metascore": null,
-    "imdb_votes": 184,
+    "imdb_votes": 193,
     "popularity": 0,
-    "description": "Paula and Robert Sims are desperate: their 12 day old baby has been kidnapped. Since there&apos;s no trace of the kidnappers, they address the public for help. Their daughter is found dead shortly thereafter. When the same happens thre...",
-    "imdb_rating": "6.5/10 from 184 users",
-    "release_date": [],
+    "description": "Paula and Robert Sims are desperate: their 12 days old baby has been kidnapped! Since there's no trace of the kidnappers, they address the public for help. Shortly after their daughter is found dead. When the same happens three years later to their second daughter, Sheriff Yocom becomes suspicious.",
+    "imdb_rating": "6.6/10 from 193 users",
+    "release_date": [
+        {
+            "date": "1993-09-27",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1993-09-28",
-    "imdb_rating_average": 6.5,
-    "update_at": "2026-05-12T10:35:08"
+    "datePublished": "1993-09-27",
+    "original_title": "Precious Victims",
+    "imdb_rating_average": 6.6,
+    "update_at": "2026-12-19T13:07:16"
 }

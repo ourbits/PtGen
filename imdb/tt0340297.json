@@ -1,70 +1,84 @@
 {
     "aka": [],
     "sid": "tt0340297",
-    "name": "De prijs",
+    "name": "The Price",
     "site": "imdb",
     "year": "1979",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0178498/",
-            "name": "Roger Coorens"
+            "name": "Roger Coorens",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0212352/",
-            "name": "Denise De Weerdt"
+            "name": "Denise De Weerdt",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0545164/",
-            "name": "Robert Marcel"
+            "name": "Robert Marcel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0888179/",
+            "name": "Rudi Van Vlaenderen",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Dutch"
+        "Stars": [
+            "Roger Coorens",
+            "Denise De Weerdt",
+            "Robert Marcel"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Arthur Miller",
+            "Jan Teulings"
+        ],
+        "Director": [
+            "Anton Stevens",
+            "Martin Van Zundert"
         ],
         "Release date": [
-            "February 21, 1979 (Belgium)"
-        ],
-        "Also known as": [
-            "The Price"
-        ],
-        "Country of origin": [
-            "Belgium"
-        ],
-        "Production company": [
-            "Belgische Radio en Televisie (BRT)"
+            "1979"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0007186/",
-            "name": "Arthur Miller"
+            "name": "Arthur Miller",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0856625/",
-            "name": "Jan Teulings"
+            "name": "Jan Teulings",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        "foreign language adaptation",
-        "based on play"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0828241/",
-            "name": "Anton Stevens"
+            "name": "Anton Stevens",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0888371/",
-            "name": "Martin Van Zundert"
+            "name": "Martin Van Zundert",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0340297/",
@@ -75,7 +89,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1979-02-21",
+    "datePublished": "1979",
+    "original_title": "De prijs",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-10T21:21:36"
+    "update_at": "2026-12-20T00:21:23"
 }

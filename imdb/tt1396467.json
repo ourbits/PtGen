@@ -13,70 +13,96 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0002008/",
-            "name": "Eric Clapton"
+            "name": "Eric Clapton",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0821592/",
-            "name": "Chris Stainton"
+            "name": "Chris Stainton",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3519430/",
-            "name": "Ian Thomas"
+            "name": "Ian Thomas",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2488690/",
+            "name": "Willie Weeks",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0005566/",
+            "name": "Steve Winwood",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTUxMzQxNzA4Nl5BMl5BanBnXkFtZTgwMjc0OTc5MjE@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/tC2UC2sfL31nX28Bktfx1rj8cHs.jpg",
     "details": {
+        "Stars": [
+            "Eric Clapton",
+            "Chris Stainton",
+            "Ian Thomas"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama",
+            "Music"
+        ],
+        "Runtime": [
+            "139 min"
+        ],
+        "Director": [
+            "Martyn Atkins"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "May 28, 2009 (United States)"
-        ],
-        "Also known as": [
-            "Eric Clapton & Steve Winwood on Live from Madison Square Garden on Great Performances"
-        ],
-        "Official sites": [
-            "Official site (Japan) - http://www.cinemacafe.net/official/clapton-beck-movie/",
-            "PBS (United States) - https://www.pbs.org/wnet/gperf/eric-clapton-and-steve-winwood-preview-of-eric-clapton-and-steve-winwood-live-from-madison-square-garden/775/"
+            "2009-05-18"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "New York, USA"
-        ],
         "Production companies": [
-            "KQED",
-            "Parallel 28 Equipe",
-            "Thirteen / WNET"
+            "Parallel 28 Equipe"
         ]
     },
-    "reviews": 3,
+    "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT2H19M",
     "keywords": [
-        "miming",
-        "lip syncing",
-        "new york city",
-        "manhattan new york city",
-        "madison square garden manhattan new york city"
+        "concert",
+        "live"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0040631/",
-            "name": "Martyn Atkins"
+            "name": "Martyn Atkins",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1396467/",
     "metascore": null,
-    "imdb_votes": 82,
+    "imdb_votes": 84,
     "popularity": 0,
-    "description": "History rocked and rock made history during a sold-out three-gig stand at Madison Square Garden in late February 2008 when icons Eric Clapton and Steve Winwood performed a concert together for the first time since their all-too-br...",
-    "imdb_rating": "8.5/10 from 82 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
-    "datePublished": "2009-05-28",
-    "imdb_rating_average": 8.5,
-    "update_at": "2025-08-24T10:52:27"
+    "description": "Winwood and Clapton crossed musical paths in 1969 with the formation of Blind Faith, a group that pioneered the fusion of rock and blues into tremendous studio and stage success. Despite critical and popular acclaim, the band was short-lived with only one album and a brief 1969 tour that debuted July 12 at Madison Square Garden and ended August 24 in Hawaii. Since then, Winwood and Clapton have remained friends but have only performed together a few times over the years for an occasional song at a charity event. The 2008 Madison Square Garden shows were the first full Winwood-Clapton concerts in almost 40 years.",
+    "imdb_rating": "8.4/10 from 84 users",
+    "release_date": [
+        {
+            "date": "2009-05-18",
+            "country": "United Kingdom"
+        },
+        {
+            "date": "2009-05-19",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
+    "datePublished": "2009-05-18",
+    "original_title": "Eric Clapton and Steve Winwood: Live from Madison Square Garden",
+    "imdb_rating_average": 8.4,
+    "update_at": "2026-12-19T23:00:23"
 }

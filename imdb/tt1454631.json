@@ -3,55 +3,64 @@
     "sid": "tt1454631",
     "name": "The National Doubt",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1992",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0540426/",
-            "name": "Greg Malone"
+            "name": "Greg Malone",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0786697/",
-            "name": "Tommy Sexton"
+            "name": "Tommy Sexton",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Greg Malone",
+            "Tommy Sexton"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "John Gray",
+            "Greg Malone",
+            "Tommy Sexton"
         ],
         "Release date": [
-            "1992 (Canada)"
-        ],
-        "Country of origin": [
-            "Canada"
-        ],
-        "Production company": [
-            "Canadian Broadcasting Corporation (CBC)"
+            "1992"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0336736/",
-            "name": "John Gray"
+            "name": "John Gray",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0540426/",
-            "name": "Greg Malone"
+            "name": "Greg Malone",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0786697/",
-            "name": "Tommy Sexton"
+            "name": "Tommy Sexton",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
+    "directors": [],
     "imdb_link": "https://www.imdb.com/title/tt1454631/",
     "metascore": null,
     "imdb_votes": 0,
@@ -60,7 +69,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1992",
+    "original_title": "The National Doubt",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-08T11:35:55"
+    "update_at": "2026-12-19T15:00:26"
 }

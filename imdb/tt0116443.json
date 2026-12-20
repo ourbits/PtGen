@@ -4,76 +4,127 @@
     "name": "Grand Avenue",
     "site": "imdb",
     "year": "1996",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0065942/",
-            "name": "Irene Bedard"
+            "name": "Irene Bedard",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001987/",
-            "name": "Tantoo Cardinal"
+            "name": "Tantoo Cardinal",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0142746/",
-            "name": "Eloy Casados"
+            "name": "Eloy Casados",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0197508/",
+            "name": "Deena Marie Consiglio",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0004850/",
+            "name": "Alexis Cruz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0213336/",
+            "name": "Diane Debassige",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0301083/",
+            "name": "Jenny Gago",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0510020/",
+            "name": "Cody Lightning",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0553436/",
+            "name": "A Martinez",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0576578/",
+            "name": "Simi Mehta",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDE2MGU2MmMtNzJhYS00MmM0LTgwZWQtZjUzMWU2NmYyMmU5XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/eSFK2vR6Bsa5SUgK85rMKBnpPgQ.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Irene Bedard",
+            "Tantoo Cardinal",
+            "Eloy Casados"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Greg Sarris"
+        ],
+        "Runtime": [
+            "167 min"
+        ],
+        "Director": [
+            "Daniel Sackheim"
         ],
         "Release date": [
-            "June 30, 1996 (United States)"
-        ],
-        "Also known as": [
-            "Megali peripeteia"
+            "1996-06-30"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Santa Rosa, California, USA"
-        ],
         "Production companies": [
             "Elsboy Entertainment",
-            "Home Box Office (HBO)",
+            "HBO",
             "Wildwood Enterprises"
         ]
     },
-    "reviews": 14,
+    "reviews": 0,
+    "tagline": "Around every corner in America there's a story wating to be told.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0765568/",
-            "name": "Greg Sarris"
+            "name": "Greg Sarris",
+            "@type": "Person"
         }
     ],
     "duration": "PT2H47M",
-    "keywords": [
-        "family relationships",
-        "native american",
-        "based on book"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0755261/",
-            "name": "Daniel Sackheim"
+            "name": "Daniel Sackheim",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0116443/",
     "metascore": null,
-    "imdb_votes": 277,
+    "imdb_votes": 290,
     "popularity": 0,
-    "description": "When Mollie&apos;s boyfriend Jack dies on the reservation, she is asked to leave the reservation by her boyfriend&apos;s sister for not being one of their own, aside from Mollie&apos;s son. Mollie is forced to pack up here belongings and her chi...",
-    "imdb_rating": "7.2/10 from 277 users",
-    "release_date": [],
-    "contentRating": "R",
+    "description": "When Mollie's boyfriend Jack dies on the reservation, she is asked to leave the reservation by her boyfriend's sister for not being one of their own, aside from Mollie's son. Mollie is forced to pack up her belongings and her children and move to northern California, right into a gang infested neighborhood.",
+    "imdb_rating": "7.3/10 from 290 users",
+    "release_date": [
+        {
+            "date": "1996-06-30",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1996-06-30",
-    "imdb_rating_average": 7.2,
-    "update_at": "2025-05-08T06:52:35"
+    "original_title": "Grand Avenue",
+    "imdb_rating_average": 7.3,
+    "update_at": "2026-12-19T18:56:13"
 }

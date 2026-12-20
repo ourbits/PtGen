@@ -4,69 +4,129 @@
     "name": "The Bad Guardian",
     "site": "imdb",
     "year": "2024",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0004997/",
-            "name": "Melissa Joan Hart"
+            "name": "Melissa Joan Hart",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1043164/",
-            "name": "La La Anthony"
+            "name": "La La Anthony",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3287985/",
-            "name": "Luis Bordonada"
+            "name": "Luis Bordonada",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0682597/",
+            "name": "Eric Pierpoint",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6347118/",
+            "name": "Jason M. Jones",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5119785/",
+            "name": "Pat Dortch",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7784748/",
+            "name": "RayJonaldy Rodriguez",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm10507654/",
+            "name": "Cameron Rose Hoppe",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2722124/",
+            "name": "Mystie Smith",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0287166/",
+            "name": "Lucia Scarano",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYTNiNTI0ZDUtZGVhOC00ZDJhLWIxZTktNGIzZTE1YzU3NTY1XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/5Ygv8pQlaIDRgCTFlLhPVF8qrkE.jpg",
     "details": {
+        "Stars": [
+            "Melissa Joan Hart",
+            "La La Anthony",
+            "Luis Bordonada"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Ashley Gable"
+        ],
+        "Runtime": [
+            "87 min"
+        ],
+        "Director": [
+            "Claudia Myers"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "May 18, 2024 (United States)"
+            "2024-05-18"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Fairmont, West Virginia, USA"
-        ],
-        "Production company": [
+        "Production companies": [
+            "Lifetime",
             "Allegheny Image Factory"
         ]
     },
-    "reviews": 3,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0300081/",
-            "name": "Ashley Gable"
+            "name": "Ashley Gable",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H27M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0616673/",
-            "name": "Claudia Myers"
+            "name": "Claudia Myers",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt31938105/",
     "metascore": null,
-    "imdb_votes": 269,
+    "imdb_votes": 653,
     "popularity": 0,
     "description": "A woman tries to save her father from a corrupt and greedy court-appointed guardian.",
-    "imdb_rating": "6.9/10 from 269 users",
-    "release_date": [],
-    "contentRating": "TV-PG",
+    "imdb_rating": "6.3/10 from 653 users",
+    "release_date": [
+        {
+            "date": "2024-05-18",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2024-05-18",
-    "imdb_rating_average": 6.9,
-    "update_at": "2025-08-19T20:49:16"
+    "original_title": "The Bad Guardian",
+    "imdb_rating_average": 6.3,
+    "update_at": "2026-12-19T15:00:25"
 }

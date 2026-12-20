@@ -4,7 +4,7 @@
     "name": "The Inside Story",
     "site": "imdb",
     "year": "2021",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Documentary",
         "Sport"
@@ -12,44 +12,97 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1008723/",
-            "name": "Ernie Johnson"
+            "name": "Ernie Johnson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1369568/",
-            "name": "Kenny Smith"
+            "name": "Kenny Smith",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0004725/",
-            "name": "Charles Barkley"
+            "name": "Charles Barkley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0641944/",
+            "name": "Shaquille O'Neal",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0665830/",
+            "name": "Dan Patrick",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0182471/",
+            "name": "Bob Costas",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1035396/",
+            "name": "Kevin Frazier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1123990/",
+            "name": "Michael Wilbon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0017718/",
+            "name": "David Aldridge",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2192644/",
+            "name": "Stan Verrett",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOWQ5MzFiOGMtMTI3Yy00MWMxLWFiYTktOWE5MTAzOGI3N2UwXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/yThdLgtLH75uIfa4QWBdwEaPLUQ.jpg",
     "details": {
+        "Stars": [
+            "Ernie Johnson",
+            "Kenny Smith",
+            "Charles Barkley"
+        ],
+        "Genres": [
+            "Documentary",
+            "Sport"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "March 4, 2021 (United States)"
+            "2021-03-04"
         ],
         "Country of origin": [
             "United States"
         ]
     },
-    "reviews": 1,
-    "duration": null,
+    "reviews": 0,
+    "tagline": null,
+    "creators": [],
+    "duration": "PT1H10M",
     "keywords": [
-        "tv mini series"
+        "basketball",
+        "sports documentary",
+        "national basketball association (nba)"
     ],
+    "directors": [],
     "imdb_link": "https://www.imdb.com/title/tt14182328/",
     "metascore": null,
-    "imdb_votes": 167,
+    "imdb_votes": 175,
     "popularity": 0,
-    "description": "A look at the 30-year history of &quot;Inside the NBA,&quot; plus interviews with celebrities, crew members, sports reporters and more who illuminate the show&apos;s evolution into a cultural phenomenon.",
-    "imdb_rating": "8.6/10 from 167 users",
+    "description": "Inside the NBA – the Sports Emmy Award-winning studio show known for its entertaining style and unfiltered commentary – pulls back the curtain on its more than 30-year history in this four-part documentary series. Interviews with celebrities, crew members, sports reporters and more illuminate the show’s evolution into a cultural phenomenon with untold stories that highlight the chemistry between Ernie Johnson, Kenny Smith, Charles Barkley and Shaquille O’Neal.",
+    "imdb_rating": "8.6/10 from 175 users",
     "release_date": [],
-    "contentRating": null,
+    "contentRating": "TV-PG",
     "datePublished": "2021-03-04",
+    "original_title": "The Inside Story",
     "imdb_rating_average": 8.6,
-    "update_at": "2025-09-17T22:56:24"
+    "update_at": "2026-12-19T06:42:39"
 }

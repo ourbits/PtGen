@@ -4,7 +4,7 @@
     "name": "Hitler Superstar",
     "site": "imdb",
     "year": "1974",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Musical"
@@ -12,62 +12,112 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0488722/",
-            "name": "Buster Larsen"
+            "name": "Buster Larsen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0727621/",
-            "name": "Lise Ringheim"
+            "name": "Lise Ringheim",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0607763/",
-            "name": "Allan Mortensen"
+            "name": "Allan Mortensen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0639149/",
+            "name": "Elisabeth Nørager",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0605786/",
+            "name": "Henning Moritzen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0869855/",
+            "name": "Birte Tove",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0452762/",
+            "name": "Jørgen Kiil",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0321768/",
+            "name": "Poul Glargaard",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOTllMjY1MDMtN2EwMC00MDViLTg3YWYtOTk5MjQ0MjliOGUzXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/qtDdpZgTRNZdIVRaQK5XRIzolUa.jpg",
     "details": {
+        "Stars": [
+            "Buster Larsen",
+            "Lise Ringheim",
+            "Allan Mortensen"
+        ],
+        "Genres": [
+            "Comedy",
+            "Musical"
+        ],
+        "Writer": [
+            "Ernst Bruun Olsen"
+        ],
+        "Runtime": [
+            "75 min"
+        ],
+        "Director": [
+            "Ernst Bruun Olsen"
+        ],
         "Language": [
             "Danish"
         ],
         "Release date": [
-            "June 3, 1974 (Denmark)"
-        ],
-        "Official site": [
-            "Bonanza (Danmarks Radio streaming) - https://www.dr.dk/bonanza/serie/473/tv-t---70erne/53638/hitler-superstar"
+            "1974-06-03"
         ],
         "Country of origin": [
             "Denmark"
         ],
-        "Production company": [
-            "Danmarks Radio (DR)"
+        "Production companies": [
+            "DR"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0647641/",
-            "name": "Ernst Bruun Olsen"
+            "name": "Ernst Bruun Olsen",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H15M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0647641/",
-            "name": "Ernst Bruun Olsen"
+            "name": "Ernst Bruun Olsen",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0327874/",
     "metascore": null,
-    "imdb_votes": 13,
+    "imdb_votes": 17,
     "popularity": 0,
-    "description": "Adolf Hitler survives World War II, and spends his days in 70s Denmark.",
-    "imdb_rating": "5.8/10 from 13 users",
-    "release_date": [],
+    "description": "A young hippie couple discovers Adolf Hitler survived the Second World War and is now living unscathed with his mistress/wife Eva Braun in Denmark. Meanwhile, a right-winged promotion director concocts a plan to transform the Führer into a Global Superstar.",
+    "imdb_rating": "5.4/10 from 17 users",
+    "release_date": [
+        {
+            "date": "1974-06-03",
+            "country": "Denmark"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1974-06-03",
-    "imdb_rating_average": 5.8,
-    "update_at": "2025-04-25T03:15:32"
+    "original_title": "Hitler Superstar",
+    "imdb_rating_average": 5.4,
+    "update_at": "2026-12-19T12:28:07"
 }

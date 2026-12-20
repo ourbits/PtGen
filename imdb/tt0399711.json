@@ -4,7 +4,7 @@
     "name": "Switchfootage",
     "site": "imdb",
     "year": "2003",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Documentary",
         "Short"
@@ -12,48 +12,68 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3052668/",
-            "name": "Chad Butler"
+            "name": "Chad Butler",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1472774/",
-            "name": "Jerome Fontamillas"
+            "name": "Jerome Fontamillas",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0286049/",
-            "name": "Jon Foreman"
+            "name": "Jon Foreman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0286080/",
+            "name": "Tim Foreman",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/ffkJvRZYxnGKEc8ORracdEUUG8W.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Chad Butler",
+            "Jerome Fontamillas",
+            "Jon Foreman"
+        ],
+        "Genres": [
+            "Documentary",
+            "Short"
+        ],
+        "Runtime": [
+            "30 min"
         ],
         "Release date": [
-            "December 10, 2003 (United States)"
+            "2003-12-10"
         ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
+        "Production companies": [
             "Columbia Records"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": "A Film About Switchfoot by Switchfoot.",
     "creators": [],
     "duration": "PT30M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
+    "directors": [],
     "imdb_link": "https://www.imdb.com/title/tt0399711/",
     "metascore": null,
-    "imdb_votes": 54,
+    "imdb_votes": 41,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "8.8/10 from 54 users",
-    "release_date": [],
+    "description": "On the heels of 3 critically acclaimed indie records and 7 years of touring, Switchfoot hit the road to support their first major-label release, The Beautiful Letdown. The highly anticipated tour brought long-time fans to sweaty, packed-out clubs across the country to witness Switchfoot's renown live show. By the time they headed home, Switchfoot had a hit single and a gold-selling album. The success of the tour and album surprised everyone except those who had always believed in the music. Just who is this \"unknown\" band? Who is Switchfoot? Meet one of California's finest rock bands. Featuring footage of live performances, recording sessions, interviews, life on the road, and even surfing, Switchfootage offers an honest look at the journey that has brought the band here, and a glimpse of what lies ahead.",
+    "imdb_rating": "8.8/10 from 41 users",
+    "release_date": [
+        {
+            "date": "2003-12-10",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2003-12-10",
+    "original_title": "Switchfootage",
     "imdb_rating_average": 8.8,
-    "update_at": "2026-02-19T21:40:11"
+    "update_at": "2026-12-20T00:42:27"
 }

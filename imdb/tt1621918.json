@@ -3,49 +3,64 @@
     "sid": "tt1621918",
     "name": "Roxy",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2010",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0699851/",
-            "name": "Damien Puckler"
+            "name": "Damien Puckler",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3849045/",
-            "name": "Roxy Puckler"
+            "name": "Roxy Puckler",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZjFiMTllNDktNzg4ZS00ZTNjLTkzYjItMDA3MmIyMzM5Mjc2XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": null,
     "details": {
+        "Stars": [
+            "Damien Puckler",
+            "Roxy Puckler"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Shirley Petchprapa"
+        ],
+        "Runtime": [
+            "12 min"
+        ],
+        "Director": [
+            "Shirley Petchprapa"
+        ],
         "Release date": [
-            "August 2010 (Switzerland)"
-        ],
-        "Official site": [
-            "Official site - http://www.issara.net/roxy"
-        ],
-        "Country of origin": [
-            "United States"
+            "2010-07-31"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3048952/",
-            "name": "Shirley Petchprapa"
+            "name": "Shirley Petchprapa",
+            "@type": "Person"
         }
     ],
     "duration": "PT12M",
-    "keywords": [
-        "dog"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3048952/",
-            "name": "Shirley Petchprapa"
+            "name": "Shirley Petchprapa",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1621918/",
@@ -54,9 +69,15 @@
     "popularity": 0,
     "description": "A man takes a trip with his dog with a very personal destination in mind.",
     "imdb_rating": "7.2/10 from 9 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2010-07-31",
+            "country": "Switzerland"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2010-07-31",
+    "original_title": "Roxy",
     "imdb_rating_average": 7.2,
-    "update_at": "2025-09-13T19:00:29"
+    "update_at": "2026-12-19T09:56:14"
 }

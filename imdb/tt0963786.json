@@ -4,56 +4,72 @@
     "name": "The Police Box",
     "site": "imdb",
     "year": "2009",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2546104/",
-            "name": "Carol Chan"
+            "name": "Carol Chan",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2548503/",
-            "name": "Josh Kim"
+            "name": "Josh Kim",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2548114/",
-            "name": "Kirsty Lam"
+            "name": "Kirsty Lam",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2543769/",
+            "name": "John Ng",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOTc5ODkwNDkxMV5BMl5BanBnXkFtZTcwNDA0MDU1MQ@@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/rVMPXCHIIVdRxJBaG9S3VTwVnCj.jpg",
     "details": {
-        "Languages": [
-            "Cantonese",
-            "English"
+        "Stars": [
+            "Carol Chan",
+            "Josh Kim",
+            "Kirsty Lam"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Josh Kim"
+        ],
+        "Runtime": [
+            "7 min"
+        ],
+        "Director": [
+            "Josh Kim"
         ],
         "Release date": [
-            "September 19, 2009 (Japan)"
-        ],
-        "Country of origin": [
-            "Hong Kong"
+            "2009-09-19"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2548503/",
-            "name": "Josh Kim"
+            "name": "Josh Kim",
+            "@type": "Person"
         }
     ],
     "duration": "PT7M",
-    "keywords": [
-        "policeman",
-        "love letter",
-        "jealousy",
-        "gay interest"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2548503/",
-            "name": "Josh Kim"
+            "name": "Josh Kim",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0963786/",
@@ -61,10 +77,16 @@
     "imdb_votes": 37,
     "popularity": 0,
     "description": "A girl writes love letters to a policeman and puts them in a police box on his beat. One day a jealous boy sees her tampering with the box and decides to play a trick on the two.",
-    "imdb_rating": "6.6/10 from 37 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "imdb_rating": "6.5/10 from 37 users",
+    "release_date": [
+        {
+            "date": "2009-09-19",
+            "country": "Japan"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2009-09-19",
-    "imdb_rating_average": 6.6,
-    "update_at": "2025-07-11T08:50:00"
+    "original_title": "The Police Box",
+    "imdb_rating_average": 6.5,
+    "update_at": "2026-12-19T18:28:13"
 }

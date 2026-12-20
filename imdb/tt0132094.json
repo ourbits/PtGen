@@ -4,7 +4,7 @@
     "name": "Doggie in the Bedroom",
     "site": "imdb",
     "year": "1954",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Comedy",
         "Short"
@@ -12,63 +12,120 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0894734/",
-            "name": "Wally Vernon"
+            "name": "Wally Vernon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0703600/",
-            "name": "Eddie Quillan"
+            "name": "Eddie Quillan",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0219783/",
-            "name": "Vernon Dent"
+            "name": "Vernon Dent",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0570731/",
+            "name": "Christine McIntyre",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0336474/",
+            "name": "Billy Gray",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0658012/",
+            "name": "Joe Palma",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0584877/",
+            "name": "Lora Lee Michel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0859172/",
+            "name": "Lonnie Thomas",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
+        "Stars": [
+            "Wally Vernon",
+            "Eddie Quillan",
+            "Vernon Dent"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Betty Myers",
+            "Jack White"
+        ],
+        "Runtime": [
+            "17 min"
+        ],
+        "Director": [
+            "Jules White"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "January 7, 1954 (United States)"
+            "1954-01-07"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
             "Columbia Pictures"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm12611345/",
-            "name": "Betty Myers"
+            "name": "Betty Myers",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0924901/",
-            "name": "Jack White"
+            "name": "Jack White",
+            "@type": "Person"
         }
     ],
     "duration": "PT17M",
     "keywords": [
-        "remake"
+        "family conflict"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0925028/",
-            "name": "Jules White"
+            "name": "Jules White",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0132094/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Wally is suffering from bad nerves and is further aggravated when brother-in-law Eddie and his obnoxious kids unexpectedly arrive for a visit. Later, Wally gets the impression that Eddie and his wife are plotting to kill him.",
+    "description": "A man suffering from severe nerves whose peace is shattered when his brother-in-law, Eddie, and his unruly children unexpectedly arrive for a visit. Paranoia soon sets in as the man becomes convinced that Eddie and his wife are plotting to murder him.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
-    "contentRating": "Approved",
+    "release_date": [
+        {
+            "date": "1954-01-07",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1954-01-07",
+    "original_title": "Doggie in the Bedroom",
     "imdb_rating_average": 0,
-    "update_at": "2025-05-19T22:21:39"
+    "update_at": "2026-12-19T15:56:15"
 }

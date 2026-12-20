@@ -1,10 +1,19 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Subject to Change",
+            "country": "United States"
+        },
+        {
+            "title": "Как раз в моём вкусе",
+            "country": "Russia"
+        }
+    ],
     "sid": "tt11656836",
     "name": "Just My Type",
     "site": "imdb",
     "year": "2020",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Drama",
@@ -13,76 +22,132 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0502342/",
-            "name": "Bethany Joy Lenz"
+            "name": "Bethany Joy Lenz",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3474430/",
-            "name": "Brett Dalton"
+            "name": "Brett Dalton",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5335645/",
-            "name": "Aleque Reid"
+            "name": "Aleque Reid",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0923791/",
+            "name": "Colleen Wheeler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0444104/",
+            "name": "Fred Keating",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0769039/",
+            "name": "Michele Scarabelli",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6120966/",
+            "name": "Rebecca Olson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm11456608/",
+            "name": "Briar",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0409174/",
+            "name": "John Innes",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0601003/",
+            "name": "Carmen Moore",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOTJmNDIyNzQtYWFmOC00ZTk1LWI3ZmItODkyYjk0MzQ0YTYzXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/93cw0Sin2TxjOColXn0YeuFeaGQ.jpg",
     "details": {
+        "Stars": [
+            "Bethany Joy Lenz",
+            "Brett Dalton",
+            "Aleque Reid"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama",
+            "Romance"
+        ],
+        "Writer": [
+            "Steven Sessions"
+        ],
+        "Runtime": [
+            "84 min"
+        ],
+        "Director": [
+            "Paul Ziller"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "March 28, 2020 (United States)"
+            "2020-03-28"
         ],
-        "Also known as": [
-            "Subject to Change"
-        ],
-        "Official sites": [
-            "Crown Media International Distribution (United States) - https://www.crownmediainternational.com/just-my-type",
-            "Hallmark Channel Press (United States) - https://www.crownmediapress.com/Shows/PRShowDetail?SiteID=142&FeedBoxID=845&NodeID=302&ShowType=&ShowTitle=Just+My+Type"
-        ],
-        "Filming locations": [
-            "British Columbia, Canada"
-        ],
-        "Countries of origin": [
-            "United States",
-            "Canada"
+        "Country of origin": [
+            "United States"
         ],
         "Production companies": [
-            "Hallmark Channel",
-            "Crown Media Productions",
+            "Hallmark Media",
             "Two 4 The Money Media"
         ]
     },
-    "reviews": 34,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0997989/",
-            "name": "Steven Sessions"
+            "name": "Steven Sessions",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H24M",
     "keywords": [
-        "portland oregon",
-        "magazine writer",
-        "washington state",
-        "rural setting",
-        "bed and breakfast"
+        "romance",
+        "novelist",
+        "hallmark"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0956484/",
-            "name": "Paul Ziller"
+            "name": "Paul Ziller",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt11656836/",
     "metascore": null,
-    "imdb_votes": 2103,
-    "popularity": 4927,
-    "description": "Vanessa, a magazine writer, tries to land the interview of a lifetime with renowned mystery author Martin Clayborne.",
-    "imdb_rating": "6.8/10 from 2103 users",
-    "release_date": [],
-    "contentRating": "TV-G",
+    "imdb_votes": 2336,
+    "popularity": 0,
+    "description": "Pop culture writer and aspiring novelist Vanessa Sills lands the interview of a lifetime with the illustrious, elusive and reclusive mystery author Martin Clayborne in his quaint rural town only to realize her own aspirations, dreams and romantic life have taken a back seat along the way. When Vanessa returns home to Portland and a mysterious gift arrives from Martin, she then makes a surprise decision, and finally takes her own advice to “go boldly in the direction of your dreams and live the life you imagine.”",
+    "imdb_rating": "6.9/10 from 2336 users",
+    "release_date": [
+        {
+            "date": "2020-10-26",
+            "country": "France"
+        },
+        {
+            "date": "2020-03-28",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2020-03-28",
-    "imdb_rating_average": 6.8,
-    "update_at": "2025-02-12T12:26:52"
+    "original_title": "Just My Type",
+    "imdb_rating_average": 6.9,
+    "update_at": "2026-12-19T03:35:19"
 }

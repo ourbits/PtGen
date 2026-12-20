@@ -4,82 +4,141 @@
     "name": "Circus Fever",
     "site": "imdb",
     "year": "1925",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Family",
         "Comedy",
+        "Family",
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0167782/",
-            "name": "Joe Cobb"
+            "name": "Joe Cobb",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0174393/",
-            "name": "Jackie Condon"
+            "name": "Jackie Condon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0200040/",
-            "name": "Mickey Daniels"
+            "name": "Mickey Daniels",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0396012/",
+            "name": "Allen 'Farina' Hoskins",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0413511/",
+            "name": "Eugene Jackson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0466505/",
+            "name": "Mary Kornman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0013876/",
+            "name": "Peggy Ahern",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0235897/",
+            "name": "Johnny Downs",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0243774/",
+            "name": "David Durand",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0400566/",
+            "name": "Dorothy Hughes",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNzRjMzUyYTUtZTM2Ny00ZjczLWFhYzYtOWRhM2Y3NTQxNzdhXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/5x8DTqnGoI1VriziXz4QYh2pyFj.jpg",
     "details": {
+        "Stars": [
+            "Joe Cobb",
+            "Jackie Condon",
+            "Mickey Daniels"
+        ],
+        "Genres": [
+            "Comedy",
+            "Family",
+            "Short"
+        ],
+        "Writer": [
+            "Hal Roach",
+            "H.M. Walker"
+        ],
+        "Runtime": [
+            "20 min"
+        ],
+        "Director": [
+            "Robert F. McGowan"
+        ],
         "Language": [
-            "None"
+            "No Language"
         ],
         "Release date": [
-            "February 8, 1925 (United States)"
-        ],
-        "Also known as": [
-            "Spring Fever"
+            "1925-02-07"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Hal Roach Studios - 8822 Washington Blvd., Culver City, California, USA"
-        ],
-        "Production company": [
+        "Production companies": [
             "Hal Roach Studios"
         ]
     },
-    "reviews": 3,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0730018/",
-            "name": "Hal Roach"
+            "name": "Hal Roach",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0907778/",
-            "name": "H.M. Walker"
+            "name": "H.M. Walker",
+            "@type": "Person"
         }
     ],
     "duration": "PT20M",
     "keywords": [
-        "fever",
-        "quarantine",
-        "reference to measles",
-        "faking",
-        "blackface"
+        "silent film",
+        "short film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0569697/",
-            "name": "Robert F. McGowan"
+            "name": "Robert F. McGowan",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0235295/",
     "metascore": null,
-    "imdb_votes": 46,
+    "imdb_votes": 47,
     "popularity": 0,
     "description": "The circus is in town and for one day only. By pretending to be sick some of the gang members were able to play hooky from school so as to attend the festivities.",
-    "imdb_rating": "6.1/10 from 46 users",
-    "release_date": [],
+    "imdb_rating": "5.9/10 from 47 users",
+    "release_date": [
+        {
+            "date": "1925-02-07",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1925-02-08",
-    "imdb_rating_average": 6.1,
-    "update_at": "2025-08-08T21:56:16"
+    "datePublished": "1925-02-07",
+    "original_title": "Circus Fever",
+    "imdb_rating_average": 5.9,
+    "update_at": "2026-12-19T22:00:31"
 }

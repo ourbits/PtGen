@@ -4,42 +4,100 @@
     "name": "Timescapes",
     "site": "imdb",
     "year": "2005",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Documentary",
         "Short"
     ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0041489/",
+            "name": "Louis Auchincloss",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0345359/",
+            "name": "John Guare",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0633223/",
+            "name": "Cynthia Nixon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001804/",
+            "name": "Stanley Tucci",
+            "@type": "Person"
+        }
+    ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMmEyMTlmYzktNDgyYS00Y2ZhLWEzMWEtNWY1ZWEzZDQyNTU3XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/jECzCF3ClwTKwtE2QLVtdJ3IWqf.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Louis Auchincloss",
+            "John Guare",
+            "Cynthia Nixon"
+        ],
+        "Genres": [
+            "Documentary",
+            "Short"
+        ],
+        "Writer": [
+            "James Sanders"
+        ],
+        "Runtime": [
+            "25 min"
+        ],
+        "Director": [
+            "Jake Barton",
+            "James Sanders"
         ],
         "Release date": [
-            "June 1, 2005 (United States)"
+            "2005-06-01"
         ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Localprojects"
+        "Production companies": [
+            "Local Projects"
         ]
     },
     "reviews": 0,
-    "creators": [],
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0761584/",
+            "name": "James Sanders",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT25M",
-    "keywords": [
-        "new york city"
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm2150372/",
+            "name": "Jake Barton",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0761584/",
+            "name": "James Sanders",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0768839/",
     "metascore": null,
-    "imdb_votes": 0,
+    "imdb_votes": 12,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "description": "The Museum of the City of New York’s award-winning short documentary explores how New York City grew from a settlement of a few hundred Europeans, Africans, and Native Americans into the metropolis we know today and features animated maps and archival photographs, prints, and paintings from the Museum’s collections. Now expanded and updated, the film's final chapter captures the astonishing – if sometimes challenging – transformations the city has experienced in the first decades of the 21st century.",
+    "imdb_rating": "8.3/10 from 12 users",
+    "release_date": [
+        {
+            "date": "2005-06-01",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2005-06-01",
-    "imdb_rating_average": 0,
-    "update_at": "2025-11-10T09:56:08"
+    "original_title": "Timescapes",
+    "imdb_rating_average": 8.3,
+    "update_at": "2026-12-19T14:00:41"
 }

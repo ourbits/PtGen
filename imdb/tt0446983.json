@@ -3,7 +3,8 @@
     "sid": "tt0446983",
     "name": "Danger List",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1957",
+    "@type": "Short",
     "genre": [
         "Short",
         "Thriller"
@@ -11,59 +12,123 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0295546/",
-            "name": "Philip Friend"
+            "name": "Philip Friend",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000303/",
-            "name": "Honor Blackman"
+            "name": "Honor Blackman",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0424345/",
-            "name": "Mervyn Johns"
+            "name": "Mervyn Johns",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0292091/",
+            "name": "Constance Fraser",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0275882/",
+            "name": "Alexander Field",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0956481/",
+            "name": "Muriel Zillah",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0185299/",
+            "name": "Mandy Harper",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0339573/",
+            "name": "Everley Gregg",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0647773/",
+            "name": "Pauline Olsen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0519338/",
+            "name": "Jeremy Longhurst",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMmZmOWNkOWQtNDcyZS00YTc4LWIxNmQtNmFkMjdjYjFiMWZkXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/u0tfV9BkYyU4arNq50iBgUWQx7s.jpg",
     "details": {
+        "Stars": [
+            "Philip Friend",
+            "Honor Blackman",
+            "Mervyn Johns"
+        ],
+        "Genres": [
+            "Short",
+            "Thriller"
+        ],
+        "Writer": [
+            "J.D. Scott"
+        ],
+        "Runtime": [
+            "22 min"
+        ],
+        "Director": [
+            "Leslie Arliss"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "August 1957 (United Kingdom)"
+            "1957-12-26"
         ],
-        "Country of origin": [
-            "United Kingdom"
-        ],
-        "Production company": [
-            "Hammer Films"
+        "Production companies": [
+            "Hammer Film Productions"
         ]
     },
-    "reviews": 3,
+    "reviews": 0,
+    "tagline": "Hammer",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1860694/",
-            "name": "J.D. Scott"
+            "name": "J.D. Scott",
+            "@type": "Person"
         }
     ],
     "duration": "PT22M",
     "keywords": [
-        ""
+        "nurse",
+        "medicine",
+        "hospital"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0035199/",
-            "name": "Leslie Arliss"
+            "name": "Leslie Arliss",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0446983/",
     "metascore": null,
-    "imdb_votes": 40,
+    "imdb_votes": 44,
     "popularity": 0,
     "description": "When a pharmacist accidentally prescribes poison instead of painkillers, the race is on to find the killer pills.",
-    "imdb_rating": "5.7/10 from 40 users",
-    "release_date": [],
+    "imdb_rating": "5.6/10 from 44 users",
+    "release_date": [
+        {
+            "date": "1957-12-26",
+            "country": "United Kingdom"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 5.7,
-    "update_at": "2025-06-27T09:43:18"
+    "datePublished": "1957-12-26",
+    "original_title": "Danger List",
+    "imdb_rating_average": 5.6,
+    "update_at": "2026-12-19T12:49:06"
 }
