@@ -3,8 +3,8 @@
     "sid": "tt1414536",
     "name": "Messiah",
     "site": "imdb",
-    "year": "2009",
-    "@type": "Movie",
+    "year": "2010",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Musical"
@@ -12,72 +12,110 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0342690/",
-            "name": "Susan Gritton"
+            "name": "Susan Gritton",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3412137/",
-            "name": "Cornelia Horak"
+            "name": "Cornelia Horak",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4181851/",
-            "name": "Martin Pöllmann"
+            "name": "Martin Pöllmann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0188499/",
+            "name": "Richard Croft",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1717001/",
+            "name": "Bejun Mehta",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1705209/",
+            "name": "Florian Boesch",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1593495/",
+            "name": "Paul Lorenger",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4182999/",
+            "name": "Nadia Kichler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3155179/",
+            "name": "Arnold Schoenberg Chor",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4183084/",
+            "name": "Ensemble Matheus",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": null,
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/gmY0ELDH8Oo3XHSoN1VnQFWDaSE.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Susan Gritton",
+            "Cornelia Horak",
+            "Martin Pöllmann"
+        ],
+        "Genres": [
+            "Drama",
+            "Musical"
+        ],
+        "Writer": [
+            "Charles Jennens"
+        ],
+        "Director": [
+            "Hannes Rossacher"
         ],
         "Release date": [
-            "April 10, 2009 (Austria)"
-        ],
-        "Also known as": [
-            "George Frideric Handel: Messiah"
-        ],
-        "Filming locations": [
-            "Theater an der Wien, Vienna, Austria"
-        ],
-        "Countries of origin": [
-            "Austria",
-            "France",
-            "Germany"
-        ],
-        "Production companies": [
-            "Österreichischer Rundfunk (ORF)",
-            "ARTE",
-            "Unitel Classica"
+            "2010-09-28"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0421058/",
-            "name": "Charles Jennens"
+            "name": "Charles Jennens",
+            "@type": "Person"
         }
     ],
-    "duration": null,
-    "keywords": [
-        "bible",
-        "live performance",
-        "stage",
-        "oratorio"
-    ],
+    "duration": "PT2H34M",
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0743949/",
-            "name": "Hannes Rossacher"
+            "name": "Hannes Rossacher",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1414536/",
     "metascore": null,
-    "imdb_votes": 12,
+    "imdb_votes": 14,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "7.5/10 from 12 users",
-    "release_date": [],
+    "description": "To mark the 250th anniversary of Handel's death, Vienna's Theater an der Wien realized a truly extraordinary project: the staging of Messiah, the composer's most popular oratorio. Collaborating with an exquisite cast of singers, Claus Guth, one of today's highly renowned stage directors, delivered 'an emotionally and psychologically charged sequence of images. . . The audience was thrilled' (Suddeutsche Zeitung).",
+    "imdb_rating": "7.7/10 from 14 users",
+    "release_date": [
+        {
+            "date": "2010-09-28",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2009-04-10",
-    "imdb_rating_average": 7.5,
-    "update_at": "2025-03-05T00:28:13"
+    "datePublished": "2010-09-28",
+    "original_title": "Messiah",
+    "imdb_rating_average": 7.7,
+    "update_at": "2026-12-20T11:14:07"
 }

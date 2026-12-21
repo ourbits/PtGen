@@ -4,53 +4,83 @@
     "name": "3",
     "site": "imdb",
     "year": "2006",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Drama",
+        "Short",
         "Thriller"
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjlhY2JkNTUtNTAyNy00NTdkLThlZTktNDBhYWQ1OWY5ZmIzXkEyXkFqcGc@._V1_.jpg",
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm2299910/",
+            "name": "Mat Betteridge",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2299922/",
+            "name": "Sarah Harvey-Smart",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1592300/",
+            "name": "David House",
+            "@type": "Person"
+        }
+    ],
+    "critic": 0,
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Mat Betteridge",
+            "Sarah Harvey-Smart",
+            "David House"
+        ],
+        "Genres": [
+            "Drama",
+            "Short",
+            "Thriller"
+        ],
+        "Writer": [
+            "Steve Piper"
+        ],
+        "Runtime": [
+            "3 min"
+        ],
+        "Director": [
+            "Steve Piper"
         ],
         "Release date": [
-            "April 8, 2006 (United Kingdom)"
-        ],
-        "Official site": [
-            "Official site - http://www.coffeefilms.com/3"
-        ],
-        "Country of origin": [
-            "United Kingdom"
-        ],
-        "Filming locations": [
-            "Maidstone, Kent, England, UK"
-        ],
-        "Production company": [
-            "Coffee Films"
+            "2006"
         ]
     },
     "reviews": 0,
-    "creators": [],
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm1723186/",
+            "name": "Steve Piper",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT3M",
-    "keywords": [
-        "friend",
-        "male female relationship",
-        "friendship",
-        "boyfriend girlfriend relationship",
-        "independent film"
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm1723186/",
+            "name": "Steve Piper",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0816232/",
     "metascore": null,
     "imdb_votes": 19,
     "popularity": 0,
-    "description": "Lee gets an unexpected visit from his best mate Jon, who seems depressed at best. He&apos;s come fresh from a fight with girlfriend Sarah, a fight where she told him something he really didn&apos;t want to know, something she probably would...",
+    "description": null,
     "imdb_rating": "6.8/10 from 19 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2006-04-08",
+    "datePublished": "2006",
+    "original_title": "3",
     "imdb_rating_average": 6.8,
-    "update_at": "2025-11-04T18:39:18"
+    "update_at": "2026-12-20T15:14:29"
 }

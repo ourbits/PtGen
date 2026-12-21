@@ -7,83 +7,150 @@
     "@type": "Movie",
     "genre": [
         "Comedy",
+        "Mystery",
         "Romance"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0560787/",
-            "name": "Cyril Maude"
+            "name": "Cyril Maude",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0392004/",
-            "name": "Phillips Holmes"
+            "name": "Phillips Holmes",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0196596/",
-            "name": "Frances Dade"
+            "name": "Frances Dade",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0510134/",
+            "name": "Paul Lukas",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0387561/",
+            "name": "Halliwell Hobbes",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0146905/",
+            "name": "Paul Cavanagh",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0527066/",
+            "name": "Doris Luray",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0405340/",
+            "name": "Olaf Hytten",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0092780/",
+            "name": "Robert Bolder",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0448560/",
+            "name": "Colin Kenny",
+            "@type": "Person"
         }
     ],
-    "critic": 5,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYmJkZTc1MjAtMGQ3ZS00NTkzLTk3ZGEtY2UxMGUyYzIxNzRlXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/ruz5lhmUchAG0T8bMsRPtxLYuKp.jpg",
     "details": {
+        "Stars": [
+            "Cyril Maude",
+            "Phillips Holmes",
+            "Frances Dade"
+        ],
+        "Genres": [
+            "Comedy",
+            "Mystery",
+            "Romance"
+        ],
+        "Writer": [
+            "Doris Anderson",
+            "Horace Hodges",
+            "Thomas Wigney Percyval"
+        ],
+        "Runtime": [
+            "74 min"
+        ],
+        "Director": [
+            "George Cukor",
+            "Cyril Gardner"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "August 1, 1930 (United States)"
-        ],
-        "Also known as": [
-            "The Missing Diamond"
+            "1930-08-01"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "California, USA"
-        ],
-        "Production company": [
+        "Production companies": [
             "Paramount Pictures"
         ]
     },
-    "reviews": 4,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0026639/",
-            "name": "Doris Anderson"
+            "name": "Doris Anderson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0388166/",
-            "name": "Horace Hodges"
+            "name": "Horace Hodges",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0672928/",
-            "name": "Thomas Wigney Percyval"
+            "name": "Thomas Wigney Percyval",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H14M",
     "keywords": [
-        "melodrama",
-        "based on play"
+        "old man",
+        "jewelry heist"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0002030/",
-            "name": "George Cukor"
+            "name": "George Cukor",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0306875/",
-            "name": "Cyril Gardner"
+            "name": "Cyril Gardner",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0020942/",
     "metascore": null,
-    "imdb_votes": 152,
+    "imdb_votes": 154,
     "popularity": 0,
-    "description": "A crotchety lawyer (Cyril Maude) defends his daughter&apos;s boyfriend, accused of stealing a diamond.",
-    "imdb_rating": "4.4/10 from 152 users",
-    "release_date": [],
-    "contentRating": "Approved",
+    "description": "A crotchety, old ex-attorney solves the violent theft of a priceless diamond from his nephew.",
+    "imdb_rating": "4.4/10 from 154 users",
+    "release_date": [
+        {
+            "date": "1930-08-01",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1930-08-01",
+    "original_title": "Grumpy",
     "imdb_rating_average": 4.4,
-    "update_at": "2025-07-26T16:02:11"
+    "update_at": "2026-12-21T00:07:06"
 }

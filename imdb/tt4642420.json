@@ -5,52 +5,70 @@
     "site": "imdb",
     "year": "2014",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0452102/",
-            "name": "Abbas Kiarostami"
+            "name": "Abbas Kiarostami",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm7289037/",
-            "name": "Richard Pena"
+            "name": "Richard Pena",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1594725/",
-            "name": "John Vickers"
+            "name": "John Vickers",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0946346/",
+            "name": "Adel Yaraghi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6575251/",
+            "name": "Jon W. Vickers",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzRiZDRiNWEtMjg2My00OTJjLTllZWYtZTgwZTllM2JmZjhmXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/bOeXGstMSuo46WlA3iXw31L8WiH.jpg",
     "details": {
-        "Language": [
-            "Faroese"
+        "Stars": [
+            "Abbas Kiarostami",
+            "Richard Pena",
+            "John Vickers"
+        ],
+        "Runtime": [
+            "89 min"
         ],
         "Release date": [
-            "July 22, 2014 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Cohen Media Group"
+            "2014-07-22"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT1H29M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
+    "directors": [],
     "imdb_link": "https://www.imdb.com/title/tt4642420/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Onstage interview with filmmaker Abbas Kiarostami and Richard Richard Peña. Introduced by John Vickers and translated by Adele Yaraghi.",
+    "description": "Onstage interview with filmmaker Abbas Kiarostami and Richard Richard Peña",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2014-07-22",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2014-07-22",
+    "original_title": "The Poetry of Cinema: Abbas Kiarostami in Conversation with Richard Peña",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-22T13:52:15"
+    "update_at": "2026-12-20T04:00:23"
 }

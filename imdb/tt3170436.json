@@ -4,65 +4,93 @@
     "name": "Festus",
     "site": "imdb",
     "year": "2013",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Drama",
-        "Music"
+        "Music",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm4523752/",
-            "name": "Teresa Hui"
+            "name": "Teresa Hui",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3532184/",
-            "name": "Daniel Kadin"
+            "name": "Daniel Kadin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3324499/",
-            "name": "Richard Millen"
+            "name": "Richard Millen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1683366/",
+            "name": "Heather Robb",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1743201/",
+            "name": "Catherine Taormina",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjdhYjU0ZTQtOWZiOC00NGRjLWIyMzAtNzU4YmJiMWIyMzYzXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Teresa Hui",
+            "Daniel Kadin",
+            "Richard Millen"
+        ],
+        "Genres": [
+            "Drama",
+            "Music",
+            "Short"
+        ],
+        "Writer": [
+            "Shawn Snyder"
+        ],
+        "Runtime": [
+            "12 min"
+        ],
+        "Director": [
+            "Shawn Snyder"
         ],
         "Release date": [
-            "May 12, 2013 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
+            "2013"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm4027837/",
-            "name": "Shawn Snyder"
+            "name": "Shawn Snyder",
+            "@type": "Person"
         }
     ],
     "duration": "PT12M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm4027837/",
-            "name": "Shawn Snyder"
+            "name": "Shawn Snyder",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt3170436/",
     "metascore": null,
-    "imdb_votes": 9,
+    "imdb_votes": 10,
     "popularity": 0,
-    "description": "A reclusive and melancholic middle-aged man longs to play music at a local open mic.",
-    "imdb_rating": "5.8/10 from 9 users",
+    "description": null,
+    "imdb_rating": "5.8/10 from 10 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2013-05-12",
+    "datePublished": "2013",
+    "original_title": "Festus",
     "imdb_rating_average": 5.8,
-    "update_at": "2025-05-19T06:00:09"
+    "update_at": "2026-12-20T20:35:27"
 }

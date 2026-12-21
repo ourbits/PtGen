@@ -4,45 +4,121 @@
     "name": "Kleine Stadt, ich liebe dich",
     "site": "imdb",
     "year": "1985",
-    "@type": "TVSeries",
-    "genre": null,
+    "@type": "TVMiniSeries",
+    "genre": [
+        "Family"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0299439/",
-            "name": "Herbert Fux"
+            "name": "Herbert Fux",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0754104/",
-            "name": "Siemen Rühaak"
+            "name": "Siemen Rühaak",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0369193/",
-            "name": "Gert Haucke"
+            "name": "Gert Haucke",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0938754/",
+            "name": "Ralf Wolter",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0092290/",
+            "name": "Curt Bois",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0092290/",
+            "name": "Curt Bois",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0080875/",
+            "name": "Ilse Biberti",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0902397/",
+            "name": "Karl-Heinz von Hassel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0704624/",
+            "name": "Kurt Raab",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3051811/",
+            "name": "Franz-Jürgen Zigelski",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
+        "Stars": [
+            "Herbert Fux",
+            "Siemen Rühaak",
+            "Gert Haucke"
+        ],
+        "Genres": [
+            "Family"
+        ],
+        "Writer": [
+            "Diethard Klante",
+            "Hilde Lermann",
+            "Bernhard Pfletschinger"
+        ],
+        "Runtime": [
+            "45 min"
+        ],
+        "Director": [
+            "Diethard Klante"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "January 7, 1985 (West Germany)"
+            "1985-01-07"
         ],
         "Country of origin": [
-            "West Germany"
-        ],
-        "Production companies": [
-            "Profil-Film",
-            "Westdeutscher Rundfunk (WDR)",
-            "Westdeutsches Werbefernsehen (WWF)"
+            "Germany"
         ]
     },
     "reviews": 0,
-    "creators": [],
-    "duration": null,
-    "keywords": [
-        "tv mini series"
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0458242/",
+            "name": "Diethard Klante",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0503576/",
+            "name": "Hilde Lermann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1142397/",
+            "name": "Bernhard Pfletschinger",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT45M",
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0458242/",
+            "name": "Diethard Klante",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0356273/",
     "metascore": null,
@@ -53,6 +129,7 @@
     "release_date": [],
     "contentRating": null,
     "datePublished": "1985-01-07",
+    "original_title": "Kleine Stadt, ich liebe dich",
     "imdb_rating_average": 0,
-    "update_at": "2026-04-15T15:56:04"
+    "update_at": "2026-12-20T13:56:07"
 }

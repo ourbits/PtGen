@@ -4,70 +4,81 @@
     "name": "Premature",
     "site": "imdb",
     "year": "2006",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Comedy"
+        "Comedy",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2219370/",
-            "name": "Shauna McDowell"
+            "name": "Shauna McDowell",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1655106/",
-            "name": "Nicholls Melancon"
+            "name": "Nicholls Melancon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1833526/",
-            "name": "Terrence Taylor"
+            "name": "Terrence Taylor",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Shauna McDowell",
+            "Nicholls Melancon",
+            "Terrence Taylor"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Lyndsey M. Brack"
+        ],
+        "Runtime": [
+            "10 min"
+        ],
+        "Director": [
+            "Jemiscoe Chambers"
         ],
         "Release date": [
-            "October 7, 2006 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Los Angeles, California, USA"
-        ],
-        "Production company": [
-            "Eracism Productions"
+            "2006"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1704473/",
-            "name": "Lyndsey M. Brack"
+            "name": "Lyndsey M. Brack",
+            "@type": "Person"
         }
     ],
     "duration": "PT10M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0150350/",
-            "name": "Jemiscoe Chambers"
+            "name": "Jemiscoe Chambers",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0865931/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "About a girl who struggles with what is real and what is make believe when it comes to her relationship with a guy she really likes. She takes situations and things he says and creates an ideal.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2006-10-07",
+    "datePublished": "2006",
+    "original_title": "Premature",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-04T13:07:12"
+    "update_at": "2026-12-20T05:21:10"
 }

@@ -5,57 +5,102 @@
     "site": "imdb",
     "year": "1942",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0299668/",
-            "name": "Alice Fényes"
+            "name": "Alice Fényes",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0617242/",
-            "name": "Gerö Mály"
+            "name": "Gerö Mály",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0701633/",
-            "name": "Antal Páger"
+            "name": "Antal Páger",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1120172/",
+            "name": "Lajos Bakay",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1118433/",
+            "name": "Róbert Huszthy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0575561/",
+            "name": "Erzsébet Medgyesy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0707379/",
+            "name": "Lajos Rajczy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1119795/",
+            "name": "Judit Székely",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0022620/",
+            "name": "Lajos Alszeghy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0091039/",
+            "name": "Jenő Bodnár",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BODIzMDg1NTQtOWYzZi00MWVhLThiZWYtYmVmNGIwOTYxZGE1XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Hungarian"
+        "Stars": [
+            "Alice Fényes",
+            "Gerö Mály",
+            "Antal Páger"
+        ],
+        "Writer": [
+            "Ferenc Jankovich",
+            "Zsigmond Móricz"
+        ],
+        "Runtime": [
+            "95 min"
+        ],
+        "Director": [
+            "Imre Jelinek"
         ],
         "Release date": [
-            "December 25, 1942 (Hungary)"
-        ],
-        "Country of origin": [
-            "Hungary"
-        ],
-        "Production company": [
-            "Pegazus Film"
+            "1942"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1118495/",
-            "name": "Ferenc Jankovich"
+            "name": "Ferenc Jankovich",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0617818/",
-            "name": "Zsigmond Móricz"
+            "name": "Zsigmond Móricz",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H35M",
-    "keywords": [
-        "lost film",
-        "based on novel"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1030289/",
-            "name": "Imre Jelinek"
+            "name": "Imre Jelinek",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0035409/",
@@ -66,7 +111,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1942-12-25",
+    "datePublished": "1942",
+    "original_title": "Szép csillag",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-25T23:52:25"
+    "update_at": "2026-12-20T07:00:26"
 }

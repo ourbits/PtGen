@@ -4,73 +4,131 @@
     "name": "Cathy",
     "site": "imdb",
     "year": "1987",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Animation",
+        "Drama",
         "Romance"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0001849/",
-            "name": "Kathleen Wilhoite"
+            "name": "Kathleen Wilhoite",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0667326/",
-            "name": "Rob Paulsen"
+            "name": "Rob Paulsen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0034513/",
-            "name": "Allison Argo"
+            "name": "Allison Argo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0593729/",
+            "name": "Shirley Mitchell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0505799/",
+            "name": "Emily Levine",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0074185/",
+            "name": "Gregg Berger",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0333073/",
+            "name": "Desirée Goyette",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1906921/",
+            "name": "William L. Guisewite",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0869951/",
+            "name": "Robert Towers",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZjM4MDc5YWItMzI1MS00Njg3LTliZGYtYmVjYTBkZTUxNTc0XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/sw0cmxWkVG8GsTqLqWqwpsde45d.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Kathleen Wilhoite",
+            "Rob Paulsen",
+            "Allison Argo"
+        ],
+        "Genres": [
+            "Animation",
+            "Drama",
+            "Romance"
+        ],
+        "Writer": [
+            "Cathy Guisewite"
+        ],
+        "Runtime": [
+            "30 min"
+        ],
+        "Director": [
+            "Evert Brown"
         ],
         "Release date": [
-            "May 15, 1987 (United States)"
-        ],
-        "Also known as": [
-            "キャシー～ラスト・ダンスはキャリア・ウーマンに"
+            "1987-05-15"
         ],
         "Country of origin": [
             "United States"
         ],
         "Production companies": [
+            "Universal Press Syndicate",
             "Lee Mendelson Film Productions",
-            "Universal Press Syndicate (UPI)"
+            "Bill Melendez Productions"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": "Single life in the 80s... Career. Family. Romance. She's frantic, funny and coping!",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0347535/",
-            "name": "Cathy Guisewite"
+            "name": "Cathy Guisewite",
+            "@type": "Person"
         }
     ],
     "duration": "PT30M",
     "keywords": [
-        "single woman",
-        "based on comic strip",
-        "based on comic"
+        "comic strip",
+        "white woman",
+        "television special",
+        "tv special"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0113550/",
-            "name": "Evert Brown"
+            "name": "Evert Brown",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0352235/",
     "metascore": null,
-    "imdb_votes": 57,
+    "imdb_votes": 65,
     "popularity": 0,
-    "description": "Cathy Andrews is an single woman who dreams of having both a career as president of a conglomerate and a relationship with &quot;Mr. Right,&quot; a man who is sensitive, nurturing, and sexy while claiming the 1980s are a golden age to be si...",
-    "imdb_rating": "7.5/10 from 57 users",
-    "release_date": [],
+    "description": "An animated special based on the comic strip Cathy by Cathy Guisewite.",
+    "imdb_rating": "7.7/10 from 65 users",
+    "release_date": [
+        {
+            "date": "1987-05-15",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1987-05-15",
-    "imdb_rating_average": 7.5,
-    "update_at": "2025-03-25T01:13:04"
+    "original_title": "Cathy",
+    "imdb_rating_average": 7.7,
+    "update_at": "2026-12-20T02:35:28"
 }

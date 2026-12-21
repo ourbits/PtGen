@@ -4,69 +4,89 @@
     "name": "Will Rogers: Look Back in Laughter",
     "site": "imdb",
     "year": "1987",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Biography"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000101/",
-            "name": "Dan Aykroyd"
+            "name": "Dan Aykroyd",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000331/",
-            "name": "Chevy Chase"
+            "name": "Chevy Chase",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001098/",
-            "name": "Rodney Dangerfield"
+            "name": "Rodney Dangerfield",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000601/",
+            "name": "Harold Ramis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000245/",
+            "name": "Robin Williams",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Dan Aykroyd",
+            "Chevy Chase",
+            "Rodney Dangerfield"
+        ],
+        "Genres": [
+            "Biography"
+        ],
+        "Writer": [
+            "Bennett Tramer"
+        ],
+        "Runtime": [
+            "55 min"
+        ],
+        "Director": [
+            "Malcolm Leo"
         ],
         "Release date": [
-            "April 25, 1987 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Will Rogers State Historic Park - 1501 Will Rogers State Park Road, Pacific Palisades, Los Angeles, California, USA"
-        ],
-        "Production company": [
-            "Malcolm Leo Productions Inc."
+            "1987"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0870776/",
-            "name": "Bennett Tramer"
+            "name": "Bennett Tramer",
+            "@type": "Person"
         }
     ],
     "duration": "PT55M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0502422/",
-            "name": "Malcolm Leo"
+            "name": "Malcolm Leo",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0790783/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Modern comedy stars host this tribute to early 20th century entertainer, Will Rogers.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1987-04-25",
+    "datePublished": "1987",
+    "original_title": "Will Rogers: Look Back in Laughter",
     "imdb_rating_average": 0,
-    "update_at": "2025-10-04T01:52:16"
+    "update_at": "2026-12-20T14:28:36"
 }

@@ -4,64 +4,65 @@
     "name": "Anthony and Cleopatra",
     "site": "imdb",
     "year": "1924",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Comedy",
-        "History"
+        "History",
+        "Romance"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0242288/",
-            "name": "Phil Dunham"
+            "name": "Phil Dunham",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0853600/",
-            "name": "Ethel Teare"
+            "name": "Ethel Teare",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BM2E3NDYxYTQtNTU2OC00ZDRmLTg1YWItNzA5ZjdmMTEzYzI3XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Languages": [
-            "None",
-            "English"
+        "Stars": [
+            "Phil Dunham",
+            "Ethel Teare"
+        ],
+        "Genres": [
+            "Comedy",
+            "History",
+            "Romance"
+        ],
+        "Director": [
+            "Bryan Foy"
         ],
         "Release date": [
-            "November 3, 1924 (United States)"
-        ],
-        "Also known as": [
-            "Antony and Cleopatra"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Bryan Foy Productions"
+            "1924"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": null,
-    "keywords": [
-        "hysterical history comedy series",
-        "character name in title"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0289381/",
-            "name": "Bryan Foy"
+            "name": "Bryan Foy",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0321247/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Cleo&apos;s nose, stung by a bee concealed in a bouquet given her by Julius Caesar, swells up and has to be fixed by her beauty doctor, who tries out several shapes before he finds one that appeals to the historical vamp. Anthony arriv...",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1924-11-03",
+    "datePublished": "1924",
+    "original_title": "Anthony and Cleopatra",
     "imdb_rating_average": 0,
-    "update_at": "2026-05-21T15:28:29"
+    "update_at": "2026-12-21T01:35:12"
 }

@@ -4,74 +4,101 @@
     "name": "The Depths",
     "site": "imdb",
     "year": "2019",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Family",
-        "Fantasy"
+        "Fantasy",
+        "Mystery"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm4630698/",
-            "name": "Geneviève Boivin-Roussy"
+            "name": "Geneviève Boivin-Roussy",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2950059/",
-            "name": "Philippe Boutin"
+            "name": "Philippe Boutin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm17187184/",
-            "name": "Drake"
+            "name": "Drake",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2426948/",
+            "name": "Pierre Mainville",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYjFkZWNjZTUtMzRiNC00MTg4LWEzNDMtOGYzZTdhN2I0NzFiXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/cjXekpIDMCbr0mkyUpqC3xtaqBH.jpg",
     "details": {
+        "Stars": [
+            "Geneviève Boivin-Roussy",
+            "Philippe Boutin",
+            "Drake"
+        ],
+        "Genres": [
+            "Family",
+            "Fantasy",
+            "Mystery"
+        ],
+        "Writer": [
+            "Ariane Louis-Seize"
+        ],
+        "Runtime": [
+            "21 min"
+        ],
+        "Director": [
+            "Ariane Louis-Seize"
+        ],
         "Language": [
             "French"
         ],
         "Release date": [
-            "September 6, 2019 (Canada)"
-        ],
-        "Also known as": [
-            "Les Profondeurs"
+            "2019-09-06"
         ],
         "Country of origin": [
             "Canada"
-        ],
-        "Filming locations": [
-            "Belleau, Quebec, Canada"
-        ],
-        "Production company": [
-            "Art et essai"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm6461243/",
-            "name": "Ariane Louis-Seize"
+            "name": "Ariane Louis-Seize",
+            "@type": "Person"
         }
     ],
     "duration": "PT21M",
     "keywords": [
-        ""
+        "short film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm6461243/",
-            "name": "Ariane Louis-Seize"
+            "name": "Ariane Louis-Seize",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt10329270/",
     "metascore": null,
     "imdb_votes": 10,
     "popularity": 0,
-    "description": "Justine searches for solace at her late mother&apos;s cottage. When she comes across an old scuba suit, she decides to explore the bottom of the lake.",
+    "description": "Looking for solace while staying in her late mother’s cottage, a young woman instead finds her old scuba gear — a fateful discovery that leads to more watery revelations, in this spellbinding and visually ravishing drama.",
     "imdb_rating": "6.9/10 from 10 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2019-09-06",
+            "country": "Canada"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2019-09-06",
+    "original_title": "The Depths",
     "imdb_rating_average": 6.9,
-    "update_at": "2025-08-09T09:26:34"
+    "update_at": "2026-12-20T09:56:24"
 }

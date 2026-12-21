@@ -6,67 +6,131 @@
     "year": "1987",
     "@type": "Movie",
     "genre": [
-        "Documentary",
-        "Biography"
+        "Biography",
+        "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0912238/",
-            "name": "Andy Warhol"
+            "name": "Andy Warhol",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0607407/",
-            "name": "Paul Morrissey"
+            "name": "Paul Morrissey",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0900201/",
-            "name": "Viva"
+            "name": "Viva",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0320442/",
+            "name": "John Giorno",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0075568/",
+            "name": "Brigid Berlin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0090716/",
+            "name": "Victor Bockris",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0170131/",
+            "name": "Bob Colacello",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0439927/",
+            "name": "Ivan Karp",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0538922/",
+            "name": "Gerard Malanga",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0587249/",
+            "name": "Sylvia Miles",
+            "@type": "Person"
         }
     ],
-    "critic": 3,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTg2MDc4MjA3M15BMl5BanBnXkFtZTcwMDQwNDEyMQ@@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/r85hgsyKiM6pdO0v9q3EphcyPjW.jpg",
     "details": {
+        "Stars": [
+            "Andy Warhol",
+            "Paul Morrissey",
+            "Viva"
+        ],
+        "Genres": [
+            "Biography",
+            "Documentary"
+        ],
+        "Runtime": [
+            "76 min"
+        ],
+        "Director": [
+            "Kim Evans",
+            "Lana Jokel"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "June 9, 1987 (United States)"
+            "1987-06-09"
         ],
         "Country of origin": [
             "United Kingdom"
-        ],
-        "Filming locations": [
-            "London, England, UK"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT1H16M",
     "keywords": [
-        "interview",
-        "art",
+        "pop",
+        "pop culture",
+        "arts and culture",
         "artist",
-        "celebrity",
-        "character name in title"
+        "arts",
+        "artwork",
+        "artists' life",
+        "biography"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0262952/",
-            "name": "Kim Evans"
+            "name": "Kim Evans",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0427015/",
-            "name": "Lana Jokel"
+            "name": "Lana Jokel",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0163526/",
     "metascore": null,
-    "imdb_votes": 130,
+    "imdb_votes": 137,
     "popularity": 0,
-    "description": "The first major profile of the American Pop Art cult leader after his death in 1987 covers the whole of his life and work through interviews, clips from his films, and conversations with his family and superstar friends. Andy Warh...",
-    "imdb_rating": "6.6/10 from 130 users",
-    "release_date": [],
+    "description": "The first major profile of the American Pop Art cult leader after his death in 1987 covers the whole of his life and work through interviews, clips from his films, and conversations with his family and superstar friends. Andy Warhol, the son of poor Czech immigrants, grew up in the industrial slums of Pittsburgh while dreaming of Hollywood stars. He went on to become a star himself.",
+    "imdb_rating": "6.6/10 from 137 users",
+    "release_date": [
+        {
+            "date": "1987-06-09",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1987-06-09",
+    "original_title": "Andy Warhol",
     "imdb_rating_average": 6.6,
-    "update_at": "2025-03-30T13:00:11"
+    "update_at": "2026-12-21T01:28:16"
 }

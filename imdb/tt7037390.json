@@ -3,6 +3,7 @@
     "sid": "tt7037390",
     "name": "Homme Movie",
     "site": "imdb",
+    "year": "",
     "@type": "Movie",
     "genre": [
         "Comedy"
@@ -10,43 +11,42 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0089720/",
-            "name": "Trevor Blumas"
+            "name": "Trevor Blumas",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Trevor Blumas"
         ],
-        "Official site": [
-            "CompanyName (Canada) - http://www.radke.tv/"
+        "Genres": [
+            "Comedy"
         ],
-        "Country of origin": [
-            "Canada"
+        "Writer": [
+            "Justin Ridgeway"
         ],
-        "Filming locations": [
-            "Toronto, Ontario, Canada"
-        ],
-        "Production company": [
-            "Radke Films"
+        "Director": [
+            "Michael LeBlanc"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm9127446/",
-            "name": "Justin Ridgeway"
+            "name": "Justin Ridgeway",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0494093/",
-            "name": "Michael LeBlanc"
+            "name": "Michael LeBlanc",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt7037390/",
@@ -57,7 +57,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "",
+    "original_title": "Homme Movie",
     "imdb_rating_average": 0,
-    "update_at": "2025-03-06T12:43:43"
+    "update_at": "2026-12-20T15:35:38"
 }

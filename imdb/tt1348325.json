@@ -4,61 +4,101 @@
     "name": "The Truth About Carols",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0328759/",
-            "name": "Howard Goodall"
+            "name": "Howard Goodall",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2242731/",
-            "name": "Douglas Alexander"
+            "name": "Douglas Alexander",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3255404/",
-            "name": "Paula Gooder"
+            "name": "Paula Gooder",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1616764/",
+            "name": "Ronald Hutton",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3254928/",
+            "name": "Ian Russell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3256521/",
+            "name": "Rollo Woods",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3256607/",
+            "name": "Bennett Zon",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/n1crvErxInieMzgBvinfhkss7tV.jpg",
     "details": {
+        "Stars": [
+            "Howard Goodall",
+            "Douglas Alexander",
+            "Paula Gooder"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Director": [
+            "Jonathan Mayo"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "December 25, 2008 (United Kingdom)"
+            "2008-12-25"
         ],
         "Country of origin": [
             "United Kingdom"
         ],
-        "Production company": [
-            "British Broadcasting Corporation (BBC)"
+        "Production companies": [
+            "BBC"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
-    "duration": null,
-    "keywords": [
-        ""
-    ],
+    "duration": "PT59M",
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3254367/",
-            "name": "Jonathan Mayo"
+            "name": "Jonathan Mayo",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1348325/",
     "metascore": null,
-    "imdb_votes": 8,
+    "imdb_votes": 14,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "7/10 from 8 users",
-    "release_date": [],
+    "description": "Composer Howard Goodall uncovers the surprising and often secret history of the Christmas carol including how, over the centuries, carols have been banned by both church and state.",
+    "imdb_rating": "7.3/10 from 14 users",
+    "release_date": [
+        {
+            "date": "2008-12-25",
+            "country": "United Kingdom"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2008-12-25",
-    "imdb_rating_average": 7,
-    "update_at": "2025-08-06T04:39:33"
+    "original_title": "The Truth About Carols",
+    "imdb_rating_average": 7.3,
+    "update_at": "2026-12-20T16:42:27"
 }

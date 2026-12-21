@@ -4,7 +4,7 @@
     "name": "Samek",
     "site": "imdb",
     "year": "1983",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "War"
@@ -12,66 +12,122 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0830655/",
-            "name": "Boro Stjepanovic"
+            "name": "Boro Stjepanovic",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0689091/",
-            "name": "Radko Polic"
+            "name": "Radko Polic",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0023114/",
-            "name": "Rudi Alvadj"
+            "name": "Rudi Alvadj",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1722645/",
+            "name": "Boro Milicevic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1351365/",
+            "name": "Tahir Niksic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0084459/",
+            "name": "Demeter Bitenc",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1847177/",
+            "name": "Nisveta Omerbasic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0345583/",
+            "name": "Ranko Gucevac",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2504400/",
+            "name": "Radmila Prajninger",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0312334/",
+            "name": "Jasmin Geljo",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/nU31cqCD02yKIUY8VOOY9yrvnNI.jpg",
     "details": {
+        "Stars": [
+            "Boro Stjepanovic",
+            "Radko Polic",
+            "Rudi Alvadj"
+        ],
+        "Genres": [
+            "Drama",
+            "War"
+        ],
+        "Writer": [
+            "Valerijan Zujo"
+        ],
+        "Runtime": [
+            "54 min"
+        ],
+        "Director": [
+            "Milan Bilbija"
+        ],
         "Language": [
             "Serbo-Croatian"
         ],
         "Release date": [
-            "April 25, 1983 (Yugoslavia)"
+            "1983-02-03"
         ],
         "Country of origin": [
             "Yugoslavia"
         ],
-        "Filming locations": [
-            "Sarajevo, Bosnia and Hercegovina, Yugoslavia"
-        ],
-        "Production company": [
+        "Production companies": [
             "Televizija Sarajevo"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1780063/",
-            "name": "Valerijan Zujo"
+            "name": "Valerijan Zujo",
+            "@type": "Person"
         }
     ],
     "duration": "PT54M",
-    "keywords": [
-        "year 1944",
-        "photographer",
-        "sarajevo",
-        "father",
-        "horse"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1636658/",
-            "name": "Milan Bilbija"
+            "name": "Milan Bilbija",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0435351/",
     "metascore": null,
-    "imdb_votes": 9,
+    "imdb_votes": 10,
     "popularity": 0,
-    "description": "Dramatic story of the Sarajevo photographer Matthew Samek during World War II. Samek experiencing historical events in his characteristic way. He did not like the king, but neither the German occupiers, which coincidentally has to...",
-    "imdb_rating": "5.9/10 from 9 users",
-    "release_date": [],
+    "description": "Dramatic story of the Sarajevo photographer Matthew Samek during World War II. Samek experiences historical events in his characteristic way. He does not like the king, but neither the German occupiers, for whom he coincidentally has to work for. His sense of justice even wins over friendship.",
+    "imdb_rating": "5.9/10 from 10 users",
+    "release_date": [
+        {
+            "date": "1983-02-03",
+            "country": "Yugoslavia"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1983-04-25",
+    "datePublished": "1983-02-03",
+    "original_title": "Samek",
     "imdb_rating_average": 5.9,
-    "update_at": "2025-06-12T07:43:09"
+    "update_at": "2026-12-20T04:07:20"
 }

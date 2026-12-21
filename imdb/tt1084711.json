@@ -4,70 +4,119 @@
     "name": "Lights! Action! Music!",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000290/",
-            "name": "John Barry"
+            "name": "John Barry",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0005966/",
-            "name": "Terence Blanchard"
+            "name": "Terence Blanchard",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001980/",
-            "name": "Carter Burwell"
+            "name": "Carter Burwell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000338/",
+            "name": "Francis Ford Coppola",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0006106/",
+            "name": "Elliot Goldenthal",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0326497/",
+            "name": "Osvaldo Golijov",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000487/",
+            "name": "Ang Lee",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000490/",
+            "name": "Spike Lee",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0619762/",
+            "name": "Mira Nair",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0006235/",
+            "name": "Rachel Portman",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": null,
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/aMtRpOj6L8LHuYp9tV4cf22Htv6.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "John Barry",
+            "Terence Blanchard",
+            "Carter Burwell"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Writer": [
+            "Steve Cohen"
+        ],
+        "Runtime": [
+            "91 min"
+        ],
+        "Director": [
+            "Dan Lieberstein"
         ],
         "Release date": [
-            "August 6, 2007 (United States)"
-        ],
-        "Also known as": [
-            "Fények! Felvétel! Zene!"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "The Wild Project"
+            "2007-08-06"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0169792/",
-            "name": "Steve Cohen"
+            "name": "Steve Cohen",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H31M",
-    "keywords": [
-        "film music",
-        "film composer"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0509424/",
-            "name": "Dan Lieberstein"
+            "name": "Dan Lieberstein",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1084711/",
     "metascore": null,
-    "imdb_votes": 73,
+    "imdb_votes": 44,
     "popularity": 0,
-    "description": "A wonderful journey through the meaning and relevance of film music composition. Featuring great, albeit brief, insights from some of the modern greats.",
-    "imdb_rating": "6.5/10 from 73 users",
-    "release_date": [],
+    "description": "A  wonderful journey through the meaning and relevance of film music composition. Featuring great, albeit brief, insights from some of the modern greats.",
+    "imdb_rating": "6.5/10 from 44 users",
+    "release_date": [
+        {
+            "date": "2007-08-06",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2007-08-06",
+    "original_title": "Lights! Action! Music!",
     "imdb_rating_average": 6.5,
-    "update_at": "2025-05-14T06:01:03"
+    "update_at": "2026-12-20T11:35:30"
 }

@@ -4,76 +4,100 @@
     "name": "Rosmersholm",
     "site": "imdb",
     "year": "2001",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0903707/",
-            "name": "Gert Voss"
+            "name": "Gert Voss",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0935190/",
-            "name": "Angela Winkler"
+            "name": "Angela Winkler",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0280132/",
-            "name": "Peter Fitz"
+            "name": "Peter Fitz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0770902/",
+            "name": "Otto Schenk",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1586662/",
+            "name": "Klaus Pohl",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0246947/",
+            "name": "Annemarie Düringer",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMDhmMjJhY2MtNzk4OC00ZjRmLTgyN2QtNThlOGI1YmIyZTMwXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Gert Voss",
+            "Angela Winkler",
+            "Peter Fitz"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Henrik Ibsen",
+            "Elisabeth Plessen"
+        ],
+        "Runtime": [
+            "155 min"
+        ],
+        "Director": [
+            "Peter Zadek"
         ],
         "Release date": [
-            "May 20, 2001 (Germany)"
-        ],
-        "Filming locations": [
-            "Akademietheater, Vienna, Austria"
-        ],
-        "Countries of origin": [
-            "Austria",
-            "Germany"
-        ],
-        "Production companies": [
-            "3Sat",
-            "ZDFtheaterkanal",
-            "Österreichischer Rundfunk (ORF)"
+            "2001"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0406585/",
-            "name": "Henrik Ibsen"
+            "name": "Henrik Ibsen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1421424/",
-            "name": "Elisabeth Plessen"
+            "name": "Elisabeth Plessen",
+            "@type": "Person"
         }
     ],
     "duration": "PT2H35M",
-    "keywords": [
-        "based on play"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0951731/",
-            "name": "Peter Zadek"
+            "name": "Peter Zadek",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0288201/",
     "metascore": null,
-    "imdb_votes": 8,
+    "imdb_votes": 9,
     "popularity": 0,
-    "description": "The young and liberated Rebekka West wants Pastor Rosmer. Will his pondering and his wife&apos;s suicide ruin their relationship?",
-    "imdb_rating": "7.2/10 from 8 users",
+    "description": null,
+    "imdb_rating": "7.2/10 from 9 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2001-05-20",
+    "datePublished": "2001",
+    "original_title": "Rosmersholm",
     "imdb_rating_average": 7.2,
-    "update_at": "2025-02-10T04:23:48"
+    "update_at": "2026-12-20T22:42:17"
 }

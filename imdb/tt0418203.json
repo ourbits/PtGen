@@ -4,7 +4,7 @@
     "name": "Die Stunde der Offiziere",
     "site": "imdb",
     "year": "2004",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary",
         "History",
@@ -13,69 +13,120 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0775604/",
-            "name": "Harald Schrott"
+            "name": "Harald Schrott",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0778353/",
-            "name": "Bernhard Schütz"
+            "name": "Bernhard Schütz",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0067038/",
-            "name": "Klaus J. Behrendt"
+            "name": "Klaus J. Behrendt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0542721/",
+            "name": "Dieter Mann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0551682/",
+            "name": "Florian Martens",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0699596/",
+            "name": "Tilo Prückner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0774886/",
+            "name": "Jürgen Schornagel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0491548/",
+            "name": "Hermann Lause",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0660386/",
+            "name": "Axel Pape",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0873619/",
+            "name": "Bastian Trost",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BM2E2NmMyMzItNTAzZS00ZjFhLWIyNTUtZTZkNjlhZTA0ODYwXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/nAwhW6frctCzvM9EObOIxs96h0H.jpg",
     "details": {
-        "Languages": [
-            "German",
-            "French"
+        "Stars": [
+            "Harald Schrott",
+            "Bernhard Schütz",
+            "Klaus J. Behrendt"
+        ],
+        "Genres": [
+            "Documentary",
+            "History",
+            "War"
+        ],
+        "Writer": [
+            "Hans-Christoph Blumenberg"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Hans-Erich Viet"
+        ],
+        "Language": [
+            "German"
         ],
         "Release date": [
-            "July 17, 2004 (Germany)"
-        ],
-        "Also known as": [
-            "L'attentat contre Hitler - 20 juillet 1944"
+            "2004-07-19"
         ],
         "Country of origin": [
             "Germany"
-        ],
-        "Production companies": [
-            "CineCentrum Deutsche Gesellschaft für Film- und Fernsehproduktion mbH",
-            "Zweites Deutsches Fernsehen (ZDF)",
-            "ARTE"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0089777/",
-            "name": "Hans-Christoph Blumenberg"
+            "name": "Hans-Christoph Blumenberg",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        "reenactment",
-        "assassination attempt",
-        "death penalty",
-        "suicide",
-        "warmonger"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0896856/",
-            "name": "Hans-Erich Viet"
+            "name": "Hans-Erich Viet",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0418203/",
     "metascore": null,
-    "imdb_votes": 89,
+    "imdb_votes": 93,
     "popularity": 0,
     "description": "A well documented re-enaction of the July 20th, 1944 assassination attempt against Hitler, aka Operation Valkyrie.",
-    "imdb_rating": "7.3/10 from 89 users",
-    "release_date": [],
+    "imdb_rating": "7.3/10 from 93 users",
+    "release_date": [
+        {
+            "date": "2004-07-19",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2004-07-17",
+    "datePublished": "2004-07-19",
+    "original_title": "Die Stunde der Offiziere",
     "imdb_rating_average": 7.3,
-    "update_at": "2026-05-11T01:28:22"
+    "update_at": "2026-12-20T14:56:31"
 }

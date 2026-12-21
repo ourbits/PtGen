@@ -4,7 +4,7 @@
     "name": "The Cleaner",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short",
         "Thriller"
@@ -12,48 +12,96 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0826785/",
-            "name": "Yuri Stepanov"
+            "name": "Yuri Stepanov",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0493687/",
-            "name": "Rad Lazar"
+            "name": "Rad Lazar",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2691959/",
-            "name": "Dan Robb"
+            "name": "Dan Robb",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1416334/",
+            "name": "Lawrence McGrandles Jr.",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1950460/",
+            "name": "Gemma Robinson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1068589/",
+            "name": "Shaban Arifi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3335085/",
+            "name": "Simon Rhodes",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3322742/",
+            "name": "Brian Kearns",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3322651/",
+            "name": "Teresa Kearns",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3338409/",
+            "name": "Mrs. Choat",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Yuri Stepanov",
+            "Rad Lazar",
+            "Dan Robb"
+        ],
+        "Genres": [
+            "Short",
+            "Thriller"
+        ],
+        "Writer": [
+            "Noel Kearns"
+        ],
+        "Runtime": [
+            "13 min"
+        ],
+        "Director": [
+            "Noel Kearns"
         ],
         "Release date": [
-            "August 17, 2007 (United States)"
-        ],
-        "Country of origin": [
-            "United Kingdom"
-        ],
-        "Production company": [
-            "Space City Productions"
+            "2007"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3314177/",
-            "name": "Noel Kearns"
+            "name": "Noel Kearns",
+            "@type": "Person"
         }
     ],
     "duration": "PT13M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3314177/",
-            "name": "Noel Kearns"
+            "name": "Noel Kearns",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1381272/",
@@ -64,7 +112,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2007-08-17",
+    "datePublished": "2007",
+    "original_title": "The Cleaner",
     "imdb_rating_average": 0,
-    "update_at": "2026-06-01T12:07:23"
+    "update_at": "2026-12-20T14:56:39"
 }
