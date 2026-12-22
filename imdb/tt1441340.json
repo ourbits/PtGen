@@ -4,70 +4,135 @@
     "name": "Olujna noc",
     "site": "imdb",
     "year": "1987",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0477018/",
-            "name": "Pero Kvrgic"
+            "name": "Pero Kvrgic",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0812506/",
-            "name": "Semka Sokolovic-Bertok"
+            "name": "Semka Sokolovic-Bertok",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0188287/",
-            "name": "Zlatko Crnkovic"
+            "name": "Zlatko Crnkovic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0560529/",
+            "name": "Vili Matula",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0957925/",
+            "name": "Zvonimir Zoricic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0275674/",
+            "name": "Ivo Fici",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0083942/",
+            "name": "Sabrija Biser",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0884142/",
+            "name": "Kruno Valentic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0892578/",
+            "name": "Kostadinka Velkovska",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0587524/",
+            "name": "Dragan Milivojevic",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/gNWv2LfyeBHg4vS5EFKOc0l7Fn1.jpg",
     "details": {
+        "Stars": [
+            "Pero Kvrgic",
+            "Semka Sokolovic-Bertok",
+            "Zlatko Crnkovic"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Zrinko Ogresta",
+            "Mesa Selimovic"
+        ],
+        "Runtime": [
+            "42 min"
+        ],
+        "Director": [
+            "Zrinko Ogresta"
+        ],
         "Language": [
-            "Serbo-Croatian"
+            "Croatian",
+            "German"
         ],
         "Release date": [
-            "September 21, 1987 (Yugoslavia)"
+            "1987-09-21"
         ],
         "Country of origin": [
             "Yugoslavia"
         ],
-        "Production company": [
+        "Production companies": [
             "Televizija Zagreb"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0003960/",
-            "name": "Zrinko Ogresta"
+            "name": "Zrinko Ogresta",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0783188/",
-            "name": "Mesa Selimovic"
+            "name": "Mesa Selimovic",
+            "@type": "Person"
         }
     ],
     "duration": "PT42M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0003960/",
-            "name": "Zrinko Ogresta"
+            "name": "Zrinko Ogresta",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1441340/",
     "metascore": null,
-    "imdb_votes": 19,
+    "imdb_votes": 20,
     "popularity": 0,
     "description": "The TV movie Stormy Night takes place during the Second World War, and in its center is the clerk Ceric, who, after meeting his Jewish neighbor at night and his taking to the camp, becomes a prisoner and a victim of his own fear.",
-    "imdb_rating": "6.8/10 from 19 users",
-    "release_date": [],
+    "imdb_rating": "6.9/10 from 20 users",
+    "release_date": [
+        {
+            "date": "1987-09-21",
+            "country": "Yugoslavia"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1987-09-21",
-    "imdb_rating_average": 6.8,
-    "update_at": "2026-06-05T05:14:36"
+    "original_title": "Olujna noc",
+    "imdb_rating_average": 6.9,
+    "update_at": "2026-12-21T23:07:12"
 }

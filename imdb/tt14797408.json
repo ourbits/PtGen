@@ -6,83 +6,153 @@
     "year": "2023",
     "@type": "Movie",
     "genre": [
-        "Horror"
+        "Comedy",
+        "Horror",
+        "Thriller"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3270989/",
-            "name": "Lauren Francesca"
+            "name": "Lauren Francesca",
+            "@type": "Person"
         },
         {
-            "url": "https://www.imdb.com/name/nm12581296/",
-            "name": "Aric Garcia"
+            "url": "https://www.imdb.com/name/nm2766218/",
+            "name": "Julie Anne Prescott",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1804421/",
+            "name": "Maritza Brikisak",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8435114/",
+            "name": "Gigi Gustin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3025400/",
-            "name": "Shawn C. Phillips"
+            "name": "Shawn C. Phillips",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm12581296/",
+            "name": "Aric Garcia",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8356058/",
+            "name": "Clint Beaver",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0379108/",
+            "name": "Phil Herman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0124920/",
+            "name": "G. Larry Butler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm12775711/",
+            "name": "Ashleeann Cittell",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDY2MDJmMzAtNTZhNi00MGFmLWI1YWYtMDNiZGRhZmI5MDJiXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/6WS746yPwilqXvoYVMFAsm4HdIY.jpg",
     "details": {
+        "Stars": [
+            "Lauren Francesca",
+            "Julie Anne Prescott",
+            "Maritza Brikisak"
+        ],
+        "Genres": [
+            "Comedy",
+            "Horror",
+            "Thriller"
+        ],
+        "Writer": [
+            "Will Collazo Jr.",
+            "Shawn C. Phillips",
+            "Julie Anne Prescott"
+        ],
+        "Runtime": [
+            "80 min"
+        ],
+        "Director": [
+            "Will Collazo Jr.",
+            "Shawn C. Phillips"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "August 8, 2023 (United States)"
-        ],
-        "Also known as": [
-            "Amityville haimaja"
-        ],
-        "Official site": [
-            "Funding page for the film. - https://www.indiegogo.com/projects/amityville-shark-house-horror-film/x/23181654?fbclid=IwAR2dsnwsT-9ZSOihcLB9DqnmI6o03tHZFn79pRNQreRiU4xm5LUxOp4VF5s#/"
+            "2023-08-08"
         ],
         "Country of origin": [
             "United States"
         ],
         "Production companies": [
-            "Cult Cinema (I)",
+            "Cult Cinema",
             "SRS Cinema"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm4005028/",
-            "name": "Will Collazo Jr."
+            "name": "Will Collazo Jr.",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3025400/",
-            "name": "Shawn C. Phillips"
+            "name": "Shawn C. Phillips",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2766218/",
-            "name": "Julie Anne Prescott"
+            "name": "Julie Anne Prescott",
+            "@type": "Person"
         }
     ],
-    "duration": null,
+    "duration": "PT1H20M",
     "keywords": [
-        ""
+        "shark",
+        "low budget",
+        "amityville"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm4005028/",
-            "name": "Will Collazo Jr."
+            "name": "Will Collazo Jr.",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3025400/",
-            "name": "Shawn C. Phillips"
+            "name": "Shawn C. Phillips",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt14797408/",
     "metascore": null,
-    "imdb_votes": 73,
+    "imdb_votes": 142,
     "popularity": 0,
     "description": "In a house in Amityville, strange things are about to happen when a shark is involved.",
-    "imdb_rating": "4/10 from 73 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "imdb_rating": "3.8/10 from 142 users",
+    "release_date": [
+        {
+            "date": "2023-08-08",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "R",
     "datePublished": "2023-08-08",
-    "imdb_rating_average": 4,
-    "update_at": "2025-07-20T04:01:36"
+    "original_title": "Amityville Shark House",
+    "imdb_rating_average": 3.8,
+    "update_at": "2026-12-21T13:35:19"
 }

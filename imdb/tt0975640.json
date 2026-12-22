@@ -4,66 +4,87 @@
     "name": "1867",
     "site": "imdb",
     "year": "1990",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2570342/",
-            "name": "Lutz Becker"
+            "name": "Lutz Becker",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0274552/",
-            "name": "Filipe Ferrer"
+            "name": "Filipe Ferrer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0326854/",
-            "name": "André Gomes"
+            "name": "André Gomes",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2576109/",
+            "name": "João Carlos Siqueira",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2570965/",
+            "name": "Zazy",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMzg1YzViZDktYWM1MS00OTg0LWE2M2QtMDZiMDE5YzE1OTg2XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/b18M04F6tyF3FgVvEv1UqCefPfP.jpg",
     "details": {
-        "Language": [
-            "French"
+        "Stars": [
+            "Lutz Becker",
+            "Filipe Ferrer",
+            "André Gomes"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Runtime": [
+            "15 min"
+        ],
+        "Director": [
+            "Ken McMullen"
         ],
         "Release date": [
-            "October 3, 1990 (United Kingdom)"
-        ],
-        "Country of origin": [
-            "United Kingdom"
-        ],
-        "Production companies": [
-            "Antelope Productions",
-            "J. Paul Getty Trust",
-            "Metropolitan Museum of Art"
+            "1990-10-03"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT15M",
-    "keywords": [
-        "french",
-        "painter",
-        "artist"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0573427/",
-            "name": "Ken McMullen"
+            "name": "Ken McMullen",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0975640/",
     "metascore": null,
-    "imdb_votes": 11,
+    "imdb_votes": 12,
     "popularity": 0,
-    "description": "The French painter Edouard Manet painted four canvases depicting the execution in 1867 of Emperor Maximilian of Mexico. This short dramatic film evokes the artist&apos;s studio and the events of Maximilian&apos;s death, using a single, unin...",
-    "imdb_rating": "7.2/10 from 11 users",
-    "release_date": [],
+    "description": "The French painter Edouard Manet painted four canvases depicting the execution in 1867 of Emperor Maximilian of Mexico. This short dramatic film evokes the artist's studio and the events of Maximilian's death, using a single, uninterrupted shot to present the artistic thought process through the eyes of the painter. The narration, written by the film's director, takes the form of an imagined interior monologue, presented in voice-over style in French and German with English subtitles. It alludes to the narrative, historical and visual texts that Manet drew upon to form his four versions of the painting.",
+    "imdb_rating": "7.0/10 from 12 users",
+    "release_date": [
+        {
+            "date": "1990-10-03",
+            "country": "United Kingdom"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1990-10-03",
-    "imdb_rating_average": 7.2,
-    "update_at": "2026-04-16T12:49:05"
+    "original_title": "1867",
+    "imdb_rating_average": 7.0,
+    "update_at": "2026-12-21T02:35:34"
 }

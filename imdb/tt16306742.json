@@ -4,70 +4,78 @@
     "name": "Yago",
     "site": "imdb",
     "year": "2021",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm13182639/",
-            "name": "Luigi Antonaci"
+            "name": "Luigi Antonaci",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm10200379/",
-            "name": "Giulio Corso"
+            "name": "Giulio Corso",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5808459/",
-            "name": "Federica de Benedittis"
+            "name": "Federica de Benedittis",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzVlY2UxYmItZjcwNC00ZjRmLWFhYWMtOTFjYmU3OGM0NzY5XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Italian"
+        "Stars": [
+            "Luigi Antonaci",
+            "Giulio Corso",
+            "Federica de Benedittis"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Giuseppe Paternò Raddusa"
+        ],
+        "Director": [
+            "Alessandro Guida"
         ],
         "Release date": [
-            "December 2, 2021 (Italy)"
-        ],
-        "Official site": [
-            "sito - https://afiancodelcoraggio.it/"
-        ],
-        "Country of origin": [
-            "Italy"
-        ],
-        "Production company": [
-            "MP Film"
+            "2021"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm4749883/",
-            "name": "Giuseppe Paternò Raddusa"
+            "name": "Giuseppe Paternò Raddusa",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3524943/",
-            "name": "Alessandro Guida"
+            "name": "Alessandro Guida",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt16306742/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Giulia and Andrea are young and in love. Their relationship is heavily hit by a medical diagnosis. Despite the pain, they rely on their love, warmly considered by a nice puppy called Yago who supports them.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2021-12-02",
+    "datePublished": "2021",
+    "original_title": "Yago",
     "imdb_rating_average": 0,
-    "update_at": "2026-04-26T02:42:06"
+    "update_at": "2026-12-21T08:21:33"
 }

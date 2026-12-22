@@ -4,7 +4,7 @@
     "name": "Sputnik 5",
     "site": "imdb",
     "year": "2009",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Animation",
         "Short"
@@ -12,45 +12,55 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm11440383/",
-            "name": "Luigi Dragonetti"
+            "name": "Luigi Dragonetti",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNDE3MjU4YzEtYTM5Yi00MWNmLWExMzYtYWUwMWU5YmRmMTRmXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Italian"
+        "Stars": [
+            "Luigi Dragonetti"
+        ],
+        "Genres": [
+            "Animation",
+            "Short"
+        ],
+        "Writer": [
+            "Stefano Cravero",
+            "Susanna Nicchiarelli"
+        ],
+        "Runtime": [
+            "9 min"
+        ],
+        "Director": [
+            "Susanna Nicchiarelli"
         ],
         "Release date": [
-            "September 5, 2009 (Italy)"
-        ],
-        "Country of origin": [
-            "Italy"
-        ],
-        "Production companies": [
-            "Nicchia Film",
-            "Film-On Production"
+            "2009"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1085170/",
-            "name": "Stefano Cravero"
+            "name": "Stefano Cravero",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1339604/",
-            "name": "Susanna Nicchiarelli"
+            "name": "Susanna Nicchiarelli",
+            "@type": "Person"
         }
     ],
     "duration": "PT9M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1339604/",
-            "name": "Susanna Nicchiarelli"
+            "name": "Susanna Nicchiarelli",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1773056/",
@@ -61,7 +71,8 @@
     "imdb_rating": "7.2/10 from 12 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2009-09-05",
+    "datePublished": "2009",
+    "original_title": "Sputnik 5",
     "imdb_rating_average": 7.2,
-    "update_at": "2025-07-15T10:39:32"
+    "update_at": "2026-12-21T06:56:12"
 }

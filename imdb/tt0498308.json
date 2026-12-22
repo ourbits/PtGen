@@ -4,67 +4,81 @@
     "name": "Petla",
     "site": "imdb",
     "year": "1986",
-    "@type": "Movie",
+    "@type": "TVShort",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0467876/",
-            "name": "Ryszard Kotys"
+            "name": "Ryszard Kotys",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1432905/",
-            "name": "Tomasz Krupa"
+            "name": "Tomasz Krupa",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0585742/",
-            "name": "Jolanta Mielech"
+            "name": "Jolanta Mielech",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Polish"
+        "Stars": [
+            "Ryszard Kotys",
+            "Tomasz Krupa",
+            "Jolanta Mielech"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Zbigniew Herbert",
+            "Grzegorz Kempinsky"
+        ],
+        "Runtime": [
+            "11 min"
+        ],
+        "Director": [
+            "Grzegorz Kempinsky",
+            "Andrzej Dec-Williams"
         ],
         "Release date": [
-            "July 19, 1986 (Poland)"
-        ],
-        "Country of origin": [
-            "Poland"
-        ],
-        "Filming locations": [
-            "Lódz, Lódzkie, Poland"
-        ],
-        "Production company": [
-            "PWSFTviT"
+            "1986"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2112787/",
-            "name": "Zbigniew Herbert"
+            "name": "Zbigniew Herbert",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1185330/",
-            "name": "Grzegorz Kempinsky"
+            "name": "Grzegorz Kempinsky",
+            "@type": "Person"
         }
     ],
     "duration": "PT11M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1185330/",
-            "name": "Grzegorz Kempinsky"
+            "name": "Grzegorz Kempinsky",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1447202/",
-            "name": "Andrzej Dec-Williams"
+            "name": "Andrzej Dec-Williams",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0498308/",
@@ -75,7 +89,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1986-07-19",
+    "datePublished": "1986",
+    "original_title": "Petla",
     "imdb_rating_average": 0,
-    "update_at": "2025-04-22T10:14:12"
+    "update_at": "2026-12-21T19:21:17"
 }

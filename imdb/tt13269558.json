@@ -6,68 +6,105 @@
     "year": "2020",
     "@type": "Movie",
     "genre": [
-        "Documentary",
         "Biography",
+        "Documentary",
         "Music"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm8324145/",
-            "name": "Mark Falgren"
+            "name": "Mark Falgren",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0285466/",
-            "name": "Lukas Forchhammer"
+            "name": "Lukas Forchhammer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm8324146/",
-            "name": "Magnus Larsson"
+            "name": "Magnus Larsson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7785373/",
+            "name": "Morten Ristorp",
+            "@type": "Person"
         }
     ],
-    "critic": 7,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOThlZGQ2MjYtOTIyYy00YmMwLTg2ZWItOGZkODMwYmNkMzJmXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/m21CCZAsCcgAU6ot5ExmvvLoOsO.jpg",
     "details": {
-        "Languages": [
-            "Danish",
-            "English"
+        "Stars": [
+            "Mark Falgren",
+            "Lukas Forchhammer",
+            "Magnus Larsson"
+        ],
+        "Genres": [
+            "Biography",
+            "Documentary",
+            "Music"
+        ],
+        "Runtime": [
+            "78 min"
+        ],
+        "Director": [
+            "René Sascha Johannsen"
+        ],
+        "Language": [
+            "English",
+            "Danish"
         ],
         "Release date": [
-            "November 5, 2020 (Denmark)"
-        ],
-        "Also known as": [
-            "7 Years według Lukasa Grahama"
+            "2020-11-05"
         ],
         "Country of origin": [
             "Denmark"
-        ],
-        "Production companies": [
-            "Curbside Films",
-            "Curbside Stories",
-            "Danmarks Radio (DR)"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT1H18M",
-    "keywords": [
-        "singer",
-        "music documentary"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2102606/",
-            "name": "René Sascha Johannsen"
+            "name": "René Sascha Johannsen",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt13269558/",
     "metascore": null,
-    "imdb_votes": 145,
+    "imdb_votes": 151,
     "popularity": 0,
-    "description": "From an outsider&apos;s perspective, things are going well for Lukas Graham. Every time lead singer Lukas Forchhammer sets a new goal for himself, he achieves it. He is signed to a major international label, he works with some of the g...",
-    "imdb_rating": "6.3/10 from 145 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "description": "When the Danish group Lukas Graham were starting out in 2012, they could never in their wildest dreams have imagined the journey they were embarking on. A journey, which would transport them from their humble roots in Copenhagen to performing on the GRAMMYs stage in Los Angeles.",
+    "imdb_rating": "6.4/10 from 151 users",
+    "release_date": [
+        {
+            "date": "2022-08-18",
+            "country": "Germany"
+        },
+        {
+            "date": "2020-11-05",
+            "country": "Denmark"
+        },
+        {
+            "date": "2026-02-18",
+            "country": "France"
+        },
+        {
+            "date": "2022-04-11",
+            "country": "United Kingdom"
+        },
+        {
+            "date": "2021-09-03",
+            "country": "Poland"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2020-11-05",
-    "imdb_rating_average": 6.3,
-    "update_at": "2026-01-27T20:48:40"
+    "original_title": "7 Years of Lukas Graham",
+    "imdb_rating_average": 6.4,
+    "update_at": "2026-12-21T04:35:26"
 }

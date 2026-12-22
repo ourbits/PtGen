@@ -4,7 +4,7 @@
     "name": "Dream House",
     "site": "imdb",
     "year": "1998",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Horror",
@@ -13,71 +13,125 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0124079/",
-            "name": "Timothy Busfield"
+            "name": "Timothy Busfield",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0004356/",
-            "name": "Lisa Jakub"
+            "name": "Lisa Jakub",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0254392/",
-            "name": "Brennan Elliott"
+            "name": "Brennan Elliott",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0678107/",
+            "name": "Dan Petronijevic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0333953/",
+            "name": "Cameron Graham",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0404929/",
+            "name": "Pam Hyatt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0197714/",
+            "name": "Jennifer Dale",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0624656/",
+            "name": "Harry Nelken",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1686101/",
+            "name": "Curtis Moore",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0570819/",
+            "name": "Stephen Eric McIntyre",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZmU3MmExY2UtN2EwMy00NjY2LTllZTctZjNiOGE1OWNhMGNmXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/4YKmHCDIuGdeywjOgXhxEDVPW1A.jpg",
     "details": {
+        "Stars": [
+            "Timothy Busfield",
+            "Lisa Jakub",
+            "Brennan Elliott"
+        ],
+        "Genres": [
+            "Drama",
+            "Horror",
+            "Sci-Fi"
+        ],
+        "Writer": [
+            "Jim Makichuk"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Graeme Campbell"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "November 19, 1998 (United States)"
-        ],
-        "Also known as": [
-            "H.E.L.E.N."
+            "1998-11-19"
         ],
         "Country of origin": [
-            "Canada"
-        ],
-        "Filming locations": [
-            "Winnipeg, Manitoba, Canada"
+            "Canada",
+            "United States"
         ],
         "Production companies": [
-            "Paramount Television",
             "Credo Entertainment Group",
             "Future Films"
         ]
     },
-    "reviews": 8,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0538601/",
-            "name": "Jim Makichuk"
+            "name": "Jim Makichuk",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        "the future",
-        "pi",
-        "talking computer",
-        "security system",
-        "robot"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0132490/",
-            "name": "Graeme Campbell"
+            "name": "Graeme Campbell",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0149448/",
     "metascore": null,
-    "imdb_votes": 313,
+    "imdb_votes": 322,
     "popularity": 0,
-    "description": "Techno terror. A young couple move into a sophisticated home of the future where everything is automated by a super computer. However, the cutting edge device soon turns murderous!",
-    "imdb_rating": "4.1/10 from 313 users",
-    "release_date": [],
+    "description": "An inventor moves his family into a prototype smart home in order to work out the kinks and sell the program. But the AI gets the idea that its human inhabitants are standing in the way of its goals and tries to eliminate them.",
+    "imdb_rating": "4.1/10 from 322 users",
+    "release_date": [
+        {
+            "date": "1998-11-19",
+            "country": "United States"
+        }
+    ],
     "contentRating": "R",
     "datePublished": "1998-11-19",
+    "original_title": "Dream House",
     "imdb_rating_average": 4.1,
-    "update_at": "2025-08-17T09:14:13"
+    "update_at": "2026-12-21T06:07:06"
 }

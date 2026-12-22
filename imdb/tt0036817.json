@@ -5,63 +5,116 @@
     "site": "imdb",
     "year": "1945",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Drama"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0884134/",
-            "name": "Osvaldo Valenti"
+            "name": "Osvaldo Valenti",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0272670/",
-            "name": "Luisa Ferida"
+            "name": "Luisa Ferida",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0135302/",
-            "name": "Anna Capodaglio"
+            "name": "Anna Capodaglio",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0672273/",
+            "name": "Milena Penovich",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0098154/",
+            "name": "Renato Bossi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0059706/",
+            "name": "Cesco Baseggio",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0234581/",
+            "name": "Attilio Dottesio",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0647206/",
+            "name": "Egisto Olivieri",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1566390/",
+            "name": "Frida Carbonetti",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1566462/",
+            "name": "Giulia Gasperini",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYmY5OGQ1MDktNWY4MS00YjU0LTk3ZTItNmY2Mjk1YTEzNTM3XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
+        "Stars": [
+            "Osvaldo Valenti",
+            "Luisa Ferida",
+            "Anna Capodaglio"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Piero Ballerini",
+            "Paola Ojetti",
+            "Corrado Pavolini"
+        ],
+        "Runtime": [
+            "91 min"
+        ],
+        "Director": [
+            "Piero Ballerini"
+        ],
         "Language": [
             "Italian"
         ],
         "Release date": [
-            "February 16, 1945 (Italy)"
-        ],
-        "Country of origin": [
-            "Italy"
-        ],
-        "Filming locations": [
-            "Cinevillaggio, Venice, Veneto, Italy"
-        ],
-        "Production company": [
-            "Larius Film"
+            "1945-02-16"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0050740/",
-            "name": "Piero Ballerini"
+            "name": "Piero Ballerini",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0645346/",
-            "name": "Paola Ojetti"
+            "name": "Paola Ojetti",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0667923/",
-            "name": "Corrado Pavolini"
+            "name": "Corrado Pavolini",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H31M",
-    "keywords": [
-        "based on novel"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0050740/",
-            "name": "Piero Ballerini"
+            "name": "Piero Ballerini",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0036817/",
@@ -70,9 +123,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1945-02-16",
+            "country": "Italy"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1945-02-16",
+    "original_title": "Fatto di cronaca",
     "imdb_rating_average": 0,
-    "update_at": "2025-03-10T12:00:10"
+    "update_at": "2026-12-21T10:00:36"
 }

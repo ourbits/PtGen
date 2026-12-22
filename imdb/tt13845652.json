@@ -12,70 +12,181 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0344894/",
-            "name": "Sofie Gråbøl"
+            "name": "Sofie Gråbøl",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1052286/",
-            "name": "Lene Maria Christensen"
+            "name": "Lene Maria Christensen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0077944/",
-            "name": "Anders W. Berthelsen"
+            "name": "Anders W. Berthelsen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0540038/",
+            "name": "Søren Malling",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7120676/",
+            "name": "Luca Reichardt Ben Coker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0304644/",
+            "name": "Peter Gantzler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4908429/",
+            "name": "Christiane Gjellerup Koch",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0617073/",
+            "name": "Karen-Lise Mynster",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4430411/",
+            "name": "Illyès Salah",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0521051/",
+            "name": "Jean-Pierre Lorit",
+            "@type": "Person"
         }
     ],
-    "critic": 24,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZTE0MGI4NzktMTlmMS00ZDU5LTk2ZjctOTlhYzYyMWY3OWQ4XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/ewzE98Ajsk92rZQIxAOUHFLIJku.jpg",
     "details": {
-        "Languages": [
-            "Danish",
+        "Stars": [
+            "Sofie Gråbøl",
+            "Lene Maria Christensen",
+            "Anders W. Berthelsen"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama"
+        ],
+        "Writer": [
+            "Niels Arden Oplev"
+        ],
+        "Runtime": [
+            "106 min"
+        ],
+        "Director": [
+            "Niels Arden Oplev"
+        ],
+        "Language": [
+            "English",
             "French",
             "German",
-            "English"
+            "Danish"
         ],
         "Release date": [
-            "February 24, 2022 (Denmark)"
-        ],
-        "Also known as": [
-            "Reencuentro en París"
+            "2022-02-24"
         ],
         "Country of origin": [
             "Denmark"
         ],
         "Production companies": [
+            "Nordisk Film Denmark",
+            "TV 2",
             "Bankside Films",
-            "Nordisk Film Production"
+            "Yousee",
+            "Portland Film"
         ]
     },
-    "reviews": 6,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0649117/",
-            "name": "Niels Arden Oplev"
+            "name": "Niels Arden Oplev",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H46M",
     "keywords": [
-        "inspired by a true story",
-        "bus journey",
-        "vacation",
-        "mental illness",
-        "sister sister relationship"
+        "schizophrenia",
+        "paris, france",
+        "germany",
+        "based on true story",
+        "teenage girl",
+        "mental health",
+        "bus trip",
+        "1990s",
+        "sister sister relationship",
+        "princess diana",
+        "disability discrimination"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0649117/",
-            "name": "Niels Arden Oplev"
+            "name": "Niels Arden Oplev",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt13845652/",
     "metascore": null,
-    "imdb_votes": 2120,
+    "imdb_votes": 3214,
     "popularity": 0,
-    "description": "Follows two sisters, Inger and Ellen, and how their relationship is challenged on an anticipated coach trip to Paris.",
-    "imdb_rating": "7.5/10 from 2120 users",
-    "release_date": [],
+    "description": "Over the course of a week, sisters Inger and Ellen find their relationship challenged on a highly anticipated coach trip to Paris. Inger reveals her struggles with schizophrenia to the group, receiving both pity and discrimination. On arrival, it soon becomes clear that Inger has a hidden agenda concerning a figure from her past, ultimately involving the entire group in her hunt for answers.",
+    "imdb_rating": "7.5/10 from 3214 users",
+    "release_date": [
+        {
+            "date": "2023-01-28",
+            "country": "Belgium"
+        },
+        {
+            "date": "2026-11-21",
+            "country": "Canada"
+        },
+        {
+            "date": "2023-09-28",
+            "country": "Germany"
+        },
+        {
+            "date": "2022-02-24",
+            "country": "Denmark"
+        },
+        {
+            "date": "2024-06-28",
+            "country": "Spain"
+        },
+        {
+            "date": "2024-06-28",
+            "country": "United Kingdom"
+        },
+        {
+            "date": "2023-06-29",
+            "country": "Israel"
+        },
+        {
+            "date": "2022-11-01",
+            "country": "Netherlands"
+        },
+        {
+            "date": "2022-09-16",
+            "country": "Norway"
+        },
+        {
+            "date": "2022-11-11",
+            "country": "Sweden"
+        },
+        {
+            "date": "2023-06-10",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2022-02-24",
+    "original_title": "Rose",
     "imdb_rating_average": 7.5,
-    "update_at": "2025-04-24T08:01:16"
+    "update_at": "2026-12-21T13:42:09"
 }

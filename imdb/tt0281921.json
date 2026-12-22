@@ -4,7 +4,7 @@
     "name": "The Hunt",
     "site": "imdb",
     "year": "2001",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "History"
@@ -12,28 +12,78 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0390155/",
-            "name": "Amanda Holden"
+            "name": "Amanda Holden",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0525702/",
-            "name": "Adrian Lukis"
+            "name": "Adrian Lukis",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0094039/",
-            "name": "Samantha Bond"
+            "name": "Samantha Bond",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0170620/",
+            "name": "Josh Cole",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1298771/",
+            "name": "Peter Collins",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0193090/",
+            "name": "Julian Curry",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0265018/",
+            "name": "Giles Fagan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0267003/",
+            "name": "Tim Faraday",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0303185/",
+            "name": "Jenny Galloway",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0322562/",
+            "name": "Philip Glenister",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMWYyNDk1YWUtNjViOC00NDJmLTliOGUtMTRhMWI3ZjBiYTBlXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Amanda Holden",
+            "Adrian Lukis",
+            "Samantha Bond"
+        ],
+        "Genres": [
+            "Drama",
+            "History"
+        ],
+        "Writer": [
+            "Adrian Hodges"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Piers Haggard"
         ],
         "Release date": [
-            "March 21, 2001 (United Kingdom)"
-        ],
-        "Also known as": [
-            "Hjerternes jagt"
+            "2001-03-21"
         ],
         "Country of origin": [
             "United Kingdom"
@@ -44,33 +94,38 @@
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0388130/",
-            "name": "Adrian Hodges"
+            "name": "Adrian Hodges",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        "forensic",
-        "police",
-        "criminal investigation"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0353592/",
-            "name": "Piers Haggard"
+            "name": "Piers Haggard",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0281921/",
     "metascore": null,
-    "imdb_votes": 28,
+    "imdb_votes": 30,
     "popularity": 0,
-    "description": "A story of love, sex, seduction and violent death, set against the backdrop of a battle amongst the hunting fraternity. Sarah Campbell is a woman ostracised by the village she moves to after she bans the local hunt from using her ...",
-    "imdb_rating": "6.7/10 from 28 users",
-    "release_date": [],
+    "description": "A story of love, sex, seduction and violent death, set against the backdrop of a battle amongst the hunting fraternity. Sarah Campbell is a woman ostracised by the village she moves to after she bans the local hunt from using her land.",
+    "imdb_rating": "7.1/10 from 30 users",
+    "release_date": [
+        {
+            "date": "2001-03-21",
+            "country": "United Kingdom"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2001-03-21",
-    "imdb_rating_average": 6.7,
-    "update_at": "2025-09-27T14:21:14"
+    "original_title": "The Hunt",
+    "imdb_rating_average": 7.1,
+    "update_at": "2026-12-21T11:07:19"
 }

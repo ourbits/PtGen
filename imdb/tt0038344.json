@@ -4,7 +4,7 @@
     "name": "Beer Barrel Polecats",
     "site": "imdb",
     "year": "1946",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Comedy",
         "Short"
@@ -12,77 +12,104 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0002935/",
-            "name": "Moe Howard"
+            "name": "Moe Howard",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0004310/",
-            "name": "Larry Fine"
+            "name": "Larry Fine",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0397219/",
-            "name": "Curly Howard"
+            "name": "Curly Howard",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0931547/",
+            "name": "Robert B. Williams",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0219783/",
+            "name": "Vernon Dent",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0242554/",
+            "name": "Eddie Dunn",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0658012/",
+            "name": "Joe Palma",
+            "@type": "Person"
         }
     ],
-    "critic": 3,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMDlkODgzM2QtYmUyYS00NjM1LTlmMGItYzEyZTJmYmVlMWVkXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/qb2WknpbUgWoadcs6yfaGKVO6Qg.jpg",
     "details": {
+        "Stars": [
+            "Moe Howard",
+            "Larry Fine",
+            "Curly Howard"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Gilbert Pratt"
+        ],
+        "Runtime": [
+            "17 min"
+        ],
+        "Director": [
+            "Jules White"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "January 10, 1946 (United States)"
+            "1946-01-10"
         ],
-        "Also known as": [
-            "Three Duds in the Suds"
-        ],
-        "Official site": [
-            "YouTube - Video - https://www.youtube.com/@threestooges"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
+        "Production companies": [
             "Columbia Pictures"
         ]
     },
-    "reviews": 10,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0695456/",
-            "name": "Gilbert Pratt"
-        },
-        {
-            "url": "https://www.imdb.com/name/nm0012148/",
-            "name": "Felix Adler"
-        },
-        {
-            "url": "https://www.imdb.com/name/nm0115669/",
-            "name": "Clyde Bruckman"
+            "name": "Gilbert Pratt",
+            "@type": "Person"
         }
     ],
     "duration": "PT17M",
-    "keywords": [
-        "slapstick comedy",
-        "prison",
-        "ball and chain",
-        "hornet",
-        "sledge hammer"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0925028/",
-            "name": "Jules White"
+            "name": "Jules White",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0038344/",
     "metascore": null,
-    "imdb_votes": 544,
+    "imdb_votes": 574,
     "popularity": 0,
-    "description": "The stooges make a whole batch of homemade beer, but get tossed in jail when Curly sells some to a policeman. Their minor indiscretion turns into a forty year sentence when a barrel of beer Curly has hidden under his coat explodes...",
-    "imdb_rating": "7/10 from 544 users",
-    "release_date": [],
-    "contentRating": "Approved",
+    "description": "The stooges make a whole batch of homemade beer, but get tossed in jail when Curly sells some to a cop. Their minor indiscretion turns into a forty year sentence when a keg of beer Curly has hidden under his coat explodes while the boys are being photographed. In prison the stooges get into more trouble with the warden and wind on the rockpile when they try to escape. Released as old men with long gray beards, the first thing Curly wants is a bottle of beer.",
+    "imdb_rating": "7.0/10 from 574 users",
+    "release_date": [
+        {
+            "date": "1946-01-10",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
     "datePublished": "1946-01-10",
-    "imdb_rating_average": 7,
-    "update_at": "2025-09-30T03:28:10"
+    "original_title": "Beer Barrel Polecats",
+    "imdb_rating_average": 7.0,
+    "update_at": "2026-12-21T09:28:13"
 }
