@@ -4,55 +4,83 @@
     "name": "Unseen + Untold: Scarface",
     "site": "imdb",
     "year": "2003",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000874/",
-            "name": "Steven Bauer"
+            "name": "Steven Bauer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0106840/",
-            "name": "Martin Bregman"
+            "name": "Martin Bregman",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000361/",
-            "name": "Brian De Palma"
+            "name": "Brian De Palma",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000199/",
+            "name": "Al Pacino",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000231/",
+            "name": "Oliver Stone",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNWZlNDYxMGEtZmYxMS00NzkyLTg5YWItMDU0MmI0ZjcxNjcwXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Steven Bauer",
+            "Martin Bregman",
+            "Brian De Palma"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Runtime": [
+            "60 min"
         ],
         "Release date": [
-            "October 1, 2003 (United States)"
+            "2003-10-01"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
-            "Universal Studios"
+        "Production companies": [
+            "Universal Studios",
+            "Spike TV"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT1H",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
+    "directors": [],
     "imdb_link": "https://www.imdb.com/title/tt0382356/",
     "metascore": null,
-    "imdb_votes": 57,
+    "imdb_votes": 56,
     "popularity": 0,
     "description": "Behind the scenes of the classic film Scarface, produced by Spike TV.",
-    "imdb_rating": "7.3/10 from 57 users",
-    "release_date": [],
+    "imdb_rating": "7.2/10 from 56 users",
+    "release_date": [
+        {
+            "date": "2003-10-01",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2003-10-01",
-    "imdb_rating_average": 7.3,
-    "update_at": "2025-06-07T01:11:40"
+    "original_title": "Unseen + Untold: Scarface",
+    "imdb_rating_average": 7.2,
+    "update_at": "2026-12-22T10:49:07"
 }

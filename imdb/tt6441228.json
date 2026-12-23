@@ -4,71 +4,128 @@
     "name": "Treibjagd im Dorf",
     "site": "imdb",
     "year": "2017",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0903111/",
-            "name": "Max von Thun"
+            "name": "Max von Thun",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1070602/",
-            "name": "Franziska Weisz"
+            "name": "Franziska Weisz",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2445857/",
-            "name": "Manuel Rubey"
+            "name": "Manuel Rubey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0773590/",
+            "name": "August Schmölzer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5522594/",
+            "name": "Enzo Gaier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0540672/",
+            "name": "Edita Malovčić",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4318621/",
+            "name": "Wolfgang Rauh",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0909515/",
+            "name": "Franziska Walser",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0405820/",
+            "name": "Sissy Höfferer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0579958/",
+            "name": "Michael Menzel",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMWUzOWEyZGItYjZmMS00MjA1LTg3OWMtMjBmYTJkMmQwNWVkXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/kpiBrhp8x9Iib01I1eI1fSO9WWO.jpg",
     "details": {
+        "Stars": [
+            "Max von Thun",
+            "Franziska Weisz",
+            "Manuel Rubey"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Konstanze Breitebner"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Peter Keglevic"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "March 22, 2017 (Austria)"
+            "2017-05-15"
         ],
         "Country of origin": [
             "Austria"
         ],
-        "Filming locations": [
-            "Tragöß, Austria"
-        ],
         "Production companies": [
-            "FILM27 Multimedia Produktions",
-            "Zweites Deutsches Fernsehen (ZDF)",
-            "Österreichischer Rundfunk (ORF)"
+            "FILM27 Multimedia Produktions GmbH"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0106966/",
-            "name": "Konstanze Breitebner"
+            "name": "Konstanze Breitebner",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0444902/",
-            "name": "Peter Keglevic"
+            "name": "Peter Keglevic",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt6441228/",
     "metascore": null,
-    "imdb_votes": 41,
+    "imdb_votes": 48,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "5.6/10 from 41 users",
-    "release_date": [],
+    "description": "A terrible accident occurs while 13-year-old Franzi is doing target practice in the quarry . A bullet misses its target and hits his grandfather, old farmer Anton Wolf. While Anton falls into a coma , the true remainCircumstances of the fact unknown for the time being . Instead , the rumor spread in the village that Franzi 's father Franz was the shooter, especially since there were constant arguments between father and son about running the farm . A real drive hunt in the village begins .",
+    "imdb_rating": "5.3/10 from 48 users",
+    "release_date": [
+        {
+            "date": "2017-05-15",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2017-03-22",
-    "imdb_rating_average": 5.6,
-    "update_at": "2025-04-19T22:39:15"
+    "datePublished": "2017-05-15",
+    "original_title": "Treibjagd im Dorf",
+    "imdb_rating_average": 5.3,
+    "update_at": "2026-12-22T18:49:20"
 }

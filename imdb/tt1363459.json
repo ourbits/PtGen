@@ -3,50 +3,94 @@
     "sid": "tt1363459",
     "name": "Cinemaville",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2007",
+    "@type": "VideoObject",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0178876/",
-            "name": "Christopher Coppola"
+            "name": "Christopher Coppola",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0377750/",
-            "name": "Buck Henry"
+            "name": "Buck Henry",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0473647/",
-            "name": "George Kuchar"
+            "name": "George Kuchar",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1978469/",
+            "name": "Ryota Mori",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2651834/",
+            "name": "Jack Mulligan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000559/",
+            "name": "Leonard Nimoy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8284372/",
+            "name": "Alex Rivera",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0777593/",
+            "name": "Jeffrey Schwarz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7965405/",
+            "name": "Paul Shepherd",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0830293/",
+            "name": "Jack Wrangler",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BM2MyNWVmYzktYTM2Mi00YWMzLTliNWQtNTg2ZWI5NDM2NmJjXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/qMcmPKPQxAcHfc2CIcy9b1DyfdX.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Christopher Coppola",
+            "Buck Henry",
+            "George Kuchar"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Runtime": [
+            "16 min"
+        ],
+        "Director": [
+            "George Kuchar"
         ],
         "Release date": [
-            "2007 (United States)"
-        ],
-        "Official sites": [
-            "Kuchar Brothers - http://www.kucharbrothers.org/contact/",
-            "Video Data Bank - https://www.vdb.org/titles/cinemaville"
-        ],
-        "Country of origin": [
-            "United States"
+            "2007-01-01"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT16M",
-    "keywords": [
-        "diary"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0473647/",
-            "name": "George Kuchar"
+            "name": "George Kuchar",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1363459/",
@@ -55,9 +99,15 @@
     "popularity": 0,
     "description": "George Kuchar takes his Japanese student on a trip to Los Angeles and meets with his entertainment industry friends including Buck Henry, Christopher Coppola, and Jeffrey Schwarz.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2007-01-01",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2007-01-01",
+    "original_title": "Cinemaville",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-13T19:00:33"
+    "update_at": "2026-12-22T19:14:23"
 }

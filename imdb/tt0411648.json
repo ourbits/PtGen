@@ -4,7 +4,7 @@
     "name": "Mickey the Detective",
     "site": "imdb",
     "year": "1928",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Comedy",
         "Short"
@@ -12,73 +12,117 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0001682/",
-            "name": "Mickey Rooney"
-        },
-        {
-            "url": "https://www.imdb.com/name/nm0000863/",
-            "name": "Billy Barty"
+            "name": "Mickey Rooney",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1679585/",
-            "name": "Delia Bogard"
+            "name": "Delia Bogard",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0113177/",
+            "name": "Buddy Brown",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0566171/",
+            "name": "Kendall McComas",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0732701/",
+            "name": "Jimmy Robinson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm12035945/",
+            "name": "Arthur Stephens",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0827102/",
+            "name": "Marvin Stephens",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0913452/",
+            "name": "Hannah Washington",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000863/",
+            "name": "Billy Barty",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMWFjYzdiMDctNjFiYi00ODg2LWJmNTUtNWFkZTg1MTE0NDI4XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/ajTs0258nupdwZJQnlk6TvCqH3e.jpg",
     "details": {
-        "Languages": [
-            "None",
-            "English"
+        "Stars": [
+            "Mickey Rooney",
+            "Delia Bogard",
+            "Buddy Brown"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Joseph Basil",
+            "E.V. Durling",
+            "Fontaine Fox"
+        ],
+        "Director": [
+            "Albert Herman"
         ],
         "Release date": [
-            "October 28, 1928 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production companies": [
-            "Larry Darmour Productions",
-            "Standard Photoplay Company"
+            "1928-10-27"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0059837/",
-            "name": "Joseph Basil"
+            "name": "Joseph Basil",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0244219/",
-            "name": "E.V. Durling"
+            "name": "E.V. Durling",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0288988/",
-            "name": "Fontaine Fox"
+            "name": "Fontaine Fox",
+            "@type": "Person"
         }
     ],
-    "duration": null,
-    "keywords": [
-        "kid private detective",
-        "laughing gas",
-        "cross dressing",
-        "detective school professor",
-        "spelling"
-    ],
+    "duration": "PT22M",
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0379092/",
-            "name": "Albert Herman"
+            "name": "Albert Herman",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0411648/",
     "metascore": null,
-    "imdb_votes": 21,
+    "imdb_votes": 22,
     "popularity": 0,
-    "description": "Kids studying to be detectives experiment with disguises until they have a real case to investigate, involving a missing child, a bomb and a dog.",
-    "imdb_rating": "5/10 from 21 users",
-    "release_date": [],
+    "description": "Mickey and the gang play detective. Later, the dog gets stuck with a professor's time bomb.",
+    "imdb_rating": "5.3/10 from 22 users",
+    "release_date": [
+        {
+            "date": "1928-10-27",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1928-10-28",
-    "imdb_rating_average": 5,
-    "update_at": "2025-04-14T10:52:31"
+    "datePublished": "1928-10-27",
+    "original_title": "Mickey the Detective",
+    "imdb_rating_average": 5.3,
+    "update_at": "2026-12-22T09:14:35"
 }

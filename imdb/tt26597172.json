@@ -4,65 +4,119 @@
     "name": "Drifteen",
     "site": "imdb",
     "year": "2023",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
-        "Drama"
+        "Drama",
+        "Romance"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm9441732/",
-            "name": "Jenelle Baptiste"
+            "name": "Jenelle Baptiste",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm9708124/",
-            "name": "Mickey Bond"
+            "name": "Mickey Bond",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1254942/",
-            "name": "Lora Martinez-Cunningham"
+            "name": "Lora Martinez-Cunningham",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4132956/",
+            "name": "Barbie Robertson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3731746/",
+            "name": "Tabatha Shaun",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm13505812/",
+            "name": "Rhonda Sigler-Ware",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm14526740/",
+            "name": "Harris Smith",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm14526739/",
+            "name": "Pandora Ashe Torres",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm12819405/",
+            "name": "Dan Ware",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3505351/",
+            "name": "Ron Weisberg",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNWM2NWQ5MzAtZWU4NC00MTJmLThiZmQtMjRiN2IyZThiNTBiXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/ckjsy56nPUlJhO7ArIqOttIyPeb.jpg",
     "details": {
+        "Stars": [
+            "Jenelle Baptiste",
+            "Mickey Bond",
+            "Lora Martinez-Cunningham"
+        ],
+        "Genres": [
+            "Drama",
+            "Romance"
+        ],
+        "Writer": [
+            "Charlotte Casey",
+            "Diego Gomez",
+            "Matthew McDuffie"
+        ],
+        "Runtime": [
+            "32 min"
+        ],
+        "Director": [
+            "Matthew McDuffie"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "February 18, 2023 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Albuquerque, New Mexico, USA"
+            "2023-02-18"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm5600594/",
-            "name": "Charlotte Casey"
+            "name": "Charlotte Casey",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm14526742/",
-            "name": "Diego Gomez"
+            "name": "Diego Gomez",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0568339/",
-            "name": "Matthew McDuffie"
+            "name": "Matthew McDuffie",
+            "@type": "Person"
         }
     ],
     "duration": "PT32M",
-    "keywords": [
-        "queer",
-        "road trip",
-        "love story"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0568339/",
-            "name": "Matthew McDuffie"
+            "name": "Matthew McDuffie",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt26597172/",
@@ -71,9 +125,15 @@
     "popularity": 0,
     "description": "In the 1990s, a pair of queer teenage girls run away from their troubled homes in search of love and adventure and freedom and find much more than they bargained for on the highways of the American West.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2023-02-18",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2023-02-18",
+    "original_title": "Drifteen",
     "imdb_rating_average": 0,
-    "update_at": "2025-05-29T19:29:03"
+    "update_at": "2026-12-22T05:00:26"
 }

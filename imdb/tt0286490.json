@@ -4,81 +4,122 @@
     "name": "The Bear",
     "site": "imdb",
     "year": "1998",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
+        "Adventure",
         "Animation",
-        "Short",
-        "Adventure"
+        "Family"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3813525/",
-            "name": "Peter Knapp"
+            "name": "Peter Knapp",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0790799/",
-            "name": "Philip Sheffield"
+            "name": "Philip Sheffield",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0161355/",
-            "name": "Charlotte Church"
+            "name": "Charlotte Church",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001132/",
+            "name": "Judi Dench",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTFiNGYzOGEtMjYzZS00OGI4LWI4NDAtN2ZjN2JjODgzZTk2XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/qizfKr9XpxZq1fYlTnVzQD2jLOc.jpg",
     "details": {
-        "Release date": [
-            "October 6, 1998 (United States)"
+        "Stars": [
+            "Peter Knapp",
+            "Philip Sheffield",
+            "Charlotte Church"
         ],
-        "Also known as": [
-            "Ведмідь"
+        "Genres": [
+            "Adventure",
+            "Animation",
+            "Family"
+        ],
+        "Writer": [
+            "Raymond Briggs",
+            "Hilary Audus",
+            "Joanna Harrison"
+        ],
+        "Runtime": [
+            "26 min"
+        ],
+        "Director": [
+            "Hilary Audus"
+        ],
+        "Language": [
+            "English"
+        ],
+        "Release date": [
+            "1998-12-25"
         ],
         "Country of origin": [
             "United Kingdom"
         ],
         "Production companies": [
             "TVC London",
-            "Channel 4 Television Corporation"
+            "Channel 4 Television"
         ]
     },
-    "reviews": 12,
+    "reviews": 0,
+    "tagline": "Friendships are always magical... some are downright miraculous!",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0109076/",
-            "name": "Raymond Briggs"
+            "name": "Raymond Briggs",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0996406/",
-            "name": "Hilary Audus"
+            "name": "Hilary Audus",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1299810/",
-            "name": "Joanna Harrison"
+            "name": "Joanna Harrison",
+            "@type": "Person"
         }
     ],
     "duration": "PT26M",
     "keywords": [
-        "family home",
-        "little girl",
-        "female protagonist",
-        "animal protagonist",
-        "girl"
+        "based on novel or book",
+        "polar bear",
+        "bear",
+        "teddy bear",
+        "woman director",
+        "christmas"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0996406/",
-            "name": "Hilary Audus"
+            "name": "Hilary Audus",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0286490/",
     "metascore": null,
-    "imdb_votes": 646,
+    "imdb_votes": 689,
     "popularity": 0,
-    "description": "When a little girl loses her teddy bear in the polar bear enclosure at the zoo, she is surprised but very happy when the polar bear turns up at her home to return it.",
-    "imdb_rating": "7.1/10 from 646 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
-    "datePublished": "1998-10-06",
+    "description": "A polar bear breaks out of his enclosure to bring a little girl's teddy bear back to her. While she cares for him, the bear takes her on a magical journey. Based on Raymond Briggs' best selling storybook, this enchanting animated tale is from the makers of The Snowman.",
+    "imdb_rating": "7.1/10 from 689 users",
+    "release_date": [
+        {
+            "date": "1998-12-25",
+            "country": "United Kingdom"
+        }
+    ],
+    "contentRating": null,
+    "datePublished": "1998-12-25",
+    "original_title": "The Bear",
     "imdb_rating_average": 7.1,
-    "update_at": "2025-08-20T00:14:23"
+    "update_at": "2026-12-22T15:21:18"
 }

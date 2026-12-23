@@ -3,65 +3,131 @@
     "sid": "tt0365878",
     "name": "Un film sur Georges Perec",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1990",
+    "@type": "TVMovie",
     "genre": [
         "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0192490/",
-            "name": "Alain Cuny"
+            "name": "Alain Cuny",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0900557/",
-            "name": "Marina Vlady"
+            "name": "Marina Vlady",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0092184/",
-            "name": "Richard Bohringer"
+            "name": "Richard Bohringer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0293739/",
+            "name": "Sami Frey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0686263/",
+            "name": "Claude Piéplu",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0256399/",
+            "name": "Daniel Emilfork",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0784523/",
+            "name": "Jean-Pierre Sentier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0003909/",
+            "name": "Michael Lonsdale",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0778568/",
+            "name": "Edith Scob",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0369202/",
+            "name": "Sabine Haudepin",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BY2ZhZGI2NzYtZGY1YS00MDc4LTg4NDItNzk1YTQ4NWE2OWJlXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/hVuYXSXhNvXArov5ksgWL4i47HQ.jpg",
     "details": {
+        "Stars": [
+            "Alain Cuny",
+            "Marina Vlady",
+            "Richard Bohringer"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Writer": [
+            "Catherine Binet"
+        ],
+        "Runtime": [
+            "180 min"
+        ],
+        "Director": [
+            "Catherine Binet"
+        ],
         "Language": [
             "French"
+        ],
+        "Release date": [
+            "1990-01-01"
         ],
         "Country of origin": [
             "France"
         ],
         "Production companies": [
             "La Sept",
-            "France 3",
-            "Institut National de l'Audiovisuel (INA)"
+            "INA-France",
+            "FR3"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0082859/",
-            "name": "Catherine Binet"
+            "name": "Catherine Binet",
+            "@type": "Person"
         }
     ],
     "duration": "PT3H",
-    "keywords": [
-        "f rated"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0082859/",
-            "name": "Catherine Binet"
+            "name": "Catherine Binet",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0365878/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": null,
+    "description": "A two-part documentary made for French TV about Georges Perec, directed by his former partner Catherine Binet.  It features a mixture of archival footage, scenes from Perec’s films and to-camera readings of excerpts from his work by various actors and friends of the author (Michael Lonsdale, Marina Vlady, Alain Cuny, Sami Frey, Edith Scob, Harry Mathews and others).",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1990-01-01",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1990-01-01",
+    "original_title": "Un film sur Georges Perec",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-23T01:08:43"
+    "update_at": "2026-12-22T11:00:19"
 }

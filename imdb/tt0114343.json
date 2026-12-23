@@ -1,80 +1,147 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Prescription for Murder",
+            "country": "United Kingdom"
+        },
+        {
+            "title": "Saw Bones",
+            "country": "United Kingdom"
+        }
+    ],
     "sid": "tt0114343",
     "name": "Sawbones",
     "site": "imdb",
     "year": "1995",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Horror"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000284/",
-            "name": "Adam Baldwin"
+            "name": "Adam Baldwin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0797151/",
-            "name": "Nina Siemaszko"
+            "name": "Nina Siemaszko",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000324/",
-            "name": "Barbara Carrera"
+            "name": "Barbara Carrera",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0835144/",
+            "name": "Don Stroud",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0367496/",
+            "name": "Don Harvey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0755556/",
+            "name": "Nicholas Sadler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0708696/",
+            "name": "Luis Antonio Ramos",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0278267/",
+            "name": "Brian T. Finney",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0482851/",
+            "name": "Phil LaMarr",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0162847/",
+            "name": "Roman Cisneros",
+            "@type": "Person"
         }
     ],
-    "critic": 7,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzVmMmIzZTUtMjZhMy00NDkzLTllNTItYTljZmE2NGZiOGFmXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/nBXlVvNh2emWwSH68vpvjitpzkj.jpg",
     "details": {
+        "Stars": [
+            "Adam Baldwin",
+            "Nina Siemaszko",
+            "Barbara Carrera"
+        ],
+        "Genres": [
+            "Horror"
+        ],
+        "Writer": [
+            "Sam Montgomery"
+        ],
+        "Runtime": [
+            "93 min"
+        ],
+        "Director": [
+            "Catherine Cyran"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "July 25, 1995 (United States)"
-        ],
-        "Also known as": [
-            "Roger Corman Presents Sawbones"
+            "1995-07-25"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Filming locations": [
-            "1120 Westchester Place Los Angeles, California, USA"
         ],
         "Production companies": [
             "Concorde-New Horizons",
             "Libra Pictures"
         ]
     },
-    "reviews": 4,
+    "reviews": 0,
+    "tagline": "The hands of a surgeon... the soul of a madman.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0599924/",
-            "name": "Sam Montgomery"
+            "name": "Sam Montgomery",
+            "@type": "Person"
         }
     ],
-    "duration": "PT1H24M",
+    "duration": "PT1H33M",
     "keywords": [
-        "slasher",
+        "murder",
         "serial killer",
-        "psychopath",
-        "killer doctor",
-        "title directed by female"
+        "doctor",
+        "surgery",
+        "woman director"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0194274/",
-            "name": "Catherine Cyran"
+            "name": "Catherine Cyran",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0114343/",
     "metascore": null,
-    "imdb_votes": 248,
+    "imdb_votes": 318,
     "popularity": 0,
-    "description": "An edgy, terrifying tale about an intern who failed medical school... but never gave up surgery.",
-    "imdb_rating": "4.7/10 from 248 users",
-    "release_date": [],
-    "contentRating": "R",
+    "description": "A former medical intern turned sadistic killer is on the loose... and only one woman knows his true identity. Can she stop him in time before she becomes his next \"patient\"?",
+    "imdb_rating": "4.7/10 from 318 users",
+    "release_date": [
+        {
+            "date": "1995-07-25",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1995-07-25",
+    "original_title": "Sawbones",
     "imdb_rating_average": 4.7,
-    "update_at": "2025-05-02T11:00:48"
+    "update_at": "2026-12-22T09:42:23"
 }

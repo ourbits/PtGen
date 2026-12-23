@@ -12,63 +12,112 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0415756/",
-            "name": "Adolf Jahr"
+            "name": "Adolf Jahr",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0016815/",
-            "name": "Karin Albihn"
+            "name": "Karin Albihn",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0159946/",
-            "name": "Karl-Ewert Christenson"
+            "name": "Karl-Ewert Christenson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0703217/",
+            "name": "Isa Quensel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0085034/",
+            "name": "Mok Björnson-Langen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0299827/",
+            "name": "Sigge Fürst",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0718783/",
+            "name": "Sven Relander",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0511873/",
+            "name": "Agnes Lindh",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0683150/",
+            "name": "May Pihlgren",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0116307/",
+            "name": "John W. Brunius",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZmI2MmYwMjUtODk2Zi00NzA3LWE3ZWMtM2Q4NWMxNjA5ZWNkXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/aEB0xNiNZTYkaKbMErOJAdQlUad.jpg",
     "details": {
+        "Stars": [
+            "Adolf Jahr",
+            "Karin Albihn",
+            "Karl-Ewert Christenson"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama"
+        ],
+        "Writer": [
+            "Oscar Hemberg"
+        ],
+        "Runtime": [
+            "93 min"
+        ],
+        "Director": [
+            "John W. Brunius",
+            "Pauline Brunius"
+        ],
         "Language": [
             "Swedish"
         ],
         "Release date": [
-            "February 4, 1934 (Finland)"
+            "1934-02-04"
         ],
-        "Also known as": [
-            "Vale-Greta"
-        ],
-        "Filming locations": [
-            "Vironkatu 9, Helsinki, Finland"
-        ],
-        "Countries of origin": [
-            "Sweden",
-            "Finland"
+        "Country of origin": [
+            "Finland",
+            "Sweden"
         ],
         "Production companies": [
-            "Film Union",
-            "Oy Finlandia-Film Ab"
+            "Finlandia Film"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0375958/",
-            "name": "Oscar Hemberg"
+            "name": "Oscar Hemberg",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H33M",
-    "keywords": [
-        "eastern europe",
-        "title directed by female",
-        "title co directed by female",
-        "woman"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0116307/",
-            "name": "John W. Brunius"
+            "name": "John W. Brunius",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0116309/",
-            "name": "Pauline Brunius"
+            "name": "Pauline Brunius",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0025098/",
@@ -77,9 +126,19 @@
     "popularity": 0,
     "description": "A woman on vacation is mistaken for Greta Garbo.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1934-02-04",
+            "country": "Finland"
+        },
+        {
+            "date": "1934-02-19",
+            "country": "Sweden"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1934-02-04",
+    "original_title": "Falska Greta",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-26T13:52:31"
+    "update_at": "2026-12-23T01:07:07"
 }

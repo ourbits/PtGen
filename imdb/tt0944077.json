@@ -3,7 +3,8 @@
     "sid": "tt0944077",
     "name": "Bohemian Town",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2004",
+    "@type": "Short",
     "genre": [
         "Animation",
         "Short"
@@ -11,48 +12,71 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2831717/",
-            "name": "Martin Ontiveros"
+            "name": "Martin Ontiveros",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2826839/",
-            "name": "Julianna Parr"
+            "name": "Julianna Parr",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1391876/",
-            "name": "Trixy Sweetvittles"
+            "name": "Trixy Sweetvittles",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Martin Ontiveros",
+            "Julianna Parr",
+            "Trixy Sweetvittles"
         ],
-        "Country of origin": [
-            "United States"
+        "Genres": [
+            "Animation",
+            "Short"
+        ],
+        "Runtime": [
+            "3 min"
+        ],
+        "Director": [
+            "Helen Hill"
+        ],
+        "Release date": [
+            "2004-07-02"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT3M",
     "keywords": [
-        "title directed by female",
-        "title co written by female"
+        "woman director"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0384321/",
-            "name": "Helen Hill"
+            "name": "Helen Hill",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0944077/",
     "metascore": null,
     "imdb_votes": 7,
     "popularity": 0,
-    "description": null,
+    "description": "A tribute to Halifax.",
     "imdb_rating": "5.6/10 from 7 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2004-07-02",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2004-07-02",
+    "original_title": "Bohemian Town",
     "imdb_rating_average": 5.6,
-    "update_at": "2025-08-31T13:13:18"
+    "update_at": "2026-12-22T12:14:28"
 }

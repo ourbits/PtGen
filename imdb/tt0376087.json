@@ -4,82 +4,143 @@
     "name": "Pozarowisko",
     "site": "imdb",
     "year": "1969",
-    "@type": "Movie",
+    "@type": "TVShort",
     "genre": [
         "Comedy",
         "Horror",
-        "Thriller"
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0417923/",
-            "name": "Alina Janowska"
+            "name": "Alina Janowska",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0585239/",
-            "name": "Wieslaw Michnikowski"
+            "name": "Wieslaw Michnikowski",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1263724/",
-            "name": "Aleksandra Leszczynska"
+            "name": "Aleksandra Leszczynska",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0580979/",
+            "name": "Zofia Merle",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0097278/",
+            "name": "Henryk Borowski",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0194387/",
+            "name": "Mieczyslaw Czechowicz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0560651/",
+            "name": "Jan Matyjaszkiewicz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0749060/",
+            "name": "Kazimierz Rudzki",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0504229/",
+            "name": "Malgorzata Lesniewska",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0682935/",
+            "name": "Ryszard Pietruski",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZmMyZDZkMGQtYjM5Ny00NTUyLThkNzYtMzhjMWViN2VhMmE3XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
+        "Stars": [
+            "Alina Janowska",
+            "Wieslaw Michnikowski",
+            "Aleksandra Leszczynska"
+        ],
+        "Genres": [
+            "Comedy",
+            "Horror",
+            "Short"
+        ],
+        "Writer": [
+            "Stefan Grabiński",
+            "Krzysztof Teodor Toeplitz"
+        ],
+        "Runtime": [
+            "29 min"
+        ],
+        "Director": [
+            "Ryszard Ber"
+        ],
         "Language": [
             "Polish"
         ],
         "Release date": [
-            "May 14, 1969 (Poland)"
-        ],
-        "Also known as": [
-            "Das kleine Fernsehspiel: Die Brandstelle"
+            "1969-05-14"
         ],
         "Country of origin": [
             "Poland"
         ],
-        "Filming locations": [
-            "Poland"
-        ],
-        "Production company": [
-            "Wytwórnia Filmów Dokumentalnych (WFD)"
+        "Production companies": [
+            "Zespół Filmowy \"Studio\""
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1420295/",
-            "name": "Stefan Grabinski"
+            "name": "Stefan Grabiński",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0865459/",
-            "name": "Krzysztof Teodor Toeplitz"
+            "name": "Krzysztof Teodor Toeplitz",
+            "@type": "Person"
         }
     ],
     "duration": "PT29M",
     "keywords": [
-        "one word title",
-        "superstition",
-        "legend",
         "fire",
+        "legend",
+        "superstition",
         "fear"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0073214/",
-            "name": "Ryszard Ber"
+            "name": "Ryszard Ber",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0376087/",
     "metascore": null,
-    "imdb_votes": 49,
+    "imdb_votes": 51,
     "popularity": 0,
-    "description": "While constructing a masonry heater, a worker tells the story of the extraordinary past of the house, which is known for many fires that happened there.",
-    "imdb_rating": "6.5/10 from 49 users",
-    "release_date": [],
+    "description": "A potter putting up a fireplace tells a story of a man, who decided to build a house at an infamous fire site.",
+    "imdb_rating": "6.5/10 from 51 users",
+    "release_date": [
+        {
+            "date": "1969-05-14",
+            "country": "Poland"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1969-05-14",
+    "original_title": "Pozarowisko",
     "imdb_rating_average": 6.5,
-    "update_at": "2025-05-20T14:35:59"
+    "update_at": "2026-12-22T09:07:08"
 }
