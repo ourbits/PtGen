@@ -4,7 +4,7 @@
     "name": "The Music in Me",
     "site": "imdb",
     "year": "2015",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Music",
@@ -13,72 +13,124 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0316933/",
-            "name": "Debbie Gibson"
+            "name": "Debbie Gibson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1182955/",
-            "name": "Antonio Cupo"
+            "name": "Antonio Cupo",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0005349/",
-            "name": "Gloria Reuben"
+            "name": "Gloria Reuben",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0807649/",
+            "name": "Cedric Smith",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0071904/",
+            "name": "Marcia Bennett",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4121174/",
+            "name": "Marnie Delwo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1975506/",
+            "name": "Meghan Duffy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5046593/",
+            "name": "Amy Forsyth",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1280174/",
+            "name": "Mike Lobel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6240225/",
+            "name": "Evie Moores",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYWUyYTA5MjAtZGE1OC00NGI5LThiMzQtZTJiZWMyNDdiMjhkXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/I1pTC2nCASz0reW1bOLggmZF6s.jpg",
     "details": {
+        "Stars": [
+            "Debbie Gibson",
+            "Antonio Cupo",
+            "Gloria Reuben"
+        ],
+        "Genres": [
+            "Drama",
+            "Music",
+            "Romance"
+        ],
+        "Writer": [
+            "Bryar Freed"
+        ],
+        "Runtime": [
+            "87 min"
+        ],
+        "Director": [
+            "John Bradshaw"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "April 12, 2015 (United States)"
-        ],
-        "Also known as": [
-            "La música en mí: promesas cumplidas"
-        ],
-        "Official site": [
-            "UP TV - http://www.uptv.com/"
+            "2015-04-12"
         ],
         "Country of origin": [
-            "Canada"
+            "United States"
         ],
-        "Filming locations": [
-            "Sudbury, Ontario, Canada"
-        ],
-        "Production company": [
-            "Reel World Management"
+        "Production companies": [
+            "Reel World Management",
+            "UPtv"
         ]
     },
-    "reviews": 4,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm5958133/",
-            "name": "Bryar Freed"
+            "name": "Bryar Freed",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H27M",
-    "keywords": [
-        "choir",
-        "singing",
-        "church choir",
-        "choir director",
-        "chore"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0103498/",
-            "name": "John Bradshaw"
+            "name": "John Bradshaw",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt4285126/",
     "metascore": null,
-    "imdb_votes": 223,
+    "imdb_votes": 235,
     "popularity": 0,
     "description": "A singer/songwriter leaves her dreams behind to help her family, until one special guy and a group of musically-challenged strangers help her find her voice again.",
-    "imdb_rating": "5.9/10 from 223 users",
-    "release_date": [],
-    "contentRating": "TV-G",
+    "imdb_rating": "5.9/10 from 235 users",
+    "release_date": [
+        {
+            "date": "2015-04-12",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2015-04-12",
+    "original_title": "The Music in Me",
     "imdb_rating_average": 5.9,
-    "update_at": "2025-08-11T09:39:37"
+    "update_at": "2026-12-23T11:14:08"
 }

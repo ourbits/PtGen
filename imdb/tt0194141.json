@@ -4,52 +4,90 @@
     "name": "Die Medaille",
     "site": "imdb",
     "year": "1955",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0907026/",
-            "name": "Gustav Waldau"
+            "name": "Gustav Waldau",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0473217/",
-            "name": "Charlotte Krüger"
+            "name": "Charlotte Krüger",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0470231/",
-            "name": "Klaus W. Krause"
+            "name": "Klaus W. Krause",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0821156/",
+            "name": "Maria Stadler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0772749/",
+            "name": "Ludwig Schmid-Wildy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0690415/",
+            "name": "Alfred Pongratz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0918808/",
+            "name": "Albert Weisheu",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Gustav Waldau",
+            "Charlotte Krüger",
+            "Klaus W. Krause"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Ludwig Thoma"
+        ],
+        "Runtime": [
+            "60 min"
+        ],
+        "Director": [
+            "Konstantin Delcroix"
         ],
         "Release date": [
-            "April 15, 1955 (West Germany)"
+            "1955-01-01"
         ],
         "Country of origin": [
-            "West Germany"
+            "Germany"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0858390/",
-            "name": "Ludwig Thoma"
+            "name": "Ludwig Thoma",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0216679/",
-            "name": "Konstantin Delcroix"
+            "name": "Konstantin Delcroix",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0194141/",
@@ -58,9 +96,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "5.7/10 from 50 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1955-01-01",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1955-04-15",
+    "datePublished": "1955-01-01",
+    "original_title": "Die Medaille",
     "imdb_rating_average": 5.7,
-    "update_at": "2026-04-08T03:07:11"
+    "update_at": "2026-12-23T02:35:16"
 }

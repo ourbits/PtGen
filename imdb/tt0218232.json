@@ -4,78 +4,126 @@
     "name": "Fidelio",
     "site": "imdb",
     "year": "1970",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Music"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0428186/",
-            "name": "Gwyneth Jones"
+            "name": "Gwyneth Jones",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0454808/",
-            "name": "James King"
+            "name": "James King",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1524385/",
-            "name": "Gustav Neidlinger"
+            "name": "Gustav Neidlinger",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0340079/",
+            "name": "Josef Greindl",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0587533/",
+            "name": "Olivera Miljakovic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1092071/",
+            "name": "Donald Grobe",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0848328/",
+            "name": "Martti Talvela",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0567383/",
+            "name": "Barry McDaniel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0753931/",
+            "name": "Manfred Röhrl",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2927383/",
+            "name": "Der Chor der Deutschen Oper Berlin",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNDZlYTdkZWMtMDk3Zi00Y2NhLTljNTQtMmJkMGYxYjI2ZjM5XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Gwyneth Jones",
+            "James King",
+            "Gustav Neidlinger"
+        ],
+        "Genres": [
+            "Music"
+        ],
+        "Writer": [
+            "Jean Nicolas Bouilly",
+            "Joseph Sonnleithner",
+            "Georg Friedrich Treitschke"
+        ],
+        "Runtime": [
+            "113 min"
+        ],
+        "Director": [
+            "Ernst Wild"
         ],
         "Release date": [
-            "December 13, 1970 (Austria)"
-        ],
-        "Country of origin": [
-            "Austria"
-        ],
-        "Filming locations": [
-            "Deutsche Oper Berlin, Richard-Wagner-Str., Berlin, Germany"
-        ],
-        "Production companies": [
-            "UNITEL",
-            "Österreichischer Rundfunk (ORF)"
+            "1970"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0099358/",
-            "name": "Jean Nicolas Bouilly"
+            "name": "Jean Nicolas Bouilly",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0814445/",
-            "name": "Joseph Sonnleithner"
+            "name": "Joseph Sonnleithner",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0871791/",
-            "name": "Georg Friedrich Treitschke"
+            "name": "Georg Friedrich Treitschke",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H53M",
-    "keywords": [
-        "beethoven opera"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0928336/",
-            "name": "Ernst Wild"
+            "name": "Ernst Wild",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0218232/",
     "metascore": null,
-    "imdb_votes": 20,
+    "imdb_votes": 21,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "8.8/10 from 20 users",
+    "imdb_rating": "8.6/10 from 21 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1970-12-13",
-    "imdb_rating_average": 8.8,
-    "update_at": "2026-03-20T14:28:41"
+    "datePublished": "1970",
+    "original_title": "Fidelio",
+    "imdb_rating_average": 8.6,
+    "update_at": "2026-12-23T12:35:16"
 }

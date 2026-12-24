@@ -4,46 +4,56 @@
     "name": "Jo-Leemans-show",
     "site": "imdb",
     "year": "1965",
-    "@type": "Movie",
+    "@type": "TVSpecial",
     "genre": [
         "Music"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2486263/",
-            "name": "The Clouds"
+            "name": "The Clouds",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0217458/",
-            "name": "Hugo Dellas"
+            "name": "Hugo Dellas",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0498664/",
-            "name": "Jo Leemans"
+            "name": "Jo Leemans",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0498664/",
+            "name": "Jo Leemans",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Dutch"
+        "Stars": [
+            "The Clouds",
+            "Hugo Dellas",
+            "Jo Leemans"
+        ],
+        "Genres": [
+            "Music"
+        ],
+        "Runtime": [
+            "40 min"
         ],
         "Release date": [
-            "May 2, 1965 (Belgium)"
-        ],
-        "Country of origin": [
-            "Belgium"
-        ],
-        "Production company": [
-            "Belgische Radio en Televisie (BRT)"
+            "1965"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT40M",
-    "keywords": [
-        "tv special"
-    ],
+    "keywords": [],
+    "directors": [],
     "imdb_link": "https://www.imdb.com/title/tt0958116/",
     "metascore": null,
     "imdb_votes": 0,
@@ -52,7 +62,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1965-05-02",
+    "datePublished": "1965",
+    "original_title": "Jo-Leemans-show",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-24T06:21:06"
+    "update_at": "2026-12-23T21:56:14"
 }

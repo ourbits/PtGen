@@ -4,7 +4,7 @@
     "name": "Glenville 3",
     "site": "imdb",
     "year": "2001",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Horror",
         "Mystery",
@@ -13,46 +13,104 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1901698/",
-            "name": "Eric Simpson"
+            "name": "Eric Simpson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1856410/",
-            "name": "Debbie Romanelli"
+            "name": "Debbie Romanelli",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1906270/",
-            "name": "John Carroll"
+            "name": "John Carroll",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1908793/",
+            "name": "Rod Harden",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1903805/",
+            "name": "Pamela Butler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1855601/",
+            "name": "Lyle Xayvier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1860026/",
+            "name": "Lamar Heard",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1906478/",
+            "name": "Chad McMahon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1880497/",
+            "name": "John Larsen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1908606/",
+            "name": "Maurice Jamison",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTYwNjU3NDIxMV5BMl5BanBnXkFtZTcwMDQ2MTIzMQ@@._V1_.jpg",
+    "critic": 0,
+    "poster": null,
     "details": {
+        "Stars": [
+            "Eric Simpson",
+            "Debbie Romanelli",
+            "John Carroll"
+        ],
+        "Genres": [
+            "Horror",
+            "Mystery",
+            "Thriller"
+        ],
+        "Writer": [
+            "Michael Kubovcik",
+            "Anthony Spadaccini"
+        ],
+        "Runtime": [
+            "76 min"
+        ],
+        "Director": [
+            "Anthony Spadaccini"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "December 31, 2001 (United States)"
+            "2001"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Filming locations": [
-            "Clayton, Delaware, USA"
         ],
         "Production companies": [
             "Fleet Street Films",
             "In-House Productions"
         ]
     },
-    "reviews": 3,
+    "reviews": 0,
+    "tagline": "It runs in the family...",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1885144/",
-            "name": "Michael Kubovcik"
+            "name": "Michael Kubovcik",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1856810/",
-            "name": "Anthony Spadaccini"
+            "name": "Anthony Spadaccini",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H16M",
@@ -63,18 +121,20 @@
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1856810/",
-            "name": "Anthony Spadaccini"
+            "name": "Anthony Spadaccini",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0459097/",
     "metascore": null,
-    "imdb_votes": 34,
+    "imdb_votes": 31,
     "popularity": 0,
-    "description": "Three years after a series of murders in Glenville, Ohio, tabloid journalists travel back to the site of the original murders to stir up controversy up and find themselves in the midst of a copycat killing spree. The killer also s...",
-    "imdb_rating": "8.6/10 from 34 users",
+    "description": "Three years after a series of murders in Glenville, Ohio, tabloid journalists travel back to the site of the original murders to stir up controversy up and find themselves in the midst of a copycat killing spree. The killer also seems to be interested in a teenager named Sara, who is sister of the serial killer from the first two movies. Add in a crooked ex-cop, arrogant sheriff, car thief, several plot twists, and an ending inspired by Scream 3 and you get this movie.",
+    "imdb_rating": "8.6/10 from 31 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2001-12-31",
+    "datePublished": "2001",
+    "original_title": "Glenville 3",
     "imdb_rating_average": 8.6,
-    "update_at": "2025-10-02T04:56:10"
+    "update_at": "2026-12-23T22:42:31"
 }

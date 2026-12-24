@@ -4,75 +4,132 @@
     "name": "The Secret Life of Zoey",
     "site": "imdb",
     "year": "2002",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0001201/",
-            "name": "Mia Farrow"
+            "name": "Mia Farrow",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0924043/",
-            "name": "Julia Whelan"
+            "name": "Julia Whelan",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0002037/",
-            "name": "Cliff De Young"
+            "name": "Cliff De Young",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000530/",
+            "name": "Andrew McCarthy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000715/",
+            "name": "Caroline Aaron",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0410622/",
+            "name": "Katharine Isabelle",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0179887/",
+            "name": "Michael Coristine",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0666694/",
+            "name": "Julie Patzwald",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0589358/",
+            "name": "Stephen E. Miller",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0550685/",
+            "name": "Walter Marsh",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BODIyMjY3ODkxNV5BMl5BanBnXkFtZTgwNjQ3OTk1MDE@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/w8VRgKJZETrEQkEf7aCiYoOKso6.jpg",
     "details": {
+        "Stars": [
+            "Mia Farrow",
+            "Julia Whelan",
+            "Cliff De Young"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Betty Goldberg"
+        ],
+        "Runtime": [
+            "92 min"
+        ],
+        "Director": [
+            "Robert Mandel"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "August 19, 2002 (United States)"
-        ],
-        "Also known as": [
-            "On the Edge"
+            "2002-08-19"
         ],
         "Country of origin": [
-            "United States"
+            "United States",
+            "Canada"
         ],
         "Production companies": [
+            "Viacom Productions",
             "Once and Future Films",
             "Patricia Clifford Productions",
-            "Viacom Productions"
+            "Lifetime"
         ]
     },
-    "reviews": 9,
+    "reviews": 0,
+    "tagline": "She thought she knew everything about her daughter.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0325163/",
-            "name": "Betty Goldberg"
+            "name": "Betty Goldberg",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H32M",
-    "keywords": [
-        "rehab",
-        "drug addict",
-        "drug addiction",
-        "prescription drug abuse",
-        "drug abuse"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0541677/",
-            "name": "Robert Mandel"
+            "name": "Robert Mandel",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0323495/",
     "metascore": null,
-    "imdb_votes": 419,
+    "imdb_votes": 426,
     "popularity": 0,
-    "description": "The Secret Life of Zoey depicts the events that took place in Zoey Carter&apos;s life...",
-    "imdb_rating": "5.3/10 from 419 users",
-    "release_date": [],
+    "description": "Marcia always thought her overachieving daughter Zoey was the dream child. But then she discovers that her perfect teen has a not-so-perfect drug addiction. Marcia and her ex-husband go through plenty of denial as their daughter spirals out of control. It's a true-to-life tale that parents and their kids should watch together.",
+    "imdb_rating": "5.4/10 from 426 users",
+    "release_date": [
+        {
+            "date": "2002-08-19",
+            "country": "United States"
+        }
+    ],
     "contentRating": "PG-13",
     "datePublished": "2002-08-19",
-    "imdb_rating_average": 5.3,
-    "update_at": "2025-08-29T03:13:06"
+    "original_title": "The Secret Life of Zoey",
+    "imdb_rating_average": 5.4,
+    "update_at": "2026-12-23T05:49:14"
 }

@@ -4,66 +4,122 @@
     "name": "Lebenszeichen",
     "site": "imdb",
     "year": "1984",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0776645/",
-            "name": "Maren Schumacher"
+            "name": "Maren Schumacher",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0772585/",
-            "name": "Cornelia Schmaus"
+            "name": "Cornelia Schmaus",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0785795/",
-            "name": "Martina Servatius"
+            "name": "Martina Servatius",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0124442/",
+            "name": "Margot Busse",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0937765/",
+            "name": "Günter Wolf",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0618092/",
+            "name": "Alfred Müller",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2761944/",
+            "name": "Jens Jödecke",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2759867/",
+            "name": "Anette Straube",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0618185/",
+            "name": "Henny Müller",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0436730/",
+            "name": "Roman Kaminski",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Maren Schumacher",
+            "Cornelia Schmaus",
+            "Martina Servatius"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Anne Dessau"
+        ],
+        "Director": [
+            "Ursula Bonhoff"
         ],
         "Release date": [
-            "April 20, 1984 (East Germany)"
+            "1984-04-20"
         ],
         "Country of origin": [
             "East Germany"
         ],
-        "Production company": [
+        "Production companies": [
             "Fernsehen der DDR"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1139436/",
-            "name": "Anne Dessau"
+            "name": "Anne Dessau",
+            "@type": "Person"
         }
     ],
-    "duration": null,
-    "keywords": [
-        "f rated"
-    ],
+    "duration": "PT1H43M",
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0094514/",
-            "name": "Ursula Bonhoff"
+            "name": "Ursula Bonhoff",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1092371/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": null,
+    "description": "Christine, a beautiful and intelligent girl, is a 12th-grade student at a high school. She grew up in a well sheltered home. One day, she strays from this orderly life and commits an act of desperation.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1984-04-20",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1984-04-20",
+    "original_title": "Lebenszeichen",
     "imdb_rating_average": 0,
-    "update_at": "2025-05-28T21:14:38"
+    "update_at": "2026-12-23T21:21:23"
 }

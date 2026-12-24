@@ -3,7 +3,8 @@
     "sid": "tt2261596",
     "name": "Don Pasquale",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2006",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Music"
@@ -11,46 +12,62 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1330419/",
-            "name": "Juan Diego Flórez"
+            "name": "Juan Diego Flórez",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0706921/",
-            "name": "Ruggero Raimondi"
+            "name": "Ruggero Raimondi",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1192375/",
-            "name": "Isabel Rey"
+            "name": "Isabel Rey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0763526/",
+            "name": "Nello Santi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0927160/",
+            "name": "Oliver Widmer",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNDNjMjEwMjEtN2M5MS00ZGY3LWI4MDYtNmY1MDFkNTc0OTQyXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Italian"
+        "Stars": [
+            "Juan Diego Flórez",
+            "Ruggero Raimondi",
+            "Isabel Rey"
+        ],
+        "Genres": [
+            "Comedy",
+            "Music"
+        ],
+        "Runtime": [
+            "120 min"
+        ],
+        "Director": [
+            "Felix Breisach"
         ],
         "Release date": [
-            "2006 (Switzerland)"
-        ],
-        "Country of origin": [
-            "Switzerland"
-        ],
-        "Production company": [
-            "Opernhaus Zürich"
+            "2006"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT2H",
-    "keywords": [
-        "live performance",
-        "italian opera",
-        "opera",
-        "character name in title"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1338507/",
-            "name": "Felix Breisach"
+            "name": "Felix Breisach",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt2261596/",
@@ -61,7 +78,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2006",
+    "original_title": "Don Pasquale",
     "imdb_rating_average": 0,
-    "update_at": "2026-02-03T12:14:42"
+    "update_at": "2026-12-24T00:35:26"
 }

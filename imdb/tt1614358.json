@@ -4,25 +4,108 @@
     "name": "Konsuli",
     "site": "imdb",
     "year": "1972",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Music"
     ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm3833334/",
+            "name": "Rauno Arvola",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3830006/",
+            "name": "Virpi Augustin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0350443/",
+            "name": "Eva Gyldén",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3833553/",
+            "name": "Kirsti Hammarberg-Salmelin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3831227/",
+            "name": "Mirjam Hannula",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3471099/",
+            "name": "Hilkka Kivivuori",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3471381/",
+            "name": "Juha Koivisto",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2296508/",
+            "name": "Reijo Lahtinen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3829930/",
+            "name": "Jorma Laine",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3471116/",
+            "name": "Pentti Nikkilä",
+            "@type": "Person"
+        }
+    ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Release date": [
-            "April 23, 1972 (Finland)"
+        "Stars": [
+            "Rauno Arvola",
+            "Virpi Augustin",
+            "Eva Gyldén"
         ],
-        "Country of origin": [
-            "Finland"
+        "Genres": [
+            "Drama",
+            "Music"
+        ],
+        "Writer": [
+            "Gian Carlo Menotti"
+        ],
+        "Director": [
+            "Sakari Puurunen",
+            "Heimo Palander"
+        ],
+        "Release date": [
+            "1972"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0579781/",
+            "name": "Gian Carlo Menotti",
+            "@type": "Person"
+        }
+    ],
     "duration": null,
-    "keywords": [
-        "opera"
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm1840919/",
+            "name": "Sakari Puurunen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0657361/",
+            "name": "Heimo Palander",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1614358/",
     "metascore": null,
@@ -32,7 +115,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1972-04-23",
+    "datePublished": "1972",
+    "original_title": "Konsuli",
     "imdb_rating_average": 0,
-    "update_at": "2025-12-29T02:15:18"
+    "update_at": "2026-12-23T14:35:42"
 }

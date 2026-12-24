@@ -5,44 +5,100 @@
     "site": "imdb",
     "year": "1912",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Drama"
+    ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0834325/",
+            "name": "Oscar Stribolt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0511223/",
+            "name": "Kai Lind",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0160233/",
+            "name": "Tilley Christiansen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0919469/",
+            "name": "Poul Welander",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0638839/",
+            "name": "Agnes Nyrop-Christensen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0165324/",
+            "name": "John Clausen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0727618/",
+            "name": "Arvid Ringheim",
+            "@type": "Person"
+        }
+    ],
     "critic": 0,
     "poster": null,
     "details": {
+        "Stars": [
+            "Oscar Stribolt",
+            "Kai Lind",
+            "Tilley Christiansen"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Director": [
+            "Poul Welander"
+        ],
         "Language": [
-            "None"
+            "No Language"
         ],
         "Release date": [
-            "March 4, 1912 (Sweden)"
-        ],
-        "Also known as": [
-            "Broder og Søster"
+            "1912-03-04"
         ],
         "Country of origin": [
             "Sweden"
         ],
-        "Filming locations": [
-            "Linnéa Garden, Malmö, Skåne län, Sweden"
-        ],
-        "Production company": [
+        "Production companies": [
             "Frans Lundberg"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
-    "duration": null,
-    "keywords": [
-        ""
+    "duration": "PT47M",
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0919469/",
+            "name": "Poul Welander",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0212828/",
     "metascore": null,
-    "imdb_votes": 0,
+    "imdb_votes": 12,
     "popularity": 0,
-    "description": "Wholesaler Storm&apos;s spoiled son Axel wakes up with a severe headache. When the father enters, Axel blames the aches on too much homework. The father asks him not to overexert himself. Axel has signed a bill of exchange for SEK 5,00...",
-    "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "description": "Wholesaler Storm's spoiled son Axel wakes up with a severe headache. When the father enters, Axel blames the aches on too much homework. The father asks him not to overexert himself. Axel has signed a bill of exchange for SEK 5,000 that falls due on the same day. The father promises to help him. A little later, Axel's friends Jenny and Flottenberg come to visit. Together they go to the race track where Axel loses all his money.",
+    "imdb_rating": "3.4/10 from 12 users",
+    "release_date": [
+        {
+            "date": "1912-03-04",
+            "country": "Sweden"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1912-03-04",
-    "imdb_rating_average": 0,
-    "update_at": "2025-10-14T05:13:13"
+    "original_title": "Broder och syster",
+    "imdb_rating_average": 3.4,
+    "update_at": "2026-12-24T01:07:08"
 }

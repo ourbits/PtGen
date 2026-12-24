@@ -1,10 +1,23 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Vecinos peculiares",
+            "country": "Spain"
+        },
+        {
+            "title": "Historias de San Francisco",
+            "country": "Spain"
+        },
+        {
+            "title": "Armistead Maupin's Further Tales of the City",
+            "country": "United States"
+        }
+    ],
     "sid": "tt0245625",
     "name": "Further Tales of the City",
     "site": "imdb",
     "year": "2001",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Drama",
         "Mystery",
@@ -13,61 +26,133 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0001156/",
-            "name": "Olympia Dukakis"
+            "name": "Olympia Dukakis",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0394253/",
-            "name": "Paul Hopkins"
+            "name": "Paul Hopkins",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001473/",
-            "name": "Laura Linney"
+            "name": "Laura Linney",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0308241/",
+            "name": "Barbara Garrick",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0123201/",
+            "name": "Jackie Burroughs",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0399531/",
+            "name": "Whip Hubley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001004/",
+            "name": "Billy Campbell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0567126/",
+            "name": "Bruce McCulloch",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0005316/",
+            "name": "Mary Kay Place",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001089/",
+            "name": "Henry Czerny",
+            "@type": "Person"
         }
     ],
-    "critic": 3,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMzBlMzk0MDMtMjY1ZS00MDBjLTliODctMDFlMDExNGFjZTU0XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/b4RIni6M3xCYpGR4w2sUOnZOXlp.jpg",
     "details": {
+        "Stars": [
+            "Olympia Dukakis",
+            "Paul Hopkins",
+            "Laura Linney"
+        ],
+        "Genres": [
+            "Drama",
+            "Mystery",
+            "Romance"
+        ],
+        "Writer": [
+            "Celeste Lecesne",
+            "Armistead Maupin"
+        ],
+        "Runtime": [
+            "180 min"
+        ],
+        "Director": [
+            "Pierre Gang"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "May 6, 2001 (United States)"
+            "2001-05-06"
         ],
-        "Also known as": [
-            "Armistead Maupin's Further Tales of the City"
-        ],
-        "Filming locations": [
-            "Montréal, Québec, Canada"
-        ],
-        "Countries of origin": [
+        "Country of origin": [
             "Canada",
             "United States"
         ],
         "Production companies": [
-            "Productions Bleu Blanc Rouge",
-            "WTTV",
-            "L'Équipe Spectra"
+            "Showtime Networks",
+            "Productions Bleu Blanc Rouge"
         ]
     },
-    "reviews": 13,
-    "creators": [],
-    "duration": null,
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0496043/",
+            "name": "Celeste Lecesne",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0560945/",
+            "name": "Armistead Maupin",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT3H",
     "keywords": [
-        "gay character",
-        "female full frontal nudity",
-        "pubic hair",
-        "male nudity",
-        "male frontal nudity"
+        "san francisco, california",
+        "aids",
+        "based on novel or book",
+        "miniseries",
+        "lgbt",
+        "gay theme"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0304298/",
+            "name": "Pierre Gang",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0245625/",
     "metascore": null,
-    "imdb_votes": 1696,
+    "imdb_votes": 1776,
     "popularity": 0,
-    "description": "Mary Ann Singleton faces challenges advancing in her TV career, while Michael Tolliver is enjoying life after his breakup with Jon Fielding. Prue Giroux finds solace in a mysterious stranger, Brian Hawkins grapples with his job.",
-    "imdb_rating": "7.6/10 from 1696 users",
+    "description": "Residents of 28 Barbary Lane continue to navigate human life, flawed love, and blind hope in 1980's San Francisco.",
+    "imdb_rating": "7.7/10 from 1776 users",
     "release_date": [],
     "contentRating": "TV-MA",
     "datePublished": "2001-05-06",
-    "imdb_rating_average": 7.6,
-    "update_at": "2025-07-02T02:26:14"
+    "original_title": "Further Tales of the City",
+    "imdb_rating_average": 7.7,
+    "update_at": "2026-12-23T08:14:10"
 }

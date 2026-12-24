@@ -3,7 +3,8 @@
     "sid": "tt0310296",
     "name": "La valse",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1951",
+    "@type": "Short",
     "genre": [
         "Documentary",
         "Short"
@@ -11,49 +12,63 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1136968/",
-            "name": "Tanaquil Le Clerq"
+            "name": "Tanaquil Le Clerq",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0535684/",
-            "name": "Nicholas Magallanes"
+            "name": "Nicholas Magallanes",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/99HNPtJAdFvvviPitTPO7N3CSXx.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Tanaquil Le Clerq",
+            "Nicholas Magallanes"
         ],
-        "Country of origin": [
-            "United States"
+        "Genres": [
+            "Documentary",
+            "Short"
         ],
-        "Filming locations": [
-            "Jacob's Pillow - 358 George Carter Road, Becket, Massachusetts, USA"
+        "Runtime": [
+            "6 min"
+        ],
+        "Director": [
+            "Carol Lynn"
+        ],
+        "Release date": [
+            "1951-11-12"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT6M",
-    "keywords": [
-        "ballet",
-        "live performance",
-        "dance",
-        "independent film"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1134811/",
-            "name": "Carol Lynn"
+            "name": "Carol Lynn",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0310296/",
     "metascore": null,
     "imdb_votes": 51,
     "popularity": 0,
-    "description": "1951 performance a the Jacob&apos;s Pillow Dance Festival",
-    "imdb_rating": "4.7/10 from 51 users",
-    "release_date": [],
+    "description": "A 1951 performance at the Jacob's Pillow Dance Festival.",
+    "imdb_rating": "4.8/10 from 51 users",
+    "release_date": [
+        {
+            "date": "1951-11-12",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 4.7,
-    "update_at": "2025-08-13T11:39:14"
+    "datePublished": "1951-11-12",
+    "original_title": "La valse",
+    "imdb_rating_average": 4.8,
+    "update_at": "2026-12-23T16:21:43"
 }

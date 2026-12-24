@@ -4,78 +4,116 @@
     "name": "Mai 68",
     "site": "imdb",
     "year": "1968",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3292515/",
-            "name": "Recteur Capelle"
+            "name": "Recteur Capelle",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3270893/",
-            "name": "Olivier Castro"
+            "name": "Olivier Castro",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0169959/",
-            "name": "Daniel Cohn-Bendit"
+            "name": "Daniel Cohn-Bendit",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3294858/",
+            "name": "André Fanton",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1218598/",
+            "name": "Alain Geismar",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3293192/",
+            "name": "Pierre Juquin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3294352/",
+            "name": "David Rousset",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3294200/",
+            "name": "Jacques Sauvageot",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "French"
+        "Stars": [
+            "Recteur Capelle",
+            "Olivier Castro",
+            "Daniel Cohn-Bendit"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Writer": [
+            "Guy Demoy",
+            "Francis Espressade",
+            "Jean-Paul Thomas"
+        ],
+        "Runtime": [
+            "98 min"
+        ],
+        "Director": [
+            "Guy Demoy",
+            "Francis Espressade",
+            "André Harris"
         ],
         "Release date": [
-            "May 14, 1968 (France)"
-        ],
-        "Country of origin": [
-            "France"
-        ],
-        "Filming locations": [
-            "Paris, France"
-        ],
-        "Production company": [
-            "Office de Radiodiffusion Télévision Française (ORTF)"
+            "1968"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3263176/",
-            "name": "Guy Demoy"
+            "name": "Guy Demoy",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3264466/",
-            "name": "Francis Espressade"
+            "name": "Francis Espressade",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0858993/",
-            "name": "Jean-Paul Thomas"
+            "name": "Jean-Paul Thomas",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H38M",
-    "keywords": [
-        "barricade",
-        "unrest",
-        "uncertainty",
-        "quartier latin paris",
-        "paris france"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3263176/",
-            "name": "Guy Demoy"
+            "name": "Guy Demoy",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3264466/",
-            "name": "Francis Espressade"
+            "name": "Francis Espressade",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0364426/",
-            "name": "André Harris"
+            "name": "André Harris",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1348995/",
@@ -86,7 +124,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1968-05-14",
+    "datePublished": "1968",
+    "original_title": "Mai 68",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-28T13:14:04"
+    "update_at": "2026-12-23T10:21:17"
 }
