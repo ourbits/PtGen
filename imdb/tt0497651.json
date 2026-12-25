@@ -4,72 +4,81 @@
     "name": "Peephole View",
     "site": "imdb",
     "year": "2004",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Horror"
+        "Horror",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1591254/",
-            "name": "Brian Bertsch"
+            "name": "Brian Bertsch",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2107452/",
-            "name": "Tracy Frank"
+            "name": "Tracy Frank",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1632021/",
-            "name": "Matt McGregor"
+            "name": "Matt McGregor",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Brian Bertsch",
+            "Tracy Frank",
+            "Matt McGregor"
+        ],
+        "Genres": [
+            "Horror",
+            "Short"
+        ],
+        "Writer": [
+            "Matt McGregor"
+        ],
+        "Runtime": [
+            "8 min"
+        ],
+        "Director": [
+            "Matt McGregor"
         ],
         "Release date": [
-            "July 30, 2004 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Fargo, North Dakota, USA"
-        ],
-        "Production company": [
-            "Basket of Eggs Productions"
+            "2004"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1632021/",
-            "name": "Matt McGregor"
+            "name": "Matt McGregor",
+            "@type": "Person"
         }
     ],
     "duration": "PT8M",
-    "keywords": [
-        "eyeball",
-        "box",
-        "apartment"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1632021/",
-            "name": "Matt McGregor"
+            "name": "Matt McGregor",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0497651/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "A lonely apartment-dweller is asked by a neighbor to look after a mysterious package.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
-    "contentRating": "Not Rated",
-    "datePublished": "2004-07-30",
+    "contentRating": null,
+    "datePublished": "2004",
+    "original_title": "Peephole View",
     "imdb_rating_average": 0,
-    "update_at": "2026-06-17T13:21:35"
+    "update_at": "2026-12-24T10:28:32"
 }

@@ -4,7 +4,7 @@
     "name": "Suuri peli, korkeat panokset",
     "site": "imdb",
     "year": "1999",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "History"
@@ -12,52 +12,76 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1782756/",
-            "name": "Martti Mäkelä"
+            "name": "Martti Mäkelä",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0526326/",
-            "name": "Sixten Lundberg"
+            "name": "Sixten Lundberg",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0530943/",
-            "name": "Markku Maalismaa"
+            "name": "Markku Maalismaa",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0702511/",
+            "name": "Esa-Matti Long",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0865663/",
+            "name": "Ilkka Toiviainen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm9572405/",
+            "name": "Olli Lipasti",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Finnish"
+        "Stars": [
+            "Martti Mäkelä",
+            "Sixten Lundberg",
+            "Markku Maalismaa"
+        ],
+        "Genres": [
+            "Drama",
+            "History"
+        ],
+        "Writer": [
+            "Paavo Haavikko"
+        ],
+        "Runtime": [
+            "48 min"
+        ],
+        "Director": [
+            "Erkki Tiihonen"
         ],
         "Release date": [
-            "November 29, 1999 (Finland)"
-        ],
-        "Country of origin": [
-            "Finland"
-        ],
-        "Filming locations": [
-            "Helsinki, Finland"
+            "1999"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0352093/",
-            "name": "Paavo Haavikko"
+            "name": "Paavo Haavikko",
+            "@type": "Person"
         }
     ],
     "duration": "PT48M",
-    "keywords": [
-        "estonia",
-        "peace treaty",
-        "year 1920",
-        "train ride",
-        "train journey"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0863100/",
-            "name": "Erkki Tiihonen"
+            "name": "Erkki Tiihonen",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1219381/",
@@ -68,7 +92,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1999-11-29",
+    "datePublished": "1999",
+    "original_title": "Suuri peli, korkeat panokset",
     "imdb_rating_average": 0,
-    "update_at": "2025-05-31T04:00:10"
+    "update_at": "2026-12-24T14:42:08"
 }

@@ -4,59 +4,69 @@
     "name": "Miss Amnesia",
     "site": "imdb",
     "year": "2005",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2204124/",
-            "name": "Nuthze Cienfuegos"
+            "name": "Nuthze Cienfuegos",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2207792/",
-            "name": "Loammi Marquez"
+            "name": "Loammi Marquez",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Spanish"
+        "Stars": [
+            "Nuthze Cienfuegos",
+            "Loammi Marquez"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Enrique Avilés",
+            "Mario Benedetti"
+        ],
+        "Runtime": [
+            "7 min"
+        ],
+        "Director": [
+            "Enrique Avilés"
         ],
         "Release date": [
-            "September 17, 2005 (Mexico)"
-        ],
-        "Country of origin": [
-            "Mexico"
-        ],
-        "Filming locations": [
-            "Mexico"
-        ],
-        "Production company": [
-            "Luis Augusto Quiroz Producciones"
+            "2005"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2208678/",
-            "name": "Enrique Avilés"
+            "name": "Enrique Avilés",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0070709/",
-            "name": "Mario Benedetti"
+            "name": "Mario Benedetti",
+            "@type": "Person"
         }
     ],
     "duration": "PT7M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2208678/",
-            "name": "Enrique Avilés"
+            "name": "Enrique Avilés",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0780079/",
@@ -67,7 +77,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2005-09-17",
+    "datePublished": "2005",
+    "original_title": "Miss Amnesia",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-08T23:26:19"
+    "update_at": "2026-12-24T21:07:13"
 }

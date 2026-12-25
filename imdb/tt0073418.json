@@ -4,7 +4,7 @@
     "name": "Murder on Flight 502",
     "site": "imdb",
     "year": "1975",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Mystery",
@@ -13,66 +13,131 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000897/",
-            "name": "Ralph Bellamy"
+            "name": "Ralph Bellamy",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000917/",
-            "name": "Polly Bergen"
+            "name": "Polly Bergen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000942/",
-            "name": "Theodore Bikel"
+            "name": "Theodore Bikel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0095122/",
+            "name": "Sonny Bono",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0163816/",
+            "name": "Dane Clark",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0206478/",
+            "name": "Laraine Day",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0482881/",
+            "name": "Fernando Lamas",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0536781/",
+            "name": "George Maharis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000396/",
+            "name": "Farrah Fawcett",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0639385/",
+            "name": "Hugh O'Brian",
+            "@type": "Person"
         }
     ],
-    "critic": 8,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTkzODMxMTE1N15BMl5BanBnXkFtZTcwNzIzMzU1MQ@@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/klnCQBkC41QIyY76JPpZbM9HbyX.jpg",
     "details": {
+        "Stars": [
+            "Ralph Bellamy",
+            "Polly Bergen",
+            "Theodore Bikel"
+        ],
+        "Genres": [
+            "Drama",
+            "Mystery",
+            "Thriller"
+        ],
+        "Writer": [
+            "David P. Harmon"
+        ],
+        "Runtime": [
+            "97 min"
+        ],
+        "Director": [
+            "George McCowan"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "November 21, 1975 (United States)"
-        ],
-        "Also known as": [
-            "Göklerde Cinayet"
+            "1975-11-21"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
-            "Spelling-Goldberg Productions"
+        "Production companies": [
+            "Spelling-Goldberg Productions",
+            "ABC"
         ]
     },
-    "reviews": 31,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0363492/",
-            "name": "David P. Harmon"
+            "name": "David P. Harmon",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H37M",
     "keywords": [
-        "transatlantic flight",
-        "airplane passenger",
-        "ensemble cast",
-        "jewish woman",
-        "bank robber"
+        "airplane",
+        "murder mystery"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0566671/",
-            "name": "George McCowan"
+            "name": "George McCowan",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0073418/",
     "metascore": null,
-    "imdb_votes": 785,
-    "popularity": 2518,
-    "description": "After a jet plane leaves New York en route to London, a note is found in the lounge with a message threatening to kill passengers. Soon, two passengers are killed. Captain Larkin must find the killer before the body count increases.",
-    "imdb_rating": "5.3/10 from 785 users",
-    "release_date": [],
-    "contentRating": "TV-PG",
+    "imdb_votes": 1070,
+    "popularity": 0,
+    "description": "On a flight to London, a note is found stating that there will be murders taking place on the airliner before it lands.",
+    "imdb_rating": "5.4/10 from 1070 users",
+    "release_date": [
+        {
+            "date": "2003-03-31",
+            "country": "Netherlands"
+        },
+        {
+            "date": "1975-11-21",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "PG",
     "datePublished": "1975-11-21",
-    "imdb_rating_average": 5.3,
-    "update_at": "2025-02-09T10:36:47"
+    "original_title": "Murder on Flight 502",
+    "imdb_rating_average": 5.4,
+    "update_at": "2026-12-24T18:00:22"
 }

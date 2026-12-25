@@ -3,7 +3,8 @@
     "sid": "tt0259914",
     "name": "Cardillac",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1985",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Music"
@@ -11,58 +12,115 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0570612/",
-            "name": "Donald McIntyre"
+            "name": "Donald McIntyre",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0289892/",
-            "name": "Maria de Francesca-Cavazza"
+            "name": "Maria de Francesca-Cavazza",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0776759/",
-            "name": "Robert Schunk"
+            "name": "Robert Schunk",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0639135/",
+            "name": "Hans Günter Nöcker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0394083/",
+            "name": "Josef Hopferwieser",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0812137/",
+            "name": "Doris Soffel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0375626/",
+            "name": "Karl Helm",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0768023/",
+            "name": "Wolfgang Sawallisch",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjEyMTk5MzcxN15BMl5BanBnXkFtZTcwMzI1OTA1MQ@@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/lNwFFHrN5x18n5r7xlmbPHLcNkn.jpg",
     "details": {
+        "Stars": [
+            "Donald McIntyre",
+            "Maria de Francesca-Cavazza",
+            "Robert Schunk"
+        ],
+        "Genres": [
+            "Drama",
+            "Music"
+        ],
+        "Writer": [
+            "Ferdinand Lion"
+        ],
+        "Runtime": [
+            "89 min"
+        ],
+        "Director": [
+            "Brian Large"
+        ],
         "Language": [
             "German"
         ],
-        "Country of origin": [
-            "West Germany"
+        "Release date": [
+            "1985-12-01"
         ],
-        "Production companies": [
-            "Bayerische Staatsoper",
-            "Bayerischer Rundfunk (BR)",
-            "UNITEL"
+        "Country of origin": [
+            "Germany"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0513316/",
-            "name": "Ferdinand Lion"
+            "name": "Ferdinand Lion",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H29M",
     "keywords": [
-        "opera"
+        "live performance"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0488108/",
-            "name": "Brian Large"
+            "name": "Brian Large",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0259914/",
     "metascore": null,
-    "imdb_votes": 11,
+    "imdb_votes": 13,
     "popularity": 0,
-    "description": "The staging is surreal, the plot expressionistic. Summary is too difficult. Suffice to say that this may delight fans of the Boulez-Cheroux Wagner Ring Cycle. One can hear Wagner transformed in Hindemith, and see some of the cast ...",
-    "imdb_rating": "7.7/10 from 11 users",
-    "release_date": [],
+    "description": "Wolfgang Sawallisch conducts this acclaimed staging of Paul Hindemith's ambitious opera of the goldsmith Cardillac, whom fortune seems to favor and then abandon, featuring Donald McIntyre and Maria de Francesca-Cavazza in the starring roles. Filmed in 1985 at the Bavarian State Opera and directed by the legendary Jean-Pierre Ponnelle, the production captures every nuance of Hindemith's powerful tale of love, suspicion and betrayal.  Opera Performance, recorded at 16-25 September 1985 at the National Theater in Munich.",
+    "imdb_rating": "7.4/10 from 13 users",
+    "release_date": [
+        {
+            "date": "1985-09-16",
+            "country": "Germany"
+        },
+        {
+            "date": "1985-12-01",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 7.7,
-    "update_at": "2025-06-24T02:26:10"
+    "datePublished": "1985-12-01",
+    "original_title": "Cardillac",
+    "imdb_rating_average": 7.4,
+    "update_at": "2026-12-24T10:49:08"
 }

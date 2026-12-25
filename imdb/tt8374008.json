@@ -3,51 +3,77 @@
     "sid": "tt8374008",
     "name": "Lao Wai",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2018",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Drama",
+        "Short",
         "Thriller"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm9532800/",
-            "name": "Les Cochrane"
+            "name": "Les Cochrane",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3025967/",
-            "name": "Rebecca Lock"
+            "name": "Rebecca Lock",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm6409413/",
-            "name": "Dk Ugonna"
+            "name": "Dk Ugonna",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm10119281/",
+            "name": "Ting Zhang",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNmU3NWI3OWQtY2M1Mi00MzA4LThhN2QtOTE1OTY5YjVjOWE5XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/i7lzSFpq3nOCgI4oJXwbo5q9xpD.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Les Cochrane",
+            "Rebecca Lock",
+            "Dk Ugonna"
         ],
-        "Country of origin": [
-            "United Kingdom"
+        "Genres": [
+            "Drama",
+            "Short",
+            "Thriller"
+        ],
+        "Writer": [
+            "Haolu Wang"
+        ],
+        "Runtime": [
+            "15 min"
+        ],
+        "Director": [
+            "Haolu Wang"
+        ],
+        "Release date": [
+            "2018-05-04"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm6468760/",
-            "name": "Haolu Wang"
+            "name": "Haolu Wang",
+            "@type": "Person"
         }
     ],
     "duration": "PT15M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm6468760/",
-            "name": "Haolu Wang"
+            "name": "Haolu Wang",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt8374008/",
@@ -56,9 +82,15 @@
     "popularity": 0,
     "description": "A Chinese girl gets lost as a first time tourist in the UK and must hitchhike her way to London, without speaking English.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2018-05-04",
+            "country": "United Kingdom"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2018-05-04",
+    "original_title": "Lao Wai",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-10T03:26:16"
+    "update_at": "2026-12-25T00:42:14"
 }

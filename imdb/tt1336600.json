@@ -1,74 +1,150 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Un Pingüino Desorientado",
+            "country": "Argentina"
+        },
+        {
+            "title": "Perdido y Encontrado",
+            "country": "Spain"
+        },
+        {
+            "title": "Pinguin gefunden!",
+            "country": "Germany"
+        },
+        {
+            "title": "Het Verloren Vriendje",
+            "country": "Belgium"
+        },
+        {
+            "title": "אבדות ומציאות",
+            "country": "Israel"
+        },
+        {
+            "title": "Ztracen a nalezen",
+            "country": "Czech Republic"
+        },
+        {
+            "title": "Příběh jednoho přátelství",
+            "country": "Czech Republic"
+        }
+    ],
     "sid": "tt1336600",
     "name": "Lost and Found",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
-        "Animation",
         "Adventure",
+        "Animation",
         "Family"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000980/",
-            "name": "Jim Broadbent"
+            "name": "Jim Broadbent",
+            "@type": "Person"
         }
     ],
-    "critic": 6,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNWY4YTUwYTctODQ0OC00YTBkLThiZDYtZDM2NjI3ZGE5NjYyXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/rNUDcAuNjB26oUeWjpBs8NBkwLe.jpg",
     "details": {
+        "Stars": [
+            "Jim Broadbent"
+        ],
+        "Genres": [
+            "Adventure",
+            "Animation",
+            "Family"
+        ],
+        "Writer": [
+            "Oliver Jeffers"
+        ],
+        "Runtime": [
+            "24 min"
+        ],
+        "Director": [
+            "Philip Hunt"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "December 24, 2008 (United Kingdom)"
-        ],
-        "Also known as": [
-            "Загубити і знайти"
-        ],
-        "Official site": [
-            "Official site - http://www.studioaka.co.uk/go/lostandfound"
+            "2008-12-24"
         ],
         "Country of origin": [
             "United Kingdom"
         ],
         "Production companies": [
             "Contender Entertainment Group",
-            "Studio Aka"
+            "Studio AKA",
+            "Entertainment One",
+            "Entertainment One Television"
         ]
     },
-    "reviews": 11,
+    "reviews": 0,
+    "tagline": "A Magical Tale of Friendship",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3535176/",
-            "name": "Oliver Jeffers"
+            "name": "Oliver Jeffers",
+            "@type": "Person"
         }
     ],
     "duration": "PT24M",
     "keywords": [
-        "penguin",
-        "loneliness",
-        "south pole",
-        "friendship",
-        "storm at sea"
+        "penguin"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0402601/",
-            "name": "Philip Hunt"
+            "name": "Philip Hunt",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1336600/",
     "metascore": null,
-    "imdb_votes": 923,
+    "imdb_votes": 1002,
     "popularity": 0,
-    "description": "A magical tale of friendship and loneliness, which tells the story of a little boy who one day finds a penguin on his doorstep. Although at first he is unsure what to do, the boy becomes determined to help the penguin find his way...",
-    "imdb_rating": "8/10 from 923 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "description": "A magical tale of friendship and loneliness, which tells the story of a little boy who one day finds a penguin on his doorstep. Although at first he is unsure what to do, the boy becomes determined to help the penguin find his way back home... even if that means rowing all the way to the South Pole!",
+    "imdb_rating": "8.0/10 from 1002 users",
+    "release_date": [
+        {
+            "date": "2009-09-04",
+            "country": "Argentina"
+        },
+        {
+            "date": "2013-11-26",
+            "country": "Belgium"
+        },
+        {
+            "date": "2010-06-01",
+            "country": "Czech Republic"
+        },
+        {
+            "date": "2010-10-25",
+            "country": "France"
+        },
+        {
+            "date": "2008-12-24",
+            "country": "United Kingdom"
+        },
+        {
+            "date": "2013-02-28",
+            "country": "Luxembourg"
+        },
+        {
+            "date": "2010-09-19",
+            "country": "Netherlands"
+        },
+        {
+            "date": "2008-12-24",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "G",
     "datePublished": "2008-12-24",
-    "imdb_rating_average": 8,
-    "update_at": "2025-04-19T21:28:07"
+    "original_title": "Lost and Found",
+    "imdb_rating_average": 8.0,
+    "update_at": "2026-12-24T14:00:22"
 }

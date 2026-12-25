@@ -5,46 +5,59 @@
     "site": "imdb",
     "year": "1982",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0277031/",
-            "name": "Sinde Filipe"
+            "name": "Sinde Filipe",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0544983/",
-            "name": "Coli Marbata"
+            "name": "Coli Marbata",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3155247/",
-            "name": "Queco Serrat"
+            "name": "Queco Serrat",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0297483/",
+            "name": "Toni Fuentes",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0128405/",
+            "name": "José María Caffarel",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Spanish"
+        "Stars": [
+            "Sinde Filipe",
+            "Coli Marbata",
+            "Queco Serrat"
+        ],
+        "Director": [
+            "Jaime Oriol"
         ],
         "Release date": [
-            "May 24, 1982 (Spain)"
-        ],
-        "Also known as": [
-            "Jeremy... ¿Y porqué pasó todo?"
-        ],
-        "Country of origin": [
-            "Spain"
+            "1982"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": null,
-    "keywords": [
-        "character name in title"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0649859/",
-            "name": "Jaime Oriol"
+            "name": "Jaime Oriol",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0080952/",
@@ -55,7 +68,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1982-05-24",
+    "datePublished": "1982",
+    "original_title": "Jeremy (Concierto para dos)",
     "imdb_rating_average": 0,
-    "update_at": "2025-10-05T05:35:29"
+    "update_at": "2026-12-25T01:07:07"
 }

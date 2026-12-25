@@ -4,7 +4,7 @@
     "name": "De burgemeester van Veurne",
     "site": "imdb",
     "year": "1984",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Crime",
         "Drama",
@@ -13,73 +13,130 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0122172/",
-            "name": "Jef Burm"
+            "name": "Jef Burm",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0131463/",
-            "name": "Hector Camerlynck"
+            "name": "Hector Camerlynck",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0131918/",
-            "name": "Paul Cammermans"
+            "name": "Paul Cammermans",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0167524/",
+            "name": "Magda Cnudde",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0169025/",
+            "name": "Anton Cogen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0171763/",
+            "name": "Joris Collet",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0180163/",
+            "name": "Walter Cornelis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0210313/",
+            "name": "Jo De Meyere",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0903600/",
+            "name": "Ingrid De Vos",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0212352/",
+            "name": "Denise De Weerdt",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/1CQl1pXBDOCbfRKu7tzIcPCAFxo.jpg",
     "details": {
+        "Stars": [
+            "Jef Burm",
+            "Hector Camerlynck",
+            "Paul Cammermans"
+        ],
+        "Genres": [
+            "Crime",
+            "Drama",
+            "Thriller"
+        ],
+        "Writer": [
+            "Johan Boonen",
+            "Leo Dewals",
+            "Georges Simenon"
+        ],
+        "Runtime": [
+            "177 min"
+        ],
+        "Director": [
+            "Dré Poppe"
+        ],
         "Language": [
-            "Dutch"
+            "Dutch; Flemish"
         ],
         "Release date": [
-            "September 30, 1984 (Belgium)"
-        ],
-        "Also known as": [
-            "Мэр Вёрне"
+            "1984-09-30"
         ],
         "Country of origin": [
             "Belgium"
         ],
-        "Filming locations": [
-            "Veurne, Bachten de Kupe, Belgium"
-        ],
-        "Production company": [
-            "Belgische Radio en Televisie (BRT)"
+        "Production companies": [
+            "Belgische Radio en Televisie"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0095534/",
-            "name": "Johan Boonen"
+            "name": "Johan Boonen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0223039/",
-            "name": "Leo Dewals"
+            "name": "Leo Dewals",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0799442/",
-            "name": "Georges Simenon"
+            "name": "Georges Simenon",
+            "@type": "Person"
         }
     ],
     "duration": "PT2H57M",
-    "keywords": [
-        "based on novel"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0691545/",
-            "name": "Dré Poppe"
+            "name": "Dré Poppe",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0252301/",
     "metascore": null,
-    "imdb_votes": 16,
+    "imdb_votes": 18,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "6.2/10 from 16 users",
+    "imdb_rating": "6.4/10 from 18 users",
     "release_date": [],
     "contentRating": null,
     "datePublished": "1984-09-30",
-    "imdb_rating_average": 6.2,
-    "update_at": "2025-02-26T22:12:11"
+    "original_title": "De burgemeester van Veurne",
+    "imdb_rating_average": 6.4,
+    "update_at": "2026-12-24T16:07:07"
 }

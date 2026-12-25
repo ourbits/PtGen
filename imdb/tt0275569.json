@@ -4,7 +4,7 @@
     "name": "One Special Moment",
     "site": "imdb",
     "year": "2001",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Romance"
@@ -12,71 +12,125 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0852722/",
-            "name": "Kirk Taylor"
+            "name": "Kirk Taylor",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0853231/",
-            "name": "Tamara Taylor"
+            "name": "Tamara Taylor",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0044762/",
-            "name": "Obba Babatundé"
+            "name": "Obba Babatundé",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0005413/",
+            "name": "Shanice",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0186742/",
+            "name": "Dawn Crawford",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0341318/",
+            "name": "Michelle Griffin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0396685/",
+            "name": "Marci T. House",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1099481/",
+            "name": "Shani Pride",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0806983/",
+            "name": "Tavis Smiley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0920446/",
+            "name": "Tico Wells",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTU5ODc5MDY2OF5BMl5BanBnXkFtZTcwMjUzMzEyMQ@@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/tXjfPQNjn6sBCMH3Gt0quQY1erU.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Kirk Taylor",
+            "Tamara Taylor",
+            "Obba Babatundé"
+        ],
+        "Genres": [
+            "Drama",
+            "Romance"
+        ],
+        "Writer": [
+            "Kevin Harold Davis",
+            "Nelson George",
+            "Brenda Jackson"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Nelson George"
         ],
         "Release date": [
-            "June 1, 2001 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Los Angeles, California, USA"
-        ],
-        "Production companies": [
-            "Arabesque Films",
-            "BET Pictures"
+            "2001-06-01"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1737427/",
-            "name": "Kevin Harold Davis"
+            "name": "Kevin Harold Davis",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0313555/",
-            "name": "Nelson George"
+            "name": "Nelson George",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1737436/",
-            "name": "Brenda Jackson"
+            "name": "Brenda Jackson",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        "based on novel"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0313555/",
-            "name": "Nelson George"
+            "name": "Nelson George",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0275569/",
     "metascore": null,
-    "imdb_votes": 24,
+    "imdb_votes": 26,
     "popularity": 0,
-    "description": "An action adventure film star becomes smitten with an idealistic high school teacher when he agrees to participate in a business deal involving the teacher&apos;s ambitious clothing designer brother.",
-    "imdb_rating": "8.1/10 from 24 users",
-    "release_date": [],
-    "contentRating": "Not Rated",
+    "description": "An action adventure film star becomes smitten with an idealistic high school teacher when he agrees to participate in a business deal involving the teacher's ambitious clothing designer brother.",
+    "imdb_rating": "8.2/10 from 26 users",
+    "release_date": [
+        {
+            "date": "2001-06-01",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2001-06-01",
-    "imdb_rating_average": 8.1,
-    "update_at": "2025-04-30T07:28:35"
+    "original_title": "One Special Moment",
+    "imdb_rating_average": 8.2,
+    "update_at": "2026-12-24T12:07:07"
 }

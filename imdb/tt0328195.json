@@ -4,70 +4,111 @@
     "name": "Not Another Eurovision Song Contest",
     "site": "imdb",
     "year": "2002",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0213291/",
-            "name": "Angus Deayton"
+            "name": "Angus Deayton",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0102207/",
-            "name": "Katie Boyle"
+            "name": "Katie Boyle",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0117401/",
-            "name": "Ingvild Bryn"
+            "name": "Ingvild Bryn",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0215231/",
+            "name": "Dafna Dekel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001144/",
+            "name": "Céline Dion",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/gMmvTot2GCPAQz82xylIUrEuJhp.jpg",
     "details": {
+        "Stars": [
+            "Angus Deayton",
+            "Katie Boyle",
+            "Ingvild Bryn"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Danny Baker",
+            "Angus Deayton"
+        ],
+        "Runtime": [
+            "30 min"
+        ],
+        "Director": [
+            "Geraldine Dowd"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "May 22, 2002 (United Kingdom)"
+            "2002-05-22"
         ],
         "Country of origin": [
             "United Kingdom"
         ],
-        "Production company": [
-            "British Broadcasting Corporation (BBC)"
+        "Production companies": [
+            "BBC"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0048364/",
-            "name": "Danny Baker"
+            "name": "Danny Baker",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0213291/",
-            "name": "Angus Deayton"
+            "name": "Angus Deayton",
+            "@type": "Person"
         }
     ],
     "duration": "PT30M",
     "keywords": [
-        "non fiction"
+        "eurovision"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0235663/",
-            "name": "Geraldine Dowd"
+            "name": "Geraldine Dowd",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0328195/",
     "metascore": null,
-    "imdb_votes": 23,
+    "imdb_votes": 25,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "6.6/10 from 23 users",
-    "release_date": [],
+    "description": "Angus Deayton trawls the archives to re-live the unusual outfits, never-to-be-repeated dance moves and strange songs that make the Eurovision Song Contest an annual peach in the television schedule.",
+    "imdb_rating": "6.6/10 from 25 users",
+    "release_date": [
+        {
+            "date": "2002-05-22",
+            "country": "United Kingdom"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2002-05-22",
+    "original_title": "Not Another Eurovision Song Contest",
     "imdb_rating_average": 6.6,
-    "update_at": "2026-06-19T20:49:27"
+    "update_at": "2026-12-24T03:14:26"
 }

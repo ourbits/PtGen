@@ -4,7 +4,7 @@
     "name": "The Fall Guy",
     "site": "imdb",
     "year": "1955",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Comedy",
         "Short"
@@ -12,52 +12,70 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0809570/",
-            "name": "Pete Smith"
-        },
-        {
-            "url": "https://www.imdb.com/name/nm0639495/",
-            "name": "Dave O&apos;Brien"
+            "name": "Pete Smith",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/t5TO2JacVihqEc1dchRSTi8suvv.jpg",
     "details": {
+        "Stars": [
+            "Pete Smith"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Runtime": [
+            "9 min"
+        ],
+        "Director": [
+            "Dave O'Brien"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "June 4, 1955 (United States)"
+            "1955-06-04"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
-            "Metro-Goldwyn-Mayer (MGM)"
+        "Production companies": [
+            "Metro-Goldwyn-Mayer"
         ]
     },
-    "reviews": 4,
+    "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT9M",
     "keywords": [
-        "pete smith specialty",
-        "narration",
-        "retrospective"
+        "comedian",
+        "retrospective",
+        "pratfall"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0639495/",
-            "name": "Dave O&apos;Brien"
+            "name": "Dave O'Brien",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0165769/",
     "metascore": null,
-    "imdb_votes": 75,
+    "imdb_votes": 81,
     "popularity": 0,
-    "description": "This is the final entry in the Pete Smith Specialty series. Smith pays tribute to stunt man Dave O&apos;Brien, who took many falls and spills (and upon whom objects fell) when he played hapless characters throughout the series. Under t...",
-    "imdb_rating": "6.1/10 from 75 users",
-    "release_date": [],
-    "contentRating": "Approved",
+    "description": "In this final entry in the Pete Smith Specialty series, Smith pays tribute to actor and stuntman Dave O'Brien, who took many falls and spills (and upon whom objects fell) when he played hapless characters throughout the series. Under the pseudonym \"David Barclay\", O'Brien also directed many of the Specialties. Clips from previous films highlight O'Brien's work.",
+    "imdb_rating": "6.1/10 from 81 users",
+    "release_date": [
+        {
+            "date": "1955-06-04",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1955-06-04",
+    "original_title": "The Fall Guy",
     "imdb_rating_average": 6.1,
-    "update_at": "2025-08-28T02:14:10"
+    "update_at": "2026-12-24T09:07:17"
 }

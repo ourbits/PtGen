@@ -4,58 +4,101 @@
     "name": "With Orson Welles: Stories of A Life in Film",
     "site": "imdb",
     "year": "1990",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000953/",
-            "name": "Peter Bogdanovich"
+            "name": "Peter Bogdanovich",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000032/",
-            "name": "Charlton Heston"
+            "name": "Charlton Heston",
+            "@type": "Person"
         },
         {
-            "url": "https://www.imdb.com/name/nm0533943/",
-            "name": "Micheál MacLiammóir"
+            "url": "https://www.imdb.com/name/nm0576282/",
+            "name": "Leslie Megahey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0603402/",
+            "name": "Jeanne Moreau",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0629931/",
+            "name": "Virginia Nicolson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000578/",
+            "name": "Anthony Perkins",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000080/",
+            "name": "Orson Welles",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0936404/",
+            "name": "Robert Wise",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
+        "Stars": [
+            "Peter Bogdanovich",
+            "Charlton Heston",
+            "Leslie Megahey"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Writer": [
+            "Leslie Megahey"
+        ],
+        "Runtime": [
+            "150 min"
+        ],
+        "Director": [
+            "Leslie Megahey"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "February 5, 1990 (United States)"
+            "1990-02-05"
         ],
         "Country of origin": [
             "United Kingdom"
         ],
-        "Production company": [
-            "British Broadcasting Corporation (BBC)"
+        "Production companies": [
+            "BBC"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0576282/",
-            "name": "Leslie Megahey"
+            "name": "Leslie Megahey",
+            "@type": "Person"
         }
     ],
     "duration": "PT2H30M",
-    "keywords": [
-        "orson welles",
-        "filmmaker",
-        "behind the scenes",
-        "character name in title"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0576282/",
-            "name": "Leslie Megahey"
+            "name": "Leslie Megahey",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0362314/",
@@ -63,10 +106,16 @@
     "imdb_votes": 81,
     "popularity": 0,
     "description": "A two-and-a-half hour documentary retrospective on the career of Orson Welles.",
-    "imdb_rating": "8.8/10 from 81 users",
-    "release_date": [],
+    "imdb_rating": "8.7/10 from 81 users",
+    "release_date": [
+        {
+            "date": "1990-02-05",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1990-02-05",
-    "imdb_rating_average": 8.8,
-    "update_at": "2026-03-31T14:56:26"
+    "original_title": "With Orson Welles: Stories of A Life in Film",
+    "imdb_rating_average": 8.7,
+    "update_at": "2026-12-24T05:49:17"
 }
