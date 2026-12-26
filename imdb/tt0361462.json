@@ -4,84 +4,140 @@
     "name": "Comic Book: The Movie",
     "site": "imdb",
     "year": "2004",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000434/",
-            "name": "Mark Hamill"
+            "name": "Mark Hamill",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000351/",
-            "name": "Donna D&apos;Errico"
+            "name": "Donna D'Errico",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000351/",
+            "name": "Donna D'Errico",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0921942/",
-            "name": "Billy West"
+            "name": "Billy West",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1075736/",
+            "name": "Joseph Burns",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0741648/",
+            "name": "Roger Rose",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0363641/",
+            "name": "Jess Harnell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0015935/",
+            "name": "Lori Alan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0358460/",
+            "name": "Daran Norris",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0358460/",
+            "name": "Daran Norris",
+            "@type": "Person"
         }
     ],
-    "critic": 14,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMzI5MDkxNDg3OV5BMl5BanBnXkFtZTcwODgwOTQyMQ@@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/v0uYgoh74LYr6QMz23vurLD7bMP.jpg",
     "details": {
+        "Stars": [
+            "Mark Hamill",
+            "Donna D'Errico",
+            "Donna D'Errico"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Mark Hamill",
+            "Billy West",
+            "Roy Lichtenstein"
+        ],
+        "Runtime": [
+            "106 min"
+        ],
+        "Director": [
+            "Mark Hamill"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "January 27, 2004 (United States)"
-        ],
-        "Also known as": [
-            "Книга комиксов"
-        ],
-        "Official site": [
-            "Creative Light Entertainment - http://www.comicbookthemovie.com/"
+            "2004-01-27"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "San Diego Convention Center, San Diego, California, USA"
-        ],
         "Production companies": [
-            "Creative Light Entertainment",
-            "Timely Studios"
+            "Creative Light Entertainment"
         ]
     },
-    "reviews": 31,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0000434/",
-            "name": "Mark Hamill"
+            "name": "Mark Hamill",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0921942/",
-            "name": "Billy West"
+            "name": "Billy West",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0509039/",
+            "name": "Roy Lichtenstein",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H46M",
-    "keywords": [
-        "directed by star",
-        "man wears eyeglasses",
-        "comic book",
-        "convention",
-        "mockumentary"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0000434/",
-            "name": "Mark Hamill"
+            "name": "Mark Hamill",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0361462/",
     "metascore": null,
-    "imdb_votes": 1356,
+    "imdb_votes": 1384,
     "popularity": 0,
-    "description": "The relationship between Hollywood and comic book culture is lambasted in this mockumentary as a beloved heroic character is rung through the studio system.",
-    "imdb_rating": "5.8/10 from 1356 users",
-    "release_date": [],
-    "contentRating": "PG-13",
+    "description": "Hugh Hefner, Stan Lee, Mark Hamill and Kevin Smith journey into the world of comic book fandom! Documentary filmmaker Donald Swan heads to the world's largest comic book convention where he encounters a culture of craziness that he's totally unprepared for.",
+    "imdb_rating": "5.8/10 from 1384 users",
+    "release_date": [
+        {
+            "date": "2004-01-27",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "2004-01-27",
+    "original_title": "Comic Book: The Movie",
     "imdb_rating_average": 5.8,
-    "update_at": "2025-04-24T10:26:22"
+    "update_at": "2026-12-25T16:42:10"
 }

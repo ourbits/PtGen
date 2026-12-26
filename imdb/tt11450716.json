@@ -5,38 +5,64 @@
     "site": "imdb",
     "year": "2019",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Drama",
+        "Romance"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm6708281/",
-            "name": "Zhe Ahn"
+            "name": "Zhe Ahn",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0465041/",
-            "name": "Leila Tong"
+            "name": "Leila Kong",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNGM4YzU1ZGMtYWE2Yi00NjYwLWJhMGEtZTY0YmZkNzkzY2YyXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/tfTiXgYVF4kC72vsRU2m9lQzPBB.jpg",
     "details": {
+        "Stars": [
+            "Zhe Ahn",
+            "Leila Kong"
+        ],
+        "Genres": [
+            "Drama",
+            "Romance"
+        ],
+        "Language": [
+            "Chinese"
+        ],
         "Release date": [
-            "December 13, 2019 (China)"
+            "2019-12-13"
+        ],
+        "Country of origin": [
+            "China"
         ]
     },
     "reviews": 0,
-    "duration": null,
-    "keywords": [
-        ""
-    ],
+    "tagline": null,
+    "creators": [],
+    "duration": "PT1H42M",
+    "keywords": [],
+    "directors": [],
     "imdb_link": "https://www.imdb.com/title/tt11450716/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2019-12-13",
+            "country": "China"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2019-12-13",
+    "original_title": "The Taste from Happy Island",
     "imdb_rating_average": 0,
-    "update_at": "2025-02-09T19:56:01"
+    "update_at": "2026-12-25T20:49:07"
 }

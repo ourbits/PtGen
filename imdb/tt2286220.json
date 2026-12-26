@@ -4,79 +4,134 @@
     "name": "Arnes Nachlass",
     "site": "imdb",
     "year": "2013",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0270035/",
-            "name": "Jan Fedder"
+            "name": "Jan Fedder",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3047086/",
-            "name": "Max Hegewald"
+            "name": "Max Hegewald",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0902028/",
-            "name": "Suzanne von Borsody"
+            "name": "Suzanne von Borsody",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3096358/",
+            "name": "Dennis Mojen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3373278/",
+            "name": "Franziska Brandmeier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2066774/",
+            "name": "Sven Gielnik",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0904901/",
+            "name": "Kari Väänänen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3958425/",
+            "name": "Rafael Gareisen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1523540/",
+            "name": "Sebastian Husak",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0475982/",
+            "name": "Peter Kurth",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDUzNzBjOTEtNzJmMC00OGM5LWEwNGEtZDYzZWZlNmUyMGU2XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/uYDV335ckCEBnATWiBz7QKM1C3i.jpg",
     "details": {
+        "Stars": [
+            "Jan Fedder",
+            "Max Hegewald",
+            "Suzanne von Borsody"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Lothar Kurzawa",
+            "Siegfried Lenz"
+        ],
+        "Director": [
+            "Thorsten Schmidt"
+        ],
         "Language": [
+            "Finnish",
             "German"
         ],
         "Release date": [
-            "November 13, 2013 (Germany)"
-        ],
-        "Also known as": [
-            "Arne's Legacy"
+            "2013-11-13"
         ],
         "Country of origin": [
             "Germany"
         ],
-        "Filming locations": [
-            "Hamburg, Germany"
-        ],
         "Production companies": [
-            "ARD Degeto Film",
-            "Aspekt Telefilm-Produktion GmbH",
-            "Norddeutscher Rundfunk (NDR)"
+            "Aspekt Telefilm",
+            "NDR",
+            "ARD Degeto"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0476153/",
-            "name": "Lothar Kurzawa"
+            "name": "Lothar Kurzawa",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0502366/",
-            "name": "Siegfried Lenz"
+            "name": "Siegfried Lenz",
+            "@type": "Person"
         }
     ],
-    "duration": null,
-    "keywords": [
-        "heteronormativity",
-        "based on novel"
-    ],
+    "duration": "PT1H30M",
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0004451/",
-            "name": "Thorsten Schmidt"
+            "name": "Thorsten Schmidt",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt2286220/",
     "metascore": null,
-    "imdb_votes": 53,
+    "imdb_votes": 63,
     "popularity": 0,
-    "description": "At the age of eleven, Arne Hellmer is the only one to have survived the suicide of his family and now is a foster child from the family of Harald, a close friend of his father. Arne hopes to be getting along well with him, his wif...",
-    "imdb_rating": "7.2/10 from 53 users",
-    "release_date": [],
+    "description": "Arne comes into the family of an old friend of his father as a foster child. He hopes to find closeness and security with Harald, his wife Elsa and their children Hans, Wiebke and Lars. But he finds it difficult to integrate - his trust in the community has been shaken by his great misfortune. However, he feels attracted to Wiebke, even though she keeps distancing herself from him. After Arne's clumsiness causes the sailing boat that the young people had restored together to be wrecked during the launch and he is supposedly a traitor after a joint theft, a rift occurs with Wiebke and her brothers. Harald is also deeply disappointed in his foster son.",
+    "imdb_rating": "7.1/10 from 63 users",
+    "release_date": [
+        {
+            "date": "2013-02-28",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2013-11-13",
-    "imdb_rating_average": 7.2,
-    "update_at": "2026-01-09T07:28:42"
+    "original_title": "Arnes Nachlass",
+    "imdb_rating_average": 7.1,
+    "update_at": "2026-12-25T10:28:21"
 }

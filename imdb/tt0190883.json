@@ -4,74 +4,115 @@
     "name": "Winter Break",
     "site": "imdb",
     "year": "1999",
-    "@type": "Movie",
+    "@type": "TVSpecial",
     "genre": [
         "Music"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0005510/",
-            "name": "Shania Twain"
+            "name": "Shania Twain",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0005056/",
-            "name": "Elton John"
+            "name": "Elton John",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0141853/",
-            "name": "Nick Carter"
+            "name": "Nick Carter",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0234014/",
+            "name": "Howie Dorough",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0514810/",
+            "name": "Brian Littrell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0572481/",
+            "name": "A.J. McLean",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0724657/",
+            "name": "Kevin Scott Richardson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0054120/",
+            "name": "Brent Barcus",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTIwODA2MTI1NV5BMl5BanBnXkFtZTcwMTg3NTIyMQ@@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/hllS6b1ClKlxrfMo6DPnJylQWR1.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Shania Twain",
+            "Elton John",
+            "Nick Carter"
+        ],
+        "Genres": [
+            "Music"
+        ],
+        "Writer": [
+            "Ken Ehrlich"
+        ],
+        "Runtime": [
+            "60 min"
+        ],
+        "Director": [
+            "Lawrence Jordan"
         ],
         "Release date": [
-            "March 3, 1999 (United States)"
-        ],
-        "Also known as": [
-            "Shania Twain's Winter Break"
+            "1999-03-03"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Miami, Florida, USA"
-        ],
         "Production companies": [
-            "Ken Ehrlich Productions",
-            "Red Leaf Productions"
+            "CBS"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0251368/",
-            "name": "Ken Ehrlich"
+            "name": "Ken Ehrlich",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H",
-    "keywords": [
-        "tv special",
-        "concert film"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0975333/",
-            "name": "Lawrence Jordan"
+            "name": "Lawrence Jordan",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0190883/",
     "metascore": null,
-    "imdb_votes": 120,
+    "imdb_votes": 113,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "7.7/10 from 120 users",
-    "release_date": [],
-    "contentRating": "R",
+    "description": "Winter Break was recorded at the Bayfront Park Amphitheater in Miami, Florida on January 17, 1999, for a crowd of 10,000 people. During the show, Twain received special guests Elton John, the Backstreet Boys and Leahy onstage. The special features scenes of Twain visiting her hometown Timmins, Ontario in between songs. It aired on March 3, 1999 on CBS, attracting ratings of 10.3 points, about 18.7 million viewers.",
+    "imdb_rating": "7.7/10 from 113 users",
+    "release_date": [
+        {
+            "date": "1999-03-03",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "PG",
     "datePublished": "1999-03-03",
+    "original_title": "Winter Break",
     "imdb_rating_average": 7.7,
-    "update_at": "2026-03-14T03:42:55"
+    "update_at": "2026-12-25T13:21:20"
 }

@@ -3,69 +3,154 @@
     "sid": "tt31539698",
     "name": "Rembrandt",
     "site": "imdb",
+    "year": "2025",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Drama"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1891185/",
-            "name": "Camille Cottin"
+            "name": "Camille Cottin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0244151/",
-            "name": "Romain Duris"
+            "name": "Romain Duris",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm10611965/",
+            "name": "Céleste Brunnquell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7338533/",
+            "name": "Joel Ödmann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1542792/",
+            "name": "François Orsoni",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm16611878/",
+            "name": "Davide Faranda",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0687914/",
-            "name": "Denis Podalydès"
+            "name": "Denis Podalydès",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0687913/",
+            "name": "Bruno Podalydès",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0130727/",
+            "name": "Fabrice Cals",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm15619860/",
+            "name": "Elena Nagapetyan",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/sdRh7duuTkn9Nygs96yfoT97rk0.jpg",
     "details": {
+        "Stars": [
+            "Camille Cottin",
+            "Romain Duris",
+            "Céleste Brunnquell"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Violette Garcia",
+            "Pierre Schoeller",
+            "Anne-Louise Trividic"
+        ],
+        "Runtime": [
+            "107 min"
+        ],
+        "Director": [
+            "Pierre Schoeller"
+        ],
         "Language": [
             "French"
         ],
-        "Official site": [
-            "Rembrandt - https://www.allocine.fr/film/fichefilm_gen_cfilm=299936.html"
+        "Release date": [
+            "2025-09-24"
         ],
         "Country of origin": [
-            "France"
+            "Belgium",
+            "France",
+            "United Kingdom"
         ],
         "Production companies": [
-            "Poisson Rouge Pictures",
-            "Trésor Films"
+            "Trésor Films",
+            "Artémis Productions",
+            "France 3 Cinéma",
+            "Poisson Rouge Pictures"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
+            "url": "https://www.imdb.com/name/nm8014960/",
+            "name": "Violette Garcia",
+            "@type": "Person"
+        },
+        {
             "url": "https://www.imdb.com/name/nm0778144/",
-            "name": "Pierre Schoeller"
+            "name": "Pierre Schoeller",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0872707/",
-            "name": "Anne-Louise Trividic"
+            "name": "Anne-Louise Trividic",
+            "@type": "Person"
         }
     ],
-    "duration": null,
-    "keywords": [
-        ""
-    ],
+    "duration": "PT1H47M",
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0778144/",
-            "name": "Pierre Schoeller"
+            "name": "Pierre Schoeller",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt31539698/",
     "metascore": null,
-    "imdb_votes": 0,
+    "imdb_votes": 210,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "description": "Claire and Yves, trained as physicists, have worked in the nuclear industry their entire lives. During a visit to the National Gallery, Claire is deeply moved by three Rembrandt paintings. This encounter with these three masterful works will change them forever.",
+    "imdb_rating": "4.7/10 from 210 users",
+    "release_date": [
+        {
+            "date": "2026-07-02",
+            "country": "Germany"
+        },
+        {
+            "date": "2026-08-07",
+            "country": "Spain"
+        },
+        {
+            "date": "2025-09-24",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 0,
-    "update_at": "2025-07-10T00:13:28"
+    "datePublished": "2025-09-24",
+    "original_title": "Rembrandt",
+    "imdb_rating_average": 4.7,
+    "update_at": "2026-12-25T19:07:07"
 }

@@ -4,45 +4,102 @@
     "name": "A közös kutya",
     "site": "imdb",
     "year": "1983",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Family"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0357194/",
-            "name": "Judit Halász"
+            "name": "Judit Halász",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0900182/",
-            "name": "Gábor Vitányi"
+            "name": "Gábor Vitányi",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2754597/",
-            "name": "Gábor Csáki"
+            "name": "Gábor Csáki",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2756468/",
+            "name": "Brigitta Jankó",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2755287/",
+            "name": "Katalin Kozma",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0617766/",
+            "name": "Márton Mészáros",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2757313/",
+            "name": "Árpád Naszhat",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2755870/",
+            "name": "Péter Nádori",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2755523/",
+            "name": "Gyöngyvér Vajnai",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0049280/",
+            "name": "Márta Bakó",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMDUwMDhhZDEtNDA2MC00MWRhLThiZDMtZjZiZWNhMDgwOTA5XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/78e4sQk5HHD2uM2uOZp6kfmvfL2.jpg",
     "details": {
+        "Stars": [
+            "Judit Halász",
+            "Gábor Vitányi",
+            "Gábor Csáki"
+        ],
+        "Genres": [
+            "Family"
+        ],
+        "Writer": [
+            "József Köves"
+        ],
+        "Runtime": [
+            "58 min"
+        ],
+        "Director": [
+            "György Bohák"
+        ],
         "Language": [
             "Hungarian"
         ],
         "Release date": [
-            "August 21, 1983 (Hungary)"
+            "1983-08-21"
         ],
         "Country of origin": [
             "Hungary"
         ],
-        "Production company": [
+        "Production companies": [
             "Magyar Televízió"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0478054/",
-            "name": "József Köves"
+            "name": "József Köves",
+            "@type": "Person"
         }
     ],
     "duration": "PT58M",
@@ -52,18 +109,25 @@
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0092206/",
-            "name": "György Bohák"
+            "name": "György Bohák",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0164712/",
     "metascore": null,
     "imdb_votes": 20,
     "popularity": 0,
-    "description": "Children find a dog at a nearby construction site and decide to keep it. But, as they living in a block-of-flat, no one can take the dog home.",
+    "description": "“I need a dog!\" says Gabi, the main character in the film, to her parents. Every child has either a dog or a brother or sister! Well, if not a brother or sister, then a dog. I mean, a stray dog. \"Who\" can be rescued, taken into \"shared care\", looked after, fed, played with. But what happens when it turns out that the \"common dog\" - which a group of children have banded together to feed and care for - has a legal owner? And she is an old lady, whose only companion in her loneliness is this dog.",
     "imdb_rating": "5.9/10 from 20 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1983-08-21",
+            "country": "Hungary"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1983-08-21",
+    "original_title": "A közös kutya",
     "imdb_rating_average": 5.9,
-    "update_at": "2025-03-13T04:26:30"
+    "update_at": "2026-12-25T10:21:25"
 }

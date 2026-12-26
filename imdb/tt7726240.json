@@ -4,59 +4,89 @@
     "name": "Mit im Bund",
     "site": "imdb",
     "year": "2018",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm4750384/",
-            "name": "Sebastian Jakob Doppelbauer"
+            "name": "Sebastian Jakob Doppelbauer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm8513541/",
-            "name": "Niklas Marc Heinecke"
+            "name": "Niklas Marc Heinecke",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm9475409/",
-            "name": "Thomas Klees"
+            "name": "Thomas Klees",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3874091/",
+            "name": "Lilli Meinhardt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6037950/",
+            "name": "David Mullikas",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3947875/",
+            "name": "Hajo Tuschy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5140793/",
+            "name": "Maurice Walter",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZGNjOGJkOTAtMGFmZi00OGE4LWFhN2UtOTc4M2FiMzAwYTdjXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Sebastian Jakob Doppelbauer",
+            "Niklas Marc Heinecke",
+            "Thomas Klees"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Lena Fakler"
+        ],
+        "Runtime": [
+            "13 min"
+        ],
+        "Director": [
+            "Lukas Nathrath"
         ],
         "Release date": [
-            "June 2, 2018 (Germany)"
-        ],
-        "Also known as": [
-            "Morale"
-        ],
-        "Country of origin": [
-            "Germany"
-        ],
-        "Production company": [
-            "Hamburg Media School"
+            "2018"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm9475410/",
-            "name": "Lena Fakler"
+            "name": "Lena Fakler",
+            "@type": "Person"
         }
     ],
     "duration": "PT13M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1481921/",
-            "name": "Lukas Nathrath"
+            "name": "Lukas Nathrath",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt7726240/",
@@ -67,7 +97,8 @@
     "imdb_rating": "5.9/10 from 9 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2018-06-02",
+    "datePublished": "2018",
+    "original_title": "Mit im Bund",
     "imdb_rating_average": 5.9,
-    "update_at": "2025-08-30T11:39:07"
+    "update_at": "2026-12-25T17:28:07"
 }

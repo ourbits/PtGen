@@ -5,71 +5,128 @@
     "site": "imdb",
     "year": "1998",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0737655/",
-            "name": "Odile Roig"
+            "name": "Odile Roig",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0041428/",
-            "name": "Estelle Aubriot"
+            "name": "Estelle Aubriot",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0046148/",
-            "name": "André Badin"
+            "name": "André Badin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0217124/",
+            "name": "Thimoté Delhommeau",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0044386/",
+            "name": "Anne Azoulay",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0494433/",
+            "name": "Patrick Le Mauff",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0226872/",
+            "name": "Hans Dillenberg",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0431640/",
+            "name": "Nathalie Joyeux",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0494221/",
+            "name": "Gaëlle Le Courtois",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0346985/",
+            "name": "Laurent Guillamot",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMDRiOGZiZjktM2EyNC00NjI0LTkyMjktZmM2NTMyMDU5N2QzXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
+        "Stars": [
+            "Odile Roig",
+            "Estelle Aubriot",
+            "André Badin"
+        ],
+        "Writer": [
+            "Vladimir Léon",
+            "Harold Manning"
+        ],
+        "Runtime": [
+            "63 min"
+        ],
+        "Director": [
+            "Vladimir Léon",
+            "Harold Manning"
+        ],
         "Language": [
             "French"
         ],
         "Release date": [
-            "January 14, 1998 (France)"
-        ],
-        "Country of origin": [
-            "France"
-        ],
-        "Production company": [
-            "Les Films d'Avalon"
+            "1998-01-14"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0529619/",
-            "name": "Vladimir Léon"
+            "name": "Vladimir Léon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0543283/",
-            "name": "Harold Manning"
+            "name": "Harold Manning",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H3M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0529619/",
-            "name": "Vladimir Léon"
+            "name": "Vladimir Léon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0543283/",
-            "name": "Harold Manning"
+            "name": "Harold Manning",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0184684/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": null,
+    "description": "Three war stories, far from the Front. The first two take place during the Great War, one in the summer of 1916, when allegiance still reigns, the other in the winter of 1916, when a convalescent soldier and his young cousin go for a walk in the woods. The third story, set in the present day, accompanies two young French soldiers, marked by the violence of the fighting in a distant and blurred war that no one seems to care about, during a July Fourth ball.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1998-01-14",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1998-01-14",
+    "original_title": "Loin du front",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-29T16:15:07"
+    "update_at": "2026-12-25T02:28:07"
 }

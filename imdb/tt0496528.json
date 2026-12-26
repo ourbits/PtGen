@@ -4,71 +4,134 @@
     "name": "Lele, bato",
     "site": "imdb",
     "year": "2005",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0806992/",
-            "name": "Predrag Smiljkovic"
+            "name": "Predrag Smiljkovic",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0115350/",
-            "name": "Branimir Brstina"
+            "name": "Branimir Brstina",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0081967/",
-            "name": "Melita Bihali"
+            "name": "Melita Bihali",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0104103/",
+            "name": "Vojislav 'Voja' Brajović",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1301167/",
+            "name": "Tijana Curovic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0194161/",
+            "name": "Jelena Cvorovic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0252222/",
+            "name": "Predrag Ejdus",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0407661/",
+            "name": "Dimitrije Ilic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0422504/",
+            "name": "Nenad Jezdić",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0431353/",
+            "name": "Jelena Jovičić",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNjgzYzg5MmMtYWMwZC00NjYwLThhYjQtODBlY2ZmYWZlZDVhXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/c95A0GsRkddMwuZyDaw5kM53jKz.jpg",
     "details": {
+        "Stars": [
+            "Predrag Smiljkovic",
+            "Branimir Brstina",
+            "Melita Bihali"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Ljiljana Pavic",
+            "Sinisa Pavic"
+        ],
+        "Runtime": [
+            "60 min"
+        ],
+        "Director": [
+            "Milivoje 'Misko' Milojevic"
+        ],
         "Language": [
-            "Serbo-Croatian"
+            "Serbian"
         ],
         "Release date": [
-            "December 8, 2005 (Federal Republic of Yugoslavia)"
+            "2005-12-08"
         ],
         "Country of origin": [
-            "Federal Republic of Yugoslavia"
+            "Serbia and Montenegro"
         ],
         "Production companies": [
-            "Hollydan Works",
             "Radiotelevizija Beograd"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0667637/",
-            "name": "Ljiljana Pavic"
+            "name": "Ljiljana Pavic",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0667641/",
-            "name": "Sinisa Pavic"
+            "name": "Sinisa Pavic",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1090650/",
-            "name": "Milivoje &apos;Misko&apos; Milojevic"
+            "name": "Milivoje 'Misko' Milojevic",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0496528/",
     "metascore": null,
-    "imdb_votes": 49,
+    "imdb_votes": 59,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "5/10 from 49 users",
-    "release_date": [],
+    "description": "Tihomir Stojković became famous after the series The Family Treasure, and profits around Serbia on his fame. He receives an invitation from Serbian TV that he should hand over the car to the prize winner, but his uncle Žitko wrongly tells him that the car is going to be given to him.",
+    "imdb_rating": "5.1/10 from 59 users",
+    "release_date": [
+        {
+            "date": "2005-12-08",
+            "country": "Serbia and Montenegro"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2005-12-08",
-    "imdb_rating_average": 5,
-    "update_at": "2026-04-26T03:28:26"
+    "original_title": "Lele, bato",
+    "imdb_rating_average": 5.1,
+    "update_at": "2026-12-25T20:49:08"
 }

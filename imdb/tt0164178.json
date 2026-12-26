@@ -3,64 +3,85 @@
     "sid": "tt0164178",
     "name": "Sredni Vastar",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1995",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1152868/",
-            "name": "Jaroslav Pauer"
+            "name": "Jaroslav Pauer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0722125/",
-            "name": "Eva Reznarová"
+            "name": "Eva Reznarová",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0877016/",
-            "name": "Tomás Turek"
+            "name": "Tomáš Turek",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0022963/",
+            "name": "Jana Altmanová",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Czech"
+        "Stars": [
+            "Jaroslav Pauer",
+            "Eva Reznarová",
+            "Tomáš Turek"
         ],
-        "Country of origin": [
-            "Czech Republic"
+        "Genres": [
+            "Short"
         ],
-        "Production company": [
-            "FAMU"
+        "Writer": [
+            "Hector Hugh Munro",
+            "Pavel Marek",
+            "Petr Slaby"
+        ],
+        "Runtime": [
+            "29 min"
+        ],
+        "Director": [
+            "Pavel Marek"
+        ],
+        "Release date": [
+            "1995"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0613121/",
-            "name": "Hector Hugh Munro"
+            "name": "Hector Hugh Munro",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0546405/",
-            "name": "Pavel Marek"
+            "name": "Pavel Marek",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0805119/",
-            "name": "Petr Slaby"
+            "name": "Petr Slaby",
+            "@type": "Person"
         }
     ],
     "duration": "PT29M",
-    "keywords": [
-        "literature on screen",
-        "european literature on screen",
-        "british literature on screen",
-        "title same as book",
-        "two word title"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0546405/",
-            "name": "Pavel Marek"
+            "name": "Pavel Marek",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0164178/",
@@ -71,7 +92,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1995",
+    "original_title": "Sredni Vastar",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-31T19:49:15"
+    "update_at": "2026-12-25T03:07:12"
 }

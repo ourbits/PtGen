@@ -4,7 +4,7 @@
     "name": "Som man behager",
     "site": "imdb",
     "year": "2003",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Romance"
@@ -12,61 +12,102 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0275635/",
-            "name": "Charlotte Fich"
+            "name": "Charlotte Fich",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0823931/",
-            "name": "Morten Staugaard"
+            "name": "Morten Staugaard",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0070571/",
-            "name": "Camilla Bendix"
+            "name": "Camilla Bendix",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1318260/",
+            "name": "Anders Aaman Anderskov",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0082343/",
+            "name": "Joen Bille",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0319694/",
+            "name": "Peter Gilsfort",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0355227/",
+            "name": "Kristian Halken",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1319029/",
+            "name": "Peter Oliver Hansen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0432102/",
+            "name": "Susanne Juhász",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0432640/",
+            "name": "Lars Junggren",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Danish"
+        "Stars": [
+            "Charlotte Fich",
+            "Morten Staugaard",
+            "Camilla Bendix"
+        ],
+        "Genres": [
+            "Comedy",
+            "Romance"
+        ],
+        "Writer": [
+            "Niels Brunse",
+            "William Shakespeare"
+        ],
+        "Runtime": [
+            "86 min"
+        ],
+        "Director": [
+            "Madelaine Juul Røn"
         ],
         "Release date": [
-            "January 6, 2003 (Denmark)"
-        ],
-        "Also known as": [
-            "Som Man Behager"
-        ],
-        "Country of origin": [
-            "Denmark"
-        ],
-        "Filming locations": [
-            "Grønnegårds Teatret, Copenhagen, Denmark"
-        ],
-        "Production companies": [
-            "Danmarks Radio (DR)",
-            "Grønnegårds Teatret"
+            "2003"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1318468/",
-            "name": "Niels Brunse"
+            "name": "Niels Brunse",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000636/",
-            "name": "William Shakespeare"
+            "name": "William Shakespeare",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H26M",
-    "keywords": [
-        "shakespeare&apos;s as you like it",
-        "foreign language adaptation",
-        "based on play"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0754037/",
-            "name": "Madelaine Juul Røn"
+            "name": "Madelaine Juul Røn",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0352856/",
@@ -74,10 +115,11 @@
     "imdb_votes": 8,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "8.1/10 from 8 users",
+    "imdb_rating": "8.5/10 from 8 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2003-01-06",
-    "imdb_rating_average": 8.1,
-    "update_at": "2025-09-27T20:26:31"
+    "datePublished": "2003",
+    "original_title": "Som man behager",
+    "imdb_rating_average": 8.5,
+    "update_at": "2026-12-25T19:28:07"
 }
