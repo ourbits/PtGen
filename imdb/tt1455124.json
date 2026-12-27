@@ -3,69 +3,90 @@
     "sid": "tt1455124",
     "name": "Kenny Rogers Classic Weekend",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1990",
+    "@type": "TVSpecial",
     "genre": [
         "Sport"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1648086/",
-            "name": "Jimmy Connors"
+            "name": "Jimmy Connors",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001319/",
-            "name": "Mark Harmon"
+            "name": "Mark Harmon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0003044/",
-            "name": "Michael Jordan"
+            "name": "Michael Jordan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0005373/",
+            "name": "Smokey Robinson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0737006/",
+            "name": "Kenny Rogers",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTAyZTExNmItN2QxNy00MTQzLWExZjMtZmNjYzQ5NGYzZDkyXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Jimmy Connors",
+            "Mark Harmon",
+            "Michael Jordan"
+        ],
+        "Genres": [
+            "Sport"
+        ],
+        "Writer": [
+            "Kelly Junkerman"
+        ],
+        "Runtime": [
+            "120 min"
+        ],
+        "Director": [
+            "Kelly Junkerman"
         ],
         "Release date": [
-            "August 1990 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Athens, Georgia, USA"
-        ],
-        "Production company": [
-            "Guber-Peters-Barris Productions"
+            "1990"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0432720/",
-            "name": "Kelly Junkerman"
+            "name": "Kelly Junkerman",
+            "@type": "Person"
         }
     ],
     "duration": "PT2H",
-    "keywords": [
-        "tv special"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0432720/",
-            "name": "Kelly Junkerman"
+            "name": "Kelly Junkerman",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1455124/",
     "metascore": null,
     "imdb_votes": 16,
     "popularity": 0,
-    "description": "A day in the life.",
+    "description": null,
     "imdb_rating": "8.4/10 from 16 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1990",
+    "original_title": "Kenny Rogers Classic Weekend",
     "imdb_rating_average": 8.4,
-    "update_at": "2025-03-07T10:08:01"
+    "update_at": "2026-12-26T12:14:32"
 }

@@ -4,32 +4,89 @@
     "name": "Fortune",
     "site": "imdb",
     "year": "2012",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
+    ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm1931364/",
+            "name": "Cameron DeVictor",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3188426/",
+            "name": "Sydney Hunt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2560461/",
+            "name": "Jhil McEntyre",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3541820/",
+            "name": "Margot Muraszkiewicz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3387189/",
+            "name": "James Scott Norton",
+            "@type": "Person"
+        }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Cameron DeVictor",
+            "Sydney Hunt",
+            "Jhil McEntyre"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Beth Dearaujo",
+            "Alejandro Torroja",
+            "Quan Zhou"
+        ],
+        "Director": [
+            "Quan Zhou"
         ],
         "Release date": [
-            "March 1, 2012 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "American Film Institute (AFI)"
+            "2012"
         ]
     },
     "reviews": 0,
-    "creators": [],
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm6121965/",
+            "name": "Beth Dearaujo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4901478/",
+            "name": "Alejandro Torroja",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3324210/",
+            "name": "Quan Zhou",
+            "@type": "Person"
+        }
+    ],
     "duration": null,
-    "keywords": [
-        ""
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm3324210/",
+            "name": "Quan Zhou",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt3370966/",
     "metascore": null,
@@ -39,7 +96,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2012-03-01",
+    "datePublished": "2012",
+    "original_title": "Fortune",
     "imdb_rating_average": 0,
-    "update_at": "2025-11-02T03:35:54"
+    "update_at": "2026-12-26T19:14:11"
 }

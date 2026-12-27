@@ -4,69 +4,122 @@
     "name": "Der deutsche Meister",
     "site": "imdb",
     "year": "1968",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0927744/",
-            "name": "Stefan Wigger"
+            "name": "Stefan Wigger",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2775753/",
-            "name": "Heinz Maegerlein"
+            "name": "Heinz Maegerlein",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0093180/",
-            "name": "Horst Bollmann"
+            "name": "Horst Bollmann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0473255/",
+            "name": "Pit Krüger",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0770279/",
+            "name": "Berndt Schauen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0312039/",
+            "name": "Erwin Geisler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0063210/",
+            "name": "Gustl Bayrhammer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2777149/",
+            "name": "Herbert Bleckmann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0226026/",
+            "name": "Wilhelm Zeno Diemer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2766321/",
+            "name": "Harry Heinze",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Stefan Wigger",
+            "Heinz Maegerlein",
+            "Horst Bollmann"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Wolfgang Menge"
+        ],
+        "Runtime": [
+            "50 min"
+        ],
+        "Director": [
+            "Rolf von Sydow"
         ],
         "Release date": [
-            "April 28, 1968 (West Germany)"
+            "1968-04-27"
         ],
         "Country of origin": [
-            "West Germany"
-        ],
-        "Filming locations": [
-            "Stuttgart, Baden-Württemberg, Germany"
-        ],
-        "Production company": [
-            "Süddeutscher Rundfunk (SDR)"
+            "Germany"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0579566/",
-            "name": "Wolfgang Menge"
+            "name": "Wolfgang Menge",
+            "@type": "Person"
         }
     ],
     "duration": "PT50M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0903088/",
-            "name": "Rolf von Sydow"
+            "name": "Rolf von Sydow",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1103977/",
     "metascore": null,
-    "imdb_votes": 18,
+    "imdb_votes": 19,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "9.3/10 from 18 users",
-    "release_date": [],
+    "imdb_rating": "9.0/10 from 19 users",
+    "release_date": [
+        {
+            "date": "1968-04-27",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1968-04-28",
-    "imdb_rating_average": 9.3,
-    "update_at": "2025-05-13T03:22:55"
+    "datePublished": "1968-04-27",
+    "original_title": "Der deutsche Meister",
+    "imdb_rating_average": 9.0,
+    "update_at": "2026-12-26T18:35:13"
 }

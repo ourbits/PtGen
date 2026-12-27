@@ -4,7 +4,7 @@
     "name": "Bridesmaids",
     "site": "imdb",
     "year": "1989",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Drama"
@@ -12,70 +12,123 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0352379/",
-            "name": "Shelley Hack"
+            "name": "Shelley Hack",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000688/",
-            "name": "Sela Ward"
+            "name": "Sela Ward",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0266995/",
-            "name": "Stephanie Faracy"
+            "name": "Stephanie Faracy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000724/",
+            "name": "Brooke Adams",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0171059/",
+            "name": "Jack Coleman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0511964/",
+            "name": "Audra Lindley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0131985/",
+            "name": "Hamilton Camp",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0212804/",
+            "name": "James F. Dean",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0784769/",
+            "name": "Randy Ser",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0453971/",
+            "name": "Kathryn Kimler",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNzExZGY0NmQtYWMxOC00YjI2LWFjY2QtZDFiMTlhM2FlNGEzXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/q3ar4BBN9I09SO4ANT0YXBiBTVz.jpg",
     "details": {
+        "Stars": [
+            "Shelley Hack",
+            "Sela Ward",
+            "Stephanie Faracy"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama"
+        ],
+        "Writer": [
+            "Bett Eyre"
+        ],
+        "Runtime": [
+            "93 min"
+        ],
+        "Director": [
+            "Lila Garrett"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "February 21, 1989 (United States)"
-        ],
-        "Also known as": [
-            "Djeveruse"
+            "1989-01-01"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "California, USA"
-        ],
         "Production companies": [
-            "Deaun Productions",
-            "RHI Entertainment"
+            "RHI Entertainment",
+            "CBS"
         ]
     },
-    "reviews": 8,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0264217/",
-            "name": "Bett Eyre"
+            "name": "Bett Eyre",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H33M",
-    "keywords": [
-        "small town",
-        "bridesmaid",
-        "best friends",
-        "reunion",
-        "wedding"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0308163/",
-            "name": "Lila Garrett"
+            "name": "Lila Garrett",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0096980/",
     "metascore": null,
-    "imdb_votes": 270,
+    "imdb_votes": 291,
     "popularity": 0,
     "description": "Four very different women, best friends during high school many years earlier, gather in the small town where they grew up for a reunion as bridesmaids in preparation for a wedding for a fifth friend.",
-    "imdb_rating": "5.9/10 from 270 users",
-    "release_date": [],
-    "contentRating": "TV-PG",
-    "datePublished": "1989-02-21",
+    "imdb_rating": "5.9/10 from 291 users",
+    "release_date": [
+        {
+            "date": "1989-01-01",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
+    "datePublished": "1989-01-01",
+    "original_title": "Bridesmaids",
     "imdb_rating_average": 5.9,
-    "update_at": "2025-07-22T10:58:06"
+    "update_at": "2026-12-26T18:07:07"
 }

@@ -1,80 +1,131 @@
 {
     "aka": [],
     "sid": "tt0283244",
-    "name": "Alice Cooper &amp; Friends",
+    "name": "Alice Cooper & Friends",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1978",
+    "@type": "TVSpecial",
     "genre": [
         "Music"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0004840/",
-            "name": "Alice Cooper"
+            "name": "Alice Cooper",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0969792/",
-            "name": "Nazareth"
+            "name": "Nazareth",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0787024/",
-            "name": "Sha-Na-Na"
+            "name": "Sha-Na-Na",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0875645/",
+            "name": "The Tubes",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0027333/",
+            "name": "Rick Anderson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0048688/",
+            "name": "Lennie Baker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0062168/",
+            "name": "Jon 'Bowzer' Bauman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0176196/",
+            "name": "Johnny Contardo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0182943/",
+            "name": "Michael Cotten",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0338760/",
+            "name": "Frederick 'Dennis' Greene",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": null,
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/diFdbro2PbxBBAAr8zFnGsyq2xz.jpg",
     "details": {
+        "Stars": [
+            "Alice Cooper",
+            "Nazareth",
+            "Sha-Na-Na"
+        ],
+        "Genres": [
+            "Music"
+        ],
+        "Writer": [
+            "Bobby Muraco",
+            "Edward Rodrigues"
+        ],
+        "Runtime": [
+            "52 min"
+        ],
+        "Director": [
+            "Martin Morris"
+        ],
         "Language": [
             "English"
         ],
-        "Also known as": [
-            "Alice Cooper and Friends"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Angel Stadium of Anaheim - 2000 Gene Autry Way, Anaheim, California, USA"
-        ],
-        "Production companies": [
-            "Drew Cummings Productions",
-            "Fun Television Productions"
+        "Release date": [
+            "1978-01-01"
         ]
     },
-    "reviews": 3,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0972424/",
-            "name": "Bobby Muraco"
+            "name": "Bobby Muraco",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0735091/",
-            "name": "Edward Rodrigues"
+            "name": "Edward Rodrigues",
+            "@type": "Person"
         }
     ],
     "duration": "PT52M",
-    "keywords": [
-        "tv special",
-        "live performance",
-        "concert film",
-        "cult music band",
-        "character name in title"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0606781/",
-            "name": "Martin Morris"
+            "name": "Martin Morris",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0283244/",
     "metascore": null,
-    "imdb_votes": 39,
+    "imdb_votes": 38,
     "popularity": 0,
     "description": "A TV concert special showcasing performances by Alice Cooper and support acts Sha Na Na, The Tubes and Nazareth. Filmed June 19, 1977 at Anaheim Stadium, Anaheim, CA, this special was broadcast in September 1977 on US television.",
-    "imdb_rating": "7.1/10 from 39 users",
-    "release_date": [],
-    "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 7.1,
-    "update_at": "2025-02-11T12:32:41"
+    "imdb_rating": "7.2/10 from 38 users",
+    "release_date": [
+        {
+            "date": "1978-01-01",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
+    "datePublished": "1978-01-01",
+    "original_title": "Alice Cooper & Friends",
+    "imdb_rating_average": 7.2,
+    "update_at": "2026-12-26T07:14:07"
 }

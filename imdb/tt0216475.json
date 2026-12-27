@@ -7,58 +7,90 @@
     "@type": "Movie",
     "genre": [
         "Drama",
-        "Mystery",
-        "Family"
+        "Family",
+        "Mystery"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1284765/",
-            "name": "Ulrike White"
+            "name": "Ulrike White",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0625153/",
-            "name": "Anthony Nelson"
+            "name": "Anthony Nelson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0053577/",
-            "name": "Laura Barbey"
+            "name": "Laura Barbey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0694137/",
+            "name": "Ian Powell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1282396/",
+            "name": "Natalie Ashwood",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1281962/",
+            "name": "Chris Jenkins",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1283735/",
+            "name": "Kezia Marriott",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1284529/",
+            "name": "Lucie Swain",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Ulrike White",
+            "Anthony Nelson",
+            "Laura Barbey"
+        ],
+        "Genres": [
+            "Drama",
+            "Family",
+            "Mystery"
+        ],
+        "Writer": [
+            "Jack Jewers"
+        ],
+        "Director": [
+            "Jack Jewers"
         ],
         "Release date": [
-            "February 10, 1998 (United Kingdom)"
-        ],
-        "Filming locations": [
-            "Johannesburg, South Africa"
-        ],
-        "Production company": [
-            "Penguin Films"
-        ],
-        "Countries of origin": [
-            "South Africa",
-            "United Kingdom"
+            "1998"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0422456/",
-            "name": "Jack Jewers"
+            "name": "Jack Jewers",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0422456/",
-            "name": "Jack Jewers"
+            "name": "Jack Jewers",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0216475/",
@@ -69,7 +101,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1998-02-10",
+    "datePublished": "1998",
+    "original_title": "Future Imperfect",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-16T07:56:09"
+    "update_at": "2026-12-26T08:07:07"
 }

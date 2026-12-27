@@ -1,85 +1,163 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Santa Claus is Coming to Town",
+            "country": "United States"
+        },
+        {
+            "title": "В город приехал Санта-Клаус!",
+            "country": "Russia"
+        }
+    ],
     "sid": "tt0066327",
-    "name": "Santa Claus Is Comin&apos; to Town",
+    "name": "Santa Claus Is Comin' to Town",
     "site": "imdb",
     "year": "1970",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
-        "Animation",
         "Adventure",
+        "Animation",
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000001/",
-            "name": "Fred Astaire"
+            "name": "Fred Astaire",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001682/",
-            "name": "Mickey Rooney"
+            "name": "Mickey Rooney",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001682/",
+            "name": "Mickey Rooney",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0943978/",
-            "name": "Keenan Wynn"
+            "name": "Keenan Wynn",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0293659/",
+            "name": "Paul Frees",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0293659/",
+            "name": "Paul Frees",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0293659/",
+            "name": "Paul Frees",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1134445/",
+            "name": "Joan Gardner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0504515/",
+            "name": "Robie Lester",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0504515/",
+            "name": "Robie Lester",
+            "@type": "Person"
         }
     ],
-    "critic": 18,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTc2NjMxMTU2Ml5BMl5BanBnXkFtZTcwNjg4NTYyMQ@@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/8BYZEKB0BQkbniS1WRzPaU38cmp.jpg",
     "details": {
+        "Stars": [
+            "Fred Astaire",
+            "Mickey Rooney",
+            "Mickey Rooney"
+        ],
+        "Genres": [
+            "Adventure",
+            "Animation",
+            "Comedy"
+        ],
+        "Writer": [
+            "Romeo Muller"
+        ],
+        "Runtime": [
+            "48 min"
+        ],
+        "Director": [
+            "Jules Bass",
+            "Arthur Rankin Jr."
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "December 13, 1970 (United States)"
+            "1970-12-13"
         ],
-        "Also known as": [
-            "Санта Клаус їде до міста"
-        ],
-        "Countries of origin": [
+        "Country of origin": [
             "United States",
             "Japan"
         ],
         "Production companies": [
-            "Rankin/Bass Productions",
-            "Video Tokyo",
-            "Videocraft International"
+            "Rankin/Bass Productions"
         ]
     },
-    "reviews": 80,
+    "reviews": 0,
+    "tagline": "You better watch out!",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0612239/",
-            "name": "Romeo Muller"
+            "name": "Romeo Muller",
+            "@type": "Person"
         }
     ],
     "duration": "PT48M",
     "keywords": [
-        "burgermeister",
-        "stop motion animation",
-        "villain turns good",
-        "winter",
-        "winter time"
+        "mayor",
+        "santa claus",
+        "musical",
+        "surrealism",
+        "stop motion",
+        "foundling",
+        "grouch",
+        "banned",
+        "christmas",
+        "christmas wedding",
+        "toy"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0060072/",
-            "name": "Jules Bass"
+            "name": "Jules Bass",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0710230/",
-            "name": "Arthur Rankin Jr."
+            "name": "Arthur Rankin Jr.",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0066327/",
     "metascore": null,
-    "imdb_votes": 18880,
+    "imdb_votes": 21067,
     "popularity": 0,
-    "description": "A mailman reveals the origin of Santa Claus.",
-    "imdb_rating": "7.7/10 from 18880 users",
-    "release_date": [],
-    "contentRating": "TV-G",
+    "description": "A postman, S.D. Kluger, decides to answer some of the most common questions about Santa Claus, and tells us about a baby named Kris who is raised by a family of elf toymakers named Kringle. When Kris grows up, he wants to deliver toys to the children of Sombertown. But its Mayor is too mean to let that happen. And to make things worse, the Winter Warlock lives between the Kringles and Sombertown.",
+    "imdb_rating": "7.7/10 from 21067 users",
+    "release_date": [
+        {
+            "date": "1970-12-13",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "G",
     "datePublished": "1970-12-13",
+    "original_title": "Santa Claus Is Comin' to Town",
     "imdb_rating_average": 7.7,
-    "update_at": "2025-01-27T17:56:04"
+    "update_at": "2026-12-26T07:35:25"
 }

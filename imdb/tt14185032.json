@@ -4,68 +4,125 @@
     "name": "9-5",
     "site": "imdb",
     "year": "2022",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm5649889/",
-            "name": "Pavle Cemerikic"
+            "name": "Pavle Cemerikic",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm9225269/",
-            "name": "Mira Janjetovic"
+            "name": "Mira Janjetovic",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm9303944/",
-            "name": "Vladimir Kovacevic"
+            "name": "Vladimir Kovacevic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5683784/",
+            "name": "Denis Muric",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8391553/",
+            "name": "Maja Nikolic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4310184/",
+            "name": "Mladen Sovilj",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7817142/",
+            "name": "Milica Suznjevic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0872729/",
+            "name": "Sergej Trifunovic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3105427/",
+            "name": "Draginja Voganjac",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMDA5Mjg5YjQtM2E0NC00NzRjLWExODktMzU3MjQ4M2NlZWI0XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/h01idtZDiBKlHc1VQPcNHW1D5YZ.jpg",
     "details": {
-        "Languages": [
-            "Serbian",
-            "English"
+        "Stars": [
+            "Pavle Cemerikic",
+            "Mira Janjetovic",
+            "Vladimir Kovacevic"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Marko Markovic"
+        ],
+        "Runtime": [
+            "21 min"
+        ],
+        "Director": [
+            "Masa Sarovic"
+        ],
+        "Language": [
+            "Serbian"
         ],
         "Release date": [
-            "July 2, 2022 (Serbia)"
+            "2022-07-02"
         ],
         "Country of origin": [
             "Serbia"
         ],
-        "Production company": [
+        "Production companies": [
             "Fakultet Dramskih Umetnosti Beograd (FDU)"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm8871111/",
-            "name": "Marko Markovic"
+            "name": "Marko Markovic",
+            "@type": "Person"
         }
     ],
     "duration": "PT21M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm7429612/",
-            "name": "Masa Sarovic"
+            "name": "Masa Sarovic",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt14185032/",
     "metascore": null,
-    "imdb_votes": 8,
+    "imdb_votes": 10,
     "popularity": 0,
     "description": "Ivan, a young copywriter is faced with the pressures and expectations of his work and surroundings. He tries his best to reconcile both aspects of life, but it is not easy at all.",
-    "imdb_rating": "8/10 from 8 users",
-    "release_date": [],
+    "imdb_rating": "7.2/10 from 10 users",
+    "release_date": [
+        {
+            "date": "2022-07-02",
+            "country": "Serbia"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2022-07-02",
-    "imdb_rating_average": 8,
-    "update_at": "2026-05-05T22:21:06"
+    "original_title": "9-5",
+    "imdb_rating_average": 7.2,
+    "update_at": "2026-12-27T01:21:32"
 }

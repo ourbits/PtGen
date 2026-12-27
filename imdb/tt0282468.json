@@ -4,63 +4,122 @@
     "name": "Erasmus Montanus",
     "site": "imdb",
     "year": "1971",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0644461/",
-            "name": "Nils Ole Oftebro"
+            "name": "Nils Ole Oftebro",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0509266/",
-            "name": "Arne Lie"
+            "name": "Arne Lie",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0257316/",
-            "name": "Evy Engelsborg"
+            "name": "Evy Engelsborg",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0595479/",
+            "name": "Svein Moen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0026100/",
+            "name": "Bjarne Andersen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0433713/",
+            "name": "Gerd Jørgensen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0357483/",
+            "name": "Marit Hamdahl",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0833749/",
+            "name": "Gisle Straume",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0125883/",
+            "name": "Carsten Byhring",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0423721/",
+            "name": "Ola B. Johannessen",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMzMzODU2NTgtMTI1ZS00YmU1LWJlNDktZmRlNGE1MTk0NWFlXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/aEB6zF3jTbn0D3JVu7Lex1DZX9c.jpg",
     "details": {
+        "Stars": [
+            "Nils Ole Oftebro",
+            "Arne Lie",
+            "Evy Engelsborg"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Ludvig Holberg"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Magne Bleness"
+        ],
         "Language": [
             "Norwegian"
         ],
         "Release date": [
-            "March 30, 1971 (Norway)"
-        ],
-        "Country of origin": [
-            "Norway"
+            "1971-01-01"
         ]
     },
     "reviews": 0,
+    "tagline": "Comedy",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0390004/",
-            "name": "Ludvig Holberg"
+            "name": "Ludvig Holberg",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        "based on play"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0088230/",
-            "name": "Magne Bleness"
+            "name": "Magne Bleness",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0282468/",
     "metascore": null,
-    "imdb_votes": 52,
+    "imdb_votes": 53,
     "popularity": 0,
-    "description": "A son comes home to his parents after studying in Copenhagen, and immediately comes into conflict with them regarding their outdated conceptions of the world.",
-    "imdb_rating": "5.4/10 from 52 users",
-    "release_date": [],
+    "description": "Danish farmer’s son Rasmus Berg has been given a costly education in Copenhagen, and when he returns, he speaks Latin to his parents, and Latinises his name as Erasmus Montanus. He wants to “dispute”, and goes on to “prove” a number of absurdities, such as that his mother is a rock. He is contrasted to his brother Jacob who is only interested in knowledge which of practical application.",
+    "imdb_rating": "5.4/10 from 53 users",
+    "release_date": [
+        {
+            "date": "1971-01-01",
+            "country": "Norway"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1971-03-30",
+    "datePublished": "1971-01-01",
+    "original_title": "Erasmus Montanus",
     "imdb_rating_average": 5.4,
-    "update_at": "2025-10-02T07:49:13"
+    "update_at": "2026-12-26T17:00:38"
 }

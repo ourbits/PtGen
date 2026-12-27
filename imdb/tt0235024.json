@@ -4,7 +4,7 @@
     "name": "Das weite Land",
     "site": "imdb",
     "year": "1960",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Drama"
@@ -12,68 +12,130 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0405973/",
-            "name": "Attila Hörbiger"
+            "name": "Attila Hörbiger",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0921839/",
-            "name": "Paula Wessely"
+            "name": "Paula Wessely",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0041666/",
-            "name": "Erich Auer"
+            "name": "Erich Auer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0417325/",
+            "name": "Helmut Janatsch",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0026004/",
+            "name": "Ernst Anders",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0858160/",
+            "name": "Hans Thimig",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0010042/",
+            "name": "Trude Ackermann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0782434/",
+            "name": "Alma Seidler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0718801/",
+            "name": "Veit Relin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0124027/",
+            "name": "Gandolf Buschbeck",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNmFlZTYwYWEtMTYyNC00OWE3LWIzNzYtNDNkNWViZGVhZWRmXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/m89SQcz65Gn0JLgSgGmvSiGj41e.jpg",
     "details": {
+        "Stars": [
+            "Attila Hörbiger",
+            "Paula Wessely",
+            "Erich Auer"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama"
+        ],
+        "Writer": [
+            "Arthur Schnitzler"
+        ],
+        "Runtime": [
+            "145 min"
+        ],
+        "Director": [
+            "Theodor Grädler",
+            "Ernst Lothar"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "June 7, 1960 (Austria)"
+            "1960-06-06"
         ],
-        "Filming locations": [
-            "Burgtheater/Wiener Festwochen, Vienna, Austria"
-        ],
-        "Countries of origin": [
-            "Austria",
-            "West Germany"
-        ],
-        "Production companies": [
-            "Österreichischer Rundfunk (ORF)",
-            "Westdeutscher Rundfunk (WDR)"
+        "Country of origin": [
+            "Germany",
+            "Austria"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0774217/",
-            "name": "Arthur Schnitzler"
+            "name": "Arthur Schnitzler",
+            "@type": "Person"
         }
     ],
     "duration": "PT2H25M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0344872/",
-            "name": "Theodor Grädler"
+            "name": "Theodor Grädler",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0521435/",
-            "name": "Ernst Lothar"
+            "name": "Ernst Lothar",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0235024/",
     "metascore": null,
-    "imdb_votes": 13,
+    "imdb_votes": 14,
     "popularity": 0,
-    "description": "A promising young pianist commits suicide. He spent his last evening in the company of the industrialist Friedrich Hofreiter. His wife Genia is in possession of a farewell note.",
-    "imdb_rating": "7.8/10 from 13 users",
-    "release_date": [],
+    "description": null,
+    "imdb_rating": "7.5/10 from 14 users",
+    "release_date": [
+        {
+            "date": "1960-06-06",
+            "country": "Austria"
+        },
+        {
+            "date": "1960-06-06",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "1960-06-07",
-    "imdb_rating_average": 7.8,
-    "update_at": "2025-09-30T10:21:12"
+    "datePublished": "1960-06-06",
+    "original_title": "Das weite Land",
+    "imdb_rating_average": 7.5,
+    "update_at": "2026-12-26T07:14:20"
 }

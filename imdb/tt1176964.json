@@ -4,7 +4,7 @@
     "name": "Wijster",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Thriller"
@@ -12,74 +12,130 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0818715/",
-            "name": "Jaap Spijkers"
+            "name": "Jaap Spijkers",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2174976/",
-            "name": "Roos Netjes"
+            "name": "Roos Netjes",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0679366/",
-            "name": "Anniek Pheifer"
+            "name": "Anniek Pheifer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0381833/",
+            "name": "Marlies Heuer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1202468/",
+            "name": "Lore Dijkman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2905089/",
+            "name": "Gerson Oratmangoen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2904359/",
+            "name": "Ambonwhena Aratuaman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2761897/",
+            "name": "Joshua Timisela",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3717895/",
+            "name": "Lard Adrian",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0054441/",
+            "name": "Edda Barends",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOWU1M2U5YzktNjljOS00MWVmLWE5MzAtOWJjNmZhMGQ4Zjg3XkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/8MdJJcXXHKh7h5ZU8DcFN7Hlzmb.jpg",
     "details": {
+        "Stars": [
+            "Jaap Spijkers",
+            "Roos Netjes",
+            "Anniek Pheifer"
+        ],
+        "Genres": [
+            "Drama",
+            "Thriller"
+        ],
+        "Writer": [
+            "Nicole Steggerda",
+            "Nicolette Steggerda",
+            "Ger Vaders"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Paula van der Oest"
+        ],
         "Language": [
-            "Dutch"
+            "Dutch; Flemish"
         ],
         "Release date": [
-            "May 29, 2008 (Netherlands)"
-        ],
-        "Country of origin": [
-            "Netherlands"
-        ],
-        "Filming locations": [
-            "Fluitenberg, Drenthe, Netherlands"
-        ],
-        "Production company": [
-            "Motel Films"
+            "2008-02-04"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2904814/",
-            "name": "Nicole Steggerda"
+            "name": "Nicole Steggerda",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3177163/",
-            "name": "Nicolette Steggerda"
+            "name": "Nicolette Steggerda",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2904697/",
-            "name": "Ger Vaders"
+            "name": "Ger Vaders",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
     "keywords": [
-        "title directed by female",
-        "title co written by female",
-        "train",
-        "train hijack",
-        "train station"
+        "woman director"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0644309/",
-            "name": "Paula van der Oest"
+            "name": "Paula van der Oest",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1176964/",
     "metascore": null,
-    "imdb_votes": 127,
+    "imdb_votes": 128,
     "popularity": 0,
-    "description": "An autobiographical account of the hijacking of a train by Maluku terrorists in 1975.",
-    "imdb_rating": "6.5/10 from 127 users",
-    "release_date": [],
+    "description": "On 2 December 1975, a journalist is one of many passengers on the slow train that is kidnapped near Wijster by young South Moluccans. After some terrifying moments, he makes contact with the hijackers and starts acting as their go-between. Meanwhile, his wife and daughter, as well as his mistress keep themselves abreast of things through the media. The train hijacking lasts for twelve days and claims a few lives.",
+    "imdb_rating": "6.5/10 from 128 users",
+    "release_date": [
+        {
+            "date": "2008-02-04",
+            "country": "Netherlands"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2008-05-29",
+    "datePublished": "2008-02-04",
+    "original_title": "Wijster",
     "imdb_rating_average": 6.5,
-    "update_at": "2025-07-09T20:13:31"
+    "update_at": "2026-12-26T02:42:24"
 }

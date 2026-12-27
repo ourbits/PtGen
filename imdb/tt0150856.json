@@ -4,7 +4,7 @@
     "name": "A Haunting We Will Go",
     "site": "imdb",
     "year": "1939",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Animation",
         "Short"
@@ -12,70 +12,103 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000305/",
-            "name": "Mel Blanc"
+            "name": "Mel Blanc",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000305/",
+            "name": "Mel Blanc",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2719412/",
-            "name": "Margaret Hill-Talbot"
+            "name": "Margaret Hill-Talbot",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0822752/",
-            "name": "Harry Stanton"
+            "name": "Harry Stanton",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0916075/",
+            "name": "Danny Webb",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZTM3MGY4YzAtNDUxOS00NmI4LWFiM2MtYTI5MDkyMjgyM2QxXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/hHZtBfoyeo7l5vcEwesvyyMY8H0.jpg",
     "details": {
+        "Stars": [
+            "Mel Blanc",
+            "Mel Blanc",
+            "Margaret Hill-Talbot"
+        ],
+        "Genres": [
+            "Animation",
+            "Short"
+        ],
+        "Writer": [
+            "Burt Gillett",
+            "Kin Platt"
+        ],
+        "Runtime": [
+            "10 min"
+        ],
+        "Director": [
+            "Burt Gillett"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "August 28, 1939 (United States)"
-        ],
-        "Also known as": [
-            "Kummituskoulu"
+            "1939-08-27"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
             "Walter Lantz Productions"
         ]
     },
-    "reviews": 4,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0319013/",
-            "name": "Burt Gillett"
+            "name": "Burt Gillett",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0686882/",
-            "name": "Kin Platt"
+            "name": "Kin Platt",
+            "@type": "Person"
         }
     ],
     "duration": "PT10M",
-    "keywords": [
-        "li&apos;l eight ball character",
-        "african american stereotype",
-        "ghost",
-        "test",
-        "mill"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0319013/",
-            "name": "Burt Gillett"
+            "name": "Burt Gillett",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0150856/",
     "metascore": null,
-    "imdb_votes": 94,
+    "imdb_votes": 103,
     "popularity": 0,
-    "description": "The introduction of Lantz&apos;s little black-boy character, L&apos;il Eight Ball, finds him going to bed in his small cabin and being visited by a baby ghost. He avers he is not afraid, and his isn&apos;t, so the little ghost transports him to ...",
-    "imdb_rating": "6/10 from 94 users",
-    "release_date": [],
-    "contentRating": "Approved",
-    "datePublished": "1939-08-28",
-    "imdb_rating_average": 6,
-    "update_at": "2025-06-17T15:36:24"
+    "description": "The introduction of Lantz's little black-boy character, L'il Eight Ball, finds him going to bed in his small cabin and being visited by a baby ghost. He avers he is not afraid, and his isn't, so the little ghost transports him to a haunted mill where the adult ghosts hang out. They run the little hero through all the standard ghost tests and, while he is shaken, he still will not admit to being scared.",
+    "imdb_rating": "6.0/10 from 103 users",
+    "release_date": [
+        {
+            "date": "1939-08-27",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
+    "datePublished": "1939-08-27",
+    "original_title": "A Haunting We Will Go",
+    "imdb_rating_average": 6.0,
+    "update_at": "2026-12-26T22:14:07"
 }

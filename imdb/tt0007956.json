@@ -4,78 +4,132 @@
     "name": "The Flirt",
     "site": "imdb",
     "year": "1917",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Comedy"
+        "Comedy",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0516001/",
-            "name": "Harold Lloyd"
+            "name": "Harold Lloyd",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0199841/",
-            "name": "Bebe Daniels"
+            "name": "Bebe Daniels",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0689444/",
-            "name": "&apos;Snub&apos; Pollard"
+            "name": "'Snub' Pollard",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1113299/",
+            "name": "W.L. Adams",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0112239/",
+            "name": "Sammy Brooks",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1113622/",
+            "name": "Lottie Case",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1577811/",
+            "name": "Billy Evans",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0269547/",
+            "name": "Billy Fay",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0318981/",
+            "name": "William Gillespie",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0330585/",
+            "name": "Sadie Gordon",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjEyODQwMzAwMl5BMl5BanBnXkFtZTYwNzg3NDQ2._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/az2NUvKQqhXaZwzpJJ90ODFncQ6.jpg",
     "details": {
-        "Languages": [
-            "None",
-            "English"
+        "Stars": [
+            "Harold Lloyd",
+            "Bebe Daniels",
+            "'Snub' Pollard"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "H.M. Walker"
+        ],
+        "Runtime": [
+            "10 min"
+        ],
+        "Director": [
+            "Billy Gilbert"
+        ],
+        "Language": [
+            "No Language"
         ],
         "Release date": [
-            "November 11, 1917 (United States)"
-        ],
-        "Also known as": [
-            "Le Flirt"
+            "1917-11-11"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Hal Roach Studios - 8822 Washington Blvd., Culver City, California, USA"
-        ],
-        "Production company": [
+        "Production companies": [
             "Rolin Films"
         ]
     },
-    "reviews": 6,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0907778/",
-            "name": "H.M. Walker"
+            "name": "H.M. Walker",
+            "@type": "Person"
         }
     ],
     "duration": "PT10M",
     "keywords": [
-        "hiding behind a newspaper",
-        "man wears eyeglasses",
-        "curtain",
-        "making out",
-        "peephole"
+        "hilarious"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0318274/",
-            "name": "Billy Gilbert"
+            "name": "Billy Gilbert",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0007956/",
     "metascore": null,
-    "imdb_votes": 143,
+    "imdb_votes": 157,
     "popularity": 0,
     "description": "A man takes a job in a café, hoping to get to know the pretty waitress working there.",
-    "imdb_rating": "6/10 from 143 users",
-    "release_date": [],
-    "contentRating": null,
+    "imdb_rating": "6.0/10 from 157 users",
+    "release_date": [
+        {
+            "date": "1917-11-11",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
     "datePublished": "1917-11-11",
-    "imdb_rating_average": 6,
-    "update_at": "2025-04-13T09:07:40"
+    "original_title": "The Flirt",
+    "imdb_rating_average": 6.0,
+    "update_at": "2026-12-26T13:21:17"
 }

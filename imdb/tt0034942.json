@@ -3,8 +3,8 @@
     "sid": "tt0034942",
     "name": "Kill or Be Killed",
     "site": "imdb",
-    "year": "2002",
-    "@type": "Movie",
+    "year": "1942",
+    "@type": "Short",
     "genre": [
         "Documentary",
         "Short",
@@ -13,54 +13,64 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0330961/",
-            "name": "Marius Goring"
+            "name": "Marius Goring",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/xQAeyVa8Tru8Wbc7B8quZD8ooVs.jpg",
     "details": {
+        "Stars": [
+            "Marius Goring"
+        ],
+        "Genres": [
+            "Documentary",
+            "Short",
+            "War"
+        ],
+        "Runtime": [
+            "18 min"
+        ],
+        "Director": [
+            "Len Lye"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "March 9, 2002 (Japan)"
-        ],
-        "Also known as": [
-            "殺すか殺されるか（1942）"
+            "1942-01-01"
         ],
         "Country of origin": [
             "United Kingdom"
-        ],
-        "Production companies": [
-            "Ministry of Information",
-            "Realist Film Unit"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT18M",
-    "keywords": [
-        "year 1942",
-        "world war two",
-        "soldier",
-        "enemy",
-        "ambush"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0528012/",
-            "name": "Len Lye"
+            "name": "Len Lye",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0034942/",
     "metascore": null,
-    "imdb_votes": 25,
+    "imdb_votes": 30,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "6/10 from 25 users",
-    "release_date": [],
+    "description": "A fictional enactment of the deadly contest between a British soldier and a German sniper hiding in a tree. Kill or Be Killed differs from most army instructional films because of its powerful dramatization.",
+    "imdb_rating": "6.1/10 from 30 users",
+    "release_date": [
+        {
+            "date": "1942-01-01",
+            "country": "United Kingdom"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2002-03-09",
-    "imdb_rating_average": 6,
-    "update_at": "2025-03-08T09:28:04"
+    "datePublished": "1942-01-01",
+    "original_title": "Kill or Be Killed",
+    "imdb_rating_average": 6.1,
+    "update_at": "2026-12-27T01:56:21"
 }

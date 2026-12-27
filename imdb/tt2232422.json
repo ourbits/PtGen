@@ -4,72 +4,121 @@
     "name": "Coffee or Tea?",
     "site": "imdb",
     "year": "2012",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Comedy",
-        "Romance"
+        "Romance",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm5126523/",
-            "name": "Allie Beckmann"
+            "name": "Allie Beckmann",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5126201/",
-            "name": "Bobby Reitman"
+            "name": "Bobby Reitman",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5125610/",
-            "name": "Brennan Johnston"
+            "name": "Brennan Johnston",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5141134/",
+            "name": "Josh Brewer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5140779/",
+            "name": "Chuck Ellingson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5141073/",
+            "name": "Donna Harmon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5141063/",
+            "name": "Craig Peltier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5141341/",
+            "name": "Joshua Sather",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5141292/",
+            "name": "Pete Sokolowski",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5140534/",
+            "name": "Michael Traynor",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNzM1MTM2OTY4MV5BMl5BanBnXkFtZTcwMjk5MTkwOA@@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/2wzgo0Ol8Ru0oFg7k00Ma1KP66f.jpg",
     "details": {
+        "Stars": [
+            "Allie Beckmann",
+            "Bobby Reitman",
+            "Brennan Johnston"
+        ],
+        "Genres": [
+            "Comedy",
+            "Romance",
+            "Short"
+        ],
+        "Writer": [
+            "Daniel J. Harmon",
+            "Lucien Jung",
+            "Thomas Sennholz"
+        ],
+        "Runtime": [
+            "6 min"
+        ],
+        "Director": [
+            "Lucien Jung"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "November 10, 2012 (United States)"
-        ],
-        "Official site": [
-            "Official site - http://coffeeortea.biz/home.html"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Bayview, Milwaukee, Wisconsin, USA"
+            "2012-11-10"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm5126227/",
-            "name": "Daniel J. Harmon"
+            "name": "Daniel J. Harmon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5124982/",
-            "name": "Lucien Jung"
+            "name": "Lucien Jung",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5126004/",
-            "name": "Thomas Sennholz"
+            "name": "Thomas Sennholz",
+            "@type": "Person"
         }
     ],
     "duration": "PT6M",
-    "keywords": [
-        "man wears underwear",
-        "woman wears a wig",
-        "gay",
-        "gay stereotype",
-        "waitress"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm5124982/",
-            "name": "Lucien Jung"
+            "name": "Lucien Jung",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt2232422/",
@@ -78,9 +127,15 @@
     "popularity": 0,
     "description": "Zany party girl Britney sets up her sexually confused ex-boyfriend Matt on his first gay date with kooky club kid Richie.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2012-11-10",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2012-11-10",
+    "original_title": "Coffee or Tea?",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-26T07:35:05"
+    "update_at": "2026-12-26T22:49:11"
 }
