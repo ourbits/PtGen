@@ -4,55 +4,70 @@
     "name": "Langusten",
     "site": "imdb",
     "year": "1989",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0277779/",
-            "name": "Agnes Fink"
+            "name": "Agnes Fink",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0582019/",
-            "name": "Hannes Messemer"
+            "name": "Hannes Messemer",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Agnes Fink",
+            "Hannes Messemer"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Fred Denger",
+            "Rolf Hädrich"
+        ],
+        "Runtime": [
+            "65 min"
+        ],
+        "Director": [
+            "Rolf Hädrich"
         ],
         "Release date": [
-            "December 24, 1989 (West Germany)"
+            "1989-12-24"
         ],
         "Country of origin": [
-            "West Germany"
-        ],
-        "Production company": [
-            "Westdeutscher Rundfunk (WDR)"
+            "Germany"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0219043/",
-            "name": "Fred Denger"
+            "name": "Fred Denger",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0405440/",
-            "name": "Rolf Hädrich"
+            "name": "Rolf Hädrich",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H5M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0405440/",
-            "name": "Rolf Hädrich"
+            "name": "Rolf Hädrich",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0097711/",
@@ -61,9 +76,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1989-12-24",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1989-12-24",
+    "original_title": "Langusten",
     "imdb_rating_average": 0,
-    "update_at": "2025-05-25T09:28:30"
+    "update_at": "2026-12-27T14:00:18"
 }

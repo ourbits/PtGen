@@ -1,74 +1,108 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "La goccia di notte",
+            "country": "Italy"
+        }
+    ],
     "sid": "tt0040303",
     "name": "Drip Dippy Donald",
     "site": "imdb",
     "year": "1948",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Family",
         "Animation",
-        "Comedy"
+        "Comedy",
+        "Family"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0215000/",
-            "name": "John Dehner"
+            "name": "John Dehner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0215000/",
+            "name": "John Dehner",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0621699/",
-            "name": "Clarence Nash"
+            "name": "Clarence Nash",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzNkMjNjZjAtMGJiYi00YjFiLThlNDktZDBlMTE5M2EyYWYzXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/h1yWsC1xXHJTFfakJK8uESJofiT.jpg",
     "details": {
+        "Stars": [
+            "John Dehner",
+            "John Dehner",
+            "Clarence Nash"
+        ],
+        "Genres": [
+            "Animation",
+            "Comedy",
+            "Family"
+        ],
+        "Writer": [
+            "Nick George"
+        ],
+        "Runtime": [
+            "7 min"
+        ],
+        "Director": [
+            "Jack King"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "March 5, 1948 (United States)"
-        ],
-        "Also known as": [
-            "Kalle Anka får snurren"
+            "1948-03-05"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
             "Walt Disney Productions"
         ]
     },
-    "reviews": 4,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0313556/",
-            "name": "Nick George"
+            "name": "Nick George",
+            "@type": "Person"
         }
     ],
     "duration": "PT7M",
     "keywords": [
-        "animal character name in title",
-        "donald duck character",
-        "three word title",
         "sleeplessness",
-        "sleep"
+        "short film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0454790/",
-            "name": "Jack King"
+            "name": "Jack King",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0040303/",
     "metascore": null,
-    "imdb_votes": 563,
+    "imdb_votes": 598,
     "popularity": 0,
-    "description": "Donald&apos;s sleep is interrupted by a dripping kitchen faucet.",
-    "imdb_rating": "7.2/10 from 563 users",
-    "release_date": [],
-    "contentRating": "Approved",
+    "description": "Donald gets off the bus and heads home hoping to get a good night's sleep. At first, his plans for rest are disturbed by an open window shade which lets light from a flashing sign in. After that problem is dealt with, Donald is kept awake by a persistently dripping faucet. Donald tries to ignore it but after a while, it becomes aggravating to put it mildly. Donald makes several attempts to stop the dripping and finally at least is able to keep it under control via a Rube Goldberg contraption. At this point, Donald receives a call from his water company telling him he hasn't paid his water bill so they're cutting off his water!",
+    "imdb_rating": "7.2/10 from 598 users",
+    "release_date": [
+        {
+            "date": "1948-03-05",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
     "datePublished": "1948-03-05",
+    "original_title": "Drip Dippy Donald",
     "imdb_rating_average": 7.2,
-    "update_at": "2025-10-06T20:21:13"
+    "update_at": "2026-12-27T11:07:12"
 }

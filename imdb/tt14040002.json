@@ -4,64 +4,94 @@
     "name": "Joanne Is Dead",
     "site": "imdb",
     "year": "2021",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Comedy"
+        "Comedy",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2196820/",
-            "name": "Jade Catta-Preta"
+            "name": "Jade Catta-Preta",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0641266/",
-            "name": "Jenny O&apos;Hara"
+            "name": "Jenny O'Hara",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2590739/",
-            "name": "Barry Rothbart"
+            "name": "Barry Rothbart",
+            "@type": "Person"
         }
     ],
-    "critic": 4,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDVmMDFlZjUtZTFiZS00ODMyLTllOTYtOTBjZTlhNmQ0MjM2XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/u2RrftiG56VJeAbfiDHZzDT1dNi.jpg",
     "details": {
+        "Stars": [
+            "Jade Catta-Preta",
+            "Jenny O'Hara",
+            "Barry Rothbart"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Brian Sacca"
+        ],
+        "Runtime": [
+            "7 min"
+        ],
+        "Director": [
+            "Brian Sacca"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "March 16, 2021 (United States)"
+            "2021-03-20"
         ],
         "Country of origin": [
             "United States"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2460943/",
-            "name": "Brian Sacca"
+            "name": "Brian Sacca",
+            "@type": "Person"
         }
     ],
     "duration": "PT7M",
     "keywords": [
-        ""
+        "short film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2460943/",
-            "name": "Brian Sacca"
+            "name": "Brian Sacca",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt14040002/",
     "metascore": null,
-    "imdb_votes": 16,
+    "imdb_votes": 17,
     "popularity": 0,
-    "description": "It&apos;s easy to dismiss the ramblings of the dementia-riddled elderly as nonsense. But what if there is a deadly truth behind those words?",
-    "imdb_rating": "6.4/10 from 16 users",
-    "release_date": [],
+    "description": "It’s easy to dismiss the ramblings of the dementia-riddled elderly as nonsense. But what if there is a deadly truth behind those words?",
+    "imdb_rating": "6.4/10 from 17 users",
+    "release_date": [
+        {
+            "date": "2021-03-20",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2021-03-16",
+    "datePublished": "2021-03-20",
+    "original_title": "Joanne Is Dead",
     "imdb_rating_average": 6.4,
-    "update_at": "2025-08-27T13:21:36"
+    "update_at": "2026-12-27T18:56:17"
 }

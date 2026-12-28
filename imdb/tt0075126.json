@@ -4,82 +4,146 @@
     "name": "Die Regentrude",
     "site": "imdb",
     "year": "1976",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
-        "Fantasy",
-        "Family"
+        "Family",
+        "Fantasy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0352126/",
-            "name": "Cox Habbema"
+            "name": "Cox Habbema",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0374459/",
-            "name": "Brigitte Heinrich"
+            "name": "Brigitte Heinrich",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0330887/",
-            "name": "Ingolf Gorges"
+            "name": "Ingolf Gorges",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0217570/",
+            "name": "Fred Delmare",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0351424/",
+            "name": "Helga Göring",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0251208/",
+            "name": "Gerd Ehlers",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0359909/",
+            "name": "Hans-Joachim Hanisch",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0419350/",
+            "name": "Gudrun Jaster",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0116098/",
+            "name": "Wolfgang Brunecker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0016499/",
+            "name": "Eugen Albert",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDg1ZTRiZjctZGMxOC00MDc1LTg4ZWYtNDRmYmMxZDY4ZmZlXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/hT8i382YPGhyrIRp8tIsx5JPOGj.jpg",
     "details": {
+        "Stars": [
+            "Cox Habbema",
+            "Brigitte Heinrich",
+            "Ingolf Gorges"
+        ],
+        "Genres": [
+            "Family",
+            "Fantasy"
+        ],
+        "Writer": [
+            "Theodor Storm",
+            "Fritz Gottschalk",
+            "Hans-Jürgen Stock"
+        ],
+        "Runtime": [
+            "67 min"
+        ],
+        "Director": [
+            "Ursula Schmenger"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "December 25, 1976 (East Germany)"
-        ],
-        "Also known as": [
-            "The Rainmaker"
+            "1976-12-25"
         ],
         "Country of origin": [
-            "East Germany"
+            "East Germany",
+            "Germany"
         ],
-        "Filming locations": [
-            "DEFA-Studio für Spielfilme, Babelsberg, Potsdam, Brandenburg, Germany"
-        ],
-        "Production company": [
-            "Deutscher Fernsehfunk (DFF)"
+        "Production companies": [
+            "Fernsehen der DDR",
+            "DEFA-Studio für Spielfilme"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0832627/",
-            "name": "Theodor Storm"
+            "name": "Theodor Storm",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0332037/",
-            "name": "Fritz Gottschalk"
+            "name": "Fritz Gottschalk",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1324346/",
-            "name": "Hans-Jürgen Stock"
+            "name": "Hans-Jürgen Stock",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H7M",
     "keywords": [
-        "f rated",
-        "based on novel"
+        "fairy tale"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0772574/",
-            "name": "Ursula Schmenger"
+            "name": "Ursula Schmenger",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0075126/",
     "metascore": null,
-    "imdb_votes": 81,
+    "imdb_votes": 98,
     "popularity": 0,
-    "description": "The Germanic pagan deity, &apos;The Rainmaiden&apos; has fallen asleep, causing widespread drought and poverty. A young couple, Andreas and Maren must trick an old goblin into leading them to the magic garden of &apos;The Rainmaiden&apos; and wake he...",
-    "imdb_rating": "6.5/10 from 81 users",
-    "release_date": [],
+    "description": "The Germanic pagan deity, The Rainmaker, has fallen asleep, causing widespread drought and poverty. A young couple, Andreas and Maren must trick an old goblin into leading them to the magic garden of The Rainmaker and wake her up.",
+    "imdb_rating": "6.4/10 from 98 users",
+    "release_date": [
+        {
+            "date": "1976-12-25",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1976-12-25",
-    "imdb_rating_average": 6.5,
-    "update_at": "2025-09-22T17:56:18"
+    "original_title": "Die Regentrude",
+    "imdb_rating_average": 6.4,
+    "update_at": "2026-12-28T01:42:18"
 }

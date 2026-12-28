@@ -4,55 +4,83 @@
     "name": "Little Partner",
     "site": "imdb",
     "year": "1916",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0267916/",
-            "name": "Franklyn Farnum"
+            "name": "Franklyn Farnum",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0894632/",
-            "name": "Agnes Vernon"
+            "name": "Agnes Vernon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0710362/",
-            "name": "William V. Ranous"
+            "name": "William V. Ranous",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0072462/",
+            "name": "Clyde Benson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0268422/",
+            "name": "Adele Farrington",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0398446/",
+            "name": "Arthur Hoyt",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Languages": [
-            "None",
-            "English"
+        "Stars": [
+            "Franklyn Farnum",
+            "Agnes Vernon",
+            "William V. Ranous"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Director": [
+            "William Worthington"
+        ],
+        "Language": [
+            "No Language"
         ],
         "Release date": [
-            "December 19, 1916 (United States)"
+            "1916-12-19"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Universal Studios - 100 Universal City Plaza, Universal City, California, USA"
-        ],
-        "Production company": [
+        "Production companies": [
             "Universal Film Manufacturing Company"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
-    "duration": null,
+    "duration": "PT20M",
     "keywords": [
-        ""
+        "lost film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0941782/",
-            "name": "William Worthington"
+            "name": "William Worthington",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0006935/",
@@ -61,9 +89,15 @@
     "popularity": 0,
     "description": "Agnes Vernon is the daughter of an old prospector whose hard luck leads him to turn holdup. The father is hanged and the girl, unknowing the real truth, becomes the ward of two young and successful miners.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
-    "contentRating": null,
+    "release_date": [
+        {
+            "date": "1916-12-19",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
     "datePublished": "1916-12-19",
+    "original_title": "Little Partner",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-24T10:07:41"
+    "update_at": "2026-12-27T06:42:08"
 }

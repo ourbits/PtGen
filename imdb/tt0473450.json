@@ -4,7 +4,7 @@
     "name": "Big-atures",
     "site": "imdb",
     "year": "2002",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Documentary",
         "Short"
@@ -12,65 +12,88 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0853050/",
-            "name": "Richard Taylor"
+            "name": "Richard Taylor",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0651614/",
-            "name": "Barrie M. Osborne"
+            "name": "Barrie M. Osborne",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0298754/",
-            "name": "Alex Funke"
+            "name": "Alex Funke",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001392/",
+            "name": "Peter Jackson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0533675/",
+            "name": "Mary MacLachlan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0060418/",
+            "name": "John Baster",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTk3ODI5Nzk4Nl5BMl5BanBnXkFtZTcwMDE5MTcyMQ@@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Richard Taylor",
+            "Barrie M. Osborne",
+            "Alex Funke"
+        ],
+        "Genres": [
+            "Documentary",
+            "Short"
+        ],
+        "Writer": [
+            "Michael Pellerin"
+        ],
+        "Runtime": [
+            "16 min"
+        ],
+        "Director": [
+            "Michael Pellerin"
         ],
         "Release date": [
-            "November 12, 2002 (United States)"
-        ],
-        "Also known as": [
-            "Maxi-tures"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "New Zealand"
-        ],
-        "Production company": [
-            "Kurtti-Pellerin"
+            "2002"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1212309/",
-            "name": "Michael Pellerin"
+            "name": "Michael Pellerin",
+            "@type": "Person"
         }
     ],
     "duration": "PT16M",
-    "keywords": [
-        "making of"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1212309/",
-            "name": "Michael Pellerin"
+            "name": "Michael Pellerin",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0473450/",
     "metascore": null,
-    "imdb_votes": 67,
+    "imdb_votes": 65,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "7.1/10 from 67 users",
+    "imdb_rating": "7.1/10 from 65 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2002-11-12",
+    "datePublished": "2002",
+    "original_title": "Big-atures",
     "imdb_rating_average": 7.1,
-    "update_at": "2025-07-19T05:00:26"
+    "update_at": "2026-12-28T00:42:20"
 }

@@ -4,7 +4,7 @@
     "name": "Designs on Karn",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Documentary",
         "Short"
@@ -12,50 +12,74 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0627650/",
-            "name": "Barry Newbery"
+            "name": "Barry Newbery",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0048982/",
-            "name": "Tom Baker"
+            "name": "Tom Baker",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0113641/",
-            "name": "Gillian Brown"
+            "name": "Gillian Brown",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0340297/",
+            "name": "Cynthia Grenville",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0535053/",
+            "name": "Philip Madoc",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Barry Newbery",
+            "Tom Baker",
+            "Gillian Brown"
+        ],
+        "Genres": [
+            "Documentary",
+            "Short"
+        ],
+        "Runtime": [
+            "6 min"
+        ],
+        "Director": [
+            "Brendan Sheppard"
         ],
         "Release date": [
-            "July 21, 2008 (United Kingdom)"
-        ],
-        "Country of origin": [
-            "United Kingdom"
+            "2008"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT6M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1929036/",
-            "name": "Brendan Sheppard"
+            "name": "Brendan Sheppard",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1354537/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Barry Newbery discusses his set design for the Doctor Who series, The Brain of Morbius.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2008-07-21",
+    "datePublished": "2008",
+    "original_title": "Designs on Karn",
     "imdb_rating_average": 0,
-    "update_at": "2026-04-22T22:35:29"
+    "update_at": "2026-12-27T21:35:22"
 }

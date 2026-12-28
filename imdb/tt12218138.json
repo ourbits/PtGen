@@ -4,74 +4,133 @@
     "name": "Make Me Famous",
     "site": "imdb",
     "year": "2020",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm5938631/",
-            "name": "Tom Brittney"
+            "name": "Tom Brittney",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0007893/",
-            "name": "Amanda Abbington"
+            "name": "Amanda Abbington",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4408716/",
-            "name": "Aiysha Hart"
+            "name": "Aiysha Hart",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2050746/",
+            "name": "Emma Rigby",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0815317/",
+            "name": "Nina Sosanya",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7821296/",
+            "name": "Tilly Keeper",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5910420/",
+            "name": "Trieve Blackwood-Cambridge",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4703719/",
+            "name": "Daniel-John Williams",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7013880/",
+            "name": "Islah Abdur-Rahman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1255837/",
+            "name": "Sophie Wise",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BODM4YjA5MmEtZWJiOS00ZjYxLTgyODgtNjY2YzlhZDc3ZjQ1XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/ayPPOjyUc4BDjXnYwDWpe2HXewm.jpg",
     "details": {
+        "Stars": [
+            "Tom Brittney",
+            "Amanda Abbington",
+            "Aiysha Hart"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Reggie Yates"
+        ],
+        "Runtime": [
+            "54 min"
+        ],
+        "Director": [
+            "Peter King"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "June 17, 2020 (United Kingdom)"
-        ],
-        "Official site": [
-            "BBC Three (United Kingdom) - https://www.bbc.co.uk/programmes/p08fvdyp"
+            "2020-06-17"
         ],
         "Country of origin": [
             "United Kingdom"
         ],
         "Production companies": [
-            "Expectation",
-            "British Broadcasting Corporation (BBC)"
+            "Expectation TV",
+            "BBC"
         ]
     },
-    "reviews": 4,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0946815/",
-            "name": "Reggie Yates"
+            "name": "Reggie Yates",
+            "@type": "Person"
         }
     ],
     "duration": "PT54M",
-    "keywords": [
-        "fictional tv reality show",
-        "fame",
-        "social media",
-        "reality television producer",
-        "reality show contestant"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2422001/",
-            "name": "Peter King"
+            "name": "Peter King",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt12218138/",
     "metascore": null,
-    "imdb_votes": 258,
+    "imdb_votes": 269,
     "popularity": 0,
-    "description": "When Billy succeeds in impressing the producers of a reality series, he thinks his life will change forever. However, one year on, and Billy struggles to balance the fame, social media, tabloid coverage and assumptions people make...",
-    "imdb_rating": "6.7/10 from 258 users",
-    "release_date": [],
+    "description": "When Billy succeeds in impressing the producers of a reality series, he thinks his life will change forever. However, 1 year on Billy struggles to balance the fame, social media, tabloid coverage and the assumptions people make about him.",
+    "imdb_rating": "6.6/10 from 269 users",
+    "release_date": [
+        {
+            "date": "2022-01-28",
+            "country": "Germany"
+        },
+        {
+            "date": "2020-06-17",
+            "country": "United Kingdom"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2020-06-17",
-    "imdb_rating_average": 6.7,
-    "update_at": "2026-02-26T06:00:45"
+    "original_title": "Make Me Famous",
+    "imdb_rating_average": 6.6,
+    "update_at": "2026-12-27T13:49:19"
 }

@@ -4,44 +4,91 @@
     "name": "Pobochnyy effekt",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm1163458/",
+            "name": "Yaroslav Boyko",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5380264/",
+            "name": "Svetlana Ivanova",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1269036/",
+            "name": "Ekaterina Klimova",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2700545/",
+            "name": "Vera Polyakova",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1168627/",
+            "name": "Sergey Zhuravel",
+            "@type": "Person"
+        }
+    ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMzRhYzM2NmUtNWY3ZC00ODI5LTllOGYtZmFjNjlhZTZjNWJkXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/6jFOmZfZOmwKLaTfsJLWt6IZQ5V.jpg",
     "details": {
+        "Stars": [
+            "Yaroslav Boyko",
+            "Svetlana Ivanova",
+            "Ekaterina Klimova"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Runtime": [
+            "86 min"
+        ],
+        "Director": [
+            "Dmitriy Konstantinov"
+        ],
         "Language": [
             "Russian"
         ],
         "Release date": [
-            "September 27, 2008 (Russia)"
-        ],
-        "Also known as": [
-            "Side Effect"
+            "2008-09-27"
         ],
         "Country of origin": [
             "Russia"
-        ],
-        "Production company": [
-            "Rekun Cinema"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT1H26M",
-    "keywords": [
-        ""
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm1636781/",
+            "name": "Dmitriy Konstantinov",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1517232/",
     "metascore": null,
-    "imdb_votes": 12,
+    "imdb_votes": 13,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "3.8/10 from 12 users",
-    "release_date": [],
+    "description": "At a social event, Pavel Grichikhin, a journalist and editor-in-chief of the online publication for women who have been subjected to domestic violence, sees a fragile, pale girl who whispers to him with one lips: “Help ...” Then she, taking some medications under the watchful supervision of her husband . Pavel understands that there is some kind of secret and decides, no matter what, to get to the bottom of the matter and save the girl ...",
+    "imdb_rating": "4.1/10 from 13 users",
+    "release_date": [
+        {
+            "date": "2008-09-27",
+            "country": "Russia"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2008-09-27",
-    "imdb_rating_average": 3.8,
-    "update_at": "2026-06-19T21:00:32"
+    "original_title": "Pobochnyy effekt",
+    "imdb_rating_average": 4.1,
+    "update_at": "2026-12-27T08:14:29"
 }

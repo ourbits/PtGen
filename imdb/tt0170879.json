@@ -4,57 +4,104 @@
     "name": "Die Bilder des Zeugen Schattmann",
     "site": "imdb",
     "year": "1972",
-    "@type": "TVSeries",
-    "genre": null,
+    "@type": "TVMiniSeries",
+    "genre": [
+        "Drama"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0775022/",
-            "name": "Gunter Schoß"
+            "name": "Gunter Schoß",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0089760/",
-            "name": "Renate Blume"
+            "name": "Renate Blume",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0281885/",
-            "name": "Martin Flörchinger"
+            "name": "Martin Flörchinger",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0835388/",
+            "name": "Alfred Struwe",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0618092/",
+            "name": "Alfred Müller",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BN2EwYTdiNWQtN2YzYS00YzA3LTg2OTMtNTQzY2JlNTZlN2MxXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/jTGeZUoGAKzmnTOltPmOTWIlLH2.jpg",
     "details": {
+        "Stars": [
+            "Gunter Schoß",
+            "Renate Blume",
+            "Martin Flörchinger"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Peter Edel",
+            "Kurt Jung-Alsen"
+        ],
+        "Runtime": [
+            "357 min"
+        ],
+        "Director": [
+            "Kurt Jung-Alsen"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "May 23, 1972 (East Germany)"
-        ],
-        "Also known as": [
-            "Os Desenhos da Testemunha Schattmann"
+            "1972-05-23"
         ],
         "Country of origin": [
             "East Germany"
         ],
-        "Production company": [
-            "Deutsche Film (DEFA)"
+        "Production companies": [
+            "Fernsehen der DDR"
         ]
     },
     "reviews": 0,
-    "creators": [],
-    "duration": null,
-    "keywords": [
-        "tv mini series",
-        "character name in title"
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm1750774/",
+            "name": "Peter Edel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0432602/",
+            "name": "Kurt Jung-Alsen",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT5H57M",
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0432602/",
+            "name": "Kurt Jung-Alsen",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0170879/",
     "metascore": null,
-    "imdb_votes": 8,
+    "imdb_votes": 10,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "7.3/10 from 8 users",
+    "description": "Based on the novel by Peter Edel: the fate of a young Jewish couple during the Nazi era, who, full of dreams and hopes, search for ways to escape the inhumane situation in Hitler's Germany. In their hopeless situation, they meet a man who leads them down a contradictory and dangerous path, but at the end of which lies a new beginning.",
+    "imdb_rating": "6.9/10 from 10 users",
     "release_date": [],
     "contentRating": null,
     "datePublished": "1972-05-23",
-    "imdb_rating_average": 7.3,
-    "update_at": "2025-08-04T10:00:29"
+    "original_title": "Die Bilder des Zeugen Schattmann",
+    "imdb_rating_average": 6.9,
+    "update_at": "2026-12-27T16:42:36"
 }

@@ -5,52 +5,104 @@
     "site": "imdb",
     "year": "1956",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Comedy"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0773256/",
-            "name": "Wolf Schmidt"
+            "name": "Wolf Schmidt",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1854804/",
-            "name": "Cornelius Hom"
+            "name": "Cornelius Hom",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0461423/",
-            "name": "Else Knott"
+            "name": "Else Knott",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0644279/",
+            "name": "Christa Oenicke",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0921149/",
+            "name": "Brigitte Wentzel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0773453/",
+            "name": "Rudi Schmitt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1855431/",
+            "name": "Heinz Stoewer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0927264/",
+            "name": "Elisabeth Wiedemann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1839242/",
+            "name": "Ursula Schmidt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0634662/",
+            "name": "Reno Nonsens",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/6M0Uufusn2aVAzgknvXSGei3pek.jpg",
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Wolf Schmidt",
+            "Cornelius Hom",
+            "Else Knott"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Wolf Schmidt"
+        ],
+        "Runtime": [
+            "102 min"
+        ],
+        "Director": [
+            "Wolf Schmidt"
         ],
         "Release date": [
-            "November 2, 1956 (West Germany)"
+            "1956-11-02"
         ],
         "Country of origin": [
-            "West Germany"
-        ],
-        "Production company": [
-            "Wolf Schmidt Film"
+            "Germany"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0773256/",
-            "name": "Wolf Schmidt"
+            "name": "Wolf Schmidt",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H42M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0773256/",
-            "name": "Wolf Schmidt"
+            "name": "Wolf Schmidt",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0315954/",
@@ -58,10 +110,16 @@
     "imdb_votes": 15,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "7.8/10 from 15 users",
-    "release_date": [],
+    "imdb_rating": "7.6/10 from 15 users",
+    "release_date": [
+        {
+            "date": "1956-11-02",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1956-11-02",
-    "imdb_rating_average": 7.8,
-    "update_at": "2025-08-28T21:21:27"
+    "original_title": "Herr Hesselbach und die Firma",
+    "imdb_rating_average": 7.6,
+    "update_at": "2026-12-27T12:00:19"
 }

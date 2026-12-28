@@ -4,23 +4,88 @@
     "name": "Monster Makers",
     "site": "imdb",
     "year": "2003",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Family",
         "Fantasy",
         "Sci-Fi"
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMDQzYTQ3MTItOTExMS00ZDZjLTkwY2YtNTA1NTcxMWFkMWEyXkEyXkFqcGc@._V1_.jpg",
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0000304/",
+            "name": "Linda Blair",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000284/",
+            "name": "Adam Baldwin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001421/",
+            "name": "George Kennedy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1273708/",
+            "name": "David Henrie",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0002801/",
+            "name": "Ashley Edner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0460206/",
+            "name": "Brian Klugman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0910145/",
+            "name": "Tracey Walter",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1296251/",
+            "name": "Greg Mcc",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0542027/",
+            "name": "Larry Manetti",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0175919/",
+            "name": "Tim Considine",
+            "@type": "Person"
+        }
+    ],
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/paRJHrAXAJsDXe6uY33aD80zhE.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Linda Blair",
+            "Adam Baldwin",
+            "George Kennedy"
+        ],
+        "Genres": [
+            "Family",
+            "Fantasy",
+            "Sci-Fi"
+        ],
+        "Writer": [
+            "Marc Hershon"
+        ],
+        "Runtime": [
+            "88 min"
+        ],
+        "Director": [
+            "David S. Cass Sr."
         ],
         "Release date": [
-            "October 26, 2003 (United States)"
-        ],
-        "Also known as": [
-            "Creatorii de monstrii"
+            "2003-10-26"
         ],
         "Country of origin": [
             "United States"
@@ -28,28 +93,44 @@
         "Production companies": [
             "Alpine Medien Productions",
             "Hallmark Entertainment",
-            "Larry Levinson Productions"
+            "Larry Levinson Productions",
+            "MAT IV",
+            "Hallmark Media"
         ]
     },
-    "reviews": 5,
-    "creators": [],
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm1268794/",
+            "name": "Marc Hershon",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT1H28M",
-    "keywords": [
-        "monster",
-        "monster movie",
-        "boy",
-        "prank",
-        "children"
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0003180/",
+            "name": "David S. Cass Sr.",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0363827/",
     "metascore": null,
-    "imdb_votes": 310,
+    "imdb_votes": 322,
     "popularity": 0,
-    "description": "This movie is based on Tim Stoker&apos;s experience as a monster movie geek. The monsters in an old non released movie come out of the movie and Tim and his friends in the real world and the movie must find a way to stop the monsters. ...",
-    "imdb_rating": "5/10 from 310 users",
-    "release_date": [],
-    "contentRating": null,
+    "description": "Monster Makers is based on Tim Stoker's experience as a Monster movie geek. The monsters in an old non released movie come out of the movie and Tim and his friends in the real world must find a way to stop the monsters.",
+    "imdb_rating": "5.0/10 from 322 users",
+    "release_date": [
+        {
+            "date": "2003-10-26",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "PG",
     "datePublished": "2003-10-26",
-    "imdb_rating_average": 5,
-    "update_at": "2025-10-13T15:56:57"
+    "original_title": "Monster Makers",
+    "imdb_rating_average": 5.0,
+    "update_at": "2026-12-27T11:56:31"
 }

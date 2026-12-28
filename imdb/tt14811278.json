@@ -11,51 +11,85 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm13630580/",
-            "name": "Félicie Dhellemmes"
+            "name": "Félicie Dhellemmes",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1981103/",
-            "name": "Dave Hoffman"
+            "name": "Dave Hoffman",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3289959/",
-            "name": "Christopher Lowe"
+            "name": "Christopher Lowe",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm10390168/",
+            "name": "Andre Musgrove",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZWM1ODc1MTctYTU0YS00Mzg2LTgyNDMtNzBkNWRhODM2MmYwXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/YhKjHetUe482foaGWfgC9QR4YQ.jpg",
     "details": {
+        "Stars": [
+            "Félicie Dhellemmes",
+            "Dave Hoffman",
+            "Christopher Lowe"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Director": [
+            "Pete Berg"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "July 9, 2021 (United States)"
+            "2021-07-16"
         ],
-        "Also known as": [
-            "Cápák: Csapatban könnyebb"
+        "Country of origin": [
+            "United States"
         ]
     },
-    "reviews": 1,
-    "duration": null,
+    "reviews": 0,
+    "tagline": null,
+    "creators": [],
+    "duration": "PT44M",
     "keywords": [
-        "swimming",
-        "shark"
+        "underwater",
+        "shark",
+        "nature",
+        "nature documentary"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3129229/",
-            "name": "Pete Berg"
+            "name": "Pete Berg",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt14811278/",
     "metascore": null,
-    "imdb_votes": 52,
+    "imdb_votes": 57,
     "popularity": 0,
     "description": "Scientists have discovered and investigate the reason behind the behavior of sharks swimming around in gangs even though they are viewed as solitary predators.",
-    "imdb_rating": "6.5/10 from 52 users",
-    "release_date": [],
-    "contentRating": "TV-14",
-    "datePublished": "2021-07-09",
-    "imdb_rating_average": 6.5,
-    "update_at": "2026-05-19T19:21:44"
+    "imdb_rating": "6.6/10 from 57 users",
+    "release_date": [
+        {
+            "date": "2023-01-20",
+            "country": "Brazil"
+        },
+        {
+            "date": "2021-07-07",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "PG-13",
+    "datePublished": "2021-07-16",
+    "original_title": "Shark Gangs",
+    "imdb_rating_average": 6.6,
+    "update_at": "2026-12-27T07:07:07"
 }

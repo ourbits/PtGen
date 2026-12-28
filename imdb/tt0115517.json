@@ -4,7 +4,7 @@
     "name": "Alles wegen Robert De Niro",
     "site": "imdb",
     "year": "1996",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Romance"
@@ -12,59 +12,119 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0590622/",
-            "name": "Angelika Milster"
+            "name": "Angelika Milster",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0022534/",
-            "name": "Götz Alsmann"
+            "name": "Götz Alsmann",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0921411/",
-            "name": "Ilse Werner"
+            "name": "Ilse Werner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0270005/",
+            "name": "Özay Fecht",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0484496/",
+            "name": "Adele Landauer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0624993/",
+            "name": "Kristina Nel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0901612/",
+            "name": "Gottfried Vollmer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0664904/",
+            "name": "Markus Paßlick",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0324525/",
+            "name": "Ludwig Goetz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0546902/",
+            "name": "Rudi Marhold",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZGM5M2I4YzEtZDEzOS00NDQ1LTgzYmMtMThkNDQzYzdjYTE3XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
+        "Stars": [
+            "Angelika Milster",
+            "Götz Alsmann",
+            "Ilse Werner"
+        ],
+        "Genres": [
+            "Comedy",
+            "Romance"
+        ],
+        "Writer": [
+            "Angelina Maccarone"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Helmut Förnbacher"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "December 4, 1996 (Germany)"
+            "1996-12-04"
         ],
         "Country of origin": [
             "Germany"
-        ],
-        "Filming locations": [
-            "Hamburg, Germany"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0531440/",
-            "name": "Angelina Maccarone"
+            "name": "Angelina Maccarone",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        "musician"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0299730/",
-            "name": "Helmut Förnbacher"
+            "name": "Helmut Förnbacher",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0115517/",
     "metascore": null,
-    "imdb_votes": 27,
+    "imdb_votes": 32,
     "popularity": 0,
-    "description": "All because of Robert De Niro.",
-    "imdb_rating": "7.9/10 from 27 users",
-    "release_date": [],
+    "description": "Lothar Alzheim is a cashier in a supermarket and plays at night with his unsuccessful band in the city's most insignificant club. He dreams of a major breakthrough as a musician, but does not want to give up his position as composer, lyricist, bandleader and singer. The band members give him the choice of working with a singer or breaking up the band together.",
+    "imdb_rating": "7.3/10 from 32 users",
+    "release_date": [
+        {
+            "date": "1996-12-04",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1996-12-04",
-    "imdb_rating_average": 7.9,
-    "update_at": "2025-06-22T18:00:12"
+    "original_title": "Alles wegen Robert De Niro",
+    "imdb_rating_average": 7.3,
+    "update_at": "2026-12-27T09:42:31"
 }

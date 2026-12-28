@@ -4,92 +4,160 @@
     "name": "The World According to Amazon",
     "site": "imdb",
     "year": "2019",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1757263/",
-            "name": "Jeff Bezos"
+            "name": "Jeff Bezos",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm11162964/",
-            "name": "Ingrid Burrington"
+            "name": "Ingrid Burrington",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm11161202/",
-            "name": "Paul Davis"
+            "name": "Paul Davis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm11161203/",
+            "name": "Vito Defilippo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm11161203/",
+            "name": "Vito Defilippo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm9479251/",
+            "name": "Fenwick McKelvey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm11162963/",
+            "name": "Stacy Mitchel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm11162966/",
+            "name": "Teresa Mosqueda",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm11162965/",
+            "name": "Alexander Schneider",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1750601/",
+            "name": "Margrethe Vestager",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZGI3NmJmNjMtYjllNC00Zjk3LTgzMmItYjM3Yjg0YzgxYTg5XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/8oVafAzkbm1rpq9KxfPsOku7r6a.jpg",
     "details": {
-        "Languages": [
-            "French",
+        "Stars": [
+            "Jeff Bezos",
+            "Ingrid Burrington",
+            "Paul Davis"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Writer": [
+            "Thomas Lafarge",
+            "Valérie Montmartin",
+            "Adrien Pinon"
+        ],
+        "Runtime": [
+            "78 min"
+        ],
+        "Director": [
+            "Thomas Lafarge",
+            "Adrien Pinon"
+        ],
+        "Language": [
             "Danish",
-            "English"
+            "English",
+            "French"
         ],
         "Release date": [
-            "November 29, 2019 (Canada)"
+            "2019-11-29"
         ],
-        "Also known as": [
-            "Dokument utifrån: Amazons värld"
-        ],
-        "Official site": [
-            "Québec film site - http://www.rcq.gouv.qc.ca/RCQ212AfficherFicheTech.asp?intNoFilm=419837"
-        ],
-        "Filming locations": [
-            "Seattle, Washington, USA"
-        ],
-        "Countries of origin": [
-            "France",
-            "Monaco",
-            "Canada"
+        "Country of origin": [
+            "Canada",
+            "France"
         ],
         "Production companies": [
             "Little Big Story",
-            "Production du Rapide Blanc"
+            "Les Productions du Rapide-Blanc"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm10869573/",
-            "name": "Thomas Lafarge"
+            "name": "Thomas Lafarge",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4519892/",
-            "name": "Valérie Montmartin"
+            "name": "Valérie Montmartin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1563124/",
-            "name": "Adrien Pinon"
+            "name": "Adrien Pinon",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H18M",
     "keywords": [
-        ""
+        "amazon rainforest"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm10869573/",
-            "name": "Thomas Lafarge"
+            "name": "Thomas Lafarge",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1563124/",
-            "name": "Adrien Pinon"
+            "name": "Adrien Pinon",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt10710812/",
     "metascore": null,
-    "imdb_votes": 138,
+    "imdb_votes": 140,
     "popularity": 0,
-    "description": "An exploration into Amazon&apos;s business models and practices, from its inception to present day.",
-    "imdb_rating": "6.6/10 from 138 users",
-    "release_date": [],
+    "description": "This film dives into the world of Amazon, its story and view of the world. It offers a large social fresco backed up by an in-depth investigation where private lives meet the mega-machine.",
+    "imdb_rating": "6.6/10 from 140 users",
+    "release_date": [
+        {
+            "date": "2019-10-03",
+            "country": "Belgium"
+        },
+        {
+            "date": "2019-11-29",
+            "country": "Canada"
+        },
+        {
+            "date": "2019-10-08",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2019-11-29",
+    "original_title": "The World According to Amazon",
     "imdb_rating_average": 6.6,
-    "update_at": "2025-09-27T20:49:23"
+    "update_at": "2026-12-27T03:07:07"
 }

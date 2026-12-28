@@ -4,63 +4,86 @@
     "name": "Die Marquise von Arcis",
     "site": "imdb",
     "year": "1967",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0664517/",
-            "name": "Peter Pasetti"
+            "name": "Peter Pasetti",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0369613/",
-            "name": "Ruth Hausmeister"
+            "name": "Ruth Hausmeister",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0768267/",
-            "name": "Uta Sax"
+            "name": "Uta Sax",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0591584/",
+            "name": "Nora Minor",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3098439/",
+            "name": "Wolfgang Klose",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Peter Pasetti",
+            "Ruth Hausmeister",
+            "Uta Sax"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Carl Sternheim",
+            "Denis Diderot"
+        ],
+        "Runtime": [
+            "80 min"
+        ],
+        "Director": [
+            "Falk Harnack"
         ],
         "Release date": [
-            "March 19, 1967 (West Germany)"
+            "1967-03-19"
         ],
         "Country of origin": [
-            "West Germany"
-        ],
-        "Filming locations": [
-            "Bad Homburg vor der Höhe, Hessen, Germany"
-        ],
-        "Production companies": [
-            "Tribüne Berlin",
-            "Zweites Deutsches Fernsehen (ZDF)"
+            "Germany"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0827975/",
-            "name": "Carl Sternheim"
+            "name": "Carl Sternheim",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0225784/",
-            "name": "Denis Diderot"
+            "name": "Denis Diderot",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H20M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0363623/",
-            "name": "Falk Harnack"
+            "name": "Falk Harnack",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1310605/",
@@ -69,9 +92,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1967-03-19",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1967-03-19",
+    "original_title": "Die Marquise von Arcis",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-17T07:39:35"
+    "update_at": "2026-12-27T08:49:19"
 }

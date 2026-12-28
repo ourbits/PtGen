@@ -4,69 +4,136 @@
     "name": "A Handful of Dust",
     "site": "imdb",
     "year": "2019",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Drama",
-        "Horror"
+        "Horror",
+        "Short"
     ],
     "actors": [
         {
-            "url": "https://www.imdb.com/name/nm1778215/",
-            "name": "Atticus Cain"
-        },
-        {
             "url": "https://www.imdb.com/name/nm6266163/",
-            "name": "Dannah Kelly"
+            "name": "Dannah Kelly",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0918814/",
-            "name": "Eileen Weisinger"
+            "name": "Eileen Weisinger",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1778215/",
+            "name": "Atticus Cain",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm17810159/",
+            "name": "Danielle Amos",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm17810154/",
+            "name": "Dave Baker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm17810158/",
+            "name": "Robyn Baker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm17810156/",
+            "name": "Lesley Bishop",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm17810162/",
+            "name": "Barbara Connor",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm17810155/",
+            "name": "Don Escil",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm17810163/",
+            "name": "Beth Hoffman",
+            "@type": "Person"
         }
     ],
-    "critic": 4,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNmIxZmU1ZjItYTA5ZS00Y2ZlLTllMDUtZjhhZDkwNDM5ODkyXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/p1w9MYIEArtyluY3fBrkyPTPW0J.jpg",
     "details": {
+        "Stars": [
+            "Dannah Kelly",
+            "Eileen Weisinger",
+            "Atticus Cain"
+        ],
+        "Genres": [
+            "Drama",
+            "Horror",
+            "Short"
+        ],
+        "Writer": [
+            "Grayson Whitehurst"
+        ],
+        "Runtime": [
+            "18 min"
+        ],
+        "Director": [
+            "Grayson Whitehurst"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "February 6, 2019 (United States)"
-        ],
-        "Official sites": [
-            "Instagram Page - http://www.instagram.com/ahandfulofdustfilm",
-            "Official Facebook - http://www.facebook.com/ahodfilm"
+            "2019-02-06"
         ],
         "Country of origin": [
             "United States"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": "The rain will cleanse us.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm9257098/",
-            "name": "Grayson Whitehurst"
+            "name": "Grayson Whitehurst",
+            "@type": "Person"
         }
     ],
     "duration": "PT18M",
     "keywords": [
-        ""
+        "ritual",
+        "cult",
+        "terminal illness",
+        "black and white",
+        "doctor",
+        "short film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm9257098/",
-            "name": "Grayson Whitehurst"
+            "name": "Grayson Whitehurst",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt9000054/",
     "metascore": null,
-    "imdb_votes": 24,
+    "imdb_votes": 29,
     "popularity": 0,
-    "description": "A mercy killer sets out to euthanize a &quot;terminally-ill&quot; patient and discovers that his procedure is the crux of an elaborate cult ritual.",
-    "imdb_rating": "6.2/10 from 24 users",
-    "release_date": [],
-    "contentRating": null,
+    "description": "Dr. Neal Goodman enables terminal patients' right to die through the practice of mercy killing via his one-of-a-kind device. But when he sets out to fulfill a mother's request to euthanize her 'terminally-ill' daughter, he discovers that his procedure is the crux of an elaborate cult ritual that tests his ethics like never before.",
+    "imdb_rating": "6.2/10 from 29 users",
+    "release_date": [
+        {
+            "date": "2019-02-06",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
     "datePublished": "2019-02-06",
+    "original_title": "A Handful of Dust",
     "imdb_rating_average": 6.2,
-    "update_at": "2026-06-27T19:56:37"
+    "update_at": "2026-12-27T12:07:22"
 }
