@@ -3,7 +3,8 @@
     "sid": "tt0122485",
     "name": "Fantasía andaluza",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1953",
+    "@type": "Short",
     "genre": [
         "Documentary",
         "Musical",
@@ -12,43 +13,67 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0210478/",
-            "name": "Bernabé de Morón"
+            "name": "Bernabé de Morón",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0252723/",
-            "name": "Emilio El Moro"
+            "name": "Emilio El Moro",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0317721/",
-            "name": "Alfredo Gil"
+            "name": "Alfredo Gil",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0650365/",
+            "name": "Pilar de Oro",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNWI5MTUzOTAtNTQzNy00MjMwLTg5N2YtYzNhYWQwOWM5N2U0XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Country of origin": [
-            "Spain"
+        "Stars": [
+            "Bernabé de Morón",
+            "Emilio El Moro",
+            "Alfredo Gil"
         ],
-        "Production company": [
-            "Cinearte"
+        "Genres": [
+            "Documentary",
+            "Musical",
+            "Short"
+        ],
+        "Writer": [
+            "José H. Gan"
+        ],
+        "Runtime": [
+            "9 min"
+        ],
+        "Director": [
+            "José H. Gan"
+        ],
+        "Release date": [
+            "1953"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0304064/",
-            "name": "José H. Gan"
+            "name": "José H. Gan",
+            "@type": "Person"
         }
     ],
     "duration": "PT9M",
-    "keywords": [
-        "andalusia",
-        "folklore"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0304064/",
-            "name": "José H. Gan"
+            "name": "José H. Gan",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0122485/",
@@ -59,7 +84,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1953",
+    "original_title": "Fantasía andaluza",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-16T19:26:08"
+    "update_at": "2026-12-28T08:56:26"
 }

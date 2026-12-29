@@ -1,10 +1,19 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Άπαιχτο Δίδυμο",
+            "country": "Greece"
+        },
+        {
+            "title": "Double Teamed - Ein Traum wird wahr",
+            "country": "Germany"
+        }
+    ],
     "sid": "tt0281905",
     "name": "Double Teamed",
     "site": "imdb",
     "year": "2002",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Biography",
         "Drama",
@@ -13,76 +22,135 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0598554/",
-            "name": "Poppi Monroe"
+            "name": "Poppi Monroe",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0568469/",
-            "name": "Annie McElwain"
+            "name": "Annie McElwain",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0715033/",
-            "name": "Teal Redmann"
+            "name": "Teal Redmann",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0780678/",
+            "name": "Nick Searcy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1116149/",
+            "name": "Tanya Shanti Goott",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0594458/",
+            "name": "Joey Miyashima",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0680603/",
+            "name": "Mackenzie Phillips",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0005284/",
+            "name": "Chris Olivero",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1113907/",
+            "name": "Mitch English",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0510802/",
+            "name": "Iyari Limon",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNWI0MzM1YTctZTlhNi00ZTg1LWE2ZTktNDFkNTc4MmEzZDQ3XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/a9oSHI9ivzgkvY5r5uj08iCualJ.jpg",
     "details": {
+        "Stars": [
+            "Poppi Monroe",
+            "Annie McElwain",
+            "Teal Redmann"
+        ],
+        "Genres": [
+            "Biography",
+            "Drama",
+            "Family"
+        ],
+        "Writer": [
+            "Douglas Penn",
+            "John Wierick"
+        ],
+        "Runtime": [
+            "93 min"
+        ],
+        "Director": [
+            "Duwayne Dunham"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "January 18, 2002 (United States)"
-        ],
-        "Also known as": [
-            "The Heidi and Heather Burge Story"
-        ],
-        "Official site": [
-            "DisneyNOW - https://disneynow.com/disney-channel-original-movies/double-teamed/VDKA0_hxev78pk"
+            "2002-01-18"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Salt Lake City, Utah, USA"
-        ],
-        "Production company": [
-            "Just Singer Entertainment"
+        "Production companies": [
+            "Just Singer Entertainment",
+            "Walt Disney Television",
+            "Disney Channel"
         ]
     },
-    "reviews": 30,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1020910/",
-            "name": "Douglas Penn"
+            "name": "Douglas Penn",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0927544/",
-            "name": "John Wierick"
+            "name": "John Wierick",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H33M",
-    "keywords": [
-        "mexican actress playing american character",
-        "basketball sport",
-        "basketball",
-        "volleyball",
-        "twins"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0242271/",
-            "name": "Duwayne Dunham"
+            "name": "Duwayne Dunham",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0281905/",
     "metascore": null,
-    "imdb_votes": 4132,
+    "imdb_votes": 4480,
     "popularity": 0,
-    "description": "Two sisters become world-famous basketball players.",
-    "imdb_rating": "5.9/10 from 4132 users",
-    "release_date": [],
-    "contentRating": "TV-G",
+    "description": "Heather and Heidi play volleyball for their school team, when their family decides that they need to go to a bigger school so that they will have a better chance for scholarships. But at the new school, the twins are discovered by the basketball coach. Inspired by the true story of Heather and Heidi Burge.",
+    "imdb_rating": "5.9/10 from 4480 users",
+    "release_date": [
+        {
+            "date": "2002-08-13",
+            "country": "Germany"
+        },
+        {
+            "date": "2002-01-18",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "G",
     "datePublished": "2002-01-18",
+    "original_title": "Double Teamed",
     "imdb_rating_average": 5.9,
-    "update_at": "2026-05-17T04:56:31"
+    "update_at": "2026-12-28T15:42:21"
 }

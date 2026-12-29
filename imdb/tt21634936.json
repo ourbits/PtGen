@@ -5,52 +5,58 @@
     "site": "imdb",
     "year": "2021",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm13449812/",
-            "name": "Sae Bom"
+            "name": "Sae Bom",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm9250205/",
-            "name": "Do-Yoon Min"
+            "name": "Do-Yoon Min",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm13383590/",
-            "name": "Yoon Yul"
+            "name": "Yoon Yul",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNGJjNzY0YzgtZmMzMC00MjMwLWFkYTYtM2YzMDZiYmUxYWZkXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Korean"
+        "Stars": [
+            "Sae Bom",
+            "Do-Yoon Min",
+            "Yoon Yul"
+        ],
+        "Writer": [
+            "Buk-gu"
+        ],
+        "Director": [
+            "Buk-gu"
         ],
         "Release date": [
-            "April 30, 2021 (South Korea)"
-        ],
-        "Official site": [
-            "movie - https://v18.sonagitv.tv/video/%ED%95%9C19%EC%98%81%ED%99%94-%EC%82%BC%EC%96%BC%EA%B0%84%EC%9D%B4-2021/"
-        ],
-        "Country of origin": [
-            "South Korea"
+            "2021"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm13928144/",
-            "name": "Buk-gu"
+            "name": "Buk-gu",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm13928144/",
-            "name": "Buk-gu"
+            "name": "Buk-gu",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt21634936/",
@@ -61,7 +67,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2021-04-30",
+    "datePublished": "2021",
+    "original_title": "Three Nerds",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-18T08:52:06"
+    "update_at": "2026-12-28T14:49:23"
 }

@@ -4,7 +4,7 @@
     "name": "Noi due",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Drama",
@@ -13,71 +13,135 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2300689/",
-            "name": "Federico Costantini"
+            "name": "Federico Costantini",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0825340/",
-            "name": "Giulia Louise Steigerwalt"
+            "name": "Giulia Louise Steigerwalt",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0081702/",
-            "name": "Claudio Bigagli"
+            "name": "Claudio Bigagli",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0070697/",
+            "name": "Francesca Benedetti",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1294507/",
+            "name": "Giulietta Revel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1190245/",
+            "name": "Francesco Martino",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3025523/",
+            "name": "Daniele Pilli",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2737017/",
+            "name": "Alessio Vassallo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0007845/",
+            "name": "Stefano Abbati",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2582693/",
+            "name": "Elena Cucci",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMWVhZGQ5OWItMGYxNi00NGJkLWE2NTctOGM3MDNlMjc4NzVlXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/eqmTmvB9vGJlht56my72366XkUK.jpg",
     "details": {
+        "Stars": [
+            "Federico Costantini",
+            "Giulia Louise Steigerwalt",
+            "Claudio Bigagli"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama",
+            "Romance"
+        ],
+        "Writer": [
+            "Giorgia Cortesi",
+            "Dino Gentili",
+            "Filippo Gentili"
+        ],
+        "Runtime": [
+            "98 min"
+        ],
+        "Director": [
+            "Massimo Coglitore"
+        ],
         "Language": [
             "Italian"
         ],
         "Release date": [
-            "June 12, 2008 (Italy)"
+            "2008-06-12"
         ],
         "Country of origin": [
             "Italy"
         ],
-        "Filming locations": [
-            "Roma, Lazio, Italy"
-        ],
         "Production companies": [
-            "11 Marzo Film",
             "Rai Fiction"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3042908/",
-            "name": "Giorgia Cortesi"
+            "name": "Giorgia Cortesi",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0313107/",
-            "name": "Dino Gentili"
+            "name": "Dino Gentili",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0313109/",
-            "name": "Filippo Gentili"
+            "name": "Filippo Gentili",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H38M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1318602/",
-            "name": "Massimo Coglitore"
+            "name": "Massimo Coglitore",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1245664/",
     "metascore": null,
-    "imdb_votes": 30,
+    "imdb_votes": 34,
     "popularity": 0,
-    "description": "The love story of two teenagers. Jack is a motorcyclist and Greta is a music student. They share a chemistry they cannot deny and a love they cannot ignore. Despite their opposite backgrounds, the young couple put their hearts on ...",
-    "imdb_rating": "6.4/10 from 30 users",
-    "release_date": [],
+    "description": "Jack is a motorcyclist and Greta is a music student. They share a chemistry they cannot deny and a love they cannot ignore. Despite their opposite backgrounds, the young couple put their hearts on the line for each other. But Greta is sick.",
+    "imdb_rating": "6.5/10 from 34 users",
+    "release_date": [
+        {
+            "date": "2008-06-12",
+            "country": "Italy"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2008-06-12",
-    "imdb_rating_average": 6.4,
-    "update_at": "2026-05-17T19:07:05"
+    "original_title": "Noi due",
+    "imdb_rating_average": 6.5,
+    "update_at": "2026-12-28T03:56:19"
 }

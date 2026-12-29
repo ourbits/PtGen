@@ -1,59 +1,93 @@
 {
     "aka": [],
     "sid": "tt0497497",
-    "name": "Audrey &amp; Einstein",
+    "name": "Audrey & Einstein",
     "site": "imdb",
     "year": "2004",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Comedy"
+        "Comedy",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0224323/",
-            "name": "Kristin Di Spaltro"
+            "name": "Kristin Di Spaltro",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2121571/",
-            "name": "Einstein"
+            "name": "Einstein",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1836646/",
-            "name": "Sean Bennett Geoghan"
+            "name": "Sean Bennett Geoghan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1450084/",
+            "name": "Ben Hayflick",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1296089/",
+            "name": "Trevor Heins",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMzk2MzAxNTcwM15BMl5BanBnXkFtZTgwMzQ4MDA2MDE@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/cE5PwPqOEO8Up5sTsB4m0VScB5.jpg",
     "details": {
+        "Stars": [
+            "Kristin Di Spaltro",
+            "Einstein",
+            "Sean Bennett Geoghan"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Julie Anne Meerschwam"
+        ],
+        "Runtime": [
+            "17 min"
+        ],
+        "Director": [
+            "Julie Anne Meerschwam"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "May 1, 2004 (United States)"
+            "2004-05-01"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
+        "Production companies": [
             "Kulture Machine"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": "A love story between a lonely girl and a googly-eyed fish.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2072934/",
-            "name": "Julie Anne Meerschwam"
+            "name": "Julie Anne Meerschwam",
+            "@type": "Person"
         }
     ],
     "duration": "PT17M",
     "keywords": [
-        "character name in title"
+        "love"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2072934/",
-            "name": "Julie Anne Meerschwam"
+            "name": "Julie Anne Meerschwam",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0497497/",
@@ -62,9 +96,15 @@
     "popularity": 0,
     "description": "A love story between a lonely girl and a googly-eyed fish",
     "imdb_rating": "7.8/10 from 20 users",
-    "release_date": [],
-    "contentRating": "TV-MA",
+    "release_date": [
+        {
+            "date": "2004-05-01",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
     "datePublished": "2004-05-01",
+    "original_title": "Audrey & Einstein",
     "imdb_rating_average": 7.8,
-    "update_at": "2026-02-06T06:49:39"
+    "update_at": "2026-12-28T11:14:23"
 }

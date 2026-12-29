@@ -4,78 +4,122 @@
     "name": "Gig",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Action"
+        "Action",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2959414/",
-            "name": "Mike McNamee"
+            "name": "Mike McNamee",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3094339/",
-            "name": "Aidan Bristow"
+            "name": "Aidan Bristow",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3281363/",
-            "name": "Nick Fullen-Collins"
+            "name": "Nick Fullen-Collins",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3282434/",
+            "name": "Jeffrey Wallace",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3281159/",
+            "name": "Megan Lee",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3145077/",
+            "name": "Steve Bernard",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3266264/",
+            "name": "Gabriel Lane",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3266264/",
+            "name": "Gabriel Lane",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3282083/",
+            "name": "Ruth Camarillo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3091050/",
+            "name": "Leland White",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Mike McNamee",
+            "Aidan Bristow",
+            "Nick Fullen-Collins"
+        ],
+        "Genres": [
+            "Action",
+            "Short"
+        ],
+        "Writer": [
+            "Ty Coughenour"
+        ],
+        "Runtime": [
+            "5 min"
+        ],
+        "Director": [
+            "Ty Coughenour",
+            "Brian L. Tan"
         ],
         "Release date": [
-            "October 29, 2008 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Royce Hall - 340 Royce Drive, UCLA, Westwood, Los Angeles, California, USA"
-        ],
-        "Production company": [
-            "FPS Productions"
+            "2008"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3282640/",
-            "name": "Ty Coughenour"
+            "name": "Ty Coughenour",
+            "@type": "Person"
         }
     ],
     "duration": "PT5M",
-    "keywords": [
-        "dystopia",
-        "gig",
-        "university of california los angeles",
-        "gun action",
-        "swat"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3282640/",
-            "name": "Ty Coughenour"
+            "name": "Ty Coughenour",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2792411/",
-            "name": "Brian L. Tan"
+            "name": "Brian L. Tan",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1357023/",
     "metascore": null,
-    "imdb_votes": 16,
+    "imdb_votes": 15,
     "popularity": 0,
-    "description": "In a not-too-distant dystopian future, one man earns a living through transporting dangerous, illegal products. With the authorities enclosing on all sides, his latest gig might be too much for him to handle.",
-    "imdb_rating": "7/10 from 16 users",
+    "description": null,
+    "imdb_rating": "7.2/10 from 15 users",
     "release_date": [],
-    "contentRating": "PG-13",
-    "datePublished": "2008-10-29",
-    "imdb_rating_average": 7,
-    "update_at": "2025-05-12T01:44:51"
+    "contentRating": null,
+    "datePublished": "2008",
+    "original_title": "Gig",
+    "imdb_rating_average": 7.2,
+    "update_at": "2026-12-28T17:49:18"
 }

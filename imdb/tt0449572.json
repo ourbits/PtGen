@@ -4,60 +4,67 @@
     "name": "Béjart!... Vous avez dit Béjart?...",
     "site": "imdb",
     "year": "2005",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Documentary"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0126762/",
-            "name": "Maurice Béjart"
+            "name": "Maurice Béjart",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0004462/",
-            "name": "Jean-Louis Trintignant"
+            "name": "Jean-Louis Trintignant",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMWNlNjQzYTItNTlkMi00Yjk3LTk0MDctYzMyYTQwNTMzYTBlXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "French"
+        "Stars": [
+            "Maurice Béjart",
+            "Jean-Louis Trintignant"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Writer": [
+            "Louis Paraz"
+        ],
+        "Runtime": [
+            "100 min"
+        ],
+        "Director": [
+            "Maurice Béjart",
+            "Serge Korber"
         ],
         "Release date": [
-            "March 13, 2005 (Belgium)"
-        ],
-        "Also known as": [
-            "Czy ktoś pytał o Bejarta?"
-        ],
-        "Country of origin": [
-            "France"
-        ],
-        "Production companies": [
-            "FR3 Méditerranée",
-            "Odyssée",
-            "Radio-Télévision Belge (RTB)"
+            "2005"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1450911/",
-            "name": "Louis Paraz"
+            "name": "Louis Paraz",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H40M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0126762/",
-            "name": "Maurice Béjart"
+            "name": "Maurice Béjart",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0466047/",
-            "name": "Serge Korber"
+            "name": "Serge Korber",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0449572/",
@@ -68,7 +75,8 @@
     "imdb_rating": "6.4/10 from 8 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2005-03-13",
+    "datePublished": "2005",
+    "original_title": "Béjart!... Vous avez dit Béjart?...",
     "imdb_rating_average": 6.4,
-    "update_at": "2025-06-12T23:49:11"
+    "update_at": "2026-12-28T14:07:06"
 }

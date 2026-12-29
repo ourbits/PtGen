@@ -4,73 +4,125 @@
     "name": "Neues aus dem Reihenhaus",
     "site": "imdb",
     "year": "2016",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0395226/",
-            "name": "Stephan Luca"
+            "name": "Stephan Luca",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0725292/",
-            "name": "Julia Richter"
+            "name": "Julia Richter",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0938531/",
-            "name": "Felicitas Woll"
+            "name": "Felicitas Woll",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1338409/",
+            "name": "Michelle Barthel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8105960/",
+            "name": "Colin Jones",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0127182/",
+            "name": "Susanne Böwe",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1356888/",
+            "name": "Felix Vörtler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0544801/",
+            "name": "Adnan Maral",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8105961/",
+            "name": "Pinar Mliwic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2584311/",
+            "name": "Sascha Nathan",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZjRiN2JlOGYtYmU4OS00MTRkLTllODktODllN2MyNjlkODIwXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/AmPnA9SzDFo3eptMcBFhlBTAyYG.jpg",
     "details": {
+        "Stars": [
+            "Stephan Luca",
+            "Julia Richter",
+            "Felicitas Woll"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "David Ungureit"
+        ],
+        "Runtime": [
+            "87 min"
+        ],
+        "Director": [
+            "Titus Selge"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "May 26, 2016 (Germany)"
-        ],
-        "Also known as": [
-            "Retrato de mis vecinos"
+            "2016-05-26"
         ],
         "Country of origin": [
             "Germany"
-        ],
-        "Filming locations": [
-            "Frankfurt am Main, Hesse, Germany"
-        ],
-        "Production companies": [
-            "U5 Filmproduktion GmbH",
-            "Zweites Deutsches Fernsehen (ZDF)"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0881227/",
-            "name": "David Ungureit"
+            "name": "David Ungureit",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H27M",
-    "keywords": [
-        "heteronormativity"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1082323/",
-            "name": "Titus Selge"
+            "name": "Titus Selge",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt5672248/",
     "metascore": null,
-    "imdb_votes": 74,
+    "imdb_votes": 83,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "5.5/10 from 74 users",
-    "release_date": [],
+    "imdb_rating": "5.5/10 from 83 users",
+    "release_date": [
+        {
+            "date": "2016-05-26",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2016-05-26",
+    "original_title": "Neues aus dem Reihenhaus",
     "imdb_rating_average": 5.5,
-    "update_at": "2025-02-05T14:34:01"
+    "update_at": "2026-12-28T02:07:24"
 }

@@ -4,73 +4,91 @@
     "name": "The Assastant",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Comedy"
+        "Comedy",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2841791/",
-            "name": "Greg Keller"
+            "name": "Greg Keller",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0101777/",
-            "name": "Guy Boyd"
+            "name": "Guy Boyd",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0715768/",
-            "name": "Ana Reeder"
+            "name": "Ana Reeder",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2836535/",
+            "name": "Thomas Poarch",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTQ5NjkxODkxM15BMl5BanBnXkFtZTcwNzE5Mjk5Mg@@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/hbyNg3AVdnddmYqNaF4uAjygm5f.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Greg Keller",
+            "Guy Boyd",
+            "Ana Reeder"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Scott Burkhardt"
+        ],
+        "Runtime": [
+            "15 min"
+        ],
+        "Director": [
+            "Scott Burkhardt"
         ],
         "Release date": [
-            "May 5, 2008 (United States)"
-        ],
-        "Official site": [
-            "Official site - http://www.theassasstant.blogspot.com/"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Newtown Square, Pennsylvania, USA"
-        ],
-        "Production company": [
-            "Small Motor Skills"
+            "2008-05-05"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0121995/",
-            "name": "Scott Burkhardt"
+            "name": "Scott Burkhardt",
+            "@type": "Person"
         }
     ],
     "duration": "PT15M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0121995/",
-            "name": "Scott Burkhardt"
+            "name": "Scott Burkhardt",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1267376/",
     "metascore": null,
     "imdb_votes": 24,
     "popularity": 0,
-    "description": "A young assistant seeks an apprenticeship with the elderly assassin for whom he works.",
+    "description": "When Staniel, an assassin's assistant, takes on a job solo it has unintended consequences for himself and his boss, Red Cobra.",
     "imdb_rating": "7.5/10 from 24 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2008-05-05",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2008-05-05",
+    "original_title": "The Assastant",
     "imdb_rating_average": 7.5,
-    "update_at": "2025-09-14T08:52:05"
+    "update_at": "2026-12-28T06:56:13"
 }

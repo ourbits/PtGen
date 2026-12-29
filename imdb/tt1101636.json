@@ -4,69 +4,111 @@
     "name": "The Agency",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1476990/",
-            "name": "Matt Walton"
+            "name": "Matt Walton",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0595282/",
-            "name": "Sean Modica"
+            "name": "Sean Modica",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1932342/",
-            "name": "Nicole Poole"
+            "name": "Nicole Poole",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0355477/",
+            "name": "Davis Hall",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0785854/",
+            "name": "Matt Servitto",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1491439/",
+            "name": "Jeremy Schwartz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2197708/",
+            "name": "Raymond McAnally",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0212603/",
+            "name": "Kelly Deadmon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2805243/",
+            "name": "Janet Passanante",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0994505/",
+            "name": "P.J. Bracco",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Matt Walton",
+            "Sean Modica",
+            "Nicole Poole"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Jack Picone"
+        ],
+        "Director": [
+            "Otto Cedeno"
         ],
         "Release date": [
-            "September 7, 2007 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "New York City, New York, USA"
-        ],
-        "Production company": [
-            "Fifth Column Media"
+            "2007"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm7421096/",
-            "name": "Jack Picone"
+            "name": "Jack Picone",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2373634/",
-            "name": "Otto Cedeno"
+            "name": "Otto Cedeno",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1101636/",
     "metascore": null,
-    "imdb_votes": 15,
+    "imdb_votes": 16,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "9/10 from 15 users",
+    "imdb_rating": "9.5/10 from 16 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2007-09-07",
-    "imdb_rating_average": 9,
-    "update_at": "2025-03-15T13:12:34"
+    "datePublished": "2007",
+    "original_title": "The Agency",
+    "imdb_rating_average": 9.5,
+    "update_at": "2026-12-29T01:00:27"
 }

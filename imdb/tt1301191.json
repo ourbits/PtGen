@@ -4,53 +4,63 @@
     "name": "Snapshot",
     "site": "imdb",
     "year": "2008",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3226559/",
-            "name": "Aryeh Lappin"
+            "name": "Aryeh Lappin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2188538/",
-            "name": "Morgan Lynch"
+            "name": "Morgan Lynch",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Languages": [
-            "English",
-            "Korean"
+        "Stars": [
+            "Aryeh Lappin",
+            "Morgan Lynch"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Alessio Giorgetti"
+        ],
+        "Runtime": [
+            "14 min"
+        ],
+        "Director": [
+            "Alessio Giorgetti"
         ],
         "Release date": [
-            "February 13, 2008 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Centro-Films"
+            "2008"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1132334/",
-            "name": "Alessio Giorgetti"
+            "name": "Alessio Giorgetti",
+            "@type": "Person"
         }
     ],
     "duration": "PT14M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1132334/",
-            "name": "Alessio Giorgetti"
+            "name": "Alessio Giorgetti",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1301191/",
@@ -58,10 +68,11 @@
     "imdb_votes": 7,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "10/10 from 7 users",
+    "imdb_rating": "10.0/10 from 7 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2008-02-13",
-    "imdb_rating_average": 10,
-    "update_at": "2026-02-05T12:28:34"
+    "datePublished": "2008",
+    "original_title": "Snapshot",
+    "imdb_rating_average": 10.0,
+    "update_at": "2026-12-28T16:35:30"
 }

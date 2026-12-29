@@ -3,56 +3,83 @@
     "sid": "tt0833440",
     "name": "As Dioptrias de Elisa",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2002",
+    "@type": "TVMovie",
     "genre": [
         "Romance"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0844516/",
-            "name": "Sofia Sá da Bandeira"
+            "name": "Sofia Sá da Bandeira",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0630312/",
-            "name": "Joaquim Nicolau"
+            "name": "Joaquim Nicolau",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2186309/",
-            "name": "Élvio Camacho"
+            "name": "Élvio Camacho",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0051990/",
+            "name": "António Banha",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0053770/",
+            "name": "Luísa Barbosa",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0029232/",
+            "name": "Pedro Carreira",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Portuguese"
+        "Stars": [
+            "Sofia Sá da Bandeira",
+            "Joaquim Nicolau",
+            "Élvio Camacho"
+        ],
+        "Genres": [
+            "Romance"
+        ],
+        "Writer": [
+            "António Gancho"
+        ],
+        "Runtime": [
+            "22 min"
+        ],
+        "Director": [
+            "António Escudeiro"
         ],
         "Release date": [
-            "2002 (Portugal)"
-        ],
-        "Country of origin": [
-            "Portugal"
-        ],
-        "Production companies": [
-            "Filmes da Rua",
-            "Rádio e Televisão de Portugal (RTP)"
+            "2002"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2336275/",
-            "name": "António Gancho"
+            "name": "António Gancho",
+            "@type": "Person"
         }
     ],
     "duration": "PT22M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0260479/",
-            "name": "António Escudeiro"
+            "name": "António Escudeiro",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0833440/",
@@ -63,7 +90,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2002",
+    "original_title": "As Dioptrias de Elisa",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-25T01:52:11"
+    "update_at": "2026-12-29T00:56:07"
 }

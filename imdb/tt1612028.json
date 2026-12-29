@@ -3,62 +3,99 @@
     "sid": "tt1612028",
     "name": "Smarty Pants",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2010",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Comedy",
-        "Family"
+        "Family",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0333702/",
-            "name": "David Alan Graf"
+            "name": "David Alan Graf",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2188830/",
-            "name": "Jessi Haddad"
+            "name": "Jessi Haddad",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2189675/",
-            "name": "Nikki Haddad"
+            "name": "Nikki Haddad",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3827285/",
+            "name": "Ricky Keelan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0505916/",
+            "name": "Molly Levine",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0774481/",
+            "name": "Kitty Schoentag",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "David Alan Graf",
+            "Jessi Haddad",
+            "Nikki Haddad"
         ],
-        "Country of origin": [
-            "United States"
+        "Genres": [
+            "Comedy",
+            "Family",
+            "Short"
+        ],
+        "Writer": [
+            "Kristina Schoentag"
+        ],
+        "Runtime": [
+            "5 min"
+        ],
+        "Director": [
+            "Alex Teslik III"
+        ],
+        "Release date": [
+            "2010"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1975890/",
-            "name": "Kristina Schoentag"
+            "name": "Kristina Schoentag",
+            "@type": "Person"
         }
     ],
     "duration": "PT5M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1010118/",
-            "name": "Alex Teslik III"
+            "name": "Alex Teslik III",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1612028/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Twin sisters rival over an honor student bumper sticker pitting brain power against schoolyard savvy.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2010",
+    "original_title": "Smarty Pants",
     "imdb_rating_average": 0,
-    "update_at": "2026-05-10T07:56:17"
+    "update_at": "2026-12-28T18:35:19"
 }

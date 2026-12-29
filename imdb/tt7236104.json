@@ -3,86 +3,157 @@
     "sid": "tt7236104",
     "name": "May Day",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2017",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Comedy",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm6845229/",
-            "name": "Tom Adjibi"
+            "name": "Tom Adjibi",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0029240/",
-            "name": "Simon André"
+            "name": "Simon André",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3738660/",
-            "name": "Chokri Ben Chikha"
-        }
-    ],
-    "critic": 3,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzc1NDU0NTEtNWUyYi00NmFiLThmODctMDIzMTIzMGRmNWM0XkEyXkFqcGc@._V1_.jpg",
-    "details": {
-        "Language": [
-            "French"
-        ],
-        "Release date": [
-            "May 2017 (Belgium)"
-        ],
-        "Official sites": [
-            "May Day - http://www.eklektik.be/fr/films/may-day-15.html#.XC858c9Kh7M",
-            "Official site - http://www.eklektik.be/basic_pages.php?pID=99&type=page&language=en"
-        ],
-        "Country of origin": [
-            "Belgium"
-        ],
-        "Production company": [
-            "Eklektik Productions"
-        ]
-    },
-    "reviews": 0,
-    "creators": [
+            "name": "Chokri Ben Chikha",
+            "@type": "Person"
+        },
         {
-            "url": "https://www.imdb.com/name/nm1583016/",
-            "name": "Fedrik De Beul"
+            "url": "https://www.imdb.com/name/nm9190671/",
+            "name": "Viktor Biserov",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7404100/",
+            "name": "Mathieu Debaty",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm9190670/",
+            "name": "Thierry Hellin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4017948/",
+            "name": "Lydia Indjova",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4306483/",
+            "name": "Besnik Limani",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm9190672/",
-            "name": "Javier Lopez"
+            "name": "Javier Lopez",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1595165/",
+            "name": "Catherine Salée",
+            "@type": "Person"
+        }
+    ],
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/6elD270XCMuH1uTw0lYUoVWbIF0.jpg",
+    "details": {
+        "Stars": [
+            "Tom Adjibi",
+            "Simon André",
+            "Chokri Ben Chikha"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Fedrik De Beul",
+            "Javier Lopez",
+            "Olivier Magis"
+        ],
+        "Runtime": [
+            "22 min"
+        ],
+        "Director": [
+            "Fedrik De Beul",
+            "Olivier Magis"
+        ],
+        "Language": [
+            "French",
+            "Dutch; Flemish"
+        ],
+        "Release date": [
+            "2017-10-19"
+        ],
+        "Country of origin": [
+            "Belgium"
+        ]
+    },
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm1583016/",
+            "name": "Fedrik De Beul",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm9190672/",
+            "name": "Javier Lopez",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2087431/",
-            "name": "Olivier Magis"
+            "name": "Olivier Magis",
+            "@type": "Person"
         }
     ],
     "duration": "PT22M",
-    "keywords": [
-        "seeking a job",
-        "auction",
-        "theft"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1583016/",
-            "name": "Fedrik De Beul"
+            "name": "Fedrik De Beul",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2087431/",
-            "name": "Olivier Magis"
+            "name": "Olivier Magis",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt7236104/",
     "metascore": null,
-    "imdb_votes": 159,
+    "imdb_votes": 169,
     "popularity": 0,
-    "description": "A dozen desperate job seekers find themselves trapped in the most awkward job interview ever.",
-    "imdb_rating": "7.4/10 from 159 users",
-    "release_date": [],
+    "description": "In Thierry's living room, several people have gathered. None of them know each other but they are all there to try and fulfil the same dream. They want to find a job... and quickly. But we're in Brussels, so nothing goes quite as planned.",
+    "imdb_rating": "7.5/10 from 169 users",
+    "release_date": [
+        {
+            "date": "2023-09-04",
+            "country": "France"
+        },
+        {
+            "date": "2017-11-03",
+            "country": "South Korea"
+        },
+        {
+            "date": "2017-10-19",
+            "country": "Poland"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 7.4,
-    "update_at": "2025-05-23T01:14:08"
+    "datePublished": "2017-10-19",
+    "original_title": "May Day",
+    "imdb_rating_average": 7.5,
+    "update_at": "2026-12-28T04:14:13"
 }

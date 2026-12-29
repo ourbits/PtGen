@@ -4,66 +4,89 @@
     "name": "No Way Out",
     "site": "imdb",
     "year": "2011",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Horror"
+        "Horror",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1410105/",
-            "name": "AJ Bowen"
+            "name": "AJ Bowen",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMWZmN2U0MjItYWU5Ny00YjNmLWI2ODgtNDhkMTNhMWMxMjYzXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/cn6dHtLruSEOjG0ZaDGDad5Mv0B.jpg",
     "details": {
+        "Stars": [
+            "AJ Bowen"
+        ],
+        "Genres": [
+            "Horror",
+            "Short"
+        ],
+        "Writer": [
+            "Aaron Morgan",
+            "Eric Vespe"
+        ],
+        "Runtime": [
+            "8 min"
+        ],
+        "Director": [
+            "Aaron Morgan"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "September 22, 2011 (United States)"
+            "2011-01-01"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Austin, Texas, USA"
-        ],
-        "Production company": [
+        "Production companies": [
             "Arcanum Pictures"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1031240/",
-            "name": "Aaron Morgan"
+            "name": "Aaron Morgan",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0895266/",
-            "name": "Eric Vespe"
+            "name": "Eric Vespe",
+            "@type": "Person"
         }
     ],
     "duration": "PT8M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1031240/",
-            "name": "Aaron Morgan"
+            "name": "Aaron Morgan",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt2047809/",
     "metascore": null,
-    "imdb_votes": 68,
+    "imdb_votes": 72,
     "popularity": 0,
-    "description": "A man trapped by his own darkness seeks an escape.",
-    "imdb_rating": "5.3/10 from 68 users",
-    "release_date": [],
+    "description": "Isolated in a place where twisted creatures torment him from the dark, a man desperately tries to find an escape.",
+    "imdb_rating": "5.3/10 from 72 users",
+    "release_date": [
+        {
+            "date": "2011-01-01",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2011-09-22",
+    "datePublished": "2011-01-01",
+    "original_title": "No Way Out",
     "imdb_rating_average": 5.3,
-    "update_at": "2026-03-22T09:14:49"
+    "update_at": "2026-12-28T14:35:17"
 }

@@ -4,72 +4,83 @@
     "name": "How to Say I Love You.",
     "site": "imdb",
     "year": "2009",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Drama",
-        "Romance"
+        "Romance",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3929508/",
-            "name": "Sam Lucas Smith"
+            "name": "Sam Lucas Smith",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3313981/",
-            "name": "Nicola Potts"
+            "name": "Nicola Potts",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Sam Lucas Smith",
+            "Nicola Potts"
+        ],
+        "Genres": [
+            "Drama",
+            "Romance",
+            "Short"
+        ],
+        "Writer": [
+            "Francesca Sophia",
+            "Hayley Stuart"
+        ],
+        "Runtime": [
+            "8 min"
+        ],
+        "Director": [
+            "Francesca Sophia"
         ],
         "Release date": [
-            "January 9, 2009 (United Kingdom)"
-        ],
-        "Country of origin": [
-            "United Kingdom"
-        ],
-        "Filming locations": [
-            "Manchester, Greater Manchester, England, UK"
+            "2009"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3314918/",
-            "name": "Francesca Sophia"
+            "name": "Francesca Sophia",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm7232839/",
-            "name": "Hayley Stuart"
+            "name": "Hayley Stuart",
+            "@type": "Person"
         }
     ],
     "duration": "PT8M",
-    "keywords": [
-        "stranger",
-        "reading",
-        "park",
-        "isolation",
-        "internet"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3314918/",
-            "name": "Francesca Sophia"
+            "name": "Francesca Sophia",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1378263/",
     "metascore": null,
     "imdb_votes": 79,
     "popularity": 0,
-    "description": "Two strangers meet in a park and strike up an unlikely and intimate conversation.",
+    "description": null,
     "imdb_rating": "8.1/10 from 79 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2009-01-09",
+    "datePublished": "2009",
+    "original_title": "How to Say I Love You.",
     "imdb_rating_average": 8.1,
-    "update_at": "2025-09-09T20:56:26"
+    "update_at": "2026-12-28T12:28:14"
 }

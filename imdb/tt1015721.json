@@ -4,7 +4,7 @@
     "name": "Io e mamma",
     "site": "imdb",
     "year": "2007",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Comedy",
         "Drama",
@@ -13,48 +13,121 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0762248/",
-            "name": "Stefania Sandrelli"
+            "name": "Stefania Sandrelli",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0090545/",
-            "name": "Cesare Bocci"
+            "name": "Cesare Bocci",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0762246/",
-            "name": "Amanda Sandrelli"
+            "name": "Amanda Sandrelli",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1572361/",
+            "name": "Genti Kame",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6375222/",
+            "name": "Antonio Rocco",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1530037/",
+            "name": "Roberto Infascelli",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2899175/",
+            "name": "Alessandro Borghi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0299289/",
+            "name": "Cosimo Fusco",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1779438/",
+            "name": "Valentina Lodovini",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0346315/",
+            "name": "Orso Maria Guerrini",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYWRmMGUzOWYtYmE3Ny00YjQ0LWFmNWYtYzk2MzA3ZTAyZWU0XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "Italian"
+        "Stars": [
+            "Stefania Sandrelli",
+            "Cesare Bocci",
+            "Amanda Sandrelli"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama",
+            "Romance"
+        ],
+        "Writer": [
+            "Francesca Melandri",
+            "Raffaele Napoli",
+            "Roberto Pace"
+        ],
+        "Runtime": [
+            "100 min"
+        ],
+        "Director": [
+            "Andrea Barzini"
         ],
         "Release date": [
-            "April 17, 2007 (Italy)"
-        ],
-        "Country of origin": [
-            "Italy"
-        ],
-        "Production company": [
-            "Fascino PGT"
+            "2007"
         ]
     },
     "reviews": 0,
-    "creators": [],
-    "duration": null,
-    "keywords": [
-        "tv mini series"
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0577362/",
+            "name": "Francesca Melandri",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2630087/",
+            "name": "Raffaele Napoli",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0655169/",
+            "name": "Roberto Pace",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT1H40M",
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0059545/",
+            "name": "Andrea Barzini",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1015721/",
     "metascore": null,
     "imdb_votes": 12,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "4/10 from 12 users",
+    "imdb_rating": "4.6/10 from 12 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2007-04-17",
-    "imdb_rating_average": 4,
-    "update_at": "2026-01-16T04:56:41"
+    "datePublished": "2007",
+    "original_title": "Io e mamma",
+    "imdb_rating_average": 4.6,
+    "update_at": "2026-12-28T06:00:49"
 }
