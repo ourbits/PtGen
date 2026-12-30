@@ -4,58 +4,100 @@
     "name": "Missing",
     "site": "imdb",
     "year": "2014",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Horror"
+        "Horror",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2044912/",
-            "name": "Ron Swallow"
+            "name": "Ron Swallow",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm6235694/",
-            "name": "Jean Lohof"
+            "name": "Jean Lohof",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1952009/",
-            "name": "Nicole Malgarini"
+            "name": "Nicole Malgarini",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6235697/",
+            "name": "Kayla Hendrey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5887448/",
+            "name": "Alberto David Mercado",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6235698/",
+            "name": "Kelley Knudson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3940783/",
+            "name": "Linnea Sage",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm6235695/",
+            "name": "Fernanda Torres",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTY0NTA1Mzc4MV5BMl5BanBnXkFtZTgwNzYyMTM3MTE@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/ufh4oBlW8TjUxNe4jODBWXSxvNJ.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Ron Swallow",
+            "Jean Lohof",
+            "Nicole Malgarini"
+        ],
+        "Genres": [
+            "Horror",
+            "Short"
+        ],
+        "Writer": [
+            "Joey Medina"
+        ],
+        "Runtime": [
+            "14 min"
+        ],
+        "Director": [
+            "Joey Medina"
         ],
         "Release date": [
-            "February 9, 2014 (United States)"
+            "2014-11-11"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Filming locations": [
-            "California, USA"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0575707/",
-            "name": "Joey Medina"
+            "name": "Joey Medina",
+            "@type": "Person"
         }
     ],
     "duration": "PT14M",
     "keywords": [
-        "latino",
-        "hixploitation",
-        "urban setting"
+        "short film",
+        "horror"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0575707/",
-            "name": "Joey Medina"
+            "name": "Joey Medina",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt3483600/",
@@ -64,9 +106,15 @@
     "popularity": 0,
     "description": "A man and his 92 year old grandmother kidnap, torture and kill women.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2014-11-11",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2014-02-09",
+    "datePublished": "2014-11-11",
+    "original_title": "Missing",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-03T01:00:20"
+    "update_at": "2026-12-29T15:14:22"
 }

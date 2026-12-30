@@ -4,46 +4,57 @@
     "name": "Miriam mängib peitust",
     "site": "imdb",
     "year": "2004",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Animation",
         "Short"
     ],
+    "actors": [],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BODAwOTZhNGItMzY3Mi00OTYyLTgyODYtYmY3ODZiYmE4NzVhXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Release date": [
-            "October 14, 2004 (Estonia)"
+        "Genres": [
+            "Animation",
+            "Short"
         ],
-        "Also known as": [
-            "Miriam Plays Hide and Seek"
+        "Writer": [
+            "Peep Pedmanson",
+            "Leelo Tungal"
+        ],
+        "Runtime": [
+            "5 min"
+        ],
+        "Director": [
+            "Priit Tender"
+        ],
+        "Release date": [
+            "2004-01-01"
         ],
         "Country of origin": [
             "Estonia"
-        ],
-        "Production company": [
-            "Nukufilm"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1315468/",
-            "name": "Peep Pedmanson"
+            "name": "Peep Pedmanson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1888494/",
-            "name": "Leelo Tungal"
+            "name": "Leelo Tungal",
+            "@type": "Person"
         }
     ],
     "duration": "PT5M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1173340/",
-            "name": "Priit Tender"
+            "name": "Priit Tender",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0453157/",
@@ -52,9 +63,15 @@
     "popularity": 0,
     "description": "Miriam and her little brother play hide and seek with the chicken. There is some confusion when the chicken is locked in the cupboard and tomato sauce is spilled on the ground.",
     "imdb_rating": "6.7/10 from 10 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2004-01-01",
+            "country": "Estonia"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2004-10-14",
+    "datePublished": "2004-01-01",
+    "original_title": "Miriam mängib peitust",
     "imdb_rating_average": 6.7,
-    "update_at": "2026-02-25T11:56:47"
+    "update_at": "2026-12-29T10:42:15"
 }

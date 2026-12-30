@@ -5,67 +5,89 @@
     "site": "imdb",
     "year": "1990",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2803981/",
-            "name": "Makoto Sugimoto"
+            "name": "Makoto Sugimoto",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0999206/",
-            "name": "Kyôko Hashimoto"
+            "name": "Kyôko Hashimoto",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm4826264/",
-            "name": "Yoshimi Shirato"
+            "name": "Yoshimi Shirato",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/zLOKqEUcuDtw4RKu9uY63DP4DZr.jpg",
     "details": {
+        "Stars": [
+            "Makoto Sugimoto",
+            "Kyôko Hashimoto",
+            "Yoshimi Shirato"
+        ],
+        "Writer": [
+            "Kô Yanase"
+        ],
+        "Runtime": [
+            "60 min"
+        ],
+        "Director": [
+            "Kosuke Fujiwara"
+        ],
         "Language": [
             "Japanese"
         ],
         "Release date": [
-            "November 13, 1990 (Japan)"
-        ],
-        "Also known as": [
-            "ものたりない"
+            "1990-11-13"
         ],
         "Country of origin": [
             "Japan"
         ],
-        "Production company": [
+        "Production companies": [
             "Tôkatsu Pro"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm5376563/",
-            "name": "Kô Yanase"
+            "name": "Kô Yanase",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H",
     "keywords": [
-        "pinku eiga",
-        "softcore"
+        "pink film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0297876/",
-            "name": "Kosuke Fujiwara"
+            "name": "Kosuke Fujiwara",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt2555104/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": null,
+    "description": "Men and women swept along in a harsh world. Overly aggressive sex can lead to a breakup! An outburst of angry sex. Do these young people have a future?!",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1990-11-13",
+            "country": "Japan"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1990-11-13",
+    "original_title": "Monotarinai",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-19T21:13:11"
+    "update_at": "2026-12-29T16:49:22"
 }

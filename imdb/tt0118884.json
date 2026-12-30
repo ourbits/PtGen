@@ -1,5 +1,30 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "接触未来",
+            "country": "China"
+        },
+        {
+            "title": "コンタクト",
+            "country": "Japan"
+        },
+        {
+            "title": "コンタクト：1997",
+            "country": "Japan"
+        },
+        {
+            "title": "超時空接觸",
+            "country": "Hong Kong SAR China"
+        },
+        {
+            "title": "超時空接觸",
+            "country": "Taiwan"
+        },
+        {
+            "title": "Kontakt",
+            "country": "Czech Republic"
+        }
+    ],
     "sid": "tt0118884",
     "name": "Contact",
     "site": "imdb",
@@ -13,85 +38,331 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000149/",
-            "name": "Jodie Foster"
+            "name": "Jodie Foster",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000190/",
-            "name": "Matthew McConaughey"
+            "name": "Matthew McConaughey",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0000643/",
-            "name": "Tom Skerritt"
+            "name": "Tom Skerritt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000457/",
+            "name": "John Hurt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0540441/",
+            "name": "Jena Malone",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001556/",
+            "name": "David Morse",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0086553/",
+            "name": "Geoffrey Blake",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001209/",
+            "name": "William Fichtner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0156341/",
+            "name": "SaMi Chester",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0573934/",
+            "name": "Timothy McNeil",
+            "@type": "Person"
         }
     ],
-    "critic": 88,
-    "poster": "https://m.media-amazon.com/images/M/MV5BM2JiYmE1Y2UtNDQ3YS00YTZhLTk5MzAtYzEzMzIyNTM4OTRlXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/bCpMIywuNZeWt3i5UMLEIc0VSwM.jpg",
     "details": {
-        "Languages": [
+        "Stars": [
+            "Jodie Foster",
+            "Matthew McConaughey",
+            "Tom Skerritt"
+        ],
+        "Genres": [
+            "Drama",
+            "Mystery",
+            "Sci-Fi"
+        ],
+        "Writer": [
+            "James V. Hart",
+            "Michael Goldenberg",
+            "Carl Sagan"
+        ],
+        "Runtime": [
+            "150 min"
+        ],
+        "Director": [
+            "Robert Zemeckis"
+        ],
+        "Language": [
             "English",
-            "Spanish",
-            "German",
-            "Russian"
+            "Russian",
+            "Spanish"
         ],
         "Release date": [
-            "July 11, 1997 (United States)"
-        ],
-        "Also known as": [
-            "Contacto"
-        ],
-        "Official sites": [
-            "Official Facebook - https://www.facebook.com/Contact-354867151218228/",
-            "Warner Bros. (United States) - http://contact-themovie.warnerbros.com/"
+            "1997-07-11"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Arecibo Observatory, Arecibo, Puerto Rico"
-        ],
         "Production companies": [
-            "Warner Bros.",
-            "South Side Amusement Company"
+            "South Side Amusement Company",
+            "Warner Bros. Pictures"
         ]
     },
-    "reviews": 825,
+    "reviews": 0,
+    "tagline": "Take a journey to the heart of the universe.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0366337/",
-            "name": "James V. Hart"
+            "name": "James V. Hart",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0325533/",
-            "name": "Michael Goldenberg"
+            "name": "Michael Goldenberg",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0755981/",
-            "name": "Carl Sagan"
+            "name": "Carl Sagan",
+            "@type": "Person"
         }
     ],
     "duration": "PT2H30M",
     "keywords": [
-        "first contact",
-        "wormhole",
+        "based on novel or book",
         "nasa",
+        "extraterrestrial technology",
+        "new mexico",
+        "prime number",
+        "radio wave",
+        "wormhole",
+        "fanatic",
+        "spirituality",
         "religion",
-        "message from outer space"
+        "scientist",
+        "sabotage",
+        "ham radio",
+        "astronomy",
+        "alien contact",
+        "mechanical engineering",
+        "observatory",
+        "eccentric man",
+        "radio telescope",
+        "defiant"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0000709/",
-            "name": "Robert Zemeckis"
+            "name": "Robert Zemeckis",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0118884/",
-    "metascore": 62,
-    "imdb_votes": 303418,
-    "popularity": 1329,
-    "description": "Dr. Ellie Arroway, after years of searching, finds conclusive radio proof of extraterrestrial intelligence, sending plans for a mysterious machine.",
-    "imdb_rating": "7.5/10 from 303418 users",
-    "release_date": [],
+    "metascore": null,
+    "imdb_votes": 320203,
+    "popularity": 1299,
+    "description": "A radio astronomer receives the first extraterrestrial radio signal ever picked up on Earth. As the world powers scramble to decipher the message and decide upon a course of action, she must make some difficult decisions between her beliefs, the truth, and reality.",
+    "imdb_rating": "7.5/10 from 320203 users",
+    "release_date": [
+        {
+            "date": "2009-10-06",
+            "country": "United Arab Emirates"
+        },
+        {
+            "date": "1997-09-11",
+            "country": "Argentina"
+        },
+        {
+            "date": "1997-10-10",
+            "country": "Austria"
+        },
+        {
+            "date": "1997-10-16",
+            "country": "Australia"
+        },
+        {
+            "date": "1997-09-17",
+            "country": "Belgium"
+        },
+        {
+            "date": "1997-12-05",
+            "country": "Bulgaria"
+        },
+        {
+            "date": "1997-09-19",
+            "country": "Brazil"
+        },
+        {
+            "date": "1997-07-11",
+            "country": "Canada"
+        },
+        {
+            "date": "1997-09-19",
+            "country": "Switzerland"
+        },
+        {
+            "date": "1997-09-25",
+            "country": "Chile"
+        },
+        {
+            "date": "1997-09-05",
+            "country": "Colombia"
+        },
+        {
+            "date": "1997-11-13",
+            "country": "Czech Republic"
+        },
+        {
+            "date": "1997-10-09",
+            "country": "Germany"
+        },
+        {
+            "date": "1997-10-10",
+            "country": "Denmark"
+        },
+        {
+            "date": "1997-12-05",
+            "country": "Estonia"
+        },
+        {
+            "date": "1997-09-19",
+            "country": "Spain"
+        },
+        {
+            "date": "1997-10-10",
+            "country": "Finland"
+        },
+        {
+            "date": "1997-09-01",
+            "country": "France"
+        },
+        {
+            "date": "1997-09-26",
+            "country": "United Kingdom"
+        },
+        {
+            "date": "1997-11-07",
+            "country": "Greece"
+        },
+        {
+            "date": "1997-10-16",
+            "country": "Hong Kong SAR China"
+        },
+        {
+            "date": "1997-11-18",
+            "country": "Croatia"
+        },
+        {
+            "date": "1997-11-13",
+            "country": "Hungary"
+        },
+        {
+            "date": "1997-09-26",
+            "country": "Ireland"
+        },
+        {
+            "date": "2013-11-19",
+            "country": "India"
+        },
+        {
+            "date": "1997-09-26",
+            "country": "Iceland"
+        },
+        {
+            "date": "1997-11-26",
+            "country": "Italy"
+        },
+        {
+            "date": "1997-09-13",
+            "country": "Japan"
+        },
+        {
+            "date": "1997-11-15",
+            "country": "South Korea"
+        },
+        {
+            "date": "1997-11-05",
+            "country": "Kuwait"
+        },
+        {
+            "date": "1998-01-09",
+            "country": "Lithuania"
+        },
+        {
+            "date": "1997-09-26",
+            "country": "Mexico"
+        },
+        {
+            "date": "1997-10-30",
+            "country": "Netherlands"
+        },
+        {
+            "date": "1997-10-23",
+            "country": "New Zealand"
+        },
+        {
+            "date": "2009-09-08",
+            "country": "Philippines"
+        },
+        {
+            "date": "1997-11-07",
+            "country": "Poland"
+        },
+        {
+            "date": "1997-10-17",
+            "country": "Portugal"
+        },
+        {
+            "date": "1997-11-07",
+            "country": "Sweden"
+        },
+        {
+            "date": "1997-10-02",
+            "country": "Singapore"
+        },
+        {
+            "date": "1997-11-22",
+            "country": "Thailand"
+        },
+        {
+            "date": "1997-10-31",
+            "country": "Turkey"
+        },
+        {
+            "date": "1997-10-25",
+            "country": "Taiwan"
+        },
+        {
+            "date": "1997-07-01",
+            "country": "United States"
+        },
+        {
+            "date": "1997-10-31",
+            "country": "South Africa"
+        }
+    ],
     "contentRating": "PG",
     "datePublished": "1997-07-11",
+    "original_title": "Contact",
     "imdb_rating_average": 7.5,
-    "update_at": "2025-05-16T04:42:03"
+    "update_at": "2026-12-29T23:07:21"
 }

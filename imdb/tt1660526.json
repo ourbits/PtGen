@@ -5,51 +5,84 @@
     "site": "imdb",
     "year": "1922",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1084539/",
-            "name": "Maria Mindzenty"
+            "name": "Maria Mindzenty",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1662658/",
-            "name": "Grete Volkmar"
+            "name": "Grete Volkmar",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0094766/",
-            "name": "Ferdinand Bonn"
+            "name": "Ferdinand Bonn",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0480145/",
+            "name": "Hans Lackner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2541217/",
+            "name": "Ernst Bath",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0251332/",
+            "name": "Kurt Ehrle",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3934552/",
+            "name": "Norbert Balajthy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0903178/",
+            "name": "Erika Wagner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0823731/",
+            "name": "Fritz Strassny",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0286122/",
+            "name": "Karl Forest",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Languages": [
-            "None",
-            "German"
+        "Stars": [
+            "Maria Mindzenty",
+            "Grete Volkmar",
+            "Ferdinand Bonn"
+        ],
+        "Director": [
+            "Karl Forest"
         ],
         "Release date": [
-            "June 30, 1922 (Austria)"
-        ],
-        "Also known as": [
-            "Schach dem Leben"
-        ],
-        "Country of origin": [
-            "Austria"
-        ],
-        "Production company": [
-            "Jop-Film"
+            "1922"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0286122/",
-            "name": "Karl Forest"
+            "name": "Karl Forest",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1660526/",
@@ -60,7 +93,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1922-06-30",
+    "datePublished": "1922",
+    "original_title": "Der Dämon des Grand Hotel Majestic",
     "imdb_rating_average": 0,
-    "update_at": "2026-04-18T06:28:20"
+    "update_at": "2026-12-29T13:07:22"
 }

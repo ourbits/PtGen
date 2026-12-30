@@ -4,72 +4,98 @@
     "name": "The Midnight Express",
     "site": "imdb",
     "year": "2002",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Family",
-        "Short",
-        "Fantasy"
+        "Fantasy",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1290174/",
-            "name": "Ryan Cox"
+            "name": "Ryan Cox",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1296464/",
-            "name": "Michael K. Simmons"
+            "name": "Michael K. Simmons",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1291624/",
-            "name": "Jacqueline Christy"
+            "name": "Jacqueline Christy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1290165/",
+            "name": "Larry Collins",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1293176/",
+            "name": "Jason Kraid",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1296485/",
+            "name": "Dennis Storer",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTAwOTcwMzcyMDheQTJeQWpwZ15BbWU3MDk1OTc2MDQ@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Ryan Cox",
+            "Michael K. Simmons",
+            "Jacqueline Christy"
+        ],
+        "Genres": [
+            "Family",
+            "Fantasy",
+            "Short"
+        ],
+        "Writer": [
+            "Ryan Landels"
+        ],
+        "Runtime": [
+            "6 min"
+        ],
+        "Director": [
+            "Ryan Landels"
         ],
         "Release date": [
-            "October 26, 2002 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "University of Southern California (USC)"
+            "2002"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1293285/",
-            "name": "Ryan Landels"
+            "name": "Ryan Landels",
+            "@type": "Person"
         }
     ],
     "duration": "PT6M",
-    "keywords": [
-        "train",
-        "midnight",
-        "fairy tale",
-        "locomotive",
-        "student film"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1293285/",
-            "name": "Ryan Landels"
+            "name": "Ryan Landels",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0345660/",
     "metascore": null,
-    "imdb_votes": 62,
+    "imdb_votes": 63,
     "popularity": 0,
-    "description": "When an overnight express train is detoured through his bedroom, young Charlie Foster takes matters into his own hands to get a good night&apos;s sleep.",
-    "imdb_rating": "4.8/10 from 62 users",
+    "description": null,
+    "imdb_rating": "4.9/10 from 63 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2002-10-26",
-    "imdb_rating_average": 4.8,
-    "update_at": "2025-07-24T16:40:11"
+    "datePublished": "2002",
+    "original_title": "The Midnight Express",
+    "imdb_rating_average": 4.9,
+    "update_at": "2026-12-30T00:28:13"
 }

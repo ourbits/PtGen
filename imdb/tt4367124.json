@@ -3,62 +3,89 @@
     "sid": "tt4367124",
     "name": "The First Session",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2015",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Comedy",
-        "Romance"
+        "Romance",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1231867/",
-            "name": "Parvesh Cheena"
+            "name": "Parvesh Cheena",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3203814/",
-            "name": "Mouzam Makkar"
+            "name": "Mouzam Makkar",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3401111/",
-            "name": "Fawzia Mirza"
+            "name": "Fawzia Mirza",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTcyMDQzMDc1OF5BMl5BanBnXkFtZTgwNDY0NjEzNTE@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/xwdRnIRU9ByXk5glmMMJ5zZ2lKd.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Parvesh Cheena",
+            "Mouzam Makkar",
+            "Fawzia Mirza"
         ],
-        "Country of origin": [
-            "United States"
+        "Genres": [
+            "Comedy",
+            "Romance",
+            "Short"
+        ],
+        "Writer": [
+            "Fawzia Mirza"
+        ],
+        "Runtime": [
+            "7 min"
+        ],
+        "Director": [
+            "Ryan Logan"
+        ],
+        "Release date": [
+            "2015-06-22"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3401111/",
-            "name": "Fawzia Mirza"
+            "name": "Fawzia Mirza",
+            "@type": "Person"
         }
     ],
     "duration": "PT7M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3317656/",
-            "name": "Ryan Logan"
+            "name": "Ryan Logan",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt4367124/",
     "metascore": null,
-    "imdb_votes": 6,
+    "imdb_votes": 7,
     "popularity": 0,
-    "description": "Two desperate, adventurous women in search of relationship help visit a new therapist for their first session.",
-    "imdb_rating": "8.2/10 from 6 users",
-    "release_date": [],
+    "description": "Two desperate and adventurous women in search of relationship help visit a new therapist for their first session.",
+    "imdb_rating": "8.3/10 from 7 users",
+    "release_date": [
+        {
+            "date": "2015-06-22",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 8.2,
-    "update_at": "2025-08-21T14:35:39"
+    "datePublished": "2015-06-22",
+    "original_title": "The First Session",
+    "imdb_rating_average": 8.3,
+    "update_at": "2026-12-30T01:00:22"
 }

@@ -4,83 +4,141 @@
     "name": "The Michaels",
     "site": "imdb",
     "year": "2014",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Romance"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0646351/",
-            "name": "Larisa Oleynik"
+            "name": "Larisa Oleynik",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2301213/",
-            "name": "Brant Daugherty"
+            "name": "Brant Daugherty",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001285/",
-            "name": "Elliott Gould"
+            "name": "Elliott Gould",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000350/",
+            "name": "Beverly D'Angelo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0005492/",
+            "name": "Charlene Tilton",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1036050/",
+            "name": "Shaun Sipos",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0106549/",
+            "name": "Laura Breckenridge",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1846134/",
+            "name": "Ryan Sypek",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0248698/",
+            "name": "James Eckhouse",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1983393/",
+            "name": "Fareed Ward",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYjk1ZDA5OGUtYmRjNy00YzQyLWE2M2MtMzMyODY3YzZiMzA4XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/hjtOp98qTLiZuLPcaTTrnaN1VPA.jpg",
     "details": {
+        "Stars": [
+            "Larisa Oleynik",
+            "Brant Daugherty",
+            "Elliott Gould"
+        ],
+        "Genres": [
+            "Romance"
+        ],
+        "Writer": [
+            "Cristina Colissimo",
+            "Mandie Green",
+            "Jennifer Notas Shapiro"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Bradford May"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "September 25, 2014 (France)"
-        ],
-        "Also known as": [
-            "Vision of Love"
+            "2014-09-25"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Production companies": [
-            "Koblenz Limited",
-            "Larry Levinson Productions",
-            "Mediapool Production"
         ]
     },
-    "reviews": 3,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0171556/",
-            "name": "Cristina Colissimo"
+            "name": "Cristina Colissimo",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0338119/",
-            "name": "Mandie Green"
+            "name": "Mandie Green",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1545296/",
-            "name": "Jennifer Notas Shapiro"
+            "name": "Jennifer Notas Shapiro",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        "competition",
-        "bare chested male",
-        "dinner",
-        "party",
-        "ritual"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0561879/",
-            "name": "Bradford May"
+            "name": "Bradford May",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt3113412/",
     "metascore": null,
-    "imdb_votes": 407,
+    "imdb_votes": 422,
     "popularity": 0,
-    "description": "Divorce lawyer Katherine is told her Destiny lies with a Man named Michael so finding him should be easy, right? Join Katherine as she searches for her soul mate called Michael or is it really Michael she is searching for? Love is...",
-    "imdb_rating": "5.9/10 from 407 users",
-    "release_date": [],
+    "description": "A manicurist predicts that an unlucky-at-love lawyer will meet the love of her life and that he will be a Michael, so the attorney begins a series of dates with men with that name.",
+    "imdb_rating": "5.9/10 from 422 users",
+    "release_date": [
+        {
+            "date": "2014-09-25",
+            "country": "France"
+        },
+        {
+            "date": "2014-09-25",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2014-09-25",
+    "original_title": "The Michaels",
     "imdb_rating_average": 5.9,
-    "update_at": "2025-09-01T21:07:21"
+    "update_at": "2026-12-29T18:21:25"
 }

@@ -1,10 +1,19 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "The Sitter - Nacht der Mordvisionen",
+            "country": "Germany"
+        },
+        {
+            "title": "Schlafe, mein Kind, schlafe ein",
+            "country": "Germany"
+        }
+    ],
     "sid": "tt0102938",
     "name": "The Sitter",
     "site": "imdb",
     "year": "1991",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Thriller"
@@ -12,71 +21,129 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0616766/",
-            "name": "Kim Myers"
+            "name": "Kim Myers",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0191442/",
-            "name": "Brett Cullen"
+            "name": "Brett Cullen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0055794/",
-            "name": "Susan Barnes"
+            "name": "Susan Barnes",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0191637/",
+            "name": "Kimberly Cullum",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0715704/",
+            "name": "Susanne Reed",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0568101/",
+            "name": "James McDonnell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0733929/",
+            "name": "Eugene Roche",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0313563/",
+            "name": "Patricia George",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0600233/",
+            "name": "Maria Richwine",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0704044/",
+            "name": "Adolfo Quinones",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNWQ1YWFkNmQtMDEwYy00ZTI3LTgzY2ItNmZkODJkNDk5ZmRmXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/cu15zHOvy65oJxaVoeV83VvPVMP.jpg",
     "details": {
+        "Stars": [
+            "Kim Myers",
+            "Brett Cullen",
+            "Susan Barnes"
+        ],
+        "Genres": [
+            "Drama",
+            "Thriller"
+        ],
+        "Writer": [
+            "Charlotte Armstrong",
+            "Rick Berger"
+        ],
+        "Runtime": [
+            "92 min"
+        ],
+        "Director": [
+            "Rick Berger"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "June 10, 1991 (United States)"
-        ],
-        "Also known as": [
-            "La noche del delirio"
+            "1991-06-10"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Mountain View Cemetery - 2400 N. Fair Oaks, Altadena, California, USA"
-        ],
-        "Production company": [
-            "FNM Films"
+        "Production companies": [
+            "FNM Films",
+            "Fox Network"
         ]
     },
-    "reviews": 5,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0035655/",
-            "name": "Charlotte Armstrong"
+            "name": "Charlotte Armstrong",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0074340/",
-            "name": "Rick Berger"
+            "name": "Rick Berger",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H32M",
-    "keywords": [
-        "evil babysitter",
-        "remake",
-        "based on book"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0074340/",
-            "name": "Rick Berger"
+            "name": "Rick Berger",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0102938/",
     "metascore": null,
-    "imdb_votes": 306,
+    "imdb_votes": 333,
     "popularity": 0,
     "description": "A delusional babysitter goes on a psychotic rampage, putting the little girl she is looking after in grave danger.",
-    "imdb_rating": "5.1/10 from 306 users",
-    "release_date": [],
-    "contentRating": "TV-PG",
+    "imdb_rating": "5.2/10 from 333 users",
+    "release_date": [
+        {
+            "date": "1991-06-10",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1991-06-10",
-    "imdb_rating_average": 5.1,
-    "update_at": "2025-04-18T23:35:05"
+    "original_title": "The Sitter",
+    "imdb_rating_average": 5.2,
+    "update_at": "2026-12-29T05:42:15"
 }

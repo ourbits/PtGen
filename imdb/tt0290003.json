@@ -1,68 +1,116 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Merry Christmas Mr. Bean",
+            "country": "United Kingdom"
+        },
+        {
+            "title": "Mr. Bean in Room 426",
+            "country": "United Kingdom"
+        }
+    ],
     "sid": "tt0290003",
     "name": "The Merry Mishaps of Mr. Bean",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1992",
+    "@type": "VideoObject",
     "genre": [
         "Comedy",
         "Family"
     ],
     "actors": [
         {
-            "url": "https://www.imdb.com/name/nm0000100/",
-            "name": "Rowan Atkinson"
-        },
-        {
             "url": "https://www.imdb.com/name/nm0479005/",
-            "name": "Danny La Rue"
+            "name": "Danny La Rue",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0956126/",
-            "name": "Matilda Ziegler"
+            "name": "Matilda Ziegler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0197847/",
+            "name": "James Daley",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDYzMGJhN2ItNjUwZS00ZDc2LTkzMWItYjYzYTY3MTNlOTVmXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/yEaQPKvZLpqqqCNcbzlL388pM4.jpg",
     "details": {
-        "Also known as": [
-            "Bean 4: Šťastné nehody pana Beana"
+        "Stars": [
+            "Danny La Rue",
+            "Matilda Ziegler",
+            "James Daley"
+        ],
+        "Genres": [
+            "Comedy",
+            "Family"
+        ],
+        "Writer": [
+            "Richard Curtis",
+            "Robin Driscoll"
+        ],
+        "Runtime": [
+            "60 min"
+        ],
+        "Director": [
+            "John Birkin",
+            "Paul Weiland"
+        ],
+        "Language": [
+            "English"
+        ],
+        "Release date": [
+            "1992-12-29"
         ],
         "Country of origin": [
             "United Kingdom"
-        ],
-        "Production company": [
-            "Tiger Television Productions"
         ]
     },
-    "reviews": 4,
-    "creators": [],
-    "duration": "PT1H",
-    "keywords": [
-        "mr. bean character",
-        "christmas",
-        "compilation",
-        "character name in title"
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0193485/",
+            "name": "Richard Curtis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0003741/",
+            "name": "Robin Driscoll",
+            "@type": "Person"
+        }
     ],
+    "duration": "PT1H",
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0083606/",
-            "name": "John Birkin"
+            "name": "John Birkin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0917992/",
-            "name": "Paul Weiland"
+            "name": "Paul Weiland",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0290003/",
     "metascore": null,
-    "imdb_votes": 474,
+    "imdb_votes": 496,
     "popularity": 0,
-    "description": "Mr Bean gives a whole new meaning to &quot;putting the turkey on&quot; before having a smashing time in a hotel bedroom. This VHS release features &apos;Merry Christmas Mr. Bean&apos; and &apos;Mr. Bean in Rooom 426&apos;.",
-    "imdb_rating": "8.4/10 from 474 users",
-    "release_date": [],
-    "contentRating": "Unrated",
-    "datePublished": null,
+    "description": "Mr Bean gives a whole new meaning to \"putting the turkey on\" before having a smashing time in a hotel bedroom. This VHS release features 'Merry Christmas Mr. Bean' and 'Mr. Bean in Room 426'.",
+    "imdb_rating": "8.4/10 from 496 users",
+    "release_date": [
+        {
+            "date": "1992-12-29",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
+    "datePublished": "1992-12-29",
+    "original_title": "The Merry Mishaps of Mr. Bean",
     "imdb_rating_average": 8.4,
-    "update_at": "2026-04-25T09:00:22"
+    "update_at": "2026-12-29T19:14:06"
 }

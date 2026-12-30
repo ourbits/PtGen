@@ -11,53 +11,69 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1982581/",
-            "name": "Alicia Lugo"
+            "name": "Alicia Lugo",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0937552/",
-            "name": "Pope John Paul II"
+            "name": "Pope John Paul II",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/9kcf11JJxmlCv1YcSXCB1NhzHhZ.jpg",
     "details": {
+        "Stars": [
+            "Alicia Lugo",
+            "Pope John Paul II"
+        ],
+        "Genres": [
+            "Documentary"
+        ],
+        "Writer": [
+            "Sergio Garcia",
+            "Lourdes Orduna"
+        ],
+        "Runtime": [
+            "45 min"
+        ],
+        "Director": [
+            "Sergio Garcia"
+        ],
         "Language": [
             "Spanish"
         ],
         "Release date": [
-            "June 15, 1979 (Mexico)"
+            "1979-06-15"
         ],
         "Country of origin": [
             "Mexico"
         ],
-        "Filming locations": [
-            "Mexico"
-        ],
         "Production companies": [
-            "Arte Difusion",
-            "Cinematografica Insurgentes",
             "Taller Experimental de Cine Independiente"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1193349/",
-            "name": "Sergio Garcia"
+            "name": "Sergio Garcia",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1983743/",
-            "name": "Lourdes Orduna"
+            "name": "Lourdes Orduna",
+            "@type": "Person"
         }
     ],
     "duration": "PT45M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1193349/",
-            "name": "Sergio Garcia"
+            "name": "Sergio Garcia",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0470956/",
@@ -66,9 +82,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1979-06-15",
+            "country": "Mexico"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1979-06-15",
+    "original_title": "La venida del Papa",
     "imdb_rating_average": 0,
-    "update_at": "2026-05-11T19:14:11"
+    "update_at": "2026-12-29T03:49:06"
 }

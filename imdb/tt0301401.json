@@ -4,59 +4,75 @@
     "name": "Het is stil waar het nooit waait",
     "site": "imdb",
     "year": "1980",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0116733/",
-            "name": "Kees Brusse"
+            "name": "Kees Brusse",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0886080/",
-            "name": "Hugo Van Den Berghe"
+            "name": "Hugo Van Den Berghe",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0342869/",
-            "name": "Dora van der Groen"
+            "name": "Dora van der Groen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0941910/",
+            "name": "Rita Wouters",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Dutch"
+        "Stars": [
+            "Kees Brusse",
+            "Hugo Van Den Berghe",
+            "Dora van der Groen"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Wim D'haveloose",
+            "Peter Nichols"
+        ],
+        "Director": [
+            "Dré Poppe"
         ],
         "Release date": [
-            "January 30, 1980 (Belgium)"
-        ],
-        "Country of origin": [
-            "Belgium"
-        ],
-        "Production company": [
-            "Belgische Radio en Televisie (BRT)"
+            "1980"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1271568/",
-            "name": "Wim D&apos;haveloose"
+            "name": "Wim D'haveloose",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0629693/",
-            "name": "Peter Nichols"
+            "name": "Peter Nichols",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0691545/",
-            "name": "Dré Poppe"
+            "name": "Dré Poppe",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0301401/",
@@ -67,7 +83,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1980-01-30",
+    "datePublished": "1980",
+    "original_title": "Het is stil waar het nooit waait",
     "imdb_rating_average": 0,
-    "update_at": "2025-05-17T03:01:32"
+    "update_at": "2026-12-29T13:56:23"
 }

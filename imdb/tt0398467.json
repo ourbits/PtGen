@@ -4,58 +4,125 @@
     "name": "Follow Me...",
     "site": "imdb",
     "year": "1977",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Adventure"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0292226/",
-            "name": "Ronald Fraser"
+            "name": "Ronald Fraser",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0232844/",
+            "name": "Ian Donnelly",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0506496/",
-            "name": "Katharine Levy"
+            "name": "Katharine Levy",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0371401/",
+            "name": "Murray Hayne",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0942877/",
-            "name": "Tony Wright"
+            "name": "Tony Wright",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0416528/",
+            "name": "Godfrey James",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0256254/",
+            "name": "Steve Emerson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0813450/",
+            "name": "Ewen Solon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0058886/",
+            "name": "Richard Bartlett",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0670410/",
+            "name": "Edmund Pegge",
+            "@type": "Person"
         }
     ],
-    "critic": 3,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMGMwMDUyY2UtOThmYS00NzIyLThhYTgtNWRiNWRlYzgzYjk3XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/vElbAadM2h4X90HX5vpRodoM9Zx.jpg",
     "details": {
+        "Stars": [
+            "Ronald Fraser",
+            "Ian Donnelly",
+            "Katharine Levy"
+        ],
+        "Genres": [
+            "Adventure"
+        ],
+        "Writer": [
+            "Bob Baker",
+            "Dave Martin"
+        ],
+        "Runtime": [
+            "25 min"
+        ],
+        "Director": [
+            "Peter Graham Scott"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "June 26, 1977 (United Kingdom)"
-        ],
-        "Also known as": [
-            "Follow Me"
-        ],
-        "Country of origin": [
-            "United Kingdom"
-        ],
-        "Production company": [
-            "HTV"
+            "1977-06-26"
         ]
     },
-    "reviews": 1,
-    "creators": [],
-    "duration": null,
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0048276/",
+            "name": "Bob Baker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0552144/",
+            "name": "Dave Martin",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT25M",
     "keywords": [
-        "tv mini series"
+        "children's adventure"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0779670/",
+            "name": "Peter Graham Scott",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0398467/",
     "metascore": null,
-    "imdb_votes": 17,
+    "imdb_votes": 25,
     "popularity": 0,
-    "description": "Tom is a young boy who loves ships and the promise of adventure they represent. When he and his father find themselves at the heart of a mystery surrounding a missing girl, it looks as if Tom will get the adventure he craves.",
-    "imdb_rating": "7.9/10 from 17 users",
+    "description": "Young Tom Dawes is enthralled by the sight of a fine schooner sailing up the Avon Gorge. But before long, both he and his father have become mixed up in the mystery of a missing girl, a half-recorded message, and sinister intruders at Bristol Docks... Made by HTV West for the ITV Network.",
+    "imdb_rating": "7.4/10 from 25 users",
     "release_date": [],
-    "contentRating": null,
+    "contentRating": "TV-PG",
     "datePublished": "1977-06-26",
-    "imdb_rating_average": 7.9,
-    "update_at": "2026-01-24T05:14:25"
+    "original_title": "Follow Me...",
+    "imdb_rating_average": 7.4,
+    "update_at": "2026-12-29T02:07:17"
 }
