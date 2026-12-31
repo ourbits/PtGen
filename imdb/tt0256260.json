@@ -3,68 +3,116 @@
     "sid": "tt0256260",
     "name": "Pelléas et Mélisande",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1987",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Fantasy",
-        "Mystery"
+        "Music"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0021396/",
-            "name": "Colette Alliot-Lugaz"
+            "name": "Colette Alliot-Lugaz",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0494582/",
-            "name": "François Le Roux"
+            "name": "François Le Roux",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0885937/",
-            "name": "José van Dam"
+            "name": "José van Dam",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0816426/",
+            "name": "Roger Soyer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0846808/",
+            "name": "Jocelyne Taillon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0326466/",
+            "name": "Françoise Golfier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0771991/",
+            "name": "René Schirrer",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTI0ODU4ODY4MF5BMl5BanBnXkFtZTcwNTA1ODkxMQ@@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/m78B4zjWnbsF33CC6acCON9J3wp.jpg",
     "details": {
+        "Stars": [
+            "Colette Alliot-Lugaz",
+            "François Le Roux",
+            "José van Dam"
+        ],
+        "Genres": [
+            "Drama",
+            "Fantasy",
+            "Music"
+        ],
+        "Writer": [
+            "Maurice Maeterlinck"
+        ],
+        "Runtime": [
+            "146 min"
+        ],
+        "Director": [
+            "Jean-François Jung"
+        ],
         "Language": [
             "French"
         ],
-        "Country of origin": [
-            "France"
-        ],
-        "Production companies": [
-            "Erato Films",
-            "Conseil Régional Rhône-alpes",
-            "France 3"
+        "Release date": [
+            "1987-12-31"
         ]
     },
-    "reviews": 2,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0535508/",
-            "name": "Maurice Maeterlinck"
+            "name": "Maurice Maeterlinck",
+            "@type": "Person"
         }
     ],
     "duration": "PT2H26M",
-    "keywords": [
-        "opera",
-        "based on play"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0432546/",
-            "name": "Jean-François Jung"
+            "name": "Jean-François Jung",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0256260/",
     "metascore": null,
     "imdb_votes": 19,
     "popularity": 0,
-    "description": null,
+    "description": "John Eliot Gardiner conducts the Orchestra of the Opéra National de Lyon in this 1987 production of Claude Debussy’s opera of jealously and love denied, “Pelléas et Mélisande”, starring Colette Alliot-Lugaz and François Le Roux in the lead roles. The production places the story in vast gloomy castle halls, a sparse but atmospheric environment that only adds to the opera’s sense of dark beauty entangled with doom.",
     "imdb_rating": "6.8/10 from 19 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1987-12-31",
+            "country": "France"
+        },
+        {
+            "date": "2006-01-01",
+            "country": "Italy"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1987-12-31",
+    "original_title": "Pelléas et Mélisande",
     "imdb_rating_average": 6.8,
-    "update_at": "2026-07-26T23:49:53"
+    "update_at": "2026-12-30T22:14:17"
 }

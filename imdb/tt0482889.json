@@ -4,45 +4,86 @@
     "name": "Another Day",
     "site": "imdb",
     "year": "2005",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Romance"
+        "Romance",
+        "Short"
+    ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0774386/",
+            "name": "Matthias Schoenaerts",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1961443/",
+            "name": "Tine Van den Wyngaert",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0990779/",
+            "name": "Viviane Redant",
+            "@type": "Person"
+        }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNzFiM2Y0NzItYzk2Ny00Y2M0LTk3ZDMtMmFlMDY2NDNmMzA2XkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "None"
+        "Stars": [
+            "Matthias Schoenaerts",
+            "Tine Van den Wyngaert",
+            "Viviane Redant"
+        ],
+        "Genres": [
+            "Romance",
+            "Short"
+        ],
+        "Writer": [
+            "Ingrid Coppé"
+        ],
+        "Runtime": [
+            "9 min"
+        ],
+        "Director": [
+            "Ingrid Coppé"
         ],
         "Release date": [
-            "October 12, 2005 (Belgium)"
-        ],
-        "Country of origin": [
-            "Belgium"
-        ],
-        "Filming locations": [
-            "Antwerp, Flanders, Belgium"
-        ],
-        "Production company": [
-            "Lovo NV"
+            "2005-09-05"
         ]
     },
     "reviews": 0,
-    "creators": [],
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm2057559/",
+            "name": "Ingrid Coppé",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT9M",
-    "keywords": [
-        ""
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm2057559/",
+            "name": "Ingrid Coppé",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0482889/",
     "metascore": null,
     "imdb_votes": 29,
     "popularity": 0,
-    "description": "Dialogueless short film about the intimacy between two lovers. He wakes up and meets her. Next, she awakes and experiences the same moment again, this time from her perspective. About waking up again and again in present or past, ...",
+    "description": "Short film without dialogue about the intimacy between lovers",
     "imdb_rating": "6.9/10 from 29 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2005-09-05",
+            "country": "Netherlands"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2005-10-12",
+    "datePublished": "2005-09-05",
+    "original_title": "Another Day",
     "imdb_rating_average": 6.9,
-    "update_at": "2025-10-25T09:07:12"
+    "update_at": "2026-12-30T16:35:19"
 }

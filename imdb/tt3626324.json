@@ -5,59 +5,76 @@
     "site": "imdb",
     "year": "1998",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm6387286/",
-            "name": "Tomoko Inoue"
+            "name": "Tomoko Inoue",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0993576/",
-            "name": "Kanako Kishi"
+            "name": "Kanako Kishi",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0949098/",
-            "name": "Yumi Yoshiyuki"
+            "name": "Yumi Yoshiyuki",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1216892/",
+            "name": "Hidetoshi Kawaya",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1092369/",
+            "name": "Manzô Shinra",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1030693/",
+            "name": "Ryôhei Kunieda",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Japanese"
+        "Stars": [
+            "Tomoko Inoue",
+            "Kanako Kishi",
+            "Yumi Yoshiyuki"
+        ],
+        "Writer": [
+            "Yuka Honcho"
+        ],
+        "Runtime": [
+            "60 min"
+        ],
+        "Director": [
+            "Hiroyoshi Takishima"
         ],
         "Release date": [
-            "January 9, 1998 (Japan)"
-        ],
-        "Also known as": [
-            "三十路銀行員 極太狂い"
-        ],
-        "Official site": [
-            "Shinnihoneizo (Xces) (Japan) - http://www.shinnihoneizo.co.jp/xces/2005/kaisetu/3-b.html"
-        ],
-        "Country of origin": [
-            "Japan"
-        ],
-        "Production company": [
-            "Cinema Ark"
+            "1998"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0393085/",
-            "name": "Yuka Honcho"
+            "name": "Yuka Honcho",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H",
-    "keywords": [
-        "pinku eiga",
-        "softcore"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1229045/",
-            "name": "Hiroyoshi Takishima"
+            "name": "Hiroyoshi Takishima",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt3626324/",
@@ -68,7 +85,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1998-01-09",
+    "datePublished": "1998",
+    "original_title": "Hitozuma ginkôin: Furin mikkai",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-15T07:14:39"
+    "update_at": "2026-12-30T11:28:27"
 }

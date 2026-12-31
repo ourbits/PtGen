@@ -3,29 +3,59 @@
     "sid": "tt5388514",
     "name": "Color Test",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1998",
+    "@type": "Short",
     "genre": [
         "Animation",
         "Short"
     ],
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm7885714/",
+            "name": "Rachel Richards",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4767027/",
+            "name": "Neil Thomas",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0927812/",
+            "name": "Wiley Wiggins",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0936315/",
+            "name": "Bill Wise",
+            "@type": "Person"
+        }
+    ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Rachel Richards",
+            "Neil Thomas",
+            "Wiley Wiggins"
+        ],
+        "Genres": [
+            "Animation",
+            "Short"
+        ],
+        "Runtime": [
+            "3 min"
         ],
         "Release date": [
-            "1998 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
+            "1998"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT3M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
+    "directors": [],
     "imdb_link": "https://www.imdb.com/title/tt5388514/",
     "metascore": null,
     "imdb_votes": 0,
@@ -34,7 +64,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1998",
+    "original_title": "Color Test",
     "imdb_rating_average": 0,
-    "update_at": "2025-10-25T07:07:09"
+    "update_at": "2026-12-31T01:42:11"
 }

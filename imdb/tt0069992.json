@@ -1,10 +1,27 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Les Créatures de l'ombre",
+            "country": "France"
+        },
+        {
+            "title": "Frio en la noche",
+            "country": "Spain"
+        },
+        {
+            "title": "No tengas miedo a la oscuridad",
+            "country": "Spain"
+        },
+        {
+            "title": "Temor en la Noche",
+            "country": "Mexico"
+        }
+    ],
     "sid": "tt0069992",
-    "name": "Don&apos;t Be Afraid of the Dark",
+    "name": "Don't Be Afraid of the Dark",
     "site": "imdb",
     "year": "1973",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Horror",
         "Mystery",
@@ -13,69 +30,133 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0200981/",
-            "name": "Kim Darby"
+            "name": "Kim Darby",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001380/",
-            "name": "Jim Hutton"
+            "name": "Jim Hutton",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0026392/",
-            "name": "Barbara Anderson"
+            "name": "Barbara Anderson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0218131/",
+            "name": "William Demarest",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001917/",
+            "name": "Pedro Armendáriz Jr.",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0940683/",
+            "name": "Lesley Woods",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0165910/",
+            "name": "Robert Cleaves",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0841873/",
+            "name": "Sterling Swanson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0492830/",
+            "name": "Joel Lawrence",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0843213/",
+            "name": "William Sylvester",
+            "@type": "Person"
         }
     ],
-    "critic": 49,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYmJhMmQ4MDktMzBjNi00NWYwLWFkNTEtMDI1MzY0MTAyZGFkXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/dCTGOKxmRxFZ8Su2Vh6iNJvI4gD.jpg",
     "details": {
+        "Stars": [
+            "Kim Darby",
+            "Jim Hutton",
+            "Barbara Anderson"
+        ],
+        "Genres": [
+            "Horror",
+            "Mystery",
+            "Thriller"
+        ],
+        "Writer": [
+            "Nigel McKeand"
+        ],
+        "Runtime": [
+            "74 min"
+        ],
+        "Director": [
+            "John Newland"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "October 10, 1973 (United States)"
-        ],
-        "Also known as": [
-            "Gate of Darkness"
+            "1973-10-10"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Piru Mansion - 829 & 837 Park Road, Piru, California, USA"
-        ],
-        "Production company": [
+        "Production companies": [
             "Lorimar Productions"
         ]
     },
-    "reviews": 183,
+    "reviews": 0,
+    "tagline": "Now you see them, now you don't...now you die.",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0571111/",
-            "name": "Nigel McKeand"
+            "name": "Nigel McKeand",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H14M",
     "keywords": [
-        "old dark house",
-        "mansion",
-        "basement",
-        "brick",
-        "ashes"
+        "haunted house",
+        "fireplace",
+        "inheritance",
+        "creature",
+        "demon",
+        "old house",
+        "macabre",
+        "frantic",
+        "horrified"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0627950/",
-            "name": "John Newland"
+            "name": "John Newland",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0069992/",
     "metascore": null,
-    "imdb_votes": 4266,
+    "imdb_votes": 4830,
     "popularity": 0,
     "description": "A young couple inherits an old mansion inhabited by small demon-like creatures who are determined to make the wife one of their own.",
-    "imdb_rating": "6.5/10 from 4266 users",
-    "release_date": [],
-    "contentRating": "Unrated",
+    "imdb_rating": "6.4/10 from 4830 users",
+    "release_date": [
+        {
+            "date": "1973-10-10",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1973-10-10",
-    "imdb_rating_average": 6.5,
-    "update_at": "2025-02-07T09:42:21"
+    "original_title": "Don't Be Afraid of the Dark",
+    "imdb_rating_average": 6.4,
+    "update_at": "2026-12-30T18:42:24"
 }

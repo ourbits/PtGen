@@ -4,60 +4,98 @@
     "name": "Een gevaarlijk mens",
     "site": "imdb",
     "year": "1961",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0077819/",
-            "name": "René Bertal"
+            "name": "René Bertal",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1055135/",
-            "name": "Louis Bongers"
+            "name": "Louis Bongers",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0125482/",
-            "name": "Frits Butzelaar"
+            "name": "Frits Butzelaar",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0315345/",
+            "name": "Jos Gevers",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm17090346/",
+            "name": "Joseph Lukok",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0885671/",
+            "name": "Lode Van Beek",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0887069/",
+            "name": "Willy Van Heesvelde",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0935217/",
+            "name": "Fanny Winkler",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Dutch"
+        "Stars": [
+            "René Bertal",
+            "Louis Bongers",
+            "Frits Butzelaar"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Writer": [
+            "Claus Hubalek",
+            "Gerard Walschap"
+        ],
+        "Runtime": [
+            "65 min"
+        ],
+        "Director": [
+            "Tone Brulin"
         ],
         "Release date": [
-            "October 20, 1961 (Belgium)"
-        ],
-        "Country of origin": [
-            "Belgium"
-        ],
-        "Production company": [
-            "N.I.R."
+            "1961"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0399122/",
-            "name": "Claus Hubalek"
+            "name": "Claus Hubalek",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0909511/",
-            "name": "Gerard Walschap"
+            "name": "Gerard Walschap",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H5M",
-    "keywords": [
-        "satire comedy",
-        "satire"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0115882/",
-            "name": "Tone Brulin"
+            "name": "Tone Brulin",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0934845/",
@@ -68,7 +106,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1961-10-20",
+    "datePublished": "1961",
+    "original_title": "Een gevaarlijk mens",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-04T08:28:32"
+    "update_at": "2026-12-30T22:42:08"
 }

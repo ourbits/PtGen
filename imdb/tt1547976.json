@@ -4,55 +4,71 @@
     "name": "Replacement",
     "site": "imdb",
     "year": "2010",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Drama",
-        "Sci-Fi"
+        "Sci-Fi",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3154640/",
-            "name": "Jessica Kochu"
+            "name": "Jessica Kochu",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0539503/",
-            "name": "Sunil Malhotra"
+            "name": "Sunil Malhotra",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3353181/",
-            "name": "Dan O&apos;Brien"
+            "name": "Dan O'Brien",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Jessica Kochu",
+            "Sunil Malhotra",
+            "Dan O'Brien"
+        ],
+        "Genres": [
+            "Drama",
+            "Sci-Fi",
+            "Short"
+        ],
+        "Writer": [
+            "Michael Reisinger"
+        ],
+        "Runtime": [
+            "9 min"
+        ],
+        "Director": [
+            "Michael Reisinger"
         ],
         "Release date": [
-            "June 26, 2010 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
+            "2010"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3634892/",
-            "name": "Michael Reisinger"
+            "name": "Michael Reisinger",
+            "@type": "Person"
         }
     ],
     "duration": "PT9M",
-    "keywords": [
-        "robot",
-        "robot sci fi"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3634892/",
-            "name": "Michael Reisinger"
+            "name": "Michael Reisinger",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1547976/",
@@ -63,7 +79,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2010-06-26",
+    "datePublished": "2010",
+    "original_title": "Replacement",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-22T19:02:04"
+    "update_at": "2026-12-30T23:21:19"
 }

@@ -3,7 +3,8 @@
     "sid": "tt0396069",
     "name": "Jaguar",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2004",
+    "@type": "Short",
     "genre": [
         "Crime",
         "Short"
@@ -11,62 +12,83 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0903599/",
-            "name": "Hilt de Vos"
+            "name": "Hilt de Vos",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1531761/",
-            "name": "Alexei Grogorev"
+            "name": "Alexei Grogorev",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0585201/",
-            "name": "Paul Michiels"
+            "name": "Paul Michiels",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1690535/",
+            "name": "An-Sofie Rombouts",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0894198/",
+            "name": "Luc Verhoeven",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Dutch"
+        "Stars": [
+            "Hilt de Vos",
+            "Alexei Grogorev",
+            "Paul Michiels"
+        ],
+        "Genres": [
+            "Crime",
+            "Short"
+        ],
+        "Writer": [
+            "Willem Thijssen"
+        ],
+        "Runtime": [
+            "12 min"
+        ],
+        "Director": [
+            "Willem Thijssen"
         ],
         "Release date": [
-            "2004 (Belgium)"
-        ],
-        "Countries of origin": [
-            "Belgium",
-            "Netherlands"
-        ],
-        "Production companies": [
-            "CinéTé",
-            "Filmfonds Vlaanderen"
+            "2004"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0858121/",
-            "name": "Willem Thijssen"
+            "name": "Willem Thijssen",
+            "@type": "Person"
         }
     ],
     "duration": "PT12M",
-    "keywords": [
-        "digital photo",
-        "one word title"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0858121/",
-            "name": "Willem Thijssen"
+            "name": "Willem Thijssen",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0396069/",
     "metascore": null,
     "imdb_votes": 10,
     "popularity": 0,
-    "description": "A woman places an ad for a Jaguar for 35,000 Euros. She then plants a fake bomb on a building. She waits for, and receives a call for the car, for which she demands cash only. She then phones in the bomb threat, and when the owner...",
-    "imdb_rating": "6/10 from 10 users",
+    "description": null,
+    "imdb_rating": "6.0/10 from 10 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 6,
-    "update_at": "2026-07-12T13:28:42"
+    "datePublished": "2004",
+    "original_title": "Jaguar",
+    "imdb_rating_average": 6.0,
+    "update_at": "2026-12-30T03:07:18"
 }

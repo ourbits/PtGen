@@ -4,7 +4,7 @@
     "name": "Alien Cargo",
     "site": "imdb",
     "year": "1999",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Adventure",
         "Sci-Fi",
@@ -13,70 +13,117 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0518715/",
-            "name": "Jason London"
+            "name": "Jason London",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0187811/",
-            "name": "Missy Crider"
+            "name": "Missy Crider",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0922419/",
-            "name": "Simon Westaway"
+            "name": "Simon Westaway",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0018399/",
+            "name": "Elizabeth Alexander",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0197638/",
+            "name": "Alan Dale",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0002642/",
+            "name": "Warwick Young",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0665485/",
+            "name": "David Ross Paterson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0178629/",
+            "name": "Kevin Copeland",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0322591/",
+            "name": "Diana Glenn",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0939358/",
+            "name": "Theresa Wong",
+            "@type": "Person"
         }
     ],
-    "critic": 6,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTQ0Njk2MTYwNF5BMl5BanBnXkFtZTcwNzM0NzIyMQ@@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/nGktETuqS4qKkPYH90FmPNIvVqq.jpg",
     "details": {
+        "Stars": [
+            "Jason London",
+            "Missy Crider",
+            "Simon Westaway"
+        ],
+        "Genres": [
+            "Adventure",
+            "Sci-Fi",
+            "Thriller"
+        ],
+        "Writer": [
+            "Carla Jean Wagner"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Mark Haber"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "January 28, 1999 (United States)"
-        ],
-        "Also known as": [
-            "Корабль пришельцев"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Sydney, New South Wales, Australia"
-        ],
-        "Production companies": [
-            "Village Roadshow Pictures",
-            "Wilshire Court Productions"
+            "1999-01-28"
         ]
     },
-    "reviews": 31,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0905825/",
-            "name": "Carla Jean Wagner"
+            "name": "Carla Jean Wagner",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        "spaceship",
-        "hypersleep",
-        "cargo",
-        "infection",
-        "psychosis"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0352191/",
-            "name": "Mark Haber"
+            "name": "Mark Haber",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0184197/",
     "metascore": null,
-    "imdb_votes": 1120,
+    "imdb_votes": 1130,
     "popularity": 0,
-    "description": "In a time when interplanetary shipping is routine, poor judgment is a fatal error. The crew of the Solar System Shipping shipping vessel number 17 runs in shifts. When the second shift awakens from hyper-sleep almost ten months af...",
-    "imdb_rating": "5.6/10 from 1120 users",
-    "release_date": [],
-    "contentRating": "PG",
+    "description": "After eight months of hyper-sleep, when Christopher 'Chris' McNiel (Jason London) and Theta Kaplan (Missy Crider) of a Mars cargo transport ship the Solar System Shipping Vessel No.17 (Triple S-17) awaken, they find out something has gone terribly wrong. They've woken up from hyper-sleep almost ten months past their scheduled time, find the ship's internals badly damaged, off course and almost no fuel. What's more, it's discovered the first shift killed each other. As the plot unfolds, something truly evil is discovered on board - an alien biological life form which can psychologically manipulate humans.",
+    "imdb_rating": "5.6/10 from 1130 users",
+    "release_date": [
+        {
+            "date": "1999-01-28",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1999-01-28",
+    "original_title": "Alien Cargo",
     "imdb_rating_average": 5.6,
-    "update_at": "2025-03-22T14:56:37"
+    "update_at": "2026-12-31T00:14:17"
 }

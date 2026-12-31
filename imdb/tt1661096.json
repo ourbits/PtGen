@@ -4,59 +4,102 @@
     "name": "Three Blind Mice",
     "site": "imdb",
     "year": "1947",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0937143/",
-            "name": "John Witty"
+            "name": "John Witty",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0817981/",
-            "name": "Jessica Spencer"
+            "name": "Jessica Spencer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1579951/",
-            "name": "Christine Lindsay"
+            "name": "Christine Lindsay",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0193613/",
+            "name": "Patric Curwen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0636196/",
+            "name": "Dennis Val Norton",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0717152/",
+            "name": "Alan Reid",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0834577/",
+            "name": "Lewis Stringer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0041602/",
+            "name": "Maxine Audley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0109483/",
+            "name": "Madge Brindley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0254822/",
+            "name": "Edwin Ellis",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "John Witty",
+            "Jessica Spencer",
+            "Christine Lindsay"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Agatha Christie"
+        ],
+        "Runtime": [
+            "30 min"
+        ],
+        "Director": [
+            "Barrie Edgar"
         ],
         "Release date": [
-            "October 21, 1947 (United Kingdom)"
-        ],
-        "Also known as": [
-            "Три слепые мыши"
-        ],
-        "Country of origin": [
-            "United Kingdom"
-        ],
-        "Production company": [
-            "British Broadcasting Corporation (BBC)"
+            "1947"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0002005/",
-            "name": "Agatha Christie"
+            "name": "Agatha Christie",
+            "@type": "Person"
         }
     ],
     "duration": "PT30M",
-    "keywords": [
-        "murder play",
-        "stage thriller"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0249196/",
-            "name": "Barrie Edgar"
+            "name": "Barrie Edgar",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1661096/",
@@ -67,7 +110,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1947-10-21",
+    "datePublished": "1947",
+    "original_title": "Three Blind Mice",
     "imdb_rating_average": 0,
-    "update_at": "2025-03-25T15:00:33"
+    "update_at": "2026-12-30T14:56:26"
 }

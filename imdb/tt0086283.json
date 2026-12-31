@@ -4,71 +4,133 @@
     "name": "Sessions",
     "site": "imdb",
     "year": "1983",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0357557/",
-            "name": "Veronica Hamel"
+            "name": "Veronica Hamel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0357557/",
+            "name": "Veronica Hamel",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0218810/",
-            "name": "Jeffrey DeMunn"
+            "name": "Jeffrey DeMunn",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0251708/",
-            "name": "Jill Eikenberry"
+            "name": "Jill Eikenberry",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0335344/",
+            "name": "David Marshall Grant",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0168642/",
+            "name": "George Coe",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0067497/",
+            "name": "Doris Belack",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0287098/",
+            "name": "Henderson Forsythe",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0373410/",
+            "name": "Deborah Hedwall",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0376481/",
+            "name": "Jo Henderson",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BN2UwMjQzNzUtN2FmYy00NzA2LTlkYjYtNzlmYzVkYTc5OTNiXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/c54VuswrS4t0j26DTp7CSgcydqJ.jpg",
     "details": {
+        "Stars": [
+            "Veronica Hamel",
+            "Veronica Hamel",
+            "Jeffrey DeMunn"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Barbara Turner"
+        ],
+        "Runtime": [
+            "96 min"
+        ],
+        "Director": [
+            "Richard Pearce"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "September 26, 1983 (United States)"
-        ],
-        "Also known as": [
-            "Sessions - Modell bei Tag und Nacht"
+            "1983-09-26"
         ],
         "Country of origin": [
             "United States"
         ],
         "Production companies": [
-            "Sarabande Productions",
-            "Thorn EMI"
+            "Thorn EMI",
+            "Sarabande Productions"
         ]
     },
-    "reviews": 3,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0193009/",
-            "name": "Barbara Turner"
+            "name": "Barbara Turner",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H36M",
     "keywords": [
+        "call girl",
         "dominatrix",
         "prostitution"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0669004/",
-            "name": "Richard Pearce"
+            "name": "Richard Pearce",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0086283/",
     "metascore": null,
-    "imdb_votes": 62,
+    "imdb_votes": 64,
     "popularity": 0,
-    "description": "High-priced call girl Lee Churchill, is examining her life via therapy &quot;sessions&quot;. Her double-life is unknown to her parents, sister and &apos;straight&apos; man with whom she falls in love.",
-    "imdb_rating": "6/10 from 62 users",
-    "release_date": [],
+    "description": "High-priced call girl Lee Churchill examines her life via therapy 'sessions'. Her double life is unknown to her parents, sister and the 'straight' man with whom she falls in love.",
+    "imdb_rating": "5.9/10 from 64 users",
+    "release_date": [
+        {
+            "date": "1983-09-26",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1983-09-26",
-    "imdb_rating_average": 6,
-    "update_at": "2026-07-04T18:00:38"
+    "original_title": "Sessions",
+    "imdb_rating_average": 5.9,
+    "update_at": "2026-12-30T07:56:14"
 }

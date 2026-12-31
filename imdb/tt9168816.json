@@ -4,7 +4,7 @@
     "name": "The Oscars",
     "site": "imdb",
     "year": "2019",
-    "@type": "Movie",
+    "@type": "TVSpecial",
     "genre": [
         "Family",
         "Music"
@@ -12,81 +12,120 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1277102/",
-            "name": "Queen"
+            "name": "Queen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2189338/",
-            "name": "Adam Lambert"
+            "name": "Adam Lambert",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0275486/",
-            "name": "Tina Fey"
+            "name": "Tina Fey",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0748973/",
+            "name": "Maya Rudolph",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0688132/",
+            "name": "Amy Poehler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0010736/",
+            "name": "Amy Adams",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0211920/",
+            "name": "Marina de Tavira",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0005093/",
+            "name": "Regina King",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1297015/",
+            "name": "Emma Stone",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001838/",
+            "name": "Rachel Weisz",
+            "@type": "Person"
         }
     ],
-    "critic": 8,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzc4ODdmYzYtMmY5Zi00NzgxLWFmMGQtYTJhMzE3N2Q0N2FjXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": null,
     "details": {
-        "Languages": [
-            "English",
-            "Spanish"
+        "Stars": [
+            "Queen",
+            "Adam Lambert",
+            "Tina Fey"
+        ],
+        "Genres": [
+            "Family",
+            "Music"
+        ],
+        "Writer": [
+            "Jon Macks",
+            "Mitchell Marchand",
+            "Mike Reiss"
+        ],
+        "Runtime": [
+            "156 min"
+        ],
+        "Director": [
+            "Glenn Weiss"
         ],
         "Release date": [
-            "February 24, 2019 (United States)"
-        ],
-        "Also known as": [
-            "91st Annual Academy Awards"
-        ],
-        "Official site": [
-            "Official Site - https://www.oscars.org/"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "Dolby Theatre - 6801 Hollywood Blvd., Hollywood & Highland Center, Hollywood, Los Angeles, California, USA"
-        ],
-        "Production companies": [
-            "Academy of Motion Picture Arts and Sciences (AMPAS)",
-            "Tempesta Films"
+            "2019"
         ]
     },
-    "reviews": 15,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0972418/",
-            "name": "Jon Macks"
+            "name": "Jon Macks",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0545406/",
-            "name": "Mitchell Marchand"
+            "name": "Mitchell Marchand",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0718514/",
-            "name": "Mike Reiss"
+            "name": "Mike Reiss",
+            "@type": "Person"
         }
     ],
     "duration": "PT2H36M",
-    "keywords": [
-        "tv special",
-        "awards show",
-        "academy awards",
-        "academy awards ceremony"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0918999/",
-            "name": "Glenn Weiss"
+            "name": "Glenn Weiss",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt9168816/",
     "metascore": null,
-    "imdb_votes": 1534,
+    "imdb_votes": 1574,
     "popularity": 0,
-    "description": "The 91st Academy Awards for film achievements in 2018 are presented; top contenders include BlacKkKlansman (2018), Black Panther (2018), Bohemian Rhapsody (2018), The Favourite (2018), Green Book (2018), Roma (2018), A Star Is Bor...",
-    "imdb_rating": "5.5/10 from 1534 users",
+    "description": null,
+    "imdb_rating": "5.5/10 from 1574 users",
     "release_date": [],
-    "contentRating": "TV-14",
-    "datePublished": "2019-02-24",
+    "contentRating": null,
+    "datePublished": "2019",
+    "original_title": "The Oscars",
     "imdb_rating_average": 5.5,
-    "update_at": "2025-04-03T13:21:07"
+    "update_at": "2026-12-30T05:28:06"
 }

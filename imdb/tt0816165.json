@@ -4,7 +4,7 @@
     "name": "La notte breve",
     "site": "imdb",
     "year": "2006",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama",
         "Mystery"
@@ -12,75 +12,137 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0211639/",
-            "name": "Giuliana de Sio"
+            "name": "Giuliana de Sio",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0799169/",
-            "name": "Enrico Silvestrin"
+            "name": "Enrico Silvestrin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0762524/",
-            "name": "Giuseppe Sanfelice"
+            "name": "Giuseppe Sanfelice",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0173320/",
+            "name": "Emiliano Coltorti",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0582066/",
+            "name": "Francesca Romana Messere",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0277085/",
+            "name": "Camilla Filippi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2298792/",
+            "name": "Anna Maria Ghirardelli",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0656668/",
+            "name": "Maria Paiato",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1165808/",
+            "name": "Antonella Laganà",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0224342/",
+            "name": "Marco Di Stefano",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNDIyOTYzN2EtYTNiOS00OWU0LThiYzUtNjgwZjJjMzVkZjUzXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/cO1cglu2MgRF8w7l0fYLER3bB5O.jpg",
     "details": {
+        "Stars": [
+            "Giuliana de Sio",
+            "Enrico Silvestrin",
+            "Giuseppe Sanfelice"
+        ],
+        "Genres": [
+            "Drama",
+            "Mystery"
+        ],
+        "Writer": [
+            "Camilla Costanzo",
+            "Alessio Cremonini",
+            "Marcella Emiliani"
+        ],
+        "Director": [
+            "Camilla Costanzo",
+            "Alessio Cremonini"
+        ],
         "Language": [
             "Italian"
         ],
         "Release date": [
-            "May 4, 2006 (Italy)"
-        ],
-        "Official site": [
-            "RaiFiction (Italy) - http://www.raifiction.rai.it/raifiction2006fiction/0,,1548,00.html"
+            "2006-05-04"
         ],
         "Country of origin": [
             "Italy"
         ],
         "Production companies": [
-            "Italian Dreams Factory",
-            "RAI Radiotelevisione Italiana"
+            "RaiFiction"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0182440/",
-            "name": "Camilla Costanzo"
+            "name": "Camilla Costanzo",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0187373/",
-            "name": "Alessio Cremonini"
+            "name": "Alessio Cremonini",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2296021/",
-            "name": "Marcella Emiliani"
+            "name": "Marcella Emiliani",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        "f rated"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0182440/",
-            "name": "Camilla Costanzo"
+            "name": "Camilla Costanzo",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0187373/",
-            "name": "Alessio Cremonini"
+            "name": "Alessio Cremonini",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0816165/",
     "metascore": null,
     "imdb_votes": 16,
     "popularity": 0,
-    "description": null,
+    "description": "After twenty-five years, lawyer Lara Degli Esposti finds the son she had abandoned at birth is the main suspect in a murder case.",
     "imdb_rating": "7.1/10 from 16 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2006-05-04",
+            "country": "Italy"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2006-05-04",
+    "original_title": "La notte breve",
     "imdb_rating_average": 7.1,
-    "update_at": "2025-05-31T18:42:17"
+    "update_at": "2026-12-30T21:07:13"
 }

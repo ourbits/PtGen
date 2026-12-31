@@ -4,47 +4,55 @@
     "name": "Now Showing",
     "site": "imdb",
     "year": "1992",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0069008/",
-            "name": "Ann Bellinger"
+            "name": "Ann Bellinger",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Ann Bellinger"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Jenni Gold"
+        ],
+        "Runtime": [
+            "30 min"
+        ],
+        "Director": [
+            "Jenni Gold"
         ],
         "Release date": [
-            "July 1, 1992 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Gold Pictures"
+            "1992"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0325004/",
-            "name": "Jenni Gold"
+            "name": "Jenni Gold",
+            "@type": "Person"
         }
     ],
     "duration": "PT30M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0325004/",
-            "name": "Jenni Gold"
+            "name": "Jenni Gold",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0381459/",
@@ -55,7 +63,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1992-07-01",
+    "datePublished": "1992",
+    "original_title": "Now Showing",
     "imdb_rating_average": 0,
-    "update_at": "2026-03-14T12:28:43"
+    "update_at": "2026-12-30T16:35:19"
 }

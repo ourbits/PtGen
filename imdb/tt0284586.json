@@ -5,52 +5,98 @@
     "site": "imdb",
     "year": "1981",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Adult"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0501288/",
-            "name": "Richard Allan"
+            "name": "Richard Allan",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0033632/",
-            "name": "Benoît Archenoul"
+            "name": "Benoît Archenoul",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0128808/",
-            "name": "Virginie Caillat"
+            "name": "Virginie Caillat",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0231108/",
+            "name": "Lucie Doll",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0303715/",
+            "name": "Karine Gambier",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4352338/",
+            "name": "Gil Lagardère",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0517969/",
+            "name": "Claude Loir",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0602167/",
+            "name": "Barbara Moose",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0019587/",
+            "name": "Dominique Saint Claire",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0340084/",
+            "name": "Cathy Stewart",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
+        "Stars": [
+            "Richard Allan",
+            "Benoît Archenoul",
+            "Virginie Caillat"
+        ],
+        "Genres": [
+            "Adult"
+        ],
+        "Writer": [
+            "Susan Toring"
+        ],
+        "Director": [
+            "Job Blough"
+        ],
         "Release date": [
-            "February 25, 1981 (France)"
-        ],
-        "Also known as": [
-            "Un membre en fer"
-        ],
-        "Country of origin": [
-            "France"
-        ],
-        "Production company": [
-            "Europrodis"
+            "1981"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm8848419/",
-            "name": "Susan Toring"
+            "name": "Susan Toring",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm5883512/",
-            "name": "Job Blough"
+            "name": "Job Blough",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0284586/",
@@ -61,7 +107,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1981-02-25",
+    "datePublished": "1981",
+    "original_title": "Un membre de fer",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-12T10:14:25"
+    "update_at": "2026-12-30T08:42:12"
 }

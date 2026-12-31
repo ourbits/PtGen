@@ -4,62 +4,95 @@
     "name": "Un chantage en or",
     "site": "imdb",
     "year": "1996",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Comedy"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0264554/",
-            "name": "Françoise Fabian"
+            "name": "Françoise Fabian",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0213347/",
-            "name": "Julie Debazac"
+            "name": "Julie Debazac",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0246362/",
-            "name": "Grégori Derangère"
+            "name": "Grégori Derangère",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0312695/",
+            "name": "François-Eric Gendron",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0239513/",
+            "name": "Paulette Dubost",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0187319/",
+            "name": "Erwan Creignou",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0943095/",
+            "name": "Liang Shi",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "French"
+        "Stars": [
+            "Françoise Fabian",
+            "Julie Debazac",
+            "Grégori Derangère"
+        ],
+        "Genres": [
+            "Comedy"
+        ],
+        "Director": [
+            "Hugues de Laugardière"
         ],
         "Release date": [
-            "August 16, 1996 (France)"
+            "1996-08-16"
         ],
         "Country of origin": [
             "France"
-        ],
-        "Production company": [
-            "France 3"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": null,
-    "keywords": [
-        "female topless nudity",
-        "female nudity"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0490827/",
-            "name": "Hugues de Laugardière"
+            "name": "Hugues de Laugardière",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0187566/",
     "metascore": null,
-    "imdb_votes": 11,
+    "imdb_votes": 13,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "5.5/10 from 11 users",
-    "release_date": [],
+    "imdb_rating": "5.9/10 from 13 users",
+    "release_date": [
+        {
+            "date": "1996-08-16",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1996-08-16",
-    "imdb_rating_average": 5.5,
-    "update_at": "2025-04-17T02:45:22"
+    "original_title": "Un chantage en or",
+    "imdb_rating_average": 5.9,
+    "update_at": "2026-12-30T13:00:50"
 }

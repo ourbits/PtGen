@@ -4,63 +4,125 @@
     "name": "Home Movie: The Princess Bride",
     "site": "imdb",
     "year": "2020",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
-        "Short",
         "Comedy",
-        "Fantasy"
+        "Fantasy",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0001661/",
-            "name": "Rob Reiner"
+            "name": "Rob Reiner",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001661/",
+            "name": "Rob Reiner",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0502073/",
-            "name": "Thomas Lennon"
+            "name": "Thomas Lennon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5939164/",
-            "name": "Zazie Beetz"
+            "name": "Zazie Beetz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0580351/",
+            "name": "Stephen Merchant",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1002609/",
+            "name": "Nicholas Braun",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7315858/",
+            "name": "Oliver Lennon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm10658754/",
+            "name": "Alice Oswalt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm10658754/",
+            "name": "Alice Oswalt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000849/",
+            "name": "Javier Bardem",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMzQ0YWUxMDYtNTk3Ny00ZWU4LWEwZWUtMjY4OWI1MWJjNmZiXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/v2cyF2PZB2GQBP4fzGG57Xg0r3w.jpg",
     "details": {
+        "Stars": [
+            "Rob Reiner",
+            "Rob Reiner",
+            "Thomas Lennon"
+        ],
+        "Genres": [
+            "Comedy",
+            "Fantasy",
+            "Short"
+        ],
+        "Writer": [
+            "William Goldman"
+        ],
+        "Director": [
+            "Jason Reitman"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "June 29, 2020 (United States)"
-        ],
-        "Also known as": [
-            "Домашний фильм: Принцесса-невеста"
+            "2020-06-29"
         ],
         "Country of origin": [
             "United States"
         ],
         "Production companies": [
-            "Gunpowder & Sky",
-            "Quibi",
-            "Right of Way Films"
+            "Right of Way Films",
+            "Gunpowder & Sky"
         ]
     },
-    "reviews": 19,
-    "creators": [],
-    "duration": null,
-    "keywords": [
-        "tv mini series",
-        "home"
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm0001279/",
+            "name": "William Goldman",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT6M",
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0718646/",
+            "name": "Jason Reitman",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt12597800/",
     "metascore": null,
-    "imdb_votes": 2440,
-    "popularity": 2189,
-    "description": "Serialized remake of &apos;The Princess Bride&apos; told in short chapters featuring celebrities at home during quarantine.",
-    "imdb_rating": "7.8/10 from 2440 users",
+    "imdb_votes": 2658,
+    "popularity": 0,
+    "description": "Serialized remake of 'The Princess Bride' told in short chapters featuring celebrities at home during quarantine.",
+    "imdb_rating": "7.8/10 from 2658 users",
     "release_date": [],
-    "contentRating": "TV-14",
+    "contentRating": null,
     "datePublished": "2020-06-29",
+    "original_title": "Home Movie: The Princess Bride",
     "imdb_rating_average": 7.8,
-    "update_at": "2025-08-17T06:35:26"
+    "update_at": "2026-12-30T20:07:12"
 }

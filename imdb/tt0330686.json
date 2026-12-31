@@ -1,10 +1,19 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "National Geographic: Forces of Nature",
+            "country": "United States"
+        },
+        {
+            "title": "Natural Disasters: Forces of Nature",
+            "country": "United States"
+        }
+    ],
     "sid": "tt0330686",
     "name": "Forces of Nature",
     "site": "imdb",
     "year": "2004",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Documentary",
         "Short"
@@ -12,71 +21,106 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000102/",
-            "name": "Kevin Bacon"
+            "name": "Kevin Bacon",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1799591/",
-            "name": "Marie Edmonds"
+            "name": "Marie Edmonds",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1581675/",
-            "name": "Ross Stein"
+            "name": "Ross Stein",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0943394/",
+            "name": "Joshua Wurman",
+            "@type": "Person"
         }
     ],
-    "critic": 3,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZGQxNmI2ODMtOTE4NS00ZWNkLWE5YTktM2JkZDYyNzE5MGQ4XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/cH5XW3IZLaCqwlGqRRicPWU0GBF.jpg",
     "details": {
+        "Stars": [
+            "Kevin Bacon",
+            "Marie Edmonds",
+            "Ross Stein"
+        ],
+        "Genres": [
+            "Documentary",
+            "Short"
+        ],
+        "Writer": [
+            "Mose Richards"
+        ],
+        "Runtime": [
+            "40 min"
+        ],
+        "Director": [
+            "George Casey"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "September 25, 2004 (Denmark)"
-        ],
-        "Also known as": [
-            "Стихийные бедствия: Силы природы"
-        ],
-        "Official site": [
-            "Official site - http://www.destinationcinema.com/our_films/fon/fon.asp"
+            "2004-05-04"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Hagia Sophia, Istanbul, Turkey"
-        ],
-        "Production company": [
+        "Production companies": [
             "Graphic Films"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0724255/",
-            "name": "Mose Richards"
+            "name": "Mose Richards",
+            "@type": "Person"
         }
     ],
     "duration": "PT40M",
     "keywords": [
-        "earthquake",
         "tornado",
+        "natural disaster",
         "volcano",
-        "natural disaster"
+        "earthquake",
+        "weather chasers"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0143426/",
-            "name": "George Casey"
+            "name": "George Casey",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0330686/",
     "metascore": null,
-    "imdb_votes": 119,
+    "imdb_votes": 122,
     "popularity": 0,
-    "description": "Volcanoes, earthquakes, and tornadoes all can cause enormous damage, and predicting where and when they will strike is of great importance. Volcanologist Dr. Marie Edmonds has devised sensors that monitor the underground activity ...",
-    "imdb_rating": "6.7/10 from 119 users",
-    "release_date": [],
+    "description": "Witness the awesome power and the unimaginable destruction of explosive volcanoes, ground-buckling earthquakes, and deadly tornadoes as you head into the field with scientists who risk their lives exploring the origins and behaviors of these fearsome natural disasters.",
+    "imdb_rating": "6.7/10 from 122 users",
+    "release_date": [
+        {
+            "date": "2005-04-13",
+            "country": "France"
+        },
+        {
+            "date": "2005-12-04",
+            "country": "Croatia"
+        },
+        {
+            "date": "2004-05-04",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2004-09-25",
+    "datePublished": "2004-05-04",
+    "original_title": "Forces of Nature",
     "imdb_rating_average": 6.7,
-    "update_at": "2025-05-10T00:28:03"
+    "update_at": "2026-12-31T01:28:12"
 }
