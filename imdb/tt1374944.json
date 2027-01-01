@@ -3,56 +3,70 @@
     "sid": "tt1374944",
     "name": "Reue",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2008",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3300158/",
-            "name": "Jon Lance"
+            "name": "Jon Lance",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3319316/",
-            "name": "Michelle Taylor"
+            "name": "Michelle Taylor",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Jon Lance",
+            "Michelle Taylor"
         ],
-        "Country of origin": [
-            "United States"
+        "Genres": [
+            "Drama",
+            "Short"
         ],
-        "Filming locations": [
-            "Austin, Texas, USA"
+        "Writer": [
+            "Erin E. MacMillan",
+            "Christopher Ramirez"
         ],
-        "Production company": [
-            "Noc Films"
+        "Runtime": [
+            "15 min"
+        ],
+        "Director": [
+            "Erin E. MacMillan"
+        ],
+        "Release date": [
+            "2008"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0534036/",
-            "name": "Erin E. MacMillan"
+            "name": "Erin E. MacMillan",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0708279/",
-            "name": "Christopher Ramirez"
+            "name": "Christopher Ramirez",
+            "@type": "Person"
         }
     ],
     "duration": "PT15M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0534036/",
-            "name": "Erin E. MacMillan"
+            "name": "Erin E. MacMillan",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1374944/",
@@ -63,7 +77,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "2008",
+    "original_title": "Reue",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-11T22:42:59"
+    "update_at": "2026-12-31T09:42:08"
 }

@@ -4,58 +4,67 @@
     "name": "Dr. Strangehill",
     "site": "imdb",
     "year": "2006",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0381534/",
-            "name": "Walter Hess"
+            "name": "Walter Hess",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1760284/",
-            "name": "Pilu Lydlow"
+            "name": "Pilu Lydlow",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1617217/",
-            "name": "Marc Schmassmann"
+            "name": "Marc Schmassmann",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Swiss German"
+        "Stars": [
+            "Walter Hess",
+            "Pilu Lydlow",
+            "Marc Schmassmann"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Marcel Bächtiger"
+        ],
+        "Runtime": [
+            "16 min"
+        ],
+        "Director": [
+            "Marcel Bächtiger"
         ],
         "Release date": [
-            "October 25, 2006 (Canada)"
-        ],
-        "Country of origin": [
-            "Switzerland"
-        ],
-        "Filming locations": [
-            "Swiss Alps, Switzerland"
-        ],
-        "Production company": [
-            "Christoph Kohler"
+            "2006"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3022950/",
-            "name": "Marcel Bächtiger"
+            "name": "Marcel Bächtiger",
+            "@type": "Person"
         }
     ],
     "duration": "PT16M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3022950/",
-            "name": "Marcel Bächtiger"
+            "name": "Marcel Bächtiger",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1262889/",
@@ -66,7 +75,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2006-10-25",
+    "datePublished": "2006",
+    "original_title": "Dr. Strangehill",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-13T07:11:31"
+    "update_at": "2026-12-31T07:14:24"
 }

@@ -4,68 +4,77 @@
     "name": "Heart Attack",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Drama",
+        "Short",
         "Sport"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm2929708/",
-            "name": "Rob Ealer"
+            "name": "Rob Ealer",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3303154/",
-            "name": "Jeffrey Taylor"
+            "name": "Jeffrey Taylor",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Rob Ealer",
+            "Jeffrey Taylor"
+        ],
+        "Genres": [
+            "Drama",
+            "Short",
+            "Sport"
+        ],
+        "Writer": [
+            "A.D. Pearson"
+        ],
+        "Runtime": [
+            "10 min"
+        ],
+        "Director": [
+            "A.D. Pearson"
         ],
         "Release date": [
-            "November 18, 2007 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Providentia Pictures"
+            "2007"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm3301740/",
-            "name": "A.D. Pearson"
+            "name": "A.D. Pearson",
+            "@type": "Person"
         }
     ],
     "duration": "PT10M",
-    "keywords": [
-        "running",
-        "runner",
-        "heart attack",
-        "health",
-        "college student"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm3301740/",
-            "name": "A.D. Pearson"
+            "name": "A.D. Pearson",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1419018/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Mark is a collegiate, running phenom. However, his greatest talent is his worst adversary. He ignores the people who matter most and when training and heartbreak become too much, the attack on his heart could turn fatal.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2007-11-18",
+    "datePublished": "2007",
+    "original_title": "Heart Attack",
     "imdb_rating_average": 0,
-    "update_at": "2026-02-23T13:00:15"
+    "update_at": "2027-01-01T01:07:28"
 }

@@ -4,37 +4,92 @@
     "name": "Grant",
     "site": "imdb",
     "year": "2020",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
-        "Documentary",
         "Biography",
+        "Documentary",
         "History"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0758411/",
-            "name": "Justin Salinger"
-        },
-        {
-            "url": "https://www.imdb.com/name/nm7043415/",
-            "name": "Gabriel Harry Meltz"
+            "name": "Justin Salinger",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3317649/",
-            "name": "Carel Nel"
+            "name": "Carel Nel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3045189/",
+            "name": "Ta-Nehisi Coates",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3662636/",
+            "name": "Francis Chouler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2375857/",
+            "name": "Ron Chernow",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm13722484/",
+            "name": "Doug Douds",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7043415/",
+            "name": "Gabriel Harry Meltz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0559969/",
+            "name": "Christy Coleman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2697292/",
+            "name": "David Petraeus",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2677533/",
+            "name": "Garry E. Adelman",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDFiMThiZTYtZDdhZi00NWVkLWIyNTMtMjQxZjRkYTQ4OTlhXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/dxRQTh6BE3rWqKPtqcx82G4RGOj.jpg",
     "details": {
+        "Stars": [
+            "Justin Salinger",
+            "Carel Nel",
+            "Ta-Nehisi Coates"
+        ],
+        "Genres": [
+            "Biography",
+            "Documentary",
+            "History"
+        ],
+        "Writer": [
+            "Nicholas Greene",
+            "Frederick Rendina"
+        ],
+        "Runtime": [
+            "85 min"
+        ],
+        "Director": [
+            "Malcolm Venville"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "May 25, 2020 (United States)"
-        ],
-        "Also known as": [
-            "Грант"
+            "2020-05-25"
         ],
         "Country of origin": [
             "United States"
@@ -42,28 +97,50 @@
         "Production companies": [
             "RadicalMedia",
             "Appian Way",
-            "Film Afrika Worldwide"
+            "A+E Global Media",
+            "Lionsgate Television",
+            "Film Afrika"
         ]
     },
-    "reviews": 75,
-    "creators": [],
-    "duration": null,
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm3405538/",
+            "name": "Nicholas Greene",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2463566/",
+            "name": "Frederick Rendina",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT1H25M",
     "keywords": [
-        "tv mini series",
-        "history documentary",
         "civil war",
+        "usa president",
         "american civil war",
-        "general"
+        "reconstruction era",
+        "early america"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0893473/",
+            "name": "Malcolm Venville",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt8690814/",
     "metascore": null,
-    "imdb_votes": 2389,
+    "imdb_votes": 3087,
     "popularity": 0,
-    "description": "The documentary-series examines Ulysses S. Grant&apos;s life story using his perspective and experiences to explore a turbulent time in history: the Civil War and Reconstruction.",
-    "imdb_rating": "8.4/10 from 2389 users",
+    "description": "This documentary-series examines Grant's life story using his perspective and experiences to explore a turbulent time in history: the Civil War and Reconstruction.",
+    "imdb_rating": "8.4/10 from 3087 users",
     "release_date": [],
-    "contentRating": "TV-PG",
+    "contentRating": "TV-14",
     "datePublished": "2020-05-25",
+    "original_title": "Grant",
     "imdb_rating_average": 8.4,
-    "update_at": "2025-02-12T07:18:56"
+    "update_at": "2027-01-01T00:14:26"
 }

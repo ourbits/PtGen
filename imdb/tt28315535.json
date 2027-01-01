@@ -4,7 +4,7 @@
     "name": "Haus Kummerveldt",
     "site": "imdb",
     "year": "2023",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Comedy",
         "Drama",
@@ -13,53 +13,134 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm6850360/",
-            "name": "Milena Straube"
+            "name": "Milena Straube",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm7522509/",
+            "name": "Wolf Danny Homann",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm5918263/",
-            "name": "Marcel Becker-Neu"
+            "name": "Marcel Becker-Neu",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm15088591/",
-            "name": "Fabian Nolte"
+            "name": "Fabian Nolte",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5860098/",
+            "name": "Leonie Rainer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0993549/",
+            "name": "Justine Hauer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm14988151/",
+            "name": "Rosa Lembeck",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0936024/",
+            "name": "Michaela Winterstein",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm15087757/",
+            "name": "Manuel Talarico",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm9542591/",
+            "name": "Sophie Becker-Neu",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzg0ZGIxNzMtYzM5MS00Yjg0LWI3YzgtZTczY2IxMjFiOWQ2XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/z5GHMfKRdb9G5JNHEqaRb12qSl7.jpg",
     "details": {
+        "Stars": [
+            "Milena Straube",
+            "Wolf Danny Homann",
+            "Marcel Becker-Neu"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama",
+            "History"
+        ],
+        "Writer": [
+            "Hedwig Dohm",
+            "Else Lasker-Schüler",
+            "Mark Lorei"
+        ],
+        "Director": [
+            "Mark Lorei"
+        ],
         "Language": [
             "German"
         ],
         "Release date": [
-            "July 6, 2023 (Germany)"
-        ],
-        "Also known as": [
-            "La maison von Kummerveldt"
+            "2023-07-05"
         ],
         "Country of origin": [
             "Germany"
         ],
         "Production companies": [
-            "Centre for Literature Burg Hülshoff",
-            "Fachhochschule Dortmund",
-            "Filmwerkstatt Münster"
+            "Goldstoff Filme",
+            "WDR",
+            "ZDF/Arte",
+            "Outside the Club",
+            "Filmwerkstatt Münster",
+            "Fachhochschule Dortmund"
         ]
     },
     "reviews": 0,
-    "creators": [],
-    "duration": null,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm15088585/",
+            "name": "Hedwig Dohm",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1523912/",
+            "name": "Else Lasker-Schüler",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm15021857/",
+            "name": "Mark Lorei",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT2H12M",
     "keywords": [
-        "tv mini series"
+        "fictionalized history"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm15021857/",
+            "name": "Mark Lorei",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt28315535/",
     "metascore": null,
-    "imdb_votes": 68,
+    "imdb_votes": 84,
     "popularity": 0,
-    "description": null,
-    "imdb_rating": "7.2/10 from 68 users",
+    "description": "During the time of German Empire, Luise von Kummerveldt wants to become a famous novelist. She works ambitiously on her first manuscript, but the patriarchal structures make life difficult. Her brother Veit is rather narrow-minded, and a mystery surrounds the disappearance of her sister Ida. It's time to rise up!",
+    "imdb_rating": "6.9/10 from 84 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2023-07-06",
-    "imdb_rating_average": 7.2,
-    "update_at": "2025-06-11T08:36:09"
+    "datePublished": "2023-07-05",
+    "original_title": "Haus Kummerveldt",
+    "imdb_rating_average": 6.9,
+    "update_at": "2026-12-31T05:35:12"
 }

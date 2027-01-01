@@ -4,7 +4,7 @@
     "name": "The Tale of Peter Rabbit",
     "site": "imdb",
     "year": "1991",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Animation",
         "Family",
@@ -13,70 +13,138 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0000993/",
-            "name": "Carol Burnett"
+            "name": "Carol Burnett",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000993/",
+            "name": "Carol Burnett",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0000993/",
+            "name": "Carol Burnett",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0052968/",
-            "name": "Harry Barandes"
+            "name": "Harry Barandes",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0042403/",
-            "name": "Ivy Austin"
+            "name": "Ivy Austin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0042403/",
+            "name": "Ivy Austin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0109329/",
+            "name": "Fran Brill",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0109329/",
+            "name": "Fran Brill",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0165159/",
+            "name": "Kevin Clash",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0165159/",
+            "name": "Kevin Clash",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzFhYzUwOTktYzkzZS00OTM4LWE1NzMtZWZhN2Q0NzJhYjkwXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/ej168dSV9Bu1BOWLZAE8uBhzHtR.jpg",
     "details": {
+        "Stars": [
+            "Carol Burnett",
+            "Carol Burnett",
+            "Carol Burnett"
+        ],
+        "Genres": [
+            "Animation",
+            "Family",
+            "Musical"
+        ],
+        "Writer": [
+            "Beatrix Potter",
+            "Tony Geiss",
+            "Amye Rosenberg"
+        ],
+        "Runtime": [
+            "30 min"
+        ],
+        "Director": [
+            "Clive A. Smith"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "June 11, 1991 (United States)"
+            "1991-06-11"
         ],
-        "Countries of origin": [
-            "United States",
-            "Canada"
+        "Country of origin": [
+            "Canada",
+            "United States"
         ],
         "Production companies": [
-            "Hare Bear Productions",
-            "Home Box Office (HBO)",
-            "Nelvana"
+            "HBO"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0693229/",
-            "name": "Beatrix Potter"
+            "name": "Beatrix Potter",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0312076/",
-            "name": "Tony Geiss"
+            "name": "Tony Geiss",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm9284317/",
+            "name": "Amye Rosenberg",
+            "@type": "Person"
         }
     ],
     "duration": "PT30M",
     "keywords": [
-        "garden",
-        "half dressed cartoon animal",
-        "barefoot cartoon animal",
-        "cartoon rabbit",
-        "cartoon mouse"
+        "easter"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0807749/",
-            "name": "Clive A. Smith"
+            "name": "Clive A. Smith",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1572314/",
     "metascore": null,
-    "imdb_votes": 69,
+    "imdb_votes": 90,
     "popularity": 0,
-    "description": "Peter finds himself in quite a predicament when trespassing into a vegetable farm",
-    "imdb_rating": "7.4/10 from 69 users",
-    "release_date": [],
-    "contentRating": null,
+    "description": "The story focuses on a family of anthropomorphic rabbits, the widowed mother rabbit cautioning her young against entering a vegetable garden grown by a man named Mr. McGregor, telling them: \"your Father had an accident there; he was put in a pie by Mrs. McGregor\". Whereas her three daughters obediently refrain from entering the garden, going down the lane to pick blackberries, her rebellious son Peter enters the garden to snack on some vegetables. Peter ends up eating more than is good for him and goes looking for parsley to cure his stomach ache.",
+    "imdb_rating": "7.2/10 from 90 users",
+    "release_date": [
+        {
+            "date": "1991-06-11",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "G",
     "datePublished": "1991-06-11",
-    "imdb_rating_average": 7.4,
-    "update_at": "2025-02-07T23:33:34"
+    "original_title": "The Tale of Peter Rabbit",
+    "imdb_rating_average": 7.2,
+    "update_at": "2026-12-31T18:56:07"
 }

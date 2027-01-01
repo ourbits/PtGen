@@ -12,38 +12,55 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0615386/",
-            "name": "Edward R. Murrow"
+            "name": "Edward R. Murrow",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0649185/",
-            "name": "J. Robert Oppenheimer"
+            "name": "J. Robert Oppenheimer",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMjE1MjQ0ODMzOF5BMl5BanBnXkFtZTcwOTczNjYzMQ@@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Edward R. Murrow",
+            "J. Robert Oppenheimer"
+        ],
+        "Genres": [
+            "Documentary",
+            "News"
+        ],
+        "Writer": [
+            "Edward R. Murrow"
+        ],
+        "Runtime": [
+            "26 min"
+        ],
+        "Director": [
+            "Don Hewitt"
         ],
         "Release date": [
-            "January 4, 1955 (United States)"
+            "1955"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0615386/",
-            "name": "Edward R. Murrow"
+            "name": "Edward R. Murrow",
+            "@type": "Person"
         }
     ],
     "duration": "PT26M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0382026/",
-            "name": "Don Hewitt"
+            "name": "Don Hewitt",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt2965122/",
@@ -54,7 +71,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1955-01-04",
+    "datePublished": "1955",
+    "original_title": "A Conversation with J. Robert Oppenheimer",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-14T06:39:21"
+    "update_at": "2027-01-01T00:49:13"
 }

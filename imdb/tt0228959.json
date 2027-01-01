@@ -4,73 +4,103 @@
     "name": "Tovarishch Abram",
     "site": "imdb",
     "year": "1919",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0667755/",
-            "name": "Polycarpe Pavloff"
+            "name": "Polycarpe Pavloff",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0118266/",
-            "name": "Dmitriy Bukhovetskiy"
+            "name": "Dmitriy Bukhovetskiy",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm13608842/",
-            "name": "A. Francescetti"
+            "name": "A. Francescetti",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0049242/",
+            "name": "Pyotr Baksheyev",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0650153/",
+            "name": "Vera Orlova",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTM0OTAzN2EtMjU1OS00OGQyLWIyMGQtMmU5ZjkxZGUyMjNlXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
+        "Stars": [
+            "Polycarpe Pavloff",
+            "Dmitriy Bukhovetskiy",
+            "A. Francescetti"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Feofan Shipulinsky"
+        ],
+        "Runtime": [
+            "20 min"
+        ],
+        "Director": [
+            "Aleksandr Razumnyj"
+        ],
         "Language": [
-            "None"
+            "No Language"
         ],
         "Release date": [
-            "February 23, 1919 (Russia)"
-        ],
-        "Also known as": [
-            "Comrade Abram"
+            "1919-02-23"
         ],
         "Country of origin": [
             "Russia"
         ],
-        "Production company": [
-            "VFKO"
+        "Production companies": [
+            "Yermoliev"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0794157/",
-            "name": "Feofan Shipulinsky"
+            "name": "Feofan Shipulinsky",
+            "@type": "Person"
         }
     ],
     "duration": "PT20M",
-    "keywords": [
-        "worker",
-        "factory",
-        "jewish",
-        "anti semitism",
-        "silent"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0713673/",
-            "name": "Aleksandr Razumnyj"
+            "name": "Aleksandr Razumnyj",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0228959/",
     "metascore": null,
-    "imdb_votes": 34,
+    "imdb_votes": 36,
     "popularity": 0,
-    "description": "One of a series of short Bolshevik propaganda films, Comrade Abram focuses on Abram Hersh, a young Jewish pogrom survivor who became a factory worker and organizer in Moscow and, eventually, a leader in the Red Army.",
-    "imdb_rating": "4.9/10 from 34 users",
-    "release_date": [],
+    "description": "One of a series of short Bolshevik films, Comrade Abram focuses on Abram Hersh, a young Jewish pogrom survivor who became a factory worker and organizer in Moscow and eventually rose to leadership in the Red Army. This short film emphasizes Hersh's suffering and heroism as both worker and Jew, and promotes solidarity over anti-semitism.",
+    "imdb_rating": "5.0/10 from 36 users",
+    "release_date": [
+        {
+            "date": "1919-02-23",
+            "country": "Soviet Union"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1919-02-23",
-    "imdb_rating_average": 4.9,
-    "update_at": "2025-09-30T09:07:17"
+    "original_title": "Tovarishch Abram",
+    "imdb_rating_average": 5.0,
+    "update_at": "2026-12-31T16:56:07"
 }

@@ -5,67 +5,133 @@
     "site": "imdb",
     "year": "1949",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Mystery"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0034456/",
-            "name": "Ricardo Argemí"
+            "name": "Ricardo Argemí",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1016284/",
-            "name": "Pedro Buchardo"
+            "name": "Pedro Buchardo",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1071605/",
-            "name": "Chela Cordero"
+            "name": "Chela Cordero",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0191301/",
+            "name": "Eduardo Cuitiño",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0192050/",
+            "name": "Pablo Cumo",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0207071/",
+            "name": "José De Angelis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0278589/",
+            "name": "Carlos Fioriti",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0319853/",
+            "name": "Carmen Giménez",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0543855/",
+            "name": "Federico Mansilla",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0545951/",
+            "name": "Diego Marcote",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
+        "Stars": [
+            "Ricardo Argemí",
+            "Pedro Buchardo",
+            "Chela Cordero"
+        ],
+        "Genres": [
+            "Mystery"
+        ],
+        "Writer": [
+            "Alejandro Verbitzky",
+            "Emilio Villalba Welsh"
+        ],
+        "Runtime": [
+            "81 min"
+        ],
+        "Director": [
+            "Luis Moglia Barth"
+        ],
         "Language": [
             "Spanish"
         ],
         "Release date": [
-            "October 26, 1949 (Argentina)"
+            "1949-10-26"
         ],
         "Country of origin": [
             "Argentina"
         ],
-        "Production company": [
-            "Artistas Argentinos Asociados (AAA)"
+        "Production companies": [
+            "Artistas Argentinos Asociados"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0893671/",
-            "name": "Alejandro Verbitzky"
+            "name": "Alejandro Verbitzky",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0897748/",
-            "name": "Emilio Villalba Welsh"
+            "name": "Emilio Villalba Welsh",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H21M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0595768/",
-            "name": "Luis Moglia Barth"
+            "name": "Luis Moglia Barth",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0194839/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": null,
+    "description": "Tabloid journalists muddy the waters during the investigation of the murder of an Argentine senator.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1949-10-26",
+            "country": "Argentina"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1949-10-26",
+    "original_title": "Edición extra",
     "imdb_rating_average": 0,
-    "update_at": "2026-03-02T19:42:23"
+    "update_at": "2026-12-31T04:14:23"
 }

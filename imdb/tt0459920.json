@@ -5,53 +5,78 @@
     "site": "imdb",
     "year": "1921",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0362501/",
-            "name": "Harry Hardt"
+            "name": "Harry Hardt",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1908140/",
-            "name": "Otto Heinecke"
+            "name": "Otto Heinecke",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0391487/",
-            "name": "Dary Holm"
+            "name": "Dary Holm",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0435227/",
+            "name": "Willy Kaiser-Heyl",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1919559/",
+            "name": "Paul Müller",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0753952/",
+            "name": "Karl Römer",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1925320/",
+            "name": "Hansi Schaffer",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Languages": [
-            "None",
-            "German"
+        "Stars": [
+            "Harry Hardt",
+            "Otto Heinecke",
+            "Dary Holm"
+        ],
+        "Writer": [
+            "Siegfried Dessauer"
+        ],
+        "Director": [
+            "Siegfried Dessauer"
         ],
         "Release date": [
-            "March 16, 1921 (Germany)"
-        ],
-        "Country of origin": [
-            "Germany"
-        ],
-        "Production company": [
-            "Elite-Film GmbH"
+            "1921"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0221741/",
-            "name": "Siegfried Dessauer"
+            "name": "Siegfried Dessauer",
+            "@type": "Person"
         }
     ],
     "duration": null,
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0221741/",
-            "name": "Siegfried Dessauer"
+            "name": "Siegfried Dessauer",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0459920/",
@@ -62,7 +87,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1921-03-16",
+    "datePublished": "1921",
+    "original_title": "Die Opiumhölle",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-01T22:39:10"
+    "update_at": "2026-12-31T07:28:17"
 }

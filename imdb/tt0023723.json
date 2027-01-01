@@ -4,83 +4,139 @@
     "name": "Yours Sincerely",
     "site": "imdb",
     "year": "1933",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Comedy",
-        "Musical"
+        "Musical",
+        "Romance"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0743595/",
-            "name": "Lanny Ross"
+            "name": "Lanny Ross",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0919768/",
-            "name": "Nancy Welford"
+            "name": "Nancy Welford",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0444708/",
-            "name": "Richard Keene"
+            "name": "Richard Keene",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0651880/",
+            "name": "Pearl Osgood",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0892518/",
+            "name": "Janet Velie",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0166218/",
+            "name": "Dudley Clements",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1565915/",
+            "name": "Dave Gould Boys & Girls",
+            "@type": "Person"
         }
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzMzZDdlZGEtY2E1MC00YWJjLTk1OTUtZmMzZWYzM2I3NDVmXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/pABf0RuJSb4vneGv6tboA2jrXRE.jpg",
     "details": {
+        "Stars": [
+            "Lanny Ross",
+            "Nancy Welford",
+            "Richard Keene"
+        ],
+        "Genres": [
+            "Comedy",
+            "Musical",
+            "Romance"
+        ],
+        "Writer": [
+            "Owen Davis",
+            "A. Dorian Otvos",
+            "Burnet Hershey"
+        ],
+        "Runtime": [
+            "19 min"
+        ],
+        "Director": [
+            "Roy Mack"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "March 11, 1933 (United States)"
-        ],
-        "Also known as": [
-            "Broadway Brevities (1932-1933 season) #14: Yours Sincerely"
+            "1933-03-11"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Production company": [
-            "Vitaphone Inc."
+        "Production companies": [
+            "Warner Bros. Pictures"
         ]
     },
-    "reviews": 6,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0205244/",
-            "name": "Owen Davis"
+            "name": "Owen Davis",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0653358/",
-            "name": "A. Dorian Otvos"
+            "name": "A. Dorian Otvos",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0380923/",
-            "name": "Burnet Hershey"
+            "name": "Burnet Hershey",
+            "@type": "Person"
         }
     ],
     "duration": "PT19M",
     "keywords": [
-        "salesman",
         "millionaire",
-        "sister sister relationship",
-        "love triangle",
-        "suitor"
+        "impersonation",
+        "traveling salesman",
+        "class discrimination",
+        "meddling father",
+        "hotel resort",
+        "controlling parent",
+        "gold diggers",
+        "sporting"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0533073/",
-            "name": "Roy Mack"
+            "name": "Roy Mack",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0023723/",
     "metascore": null,
-    "imdb_votes": 148,
+    "imdb_votes": 164,
     "popularity": 0,
-    "description": "A resort owner tries to marry his daughter to a millionaire, but his scheme doesn&apos;t turn out exactly as planned.",
-    "imdb_rating": "5.7/10 from 148 users",
-    "release_date": [],
-    "contentRating": "TV-PG",
+    "description": "A resort owner tries to marry his daughter to a millionaire, but his scheme doesn't turn out exactly as planned.",
+    "imdb_rating": "5.6/10 from 164 users",
+    "release_date": [
+        {
+            "date": "1933-03-11",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1933-03-11",
-    "imdb_rating_average": 5.7,
-    "update_at": "2025-07-08T01:57:45"
+    "original_title": "Yours Sincerely",
+    "imdb_rating_average": 5.6,
+    "update_at": "2026-12-31T03:28:21"
 }

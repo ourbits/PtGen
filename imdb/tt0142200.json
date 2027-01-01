@@ -3,7 +3,8 @@
     "sid": "tt0142200",
     "name": "Cowboys, Quiddjes und Matrosen",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1978",
+    "@type": "TVMovie",
     "genre": [
         "Comedy",
         "Musical"
@@ -11,50 +12,100 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0771098/",
-            "name": "Manfred Schermutzki"
+            "name": "Manfred Schermutzki",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0770555/",
-            "name": "Jens Scheiblich"
+            "name": "Jens Scheiblich",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0917577/",
-            "name": "Christa Wehling"
+            "name": "Christa Wehling",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0775638/",
+            "name": "Antje Schröder",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0333189/",
+            "name": "Ernst Grabbe",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0901083/",
+            "name": "Jasper Vogt",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0078788/",
+            "name": "Edgar Bessen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0462761/",
+            "name": "Herma Koehn",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0862117/",
+            "name": "Hanno Thurau",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOWQ2ZDBjODAtYTEwZi00ZGQyLTgwNjUtZDI1ZGIwNGQ5YWMzXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "German"
+        "Stars": [
+            "Manfred Schermutzki",
+            "Jens Scheiblich",
+            "Christa Wehling"
+        ],
+        "Genres": [
+            "Comedy",
+            "Musical"
+        ],
+        "Writer": [
+            "Günther Siegmund"
+        ],
+        "Runtime": [
+            "96 min"
+        ],
+        "Director": [
+            "Jochen Schenck",
+            "Alfred Johst"
+        ],
+        "Release date": [
+            "1978-01-01"
         ],
         "Country of origin": [
-            "West Germany"
-        ],
-        "Production companies": [
-            "Norddeutscher Rundfunk (NDR)",
-            "Ohnsorg Theater"
+            "Germany"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0797102/",
-            "name": "Günther Siegmund"
+            "name": "Günther Siegmund",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H36M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0770849/",
-            "name": "Jochen Schenck"
+            "name": "Jochen Schenck",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0426968/",
-            "name": "Alfred Johst"
+            "name": "Alfred Johst",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0142200/",
@@ -63,9 +114,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1978-01-01",
+            "country": "Germany"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1978-01-01",
+    "original_title": "Cowboys, Quiddjes und Matrosen",
     "imdb_rating_average": 0,
-    "update_at": "2025-04-19T13:00:17"
+    "update_at": "2026-12-31T12:07:41"
 }

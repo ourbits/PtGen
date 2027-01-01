@@ -5,59 +5,87 @@
     "site": "imdb",
     "year": "1958",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0620154/",
-            "name": "Katsuo Nakamura"
+            "name": "Katsuo Nakamura",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0766316/",
-            "name": "Kôtarô Satomi"
+            "name": "Kōtarō Satomi",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1782710/",
-            "name": "Eiko Maruyama"
+            "name": "Eiko Maruyama",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0645385/",
+            "name": "Satomi Oka",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2273418/",
+            "name": "Akiko Santô",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1259080/",
+            "name": "Kazuo Ishii",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0619218/",
+            "name": "Yasushi Nagata",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Japanese"
+        "Stars": [
+            "Katsuo Nakamura",
+            "Kōtarō Satomi",
+            "Eiko Maruyama"
+        ],
+        "Writer": [
+            "Kazuo Dan",
+            "Tadashi Ogawa"
+        ],
+        "Runtime": [
+            "52 min"
+        ],
+        "Director": [
+            "Toshikazu Kōno"
         ],
         "Release date": [
-            "February 19, 1958 (Japan)"
-        ],
-        "Also known as": [
-            "少年猿飛佐助 天空の白馬"
-        ],
-        "Country of origin": [
-            "Japan"
-        ],
-        "Production company": [
-            "Toei Kyoto"
+            "1958"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0199025/",
-            "name": "Kazuo Dan"
+            "name": "Kazuo Dan",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1217495/",
-            "name": "Tadashi Ogawa"
+            "name": "Tadashi Ogawa",
+            "@type": "Person"
         }
     ],
     "duration": "PT52M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0465226/",
-            "name": "Toshikazu Kôno"
+            "name": "Toshikazu Kōno",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt32034776/",
@@ -68,7 +96,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1958-02-19",
+    "datePublished": "1958",
+    "original_title": "Shônen Sarutobi Sasuke: Tenkû no hakuba",
     "imdb_rating_average": 0,
-    "update_at": "2025-04-22T06:34:06"
+    "update_at": "2026-12-31T10:07:27"
 }

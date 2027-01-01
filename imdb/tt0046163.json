@@ -4,7 +4,7 @@
     "name": "Pardon My Wrench",
     "site": "imdb",
     "year": "1953",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Comedy",
         "Short"
@@ -12,62 +12,105 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0482957/",
-            "name": "Gil Lamb"
+            "name": "Gil Lamb",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0167395/",
-            "name": "Andy Clyde"
+            "name": "Andy Clyde",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0400490/",
-            "name": "Carol Hughes"
+            "name": "Carol Hughes",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0908647/",
+            "name": "George D. Wallace",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0803238/",
+            "name": "Emil Sitka",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0490027/",
+            "name": "Lyle Latell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0057887/",
+            "name": "George Barrows",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0355408/",
+            "name": "Charlie Hall",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BODZkYjVmZTEtYjJiOC00N2ViLTk3MmQtMTdiNDBkYjhhOWQzXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Gil Lamb",
+            "Andy Clyde",
+            "Carol Hughes"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Earl Baldwin"
+        ],
+        "Runtime": [
+            "16 min"
+        ],
+        "Director": [
+            "Hal Yates"
         ],
         "Release date": [
-            "March 13, 1953 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "RKO Studios - 780 N. Gower Street, Hollywood, Los Angeles, California, USA"
-        ],
-        "Production company": [
-            "RKO Radio Pictures"
+            "1953-03-13"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0049898/",
-            "name": "Earl Baldwin"
+            "name": "Earl Baldwin",
+            "@type": "Person"
         }
     ],
     "duration": "PT16M",
     "keywords": [
-        ""
+        "short film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0946756/",
-            "name": "Hal Yates"
+            "name": "Hal Yates",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0046163/",
     "metascore": null,
-    "imdb_votes": 24,
+    "imdb_votes": 27,
     "popularity": 0,
-    "description": "Gil Lamb finds his chief competitor helping his girl friend&apos;s father with some household work. When George tells Andy he can not install the garbage disposal, the daughter, in order to help Gil make an impression on Andy, urges Gi...",
-    "imdb_rating": "5.8/10 from 24 users",
-    "release_date": [],
+    "description": "Gil Lamb finds his chief competitor helping his girl friend's father with some household work. When George tells Andy he can not install the garbage disposal, the daughter, in order to help Gil make an impression on Andy, urges Gil to do the job. The impression made, due to Gil's efforts, is not the impression expected.",
+    "imdb_rating": "5.9/10 from 27 users",
+    "release_date": [
+        {
+            "date": "1953-03-13",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1953-03-13",
-    "imdb_rating_average": 5.8,
-    "update_at": "2026-04-12T12:56:10"
+    "original_title": "Pardon My Wrench",
+    "imdb_rating_average": 5.9,
+    "update_at": "2026-12-31T12:14:35"
 }

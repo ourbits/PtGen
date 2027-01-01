@@ -4,55 +4,82 @@
     "name": "Stringing in the Streets",
     "site": "imdb",
     "year": "2009",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3636973/",
-            "name": "Alfredo Flores"
+            "name": "Alfredo Flores",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3306569/",
-            "name": "Robert L. Ford"
+            "name": "Robert L. Ford",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1969165/",
-            "name": "Adam Key"
+            "name": "Adam Key",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3612249/",
+            "name": "Ocean Marciano",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2831577/",
+            "name": "Mishkar Nunez-Mejia",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2021195/",
+            "name": "Phil Tyler",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Alfredo Flores",
+            "Robert L. Ford",
+            "Adam Key"
+        ],
+        "Genres": [
+            "Short"
+        ],
+        "Writer": [
+            "Jason Camp"
+        ],
+        "Runtime": [
+            "5 min"
+        ],
+        "Director": [
+            "Jason Camp"
         ],
         "Release date": [
-            "September 10, 2009 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Production company": [
-            "Metroworks Entertainment"
+            "2009"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1911714/",
-            "name": "Jason Camp"
+            "name": "Jason Camp",
+            "@type": "Person"
         }
     ],
     "duration": "PT5M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1911714/",
-            "name": "Jason Camp"
+            "name": "Jason Camp",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1496889/",
@@ -63,7 +90,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2009-09-10",
+    "datePublished": "2009",
+    "original_title": "Stringing in the Streets",
     "imdb_rating_average": 0,
-    "update_at": "2026-05-29T13:49:31"
+    "update_at": "2026-12-31T13:07:22"
 }

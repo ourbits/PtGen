@@ -4,64 +4,89 @@
     "name": "Miss Sueno",
     "site": "imdb",
     "year": "2018",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1896035/",
-            "name": "Bogdan Dumitrache"
+            "name": "Bogdan Dumitrache",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3719674/",
-            "name": "Marin Grigore"
+            "name": "Marin Grigore",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm3864922/",
-            "name": "Olimpia Melinte"
+            "name": "Olimpia Melinte",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm9544932/",
+            "name": "Aurora Paunescu",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZDUyMTBkODMtM2I2ZS00NDZlLWFhOGYtMjg4MjllMzFhMjUwXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/wP4kmpZpkZ8vpQvHTujPHHq1r3x.jpg",
     "details": {
+        "Stars": [
+            "Bogdan Dumitrache",
+            "Marin Grigore",
+            "Olimpia Melinte"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Runtime": [
+            "20 min"
+        ],
+        "Director": [
+            "Radu Potcoavã"
+        ],
         "Language": [
+            "Spanish",
             "Romanian"
         ],
         "Release date": [
-            "August 11, 2018 (Uruguay)"
-        ],
-        "Also known as": [
-            "Miss Sueño"
+            "2018-03-15"
         ],
         "Country of origin": [
-            "Romania"
-        ],
-        "Filming locations": [
             "Romania"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT20M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1173037/",
-            "name": "Radu Potcoavã"
+            "name": "Radu Potcoavã",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt7855564/",
     "metascore": null,
-    "imdb_votes": 27,
+    "imdb_votes": 31,
     "popularity": 0,
-    "description": "Roxana is about to leave Romania and settle down in Madrid, Spain. Helped by charming Dan and his wife, Alina, she will soon find a job there and start a new life. Roxana doesn&apos;t know yet, but she will be another sex-trafficked Ro...",
-    "imdb_rating": "6.5/10 from 27 users",
-    "release_date": [],
+    "description": "Roxana is about to leave Romania and settle down in Madrid, Spain. Helped by Dan and his wife, Alina, she will soon find a job there and start a new life.",
+    "imdb_rating": "6.5/10 from 31 users",
+    "release_date": [
+        {
+            "date": "2018-03-15",
+            "country": "Lithuania"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2018-08-11",
+    "datePublished": "2018-03-15",
+    "original_title": "Miss Sueno",
     "imdb_rating_average": 6.5,
-    "update_at": "2025-09-15T20:35:19"
+    "update_at": "2026-12-31T05:49:06"
 }

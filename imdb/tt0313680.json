@@ -1,100 +1,241 @@
 {
-    "aka": [],
+    "aka": [
+        {
+            "title": "Tarzan and Jane",
+            "country": "United States"
+        },
+        {
+            "title": "Tarzan e Jane",
+            "country": "Brazil"
+        },
+        {
+            "title": "Tarzan och Jane",
+            "country": "Sweden"
+        },
+        {
+            "title": "Tarzan y Jane",
+            "country": "Spain"
+        },
+        {
+            "title": "Tarzan Og Jane",
+            "country": "Denmark"
+        },
+        {
+            "title": "ターザン＆ジェーン",
+            "country": "Japan"
+        },
+        {
+            "title": "Ταρζάν & Τζέιν",
+            "country": "Greece"
+        },
+        {
+            "title": "La Légende de Tarzan & Jane",
+            "country": "France"
+        },
+        {
+            "title": "타잔 3: 타잔과 제인",
+            "country": "South Korea"
+        },
+        {
+            "title": "Tarzan et Jane",
+            "country": "Canada"
+        }
+    ],
     "sid": "tt0313680",
-    "name": "Tarzan &amp; Jane",
+    "name": "Tarzan & Jane",
     "site": "imdb",
     "year": "2002",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
-        "Animation",
         "Adventure",
+        "Animation",
         "Family"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0919117/",
-            "name": "Michael T. Weiss"
+            "name": "Michael T. Weiss",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001882/",
-            "name": "Olivia d&apos;Abo"
+            "name": "Olivia d'Abo",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0071818/",
-            "name": "Jeff Bennett"
+            "name": "Jeff Bennett",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0191906/",
+            "name": "Jim Cummings",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0934589/",
+            "name": "April Winchell",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0041281/",
+            "name": "René Auberjonois",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0217221/",
+            "name": "Grey DeLisle",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0219206/",
+            "name": "Alexis Denisof",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0641417/",
+            "name": "John O'Hurley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0698413/",
+            "name": "Phil Proctor",
+            "@type": "Person"
         }
     ],
-    "critic": 8,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMzVkOGY1ZGEtZmI1Ny00YWM1LTgxYzgtZTkxYzVkNGZkZWU5XkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/wsYC01jgqFCVUKPXV9KdAEwkJEQ.jpg",
     "details": {
+        "Stars": [
+            "Michael T. Weiss",
+            "Olivia d'Abo",
+            "Jeff Bennett"
+        ],
+        "Genres": [
+            "Adventure",
+            "Animation",
+            "Family"
+        ],
+        "Writer": [
+            "Edgar Rice Burroughs",
+            "Bill Motz",
+            "Bob Roth"
+        ],
+        "Runtime": [
+            "75 min"
+        ],
+        "Director": [
+            "Steve Loter",
+            "Victor Cook",
+            "Don MacKinnon"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "July 23, 2002 (United States)"
+            "2002-06-24"
         ],
-        "Also known as": [
-            "Tarzan and Jane"
-        ],
-        "Countries of origin": [
-            "United States",
-            "Philippines",
-            "Australia",
-            "Taiwan",
-            "South Korea"
+        "Country of origin": [
+            "United States"
         ],
         "Production companies": [
-            "Disney Television Animation",
-            "Disneytoon Studios",
-            "Walt Disney Television Animation"
+            "Disney Television Animation"
         ]
     },
-    "reviews": 35,
+    "reviews": 0,
+    "tagline": "Two worlds - one new adventure!",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0123194/",
-            "name": "Edgar Rice Burroughs"
+            "name": "Edgar Rice Burroughs",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0609600/",
-            "name": "Bill Motz"
+            "name": "Bill Motz",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0744793/",
-            "name": "Bob Roth"
+            "name": "Bob Roth",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H15M",
     "keywords": [
-        "character names as title",
-        "tarzan character",
-        "male protagonist",
-        "roar",
-        "gorilla"
+        "cartoon",
+        "tarzan",
+        "sequel",
+        "jungle"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0521425/",
-            "name": "Steve Loter"
+            "name": "Steve Loter",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0177328/",
-            "name": "Victor Cook"
+            "name": "Victor Cook",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0533557/",
-            "name": "Don MacKinnon"
+            "name": "Don MacKinnon",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0313680/",
     "metascore": null,
-    "imdb_votes": 7818,
+    "imdb_votes": 8639,
     "popularity": 0,
-    "description": "After being married an entire year, Jane thinks back on some of her and Tarzan&apos;s adventures as she searches for something special to mark the occasion with.",
-    "imdb_rating": "5.2/10 from 7818 users",
-    "release_date": [],
+    "description": "With the first anniversary of her wedding to Tarzan beckoning, Jane ponders how to make it the perfect English celebration.",
+    "imdb_rating": "5.2/10 from 8639 users",
+    "release_date": [
+        {
+            "date": "2002-07-22",
+            "country": "Australia"
+        },
+        {
+            "date": "2002-07-24",
+            "country": "Germany"
+        },
+        {
+            "date": "2002-06-24",
+            "country": "Denmark"
+        },
+        {
+            "date": "2020-03-24",
+            "country": "Spain"
+        },
+        {
+            "date": "2002-07-03",
+            "country": "France"
+        },
+        {
+            "date": "2002-07-22",
+            "country": "United Kingdom"
+        },
+        {
+            "date": "2002-11-14",
+            "country": "Italy"
+        },
+        {
+            "date": "2003-08-08",
+            "country": "Japan"
+        },
+        {
+            "date": "2002-07-24",
+            "country": "Netherlands"
+        },
+        {
+            "date": "2002-07-23",
+            "country": "United States"
+        }
+    ],
     "contentRating": "G",
-    "datePublished": "2002-07-23",
+    "datePublished": "2002-06-24",
+    "original_title": "Tarzan & Jane",
     "imdb_rating_average": 5.2,
-    "update_at": "2025-03-20T22:52:15"
+    "update_at": "2026-12-31T09:28:24"
 }

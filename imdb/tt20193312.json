@@ -4,7 +4,7 @@
     "name": "Meersbrook Mother",
     "site": "imdb",
     "year": "2022",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Horror",
         "Mystery"
@@ -12,54 +12,78 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm4918776/",
-            "name": "Julia Bisby"
+            "name": "Julia Bisby",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm7779631/",
-            "name": "Eve Anderson"
+            "name": "Eve Anderson",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm13646606/",
-            "name": "Hiroshi Fukiishi"
+            "name": "Hiroshi Fukiishi",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm13646607/",
+            "name": "Roland Portico",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BZTE3NTVjYTItM2VkOS00MGMzLTkwODUtNGFjM2ZmNDczOWNlXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Julia Bisby",
+            "Eve Anderson",
+            "Hiroshi Fukiishi"
+        ],
+        "Genres": [
+            "Horror",
+            "Mystery"
+        ],
+        "Writer": [
+            "João Paulo Simões"
+        ],
+        "Runtime": [
+            "15 min"
+        ],
+        "Director": [
+            "João Paulo Simões"
         ],
         "Release date": [
-            "May 8, 2022 (United Kingdom)"
-        ],
-        "Official site": [
-            "Official Blog - https://vaultplus.blogspot.com/"
-        ],
-        "Country of origin": [
-            "United Kingdom"
-        ],
-        "Filming locations": [
-            "Meersbrook, Sheffield, South Yorkshire, England, UK"
-        ],
-        "Production company": [
-            "Frontier Media"
+            "2022"
         ]
     },
     "reviews": 0,
-    "creators": [],
-    "duration": null,
-    "keywords": [
-        "tv mini series"
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm3498249/",
+            "name": "João Paulo Simões",
+            "@type": "Person"
+        }
+    ],
+    "duration": "PT15M",
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm3498249/",
+            "name": "João Paulo Simões",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt20193312/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "Anthology series blending documentary with atmospheric horror to present deep psychological studies and perplexing cautionary tales.",
+    "description": null,
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2022-05-08",
+    "datePublished": "2022",
+    "original_title": "Meersbrook Mother",
     "imdb_rating_average": 0,
-    "update_at": "2026-07-10T21:56:52"
+    "update_at": "2026-12-31T03:21:25"
 }

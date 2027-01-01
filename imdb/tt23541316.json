@@ -4,7 +4,7 @@
     "name": "Joan",
     "site": "imdb",
     "year": "2024",
-    "@type": "TVSeries",
+    "@type": "TVMiniSeries",
     "genre": [
         "Crime",
         "Drama"
@@ -12,63 +12,128 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm3849842/",
-            "name": "Sophie Turner"
+            "name": "Sophie Turner",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0226817/",
-            "name": "Frank Dillane"
+            "name": "Frank Dillane",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm15529290/",
-            "name": "Mia Millichamp-Long"
+            "name": "Mia Millichamp-Long",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm4771827/",
+            "name": "Gershwyn Eustache Jnr",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0014605/",
+            "name": "Laura Aikman",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5477751/",
+            "name": "Kirsty J. Curtis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0040709/",
+            "name": "Dorothy Atkinson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1478150/",
+            "name": "Caroline Faber",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1832337/",
+            "name": "Alex Blake",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm5806210/",
+            "name": "Jack Greenlees",
+            "@type": "Person"
         }
     ],
-    "critic": 7,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOTcwY2MxZTItNDE4Ni00ZGViLTk2YWMtZmI0Y2RjNWJkYWNiXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/x0l9OYTcwO2BvCZcFWEnAA8YEZ1.jpg",
     "details": {
+        "Stars": [
+            "Sophie Turner",
+            "Frank Dillane",
+            "Mia Millichamp-Long"
+        ],
+        "Genres": [
+            "Crime",
+            "Drama"
+        ],
+        "Writer": [
+            "Joan Hannington",
+            "Anna Symon",
+            "Helen Black"
+        ],
+        "Director": [
+            "Richard Laxton"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "October 2, 2024 (United States)"
-        ],
-        "Also known as": [
-            "Joan - Juveltjuven"
+            "2024-09-29"
         ],
         "Country of origin": [
             "United Kingdom"
         ],
-        "Filming locations": [
-            "Chillington Hall, Wolverhampton, United Kingdom"
-        ],
         "Production companies": [
-            "All3Media",
-            "ITV - Independent Television",
-            "Optomen Television"
+            "Snowed-In Productions"
         ]
     },
-    "reviews": 36,
+    "reviews": 0,
+    "tagline": "Mother. Lover. Liar. Thief.",
     "creators": [
         {
+            "url": "https://www.imdb.com/name/nm16568546/",
+            "name": "Joan Hannington",
+            "@type": "Person"
+        },
+        {
             "url": "https://www.imdb.com/name/nm4706390/",
-            "name": "Anna Symon"
+            "name": "Anna Symon",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm12216753/",
+            "name": "Helen Black",
+            "@type": "Person"
         }
     ],
     "duration": null,
     "keywords": [
-        "tv mini series",
-        "female nudity",
-        "female rear nudity"
+        "based on novel or book"
+    ],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm0493441/",
+            "name": "Richard Laxton",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt23541316/",
     "metascore": null,
-    "imdb_votes": 4340,
-    "popularity": 1929,
-    "description": "A mother in despair is swept up into the exhilarating world of crime as she swings between trying to get her daughter back from social services and building a daring, thriving career as a jewel thief.",
-    "imdb_rating": "6.7/10 from 4340 users",
+    "imdb_votes": 5499,
+    "popularity": 0,
+    "description": "A penniless mother makes an impulsive decision in the jewellery shop where she works, and is propelled into a different world.",
+    "imdb_rating": "6.7/10 from 5499 users",
     "release_date": [],
-    "contentRating": "TV-14",
-    "datePublished": "2024-10-02",
+    "contentRating": null,
+    "datePublished": "2024-09-29",
+    "original_title": "Joan",
     "imdb_rating_average": 6.7,
-    "update_at": "2026-04-12T23:56:05"
+    "update_at": "2026-12-31T20:49:27"
 }

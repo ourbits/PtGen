@@ -3,7 +3,8 @@
     "sid": "tt0357241",
     "name": "Tiempo de sombras",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1986",
+    "@type": "Short",
     "genre": [
         "Drama",
         "Short"
@@ -11,43 +12,57 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1336603/",
-            "name": "Saul Merino"
+            "name": "Saul Merino",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1334839/",
-            "name": "Marcela Mancera"
+            "name": "Marcela Mancera",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1980458/",
-            "name": "Edgar Sanchez Silva"
+            "name": "Edgar Sanchez Silva",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0885452/",
+            "name": "Evaristo Valverde",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "Spanish"
+        "Stars": [
+            "Saul Merino",
+            "Marcela Mancera",
+            "Edgar Sanchez Silva"
         ],
-        "Country of origin": [
-            "Mexico"
+        "Genres": [
+            "Drama",
+            "Short"
         ],
-        "Filming locations": [
-            "Mexico"
+        "Runtime": [
+            "15 min"
         ],
-        "Production company": [
-            "Universidad Nacional Autónoma de México (UNAM)"
+        "Director": [
+            "Alba Mora"
+        ],
+        "Release date": [
+            "1986"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT15M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1335020/",
-            "name": "Alba Mora"
+            "name": "Alba Mora",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0357241/",
@@ -58,7 +73,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1986",
+    "original_title": "Tiempo de sombras",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-03T17:49:32"
+    "update_at": "2026-12-31T04:21:19"
 }

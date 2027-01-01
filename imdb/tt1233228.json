@@ -4,74 +4,121 @@
     "name": "Shudder",
     "site": "imdb",
     "year": "2007",
-    "@type": "Movie",
+    "@type": "VideoObject",
     "genre": [
         "Horror"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0360815/",
-            "name": "Gunnar Hansen"
+            "name": "Gunnar Hansen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0144376/",
-            "name": "Tricia Cast"
+            "name": "Tricia Cast",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0623605/",
-            "name": "Edwin Neal"
+            "name": "Edwin Neal",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1252668/",
+            "name": "Jim O'Rear",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0240811/",
+            "name": "John Dugan",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3015247/",
+            "name": "Sydnee Riley",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0791898/",
+            "name": "Tiffany Shepis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3137199/",
+            "name": "Stacey Dixon",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
+        "Stars": [
+            "Gunnar Hansen",
+            "Tricia Cast",
+            "Edwin Neal"
+        ],
+        "Genres": [
+            "Horror"
+        ],
+        "Writer": [
+            "Clay Brocker",
+            "Ben Dixon"
+        ],
+        "Runtime": [
+            "100 min"
+        ],
+        "Director": [
+            "Ben Dixon"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "November 1, 2007 (United States)"
+            "2007-11-01"
         ],
         "Country of origin": [
             "United States"
-        ],
-        "Filming locations": [
-            "Tennessee, USA"
-        ],
-        "Production company": [
-            "Bloody Moon Films"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1784281/",
-            "name": "Clay Brocker"
+            "name": "Clay Brocker",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1349570/",
-            "name": "Ben Dixon"
+            "name": "Ben Dixon",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H40M",
-    "keywords": [
-        "ghost",
-        "female nudity"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1349570/",
-            "name": "Ben Dixon"
+            "name": "Ben Dixon",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1233228/",
     "metascore": null,
-    "imdb_votes": 31,
+    "imdb_votes": 33,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "4.4/10 from 31 users",
-    "release_date": [],
+    "imdb_rating": "4.1/10 from 33 users",
+    "release_date": [
+        {
+            "date": "2007-11-01",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2007-11-01",
-    "imdb_rating_average": 4.4,
-    "update_at": "2025-06-04T14:56:12"
+    "original_title": "Shudder",
+    "imdb_rating_average": 4.1,
+    "update_at": "2026-12-31T20:42:08"
 }

@@ -12,70 +12,90 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1531691/",
-            "name": "Grégory Gatignol"
+            "name": "Grégory Gatignol",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2172509/",
-            "name": "Sébastien Morin"
+            "name": "Sébastien Morin",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1853178/",
-            "name": "Fanny Sidney"
+            "name": "Fanny Sidney",
+            "@type": "Person"
         }
     ],
-    "critic": 2,
-    "poster": "https://m.media-amazon.com/images/M/MV5BOTllNWY5YWEtM2M1Mi00NmUzLWE4MzgtZjMxODg4YjhmNjdiXkEyXkFqcGc@._V1_.jpg",
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/ilXWizBPcUzgJ55yxn5UXwtfjJj.jpg",
     "details": {
+        "Stars": [
+            "Grégory Gatignol",
+            "Sébastien Morin",
+            "Fanny Sidney"
+        ],
+        "Genres": [
+            "Drama",
+            "Mystery"
+        ],
+        "Writer": [
+            "Mariette Désert",
+            "Martin Rit"
+        ],
+        "Runtime": [
+            "49 min"
+        ],
+        "Director": [
+            "Martin Rit"
+        ],
         "Language": [
             "French"
         ],
         "Release date": [
-            "April 25, 2008 (France)"
-        ],
-        "Also known as": [
-            "Снег в деревне"
+            "2008-04-25"
         ],
         "Country of origin": [
             "France"
-        ],
-        "Production company": [
-            "Blue Monday Productions"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1768265/",
-            "name": "Mariette Désert"
+            "name": "Mariette Désert",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1262093/",
-            "name": "Martin Rit"
+            "name": "Martin Rit",
+            "@type": "Person"
         }
     ],
     "duration": "PT49M",
-    "keywords": [
-        "park",
-        "silence",
-        "slow cinema",
-        "birdsong",
-        "loneliness"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1262093/",
-            "name": "Martin Rit"
+            "name": "Martin Rit",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt1379191/",
     "metascore": null,
-    "imdb_votes": 92,
+    "imdb_votes": 91,
     "popularity": 0,
-    "description": "In a sunny day, three strangers have their lives trivially clasped. A red haired boy watches a girl in the park and spontaneously decides to follow her. A bald boy realizes the situation and decides to follow the follower.",
-    "imdb_rating": "7/10 from 92 users",
-    "release_date": [],
+    "description": "Two park benches, chewing-gum, a student waiting for her exam results, a strange young man who hangs around the park walkways, another who is bored. And a lot of sunshine. We are in a little southern French town at the end of June. Beads of sweat dot skin, skirts are shorter. The afternoon has only just begun.",
+    "imdb_rating": "7.0/10 from 91 users",
+    "release_date": [
+        {
+            "date": "2008-04-25",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2008-04-25",
-    "imdb_rating_average": 7,
-    "update_at": "2025-10-07T22:28:09"
+    "original_title": "La neige au village",
+    "imdb_rating_average": 7.0,
+    "update_at": "2026-12-31T18:35:32"
 }

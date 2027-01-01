@@ -3,7 +3,8 @@
     "sid": "tt0371904",
     "name": "Quark and the Mosquitos",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1987",
+    "@type": "TVShort",
     "genre": [
         "Animation",
         "Family",
@@ -12,55 +13,82 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0522830/",
-            "name": "Michael Low"
+            "name": "Michael Low",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0522830/",
+            "name": "Michael Low",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1343425/",
-            "name": "William Savarese"
+            "name": "William Savarese",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1343425/",
+            "name": "William Savarese",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
+        "Stars": [
+            "Michael Low",
+            "Michael Low",
+            "William Savarese"
+        ],
+        "Genres": [
+            "Animation",
+            "Family",
+            "Short"
+        ],
+        "Writer": [
+            "Peter Madsen",
+            "Mikael Olsen"
+        ],
+        "Runtime": [
+            "6 min"
+        ],
+        "Director": [
+            "Ray Kelly"
+        ],
         "Language": [
-            "Danish"
+            "English"
         ],
         "Release date": [
-            "December 1987 (Denmark)"
-        ],
-        "Also known as": [
-            "Quark und die Moskitos"
+            "1987-12-02"
         ],
         "Country of origin": [
             "Denmark"
-        ],
-        "Production company": [
-            "Swan Film Production A/S"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0535237/",
-            "name": "Peter Madsen"
+            "name": "Peter Madsen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0647746/",
-            "name": "Mikael Olsen"
+            "name": "Mikael Olsen",
+            "@type": "Person"
         }
     ],
     "duration": "PT6M",
     "keywords": [
-        "troll",
         "mosquito",
-        "magic mushroom",
-        "forest",
-        "village"
+        "troll"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1286400/",
-            "name": "Ray Kelly"
+            "name": "Ray Kelly",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0371904/",
@@ -68,10 +96,16 @@
     "imdb_votes": 20,
     "popularity": 0,
     "description": "Trying to please a group of villagers, Quark the troll is troubled by a horde of mosquitoes.",
-    "imdb_rating": "5.9/10 from 20 users",
-    "release_date": [],
+    "imdb_rating": "6.0/10 from 20 users",
+    "release_date": [
+        {
+            "date": "1987-12-02",
+            "country": "Denmark"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 5.9,
-    "update_at": "2025-09-30T04:28:12"
+    "datePublished": "1987-12-02",
+    "original_title": "Quark and the Mosquitos",
+    "imdb_rating_average": 6.0,
+    "update_at": "2026-12-31T21:49:07"
 }
