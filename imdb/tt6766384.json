@@ -3,64 +3,81 @@
     "sid": "tt6766384",
     "name": "The Postman Dreams",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "2015",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Comedy"
+        "Comedy",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm7131218/",
-            "name": "Autumn Kendrick"
+            "name": "Autumn Kendrick",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm7462851/",
-            "name": "Buddy Watson"
+            "name": "Buddy Watson",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BYzQ5YTNkZGUtMDIzNS00ZWFjLWIzYjgtZDExNWNkNjQzOGJmXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/hV9Q8d4rkcLq5WDoSzOXmYqyVhv.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Autumn Kendrick",
+            "Buddy Watson"
+        ],
+        "Genres": [
+            "Comedy",
+            "Short"
+        ],
+        "Writer": [
+            "Autumn de Wilde"
+        ],
+        "Runtime": [
+            "8 min"
+        ],
+        "Director": [
+            "Autumn de Wilde"
         ],
         "Release date": [
-            "2016 (Italy)"
-        ],
-        "Country of origin": [
-            "Italy"
-        ],
-        "Production companies": [
-            "Anonymous Content",
-            "Hi! Production"
+            "2015-06-04"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm2127315/",
-            "name": "Autumn de Wilde"
+            "name": "Autumn de Wilde",
+            "@type": "Person"
         }
     ],
     "duration": "PT8M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2127315/",
-            "name": "Autumn de Wilde"
+            "name": "Autumn de Wilde",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt6766384/",
     "metascore": null,
-    "imdb_votes": 12,
+    "imdb_votes": 14,
     "popularity": 0,
     "description": "Director Autumn de Wilde creates a surreal wonderland to celebrate the Prada Galleria bag.",
-    "imdb_rating": "5.1/10 from 12 users",
-    "release_date": [],
+    "imdb_rating": "5.2/10 from 14 users",
+    "release_date": [
+        {
+            "date": "2015-06-04",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 5.1,
-    "update_at": "2026-07-27T14:35:36"
+    "datePublished": "2015-06-04",
+    "original_title": "The Postman Dreams",
+    "imdb_rating_average": 5.2,
+    "update_at": "2027-01-01T18:00:36"
 }

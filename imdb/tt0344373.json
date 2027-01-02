@@ -4,57 +4,85 @@
     "name": "Spring in San Francisco",
     "site": "imdb",
     "year": "1981",
-    "@type": "Movie",
+    "@type": "TVSpecial",
     "genre": [
         "Music"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0173908/",
-            "name": "Perry Como"
+            "name": "Perry Como",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0001440/",
-            "name": "Cheryl Ladd"
+            "name": "Cheryl Ladd",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0309705/",
-            "name": "Larry Gatlin"
+            "name": "Larry Gatlin",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0687684/",
+            "name": "Jim Plunkett",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8386539/",
+            "name": "The Breeze Brothers",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1366892/",
+            "name": "Dianne Feinstein",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm8386540/",
+            "name": "The Japanese Children's Choir",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2672429/",
+            "name": "Larry Gatlin & The Gatlin Brothers",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Perry Como",
+            "Cheryl Ladd",
+            "Larry Gatlin"
+        ],
+        "Genres": [
+            "Music"
+        ],
+        "Writer": [
+            "Harry Crane"
+        ],
+        "Runtime": [
+            "60 min"
         ],
         "Release date": [
-            "May 10, 1981 (United States)"
-        ],
-        "Also known as": [
-            "Perry Como's Spring in San Francisco"
-        ],
-        "Official site": [
-            "Official site - http://www.retrovideo.com/footage_library/perry-como-specials/"
-        ],
-        "Country of origin": [
-            "United States"
-        ],
-        "Filming locations": [
-            "San Francisco, California, USA"
+            "1981"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0186355/",
-            "name": "Harry Crane"
+            "name": "Harry Crane",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H",
-    "keywords": [
-        "tv special"
-    ],
+    "keywords": [],
+    "directors": [],
     "imdb_link": "https://www.imdb.com/title/tt0344373/",
     "metascore": null,
     "imdb_votes": 0,
@@ -63,7 +91,8 @@
     "imdb_rating": "0/10 from 0 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "1981-05-10",
+    "datePublished": "1981",
+    "original_title": "Spring in San Francisco",
     "imdb_rating_average": 0,
-    "update_at": "2025-05-20T03:12:06"
+    "update_at": "2027-01-01T04:56:06"
 }

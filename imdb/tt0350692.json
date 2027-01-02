@@ -4,73 +4,95 @@
     "name": "Cavalcade of Archery",
     "site": "imdb",
     "year": "1946",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "History"
+        "History",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0384325/",
-            "name": "Howard Hill"
+            "name": "Howard Hill",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0543319/",
-            "name": "Knox Manning"
+            "name": "Knox Manning",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMmJiYjhkY2UtZGUzMS00NjM1LWE0MzctMDJlMWYyZjZmYjZlXkEyXkFqcGc@._V1_.jpg",
+    "poster": null,
     "details": {
+        "Stars": [
+            "Howard Hill",
+            "Knox Manning"
+        ],
+        "Genres": [
+            "History",
+            "Short"
+        ],
+        "Writer": [
+            "Roger Q. Denny"
+        ],
+        "Runtime": [
+            "8 min"
+        ],
+        "Director": [
+            "Howard Hill"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "January 12, 1946 (United States)"
-        ],
-        "Also known as": [
-            "El desfile del tiro con arco"
+            "1946-01-12"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Lakeside Golf Club - 4500 Lakeside Drive, Burbank, California, USA"
-        ],
-        "Production company": [
-            "Warner Bros."
+        "Production companies": [
+            "Warner Bros. Pictures"
         ]
     },
-    "reviews": 6,
+    "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0219670/",
-            "name": "Roger Q. Denny"
+            "name": "Roger Q. Denny",
+            "@type": "Person"
         }
     ],
     "duration": "PT8M",
     "keywords": [
+        "bottle",
         "exhibition",
         "archery",
-        "william tell overture",
-        "prune",
-        "playing card"
+        "light bulb",
+        "short film"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0384325/",
-            "name": "Howard Hill"
+            "name": "Howard Hill",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0350692/",
     "metascore": null,
-    "imdb_votes": 235,
+    "imdb_votes": 237,
     "popularity": 0,
-    "description": "The famous archer, Howard Hill, demonstrates his skill with various trick shots.",
-    "imdb_rating": "6.4/10 from 235 users",
-    "release_date": [],
-    "contentRating": "Approved",
+    "description": "This short tells the story of archery through the ages, mostly using Warner Brothers archive footage. Noted archer Howard Hill demonstrates his skills with various trick shots.",
+    "imdb_rating": "6.4/10 from 237 users",
+    "release_date": [
+        {
+            "date": "1946-01-12",
+            "country": "United States"
+        }
+    ],
+    "contentRating": null,
     "datePublished": "1946-01-12",
+    "original_title": "Cavalcade of Archery",
     "imdb_rating_average": 6.4,
-    "update_at": "2025-09-09T00:52:21"
+    "update_at": "2027-01-02T01:14:15"
 }

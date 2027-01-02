@@ -5,51 +5,87 @@
     "site": "imdb",
     "year": "1920",
     "@type": "Movie",
-    "genre": null,
+    "genre": [],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0245238/",
-            "name": "Émilienne Dux"
+            "name": "Émilienne Dux",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0172037/",
-            "name": "Louise Colliney"
+            "name": "Louise Colliney",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0776914/",
-            "name": "Maurice Schutz"
+            "name": "Maurice Schutz",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0895810/",
+            "name": "Marcel Vibert",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0836680/",
+            "name": "Pierre Stéphen",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0259092/",
+            "name": "Madeleine Erickson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0092798/",
+            "name": "Eugénie Boldireff",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1817627/",
+            "name": "Martha Novelly",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2463155/",
+            "name": "Pierre Forget",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm2461440/",
+            "name": "Novelly",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Languages": [
-            "None",
-            "French"
+        "Stars": [
+            "Émilienne Dux",
+            "Louise Colliney",
+            "Maurice Schutz"
+        ],
+        "Runtime": [
+            "58 min"
+        ],
+        "Director": [
+            "Marcel Dumont"
         ],
         "Release date": [
-            "October 8, 1920 (France)"
-        ],
-        "Also known as": [
-            "Irene"
-        ],
-        "Country of origin": [
-            "France"
-        ],
-        "Production company": [
-            "Gallo Film"
+            "1920-10-08"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [],
     "duration": "PT58M",
-    "keywords": [
-        "one word title"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm2040774/",
-            "name": "Marcel Dumont"
+            "name": "Marcel Dumont",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0906603/",
@@ -58,9 +94,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1920-10-08",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1920-10-08",
+    "original_title": "Irène",
     "imdb_rating_average": 0,
-    "update_at": "2025-08-22T15:00:31"
+    "update_at": "2027-01-01T09:28:14"
 }

@@ -3,69 +3,123 @@
     "sid": "tt0189510",
     "name": "Evangelina",
     "site": "imdb",
+    "year": "1959",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Drama"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1285330/",
-            "name": "Diana Arias"
+            "name": "Diana Arias",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0149658/",
-            "name": "Enrique Chaico"
+            "name": "Enrique Chaico",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1014640/",
-            "name": "Pancho Cárdenas"
+            "name": "Pancho Cárdenas",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0408604/",
+            "name": "Carlos Infante",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0499465/",
+            "name": "Monica Legrand",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0555341/",
+            "name": "Ubaldo Martínez",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0846746/",
+            "name": "Beatriz Taibo",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/i3zMvWObSQHCC5fSyEaV5gAQON8.jpg",
     "details": {
+        "Stars": [
+            "Diana Arias",
+            "Enrique Chaico",
+            "Pancho Cárdenas"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Alberto Peyrou",
+            "Diego Santillán",
+            "Sergio Waldmann"
+        ],
+        "Director": [
+            "Kurt Land"
+        ],
         "Language": [
             "Spanish"
+        ],
+        "Release date": [
+            "1959-03-05"
         ],
         "Country of origin": [
             "Argentina"
         ],
-        "Production company": [
-            "Albor"
+        "Production companies": [
+            "Albor Cinematográfica"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0679003/",
-            "name": "Alberto Peyrou"
+            "name": "Alberto Peyrou",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0763698/",
-            "name": "Diego Santillán"
+            "name": "Diego Santillán",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0907215/",
-            "name": "Sergio Waldmann"
+            "name": "Sergio Waldmann",
+            "@type": "Person"
         }
     ],
-    "duration": null,
-    "keywords": [
-        ""
-    ],
+    "duration": "PT1H30M",
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0484353/",
-            "name": "Kurt Land"
+            "name": "Kurt Land",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0189510/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": null,
+    "description": "A rich and orphaned heiress tries to establish a school in the Southern Lakes, but her uncle sets many traps for her.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1959-03-05",
+            "country": "Argentina"
+        }
+    ],
     "contentRating": null,
-    "datePublished": null,
+    "datePublished": "1959-03-05",
+    "original_title": "Evangelina",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-27T13:52:27"
+    "update_at": "2027-01-01T03:49:11"
 }

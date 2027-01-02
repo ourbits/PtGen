@@ -5,65 +5,129 @@
     "site": "imdb",
     "year": "1994",
     "@type": "Movie",
-    "genre": null,
+    "genre": [
+        "Comedy",
+        "Drama"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0618715/",
-            "name": "Jalil Naciri"
+            "name": "Jalil Naciri",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0008120/",
-            "name": "Farid Abdedou"
+            "name": "Farid Abdedou",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0764802/",
-            "name": "Hakim Sarahoui"
+            "name": "Hakim Sarahoui",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0149798/",
+            "name": "Karim Chakir",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0434288/",
+            "name": "Faiza Kaddour",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0019837/",
+            "name": "Kamel Allah",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0252661/",
+            "name": "Driss El Haddaoui",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0170206/",
+            "name": "Corinne Colas",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0954786/",
+            "name": "Mahmoud Zemmouri",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0255354/",
+            "name": "Zina Elm'Barki",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BNDJiMjg1ZWQtZjQ3Ny00OWMzLTk3NjgtYmUyM2E0OWNjMTIwXkEyXkFqcGc@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/9mPsNfvLnnyWAkLYl5HdwoVBwgh.jpg",
     "details": {
+        "Stars": [
+            "Jalil Naciri",
+            "Farid Abdedou",
+            "Hakim Sarahoui"
+        ],
+        "Genres": [
+            "Comedy",
+            "Drama"
+        ],
+        "Writer": [
+            "Malik Chibane"
+        ],
+        "Runtime": [
+            "90 min"
+        ],
+        "Director": [
+            "Malik Chibane"
+        ],
         "Language": [
             "French"
         ],
         "Release date": [
-            "February 2, 1994 (France)"
+            "1994-02-02"
         ],
         "Country of origin": [
             "France"
         ],
-        "Filming locations": [
-            "Quartier des Grandes Bornes, Goussainville, Val-d'Oise, France"
+        "Production companies": [
+            "Alhambra Films"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0157145/",
-            "name": "Malik Chibane"
+            "name": "Malik Chibane",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H30M",
-    "keywords": [
-        "city",
-        "one word title",
-        "parisian suburb"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0157145/",
-            "name": "Malik Chibane"
+            "name": "Malik Chibane",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0107106/",
     "metascore": null,
-    "imdb_votes": 22,
+    "imdb_votes": 25,
     "popularity": 0,
-    "description": "Ali, Slimane, Staf, Nacéra and Samy live in a working-class neighborhood. Faced with problems of love and identity, they exist at the juncture of opposing worlds : the city and the suburb, drugs and work, exclusion and integration.",
-    "imdb_rating": "6.4/10 from 22 users",
-    "release_date": [],
+    "description": "Hexagone, shot in the Parisian suburb of Goussainville, documents the life of a working-class banlieue through a fragmented, episodic narrative which interweaves the lives of a variety of characters, principally drawn from the Maghrebi community.",
+    "imdb_rating": "6.4/10 from 25 users",
+    "release_date": [
+        {
+            "date": "1994-02-02",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1994-02-02",
+    "original_title": "Hexagone",
     "imdb_rating_average": 6.4,
-    "update_at": "2025-06-22T13:00:25"
+    "update_at": "2027-01-01T11:21:09"
 }

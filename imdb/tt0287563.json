@@ -4,70 +4,129 @@
     "name": "Midnight Healing",
     "site": "imdb",
     "year": "2000",
-    "@type": "Movie",
-    "genre": null,
+    "@type": "VideoObject",
+    "genre": [
+        "Thriller"
+    ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0139228/",
-            "name": "Veronica Carothers"
+            "name": "Veronica Carothers",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0420479/",
-            "name": "Elke Jeinsen"
+            "name": "Elke Jeinsen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0383929/",
-            "name": "Thomas Hildreth"
+            "name": "Thomas Hildreth",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0241230/",
+            "name": "Christopher M. Dukes",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1047347/",
+            "name": "Eddie Jackson",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1049733/",
+            "name": "Janette Doherty",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0233645/",
+            "name": "Antonia Dorian",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0950248/",
+            "name": "Michael Younger",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1014406/",
+            "name": "Armen Azod",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1015179/",
+            "name": "Roxana Lissa",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
+        "Stars": [
+            "Veronica Carothers",
+            "Elke Jeinsen",
+            "Thomas Hildreth"
+        ],
+        "Genres": [
+            "Thriller"
+        ],
+        "Writer": [
+            "Chuck Atkins"
+        ],
+        "Runtime": [
+            "80 min"
+        ],
+        "Director": [
+            "Davin Palmer"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "March 17, 2000 (United Kingdom)"
+            "2000-03-16"
         ],
         "Country of origin": [
             "United States"
         ],
-        "Filming locations": [
-            "Los Angeles, California, USA"
-        ],
         "Production companies": [
-            "Red-Violet Production",
+            "Red Violet Productions",
             "Santelmo Entertainment"
         ]
     },
-    "reviews": 1,
+    "reviews": 0,
+    "tagline": "She risks everything in her desire for excitement...",
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0040565/",
-            "name": "Chuck Atkins"
+            "name": "Chuck Atkins",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H20M",
-    "keywords": [
-        "sexual fantasy",
-        "erotica",
-        "seduction"
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0658191/",
-            "name": "Davin Palmer"
+            "name": "Davin Palmer",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0287563/",
     "metascore": null,
-    "imdb_votes": 28,
+    "imdb_votes": 26,
     "popularity": 0,
-    "description": "Sara is a beautiful young sex therapist who has a tremendous appetite for sex. As her husband is so involved in his work and not enough time for her, she is indirectly encouraged to find other sex and excitement. Sarah finds this ...",
-    "imdb_rating": "6.2/10 from 28 users",
-    "release_date": [],
+    "description": "Sara is a beautiful young sex therapist who has a tremendous appetite for sex. As her husband is so involved in his work and not enough time for her, she is indirectly encouraged to find other sex and excitement. Sarah finds this in one of her clients but he has a dark side that she and her friends find out.",
+    "imdb_rating": "6.0/10 from 26 users",
+    "release_date": [
+        {
+            "date": "2000-03-16",
+            "country": "United Kingdom"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2000-03-17",
-    "imdb_rating_average": 6.2,
-    "update_at": "2025-06-11T13:00:19"
+    "datePublished": "2000-03-16",
+    "original_title": "Midnight Healing",
+    "imdb_rating_average": 6.0,
+    "update_at": "2027-01-01T14:56:19"
 }

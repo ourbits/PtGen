@@ -4,70 +4,100 @@
     "name": "Solvent",
     "site": "imdb",
     "year": "2004",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
-        "Drama"
+        "Drama",
+        "Short"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0317878/",
-            "name": "Vincent Gil"
+            "name": "Vincent Gil",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2547150/",
-            "name": "David Hansen"
+            "name": "David Hansen",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2546883/",
-            "name": "Emma Lazenby"
+            "name": "Emma Lazenby",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0895432/",
+            "name": "Richard Vette",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
+        "Stars": [
+            "Vincent Gil",
+            "David Hansen",
+            "Emma Lazenby"
+        ],
+        "Genres": [
+            "Drama",
+            "Short"
+        ],
+        "Writer": [
+            "Julius Avery"
+        ],
+        "Runtime": [
+            "5 min"
+        ],
+        "Director": [
+            "Julius Avery"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "December 4, 2004 (Australia)"
+            "2004-12-04"
         ],
         "Country of origin": [
             "Australia"
         ],
-        "Filming locations": [
-            "Melbourne, Victoria, Australia"
-        ],
-        "Production company": [
+        "Production companies": [
             "Victorian College of the Arts"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1170339/",
-            "name": "Julius Avery"
+            "name": "Julius Avery",
+            "@type": "Person"
         }
     ],
     "duration": "PT5M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1170339/",
-            "name": "Julius Avery"
+            "name": "Julius Avery",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0965444/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": "A love story about angry youth, sex, drugs and rock n&apos; roll.",
+    "description": "A love story about angry youth, sex, drugs and rock n' roll.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2004-12-04",
+            "country": "Australia"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2004-12-04",
+    "original_title": "Solvent",
     "imdb_rating_average": 0,
-    "update_at": "2025-09-03T19:00:15"
+    "update_at": "2027-01-01T04:49:16"
 }

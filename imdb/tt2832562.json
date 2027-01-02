@@ -4,34 +4,45 @@
     "name": "Le petit roi et autres contes",
     "site": "imdb",
     "year": "2013",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Animation",
         "Short"
     ],
+    "actors": [],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/phkgPFhS5HYHG3eSv2zMerAVZsN.jpg",
     "details": {
-        "Release date": [
-            "April 10, 2013 (France)"
+        "Genres": [
+            "Animation",
+            "Short"
         ],
-        "Also known as": [
-            "Le Petit roi et autres contes"
+        "Runtime": [
+            "41 min"
+        ],
+        "Director": [
+            "Mária Horváth",
+            "Lajos Nagy"
+        ],
+        "Release date": [
+            "2013-04-10"
         ]
     },
     "reviews": 0,
+    "tagline": null,
+    "creators": [],
     "duration": "PT41M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0395762/",
-            "name": "Mária Horváth"
+            "name": "Mária Horváth",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm2866794/",
-            "name": "Lajos Nagy"
+            "name": "Lajos Nagy",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt2832562/",
@@ -40,9 +51,15 @@
     "popularity": 0,
     "description": null,
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "2013-04-10",
+            "country": "France"
+        }
+    ],
     "contentRating": null,
     "datePublished": "2013-04-10",
+    "original_title": "Le petit roi et autres contes",
     "imdb_rating_average": 0,
-    "update_at": "2025-06-16T02:15:13"
+    "update_at": "2027-01-01T12:14:14"
 }

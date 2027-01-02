@@ -4,7 +4,7 @@
     "name": "Corner of the Eye",
     "site": "imdb",
     "year": "2002",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
         "Horror",
         "Sci-Fi",
@@ -13,56 +13,84 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm1380660/",
-            "name": "Ryan Lang"
+            "name": "Ryan Lang",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1299752/",
-            "name": "Jennifer Hall"
+            "name": "Jennifer Hall",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm1380362/",
-            "name": "Alyssa Hunziker"
+            "name": "Alyssa Hunziker",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1040241/",
+            "name": "Iva Hasperger",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm1389868/",
+            "name": "Martine Hughes",
+            "@type": "Person"
         }
     ],
     "critic": 0,
     "poster": null,
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Ryan Lang",
+            "Jennifer Hall",
+            "Alyssa Hunziker"
+        ],
+        "Genres": [
+            "Horror",
+            "Sci-Fi",
+            "Short"
+        ],
+        "Writer": [
+            "Peter Hunziker"
+        ],
+        "Runtime": [
+            "5 min"
+        ],
+        "Director": [
+            "Peter Hunziker"
         ],
         "Release date": [
-            "May 1, 2002 (United States)"
-        ],
-        "Country of origin": [
-            "United States"
+            "2002"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm1145513/",
-            "name": "Peter Hunziker"
+            "name": "Peter Hunziker",
+            "@type": "Person"
         }
     ],
     "duration": "PT5M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm1145513/",
-            "name": "Peter Hunziker"
+            "name": "Peter Hunziker",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0367621/",
     "metascore": null,
-    "imdb_votes": 19,
+    "imdb_votes": 20,
     "popularity": 0,
     "description": null,
-    "imdb_rating": "8/10 from 19 users",
+    "imdb_rating": "8.0/10 from 20 users",
     "release_date": [],
     "contentRating": null,
-    "datePublished": "2002-05-01",
-    "imdb_rating_average": 8,
-    "update_at": "2026-03-26T17:35:51"
+    "datePublished": "2002",
+    "original_title": "Corner of the Eye",
+    "imdb_rating_average": 8.0,
+    "update_at": "2027-01-01T05:14:19"
 }

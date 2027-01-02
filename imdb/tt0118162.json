@@ -3,7 +3,8 @@
     "sid": "tt0118162",
     "name": "Who Stole Santa?",
     "site": "imdb",
-    "@type": "Movie",
+    "year": "1996",
+    "@type": "VideoObject",
     "genre": [
         "Animation",
         "Fantasy"
@@ -11,73 +12,140 @@
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0507496/",
-            "name": "Marc Allen Lewis"
+            "name": "Marc Allen Lewis",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0507496/",
+            "name": "Marc Allen Lewis",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0005156/",
-            "name": "Eric Lloyd"
+            "name": "Eric Lloyd",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0582485/",
-            "name": "Aaron Michael Metchik"
+            "name": "Aaron Michael Metchik",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0585034/",
+            "name": "Julianne Michelle",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0682300/",
+            "name": "Bradley Pierce",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0758436/",
+            "name": "Benjamin Salisbury",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0771348/",
+            "name": "Erika Schickel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0771348/",
+            "name": "Erika Schickel",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0001795/",
+            "name": "Jonathan Taylor Thomas",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMTgxNzAyMjcxOV5BMl5BanBnXkFtZTcwNDkyODkxMQ@@._V1_.jpg",
+    "poster": "https://image.tmdb.org/t/p/original/aK3qqJujhwtMScmumYZONdyuCox.jpg",
     "details": {
-        "Language": [
-            "English"
+        "Stars": [
+            "Marc Allen Lewis",
+            "Marc Allen Lewis",
+            "Eric Lloyd"
+        ],
+        "Genres": [
+            "Animation",
+            "Fantasy"
+        ],
+        "Writer": [
+            "L. Frank Baum",
+            "Willard Carroll"
+        ],
+        "Runtime": [
+            "62 min"
+        ],
+        "Director": [
+            "Bert Ring",
+            "Rhoydon Shishido",
+            "David Teague"
+        ],
+        "Release date": [
+            "1996-10-01"
         ],
         "Country of origin": [
             "United States"
         ],
         "Production companies": [
-            "Canal+ Distribution",
             "Hyperion Pictures",
-            "meldac corporation"
+            "Meldac Corporation"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0000875/",
-            "name": "L. Frank Baum"
+            "name": "L. Frank Baum",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0141033/",
-            "name": "Willard Carroll"
+            "name": "Willard Carroll",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H2M",
     "keywords": [
-        "christmas",
-        "sequel",
-        "based on novel",
-        "independent film"
+        "oz kids"
     ],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0727518/",
-            "name": "Bert Ring"
+            "name": "Bert Ring",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0794428/",
-            "name": "Rhoydon Shishido"
+            "name": "Rhoydon Shishido",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0853536/",
-            "name": "David Teague"
+            "name": "David Teague",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0118162/",
     "metascore": null,
     "imdb_votes": 33,
     "popularity": 0,
-    "description": "Boris, the son of the Cowardly Lion, teams up with an elf to find Santa.",
-    "imdb_rating": "6.5/10 from 33 users",
-    "release_date": [],
-    "contentRating": null,
-    "datePublished": null,
-    "imdb_rating_average": 6.5,
-    "update_at": "2025-03-21T05:09:08"
+    "description": "Santa Claus has been kidnapped, with Christmas just weeks away! The usually timid Boris (the Cowardly Lion's son) teams with an elf named Wisk to find St. Nick. Now the Oz Kids have to rescue Santa and Boris!",
+    "imdb_rating": "7.2/10 from 33 users",
+    "release_date": [
+        {
+            "date": "1996-10-01",
+            "country": "United States"
+        }
+    ],
+    "contentRating": "NR",
+    "datePublished": "1996-10-01",
+    "original_title": "Who Stole Santa?",
+    "imdb_rating_average": 7.2,
+    "update_at": "2027-01-01T12:56:27"
 }

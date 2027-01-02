@@ -4,53 +4,96 @@
     "name": "This Time Away",
     "site": "imdb",
     "year": "2019",
-    "@type": "Movie",
+    "@type": "Short",
     "genre": [
-        "Short",
         "Drama",
-        "Sci-Fi"
+        "Sci-Fi",
+        "Short"
     ],
-    "critic": 1,
-    "poster": "https://m.media-amazon.com/images/M/MV5BMDI3ZGY3NDktMGRiNy00OGQzLTlkMjAtYmRiZjU4YzQ2NmE0XkEyXkFqcGc@._V1_.jpg",
+    "actors": [
+        {
+            "url": "https://www.imdb.com/name/nm0001758/",
+            "name": "Timothy Spall",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm3327250/",
+            "name": "Jessica Ellerby",
+            "@type": "Person"
+        }
+    ],
+    "critic": 0,
+    "poster": "https://image.tmdb.org/t/p/original/iLAPB7dzo0PfLYRpuQaUgaoC3YY.jpg",
     "details": {
+        "Stars": [
+            "Timothy Spall",
+            "Jessica Ellerby"
+        ],
+        "Genres": [
+            "Drama",
+            "Sci-Fi",
+            "Short"
+        ],
+        "Writer": [
+            "Magali Barbé"
+        ],
+        "Runtime": [
+            "13 min"
+        ],
+        "Director": [
+            "Magali Barbé"
+        ],
         "Language": [
             "English"
         ],
         "Release date": [
-            "September 20, 2019 (United States)"
-        ],
-        "Also known as": [
-            "Lahkumisaeg"
-        ],
-        "Official site": [
-            "Official site - http://thistimeaway.com/"
+            "2019-03-30"
         ],
         "Country of origin": [
             "United Kingdom"
-        ],
-        "Filming locations": [
-            "Willow Cottage, Navestock, Romford RM4 1HR, UK"
         ],
         "Production companies": [
             "Fulflood Film",
             "Passion Pictures"
         ]
     },
-    "reviews": 6,
-    "creators": [],
+    "reviews": 0,
+    "tagline": null,
+    "creators": [
+        {
+            "url": "https://www.imdb.com/name/nm4514322/",
+            "name": "Magali Barbé",
+            "@type": "Person"
+        }
+    ],
     "duration": "PT13M",
-    "keywords": [
-        ""
+    "keywords": [],
+    "directors": [
+        {
+            "url": "https://www.imdb.com/name/nm4514322/",
+            "name": "Magali Barbé",
+            "@type": "Person"
+        }
     ],
     "imdb_link": "https://www.imdb.com/title/tt9598592/",
     "metascore": null,
-    "imdb_votes": 398,
+    "imdb_votes": 476,
     "popularity": 0,
-    "description": "Nigel is an elderly man living as a recluse, haunted by his past and memory of the family he once had, until an unexpected visitor arrives and disrupts his lonely routine.",
-    "imdb_rating": "7.2/10 from 398 users",
-    "release_date": [],
+    "description": "The elderly Nigel is haunted by his past and the memories of his long-lost family. Then a visitor arrives and turns his world upside down..",
+    "imdb_rating": "7.2/10 from 476 users",
+    "release_date": [
+        {
+            "date": "2019-03-30",
+            "country": "United Kingdom"
+        },
+        {
+            "date": "2019-07-22",
+            "country": "United States"
+        }
+    ],
     "contentRating": null,
-    "datePublished": "2019-09-20",
+    "datePublished": "2019-03-30",
+    "original_title": "This Time Away",
     "imdb_rating_average": 7.2,
-    "update_at": "2025-10-07T21:35:09"
+    "update_at": "2027-01-01T17:21:09"
 }

@@ -4,66 +4,122 @@
     "name": "Spanski zahtev",
     "site": "imdb",
     "year": "1978",
-    "@type": "Movie",
+    "@type": "TVMovie",
     "genre": [
         "Drama"
     ],
     "actors": [
         {
             "url": "https://www.imdb.com/name/nm0882729/",
-            "name": "Tanasije Uzunovic"
+            "name": "Tanasije Uzunovic",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0052012/",
-            "name": "Petar Banicevic"
+            "name": "Petar Banicevic",
+            "@type": "Person"
         },
         {
             "url": "https://www.imdb.com/name/nm0469398/",
-            "name": "Petar Kralj"
+            "name": "Petar Kralj",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0705817/",
+            "name": "Miodrag Radovanovic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0420575/",
+            "name": "Djordje Jelisic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0893642/",
+            "name": "Eugen Verber",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0586147/",
+            "name": "Milan 'Caci' Mihailovic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0631619/",
+            "name": "Svetolik Nikacevic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0033014/",
+            "name": "Stojan 'Stole' Arandjelovic",
+            "@type": "Person"
+        },
+        {
+            "url": "https://www.imdb.com/name/nm0783052/",
+            "name": "Jadranka Selec",
+            "@type": "Person"
         }
     ],
     "critic": 0,
-    "poster": null,
+    "poster": "https://image.tmdb.org/t/p/original/98pcGYQLSM5x2NbXYzwJgrSFupe.jpg",
     "details": {
+        "Stars": [
+            "Tanasije Uzunovic",
+            "Petar Banicevic",
+            "Petar Kralj"
+        ],
+        "Genres": [
+            "Drama"
+        ],
+        "Writer": [
+            "Mario Rossi"
+        ],
+        "Runtime": [
+            "108 min"
+        ],
+        "Director": [
+            "Slavoljub Stefanovic-Ravasi"
+        ],
         "Language": [
-            "Serbo-Croatian"
+            "Serbian"
         ],
         "Release date": [
-            "November 29, 1978 (Yugoslavia)"
-        ],
-        "Country of origin": [
-            "Yugoslavia"
-        ],
-        "Production company": [
-            "Radiotelevizija Beograd"
+            "1978-11-29"
         ]
     },
     "reviews": 0,
+    "tagline": null,
     "creators": [
         {
             "url": "https://www.imdb.com/name/nm0744256/",
-            "name": "Mario Rossi"
+            "name": "Mario Rossi",
+            "@type": "Person"
         }
     ],
     "duration": "PT1H48M",
-    "keywords": [
-        ""
-    ],
+    "keywords": [],
     "directors": [
         {
             "url": "https://www.imdb.com/name/nm0825057/",
-            "name": "Slavoljub Stefanovic-Ravasi"
+            "name": "Slavoljub Stefanovic-Ravasi",
+            "@type": "Person"
         }
     ],
     "imdb_link": "https://www.imdb.com/title/tt0201160/",
     "metascore": null,
     "imdb_votes": 0,
     "popularity": 0,
-    "description": null,
+    "description": "The docu-drama plays out just before the decision on financing Magellan's travels, which will reveal \"the Western passage\". Portugal cannot help, so he travels to Spain, where he is opposed by the Church.",
     "imdb_rating": "0/10 from 0 users",
-    "release_date": [],
+    "release_date": [
+        {
+            "date": "1978-11-29",
+            "country": "Serbia"
+        }
+    ],
     "contentRating": null,
     "datePublished": "1978-11-29",
+    "original_title": "Spanski zahtev",
     "imdb_rating_average": 0,
-    "update_at": "2025-07-17T04:52:26"
+    "update_at": "2027-01-02T00:56:13"
 }
